@@ -31,30 +31,30 @@ Choice/d1c004/text,“알겠습니다. 규칙은 지키겠습니다.”,“Under
 Text/d1o013/text,"좋아. 그 말을, 사흘 뒤에도 할 수 있기를 바라네.",Good. I hope you can still say that in three days.,よろしい。その言葉を、三日後にも言えることを願うよ。
 Text/d1o014/text,"돌계단을 내려가자 공기가 차가워졌다. 벽을 따라 늘어선 유리병 속에서, 이름 모를 것들이 나를 보고 있었다.","The air grew colder as I went down the stone stairs. In the jars along the walls, nameless things watched me.",石段を下りると空気が冷たくなった。壁に並ぶガラス瓶の中から、名も知らぬものたちが私を見ていた。
 Text/d1o015/text,"그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓고.","And in the middle of the room, behind a thick wall of glass, sat a man, his hands folded neatly on his knees.",そして部屋の真ん中、分厚いガラスの壁の向こうに、男が座っていた。両手を膝の上にきちんと揃えて。
-Text/d1o016/text,"좋은 아침입니다, 연구원님.","Good morning, Researcher.",おはようございます、研究員さん。
+Text/d1o016/text,"좋은 아침입니다, 아가씨.","Good morning, my lady.",おはようございます、お嬢様。
 Text/d1o017/text,"그의 시선이 아주 잠깐, 내 얼굴 위에서 멈췄다가 흔들렸다. 처음 보는 사람을 보는 눈은 아니었다. 그런 생각이 들었다가, 금세 잊었다.","His gaze stopped on my face for the briefest moment, and wavered. Not the look you give a stranger, I thought. Then I forgot about it.",彼の視線が、ほんの一瞬だけ私の顔の上で止まり、揺れた。初対面の人を見る目ではない。そう思って、すぐに忘れた。
 Text/d1o018/text,첫 돌봄이다. 아침 식사를 어떻게 줄까.,The first care of the day. How should I give him his breakfast?,最初の世話だ。朝食をどう渡そう。
 Choice/d1c005/text,"규칙대로, 급식구로 식판을 밀어 넣는다",Follow the rules and slide the tray through the hatch,規則どおり、給食口からトレーを差し入れる
-Text/d1o019/text,감사합니다. 당신이 보는 앞에서 먹겠습니다.,Thank you. I'll eat while you watch.,ありがとうございます。あなたが見ている前で食べます。
+Text/d1o019/text,감사합니다. 아가씨가 보시는 앞에서 먹겠습니다.,"Thank you. I'll eat while you watch, my lady.",ありがとうございます。お嬢様の見ている前で食べます。
 Choice/d1c006/text,"식판을 넣고, 그가 다 먹을 때까지 지켜본다","Slide the tray in, and watch until he has finished",トレーを入れて、彼が食べ終えるまで見守る
-Text/d1o020/text,…끝까지 봐 주시는군요. 다른 연구원들은 식판만 넣고 가 버렸습니다.,…You're watching until the end. The others just pushed the tray in and left.,……最後まで見ていてくださるんですね。他の研究員は、トレーを入れたら行ってしまいました。
+Text/d1o020/text,"…끝까지 봐 주시는군요, 아가씨. 다른 연구원들은 식판만 넣고 가 버렸습니다.","…You're watching until the end, my lady. The others just pushed the tray in and left.",……最後まで見ていてくださるんですね、お嬢様。他の研究員は、トレーを入れたら行ってしまいました。
 Text/d1o021/text,"첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 맥박과 호흡과 체온을 적는다.","The first observation. As the director ordered, I spend an hour watching him through the glass, noting his pulse, his breathing, his temperature.",最初の観察。所長の指示どおり、一時間、ガラス越しに彼を見つめ、脈と呼吸と体温を書き留める。
 Text/d1o022/text,"그는 한 시간 내내 거의 움직이지 않았다. 눈을 깜박이는 것조차 잊은 것처럼, 한 번도 내 얼굴에서 눈을 떼지 않았다.","For the whole hour he barely moved. As if he had forgotten even to blink, not once did he look away from my face.",一時間のあいだ、彼はほとんど動かなかった。瞬きさえ忘れたように、一度も私の顔から目を離さなかった。
-Text/d1o023/text,"오늘의 질문은 세 개입니다. 저는, 무엇이든 사실대로 대답합니다.",You have three questions today. And I will answer anything truthfully.,今日の質問は三つです。僕は、何でも本当のことを答えます。
+Text/d1o023/text,"오늘의 질문은 세 개입니다, 아가씨. 저는, 무엇이든 사실대로 대답합니다.","You have three questions today, my lady. And I will answer anything truthfully.",今日の質問は三つです、お嬢様。僕は、何でも本当のことを答えます。
 Choice/d1c007/text,"“거기, 춥지 않아요?”",“Isn't it cold in there?”,「そこ、寒くありませんか？」
-Text/d1o024/text,춥습니다. 하지만 당신이 보고 있어서 괜찮습니다.,"It is. But you're watching, so it's all right.",寒いです。でも、あなたが見ているので平気です。
+Text/d1o024/text,춥습니다. 하지만 아가씨가 보고 계시니 괜찮습니다.,"It is. But you're watching, my lady, so it's all right.",寒いです。でも、お嬢様が見ていてくださるので平気です。
 Text/d1o025/text,관찰 기록: 체온 낮음. 추위에 대한 반응 없음.,Observation log: body temperature low. No response to the cold.,観察記録：体温低め。寒さへの反応なし。
 Choice/d1c008/text,“여기 온 지 얼마나 됐어요?”,“How long have you been here?”,「ここに来てどれくらいですか？」
-Text/d1o026/text,"석 달 하고 나흘입니다. 당신이 오기 전까지는, 세지 않았습니다.","Three months and four days. Until you came, I wasn't counting.",三か月と四日です。あなたが来るまでは、数えていませんでした。
+Text/d1o026/text,"석 달 하고 나흘입니다. 아가씨가 오시기 전까지는, 세지 않았습니다.","Three months and four days. Until you came, my lady, I wasn't counting.",三か月と四日です。お嬢様がいらっしゃるまでは、数えていませんでした。
 Text/d1o027/text,…그럼 오늘부터 세기 시작했다는 말인가. 이상한 대답이다.,…So he started counting today? A strange answer.,……では今日から数えはじめたということ？ 奇妙な答えだ。
 Choice/d1c009/text,“당신은 왜 죽지 않아요?”,“Why don't you die?”,「あなたはどうして死なないんですか？」
 Text/d1o028/text,오래전에 맺은 계약 때문입니다.,Because of a contract I made long ago.,ずっと昔に結んだ契約のせいです。
-Text/d1o029/text,"그 이상은 묻지 않는 게 좋습니다. 저는 대답할 수밖에 없고, 그 대답은 당신을 다치게 할 테니까요.","It would be better not to ask more. I would have to answer, and the answer would hurt you.",それ以上は聞かないほうがいい。僕は答えるしかないし、その答えはあなたを傷つけるでしょうから。
+Text/d1o029/text,"그 이상은 묻지 않는 게 좋습니다. 저는 대답할 수밖에 없고, 그 대답은 아가씨를 다치게 할 테니까요.","It would be better not to ask more. I would have to answer, and the answer would hurt you, my lady.",それ以上は聞かないほうがいい。僕は答えるしかないし、その答えはお嬢様を傷つけるでしょうから。
 Choice/d1c010/text,“쇼의 열병을 알아요?”,“Do you know about the Show Fever?”,「一座の熱病を知っていますか？」
 Text/d1o030/text,네.,Yes.,はい。
 Text/d1o031/text,그 병을 낫게 하는 방법도 압니다.,I also know how to cure it.,あの病を治す方法も、知っています。
 Text/d1o032/text,"심장이 크게 뛰었다. 다음 질문을 하려는 순간, 회중시계가 정오를 알렸다. 오늘 몫의 질문은, 여기까지다.","My heart leapt. Just as I opened my mouth to ask more, my pocket watch struck noon. That was all the questions I had for today.",心臓が大きく跳ねた。次の質問をしようとした瞬間、懐中時計が正午を告げた。今日の分の質問は、ここまでだ。
-Text/d1o033/text,내일도 오시겠지요.,"You'll come again tomorrow, won't you.",明日も、いらっしゃいますよね。
+Text/d1o033/text,"내일도 오시겠지요, 아가씨.","You'll come again tomorrow, won't you, my lady.",明日も、いらっしゃいますよね、お嬢様。
 Text/d1o034/text,질문이 아니었다. 그는 이미 알고 있다는 듯이 말했다.,It wasn't a question. He said it as if he already knew.,質問ではなかった。彼は、もう知っているかのように言った。
 Text/d1o035/text,연구실로 돌아와 첫 관찰 일지를 펼쳤다. 오늘 무엇을 적을까.,"Back in my study, I opened my first observation journal. What should I write today?",研究室に戻り、最初の観察日誌を開いた。今日は何を書こう。
 Choice/d1c011/text,“표본 7호. 맥박 분당 41회. 체온 낮음. 한 시간 동안 거의 움직이지 않음.”,“Specimen No. 7. Pulse 41 per minute. Temperature low. Barely moved in an hour.”,「標本七号。脈拍毎分四十一。体温低め。一時間ほぼ動かず」
@@ -87,10 +87,10 @@ Text/d1n014/text,"페이지를 넘길 때마다, 내가 있었다. 학교에 가
 Text/d1n015/text,마지막 장은 오늘 날짜였다.,The last page was dated today.,最後のページは今日の日付だった。
 Text/d1n016/text,[i]오늘 그녀가 왔다. 나를 “표본”이라고 불렀다. 그래도 좋았다.[/i],[i]She came today. She called me “specimen.” I didn't mind.[/i],[i]今日、彼女が来た。僕を「標本」と呼んだ。それでもよかった。[/i]
 Text/d1n017/text,[i]오늘도 그녀는 내 이름을 묻지 않았다. 내일은 물어 주기를.[/i],"[i]She didn't ask my name today, either. I hope she asks tomorrow.[/i]",[i]今日も彼女は僕の名前を聞かなかった。明日は聞いてくれますように。[/i]
-Text/d1o054/text,읽으셨군요.,You've read it.,読まれたんですね。
+Text/d1o054/text,"읽으셨군요, 아가씨.","You've read it, my lady.",読まれたんですね、お嬢様。
 Text/d1o055/text,"유리벽 바로 너머, 어둠 속에 그가 서 있었다. 언제부터였는지 알 수 없었다.","He was standing right behind the glass, in the dark. I couldn't tell how long he had been there.",ガラスのすぐ向こう、暗闇の中に彼が立っていた。いつからいたのか、わからなかった。
 Text/d1o056/text,"오늘 질문은 끝났지만… 하나쯤은, 대답해 드리겠습니다.","Your questions for today are over, but… I'll answer one more.",今日の質問はもう終わりましたが……ひとつくらいは、お答えしましょう。
 Choice/d1c015/text,"“…당신, 나를 알아요?”",“…Do you know me?”,「……あなた、私を知っているの？」
-Text/d1o057/text,"네. 당신보다, 더 오래.",Yes. For longer than you have.,はい。あなたよりも、ずっと長く。
+Text/d1o057/text,"네. 아가씨보다, 더 오래.","Yes. For longer than you have, my lady.",はい。お嬢様よりも、ずっと長く。
 Choice/d1c016/text,"대답을 듣지 않고, 뒤돌아 계단을 뛰어오른다",Don't wait for an answer. Turn and run up the stairs,答えを聞かずに、振り返って階段を駆け上がる
-Text/d1o058/text,"내일 뵙겠습니다, 연구원님. 열한 시 사십 분에 오시겠지요. 늘 그러셨으니까.","I'll see you tomorrow, Researcher. You'll come at eleven forty. You always have.",明日お会いしましょう、研究員さん。十一時四十分にいらっしゃるでしょう。いつもそうでしたから。
+Text/d1o058/text,"내일 뵙겠습니다, 아가씨. 열한 시 사십 분에 오시겠지요. 늘 그러셨으니까.","I'll see you tomorrow, my lady. You'll come at eleven forty. You always have.",明日お会いしましょう、お嬢様。十一時四十分にいらっしゃるでしょう。いつもそうでしたから。

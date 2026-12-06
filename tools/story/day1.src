@@ -111,9 +111,9 @@ leave --All-- [animation="fade out" length="0.4"]
 @en And in the middle of the room, behind a thick wall of glass, sat a man, his hands folded neatly on his knees.
 @ja そして部屋の真ん中、分厚いガラスの壁の向こうに、男が座っていた。両手を膝の上にきちんと揃えて。
 join char_rete (smile) center [animation="fade in" length="0.9"]
-char_rete: 좋은 아침입니다, 연구원님. #id:d1o016
-@en Good morning, Researcher.
-@ja おはようございます、研究員さん。
+char_rete: 좋은 아침입니다, 아가씨. #id:d1o016
+@en Good morning, my lady.
+@ja おはようございます、お嬢様。
 그의 시선이 아주 잠깐, 내 얼굴 위에서 멈췄다가 흔들렸다. 처음 보는 사람을 보는 눈은 아니었다. 그런 생각이 들었다가, 금세 잊었다. #id:d1o017
 @en His gaze stopped on my face for the briefest moment, and wavered. Not the look you give a stranger, I thought. Then I forgot about it.
 @ja 彼の視線が、ほんの一瞬だけ私の顔の上で止まり、揺れた。初対面の人を見る目ではない。そう思って、すぐに忘れた。
@@ -124,25 +124,25 @@ char_rete: 좋은 아침입니다, 연구원님. #id:d1o016
 @en Follow the rules and slide the tray through the hatch
 @ja 規則どおり、給食口からトレーを差し入れる
 	set {research} += 1
-	char_rete (smile): 감사합니다. 당신이 보는 앞에서 먹겠습니다. #id:d1o019
-	@en Thank you. I'll eat while you watch.
-	@ja ありがとうございます。あなたが見ている前で食べます。
+	char_rete (smile): 감사합니다. 아가씨가 보시는 앞에서 먹겠습니다. #id:d1o019
+	@en Thank you. I'll eat while you watch, my lady.
+	@ja ありがとうございます。お嬢様の見ている前で食べます。
 - 식판을 넣고, 그가 다 먹을 때까지 지켜본다 #id:d1c006
 @en Slide the tray in, and watch until he has finished
 @ja トレーを入れて、彼が食べ終えるまで見守る
 	set {affection_rete} += 2
-	char_rete (blush): …끝까지 봐 주시는군요. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
-	@en …You're watching until the end. The others just pushed the tray in and left.
-	@ja ……最後まで見ていてくださるんですね。他の研究員は、トレーを入れたら行ってしまいました。
+	char_rete (blush): …끝까지 봐 주시는군요, 아가씨. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
+	@en …You're watching until the end, my lady. The others just pushed the tray in and left.
+	@ja ……最後まで見ていてくださるんですね、お嬢様。他の研究員は、トレーを入れたら行ってしまいました。
 첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 맥박과 호흡과 체온을 적는다. #id:d1o021
 @en The first observation. As the director ordered, I spend an hour watching him through the glass, noting his pulse, his breathing, his temperature.
 @ja 最初の観察。所長の指示どおり、一時間、ガラス越しに彼を見つめ、脈と呼吸と体温を書き留める。
 그는 한 시간 내내 거의 움직이지 않았다. 눈을 깜박이는 것조차 잊은 것처럼, 한 번도 내 얼굴에서 눈을 떼지 않았다. #id:d1o022
 @en For the whole hour he barely moved. As if he had forgotten even to blink, not once did he look away from my face.
 @ja 一時間のあいだ、彼はほとんど動かなかった。瞬きさえ忘れたように、一度も私の顔から目を離さなかった。
-char_rete (smile): 오늘의 질문은 세 개입니다. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
-@en You have three questions today. And I will answer anything truthfully.
-@ja 今日の質問は三つです。僕は、何でも本当のことを答えます。
+char_rete (smile): 오늘의 질문은 세 개입니다, 아가씨. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
+@en You have three questions today, my lady. And I will answer anything truthfully.
+@ja 今日の質問は三つです、お嬢様。僕は、何でも本当のことを答えます。
 label questions
 if {asked} >= 3:
 	jump after_questions
@@ -151,9 +151,9 @@ if {asked} >= 3:
 @ja 「そこ、寒くありませんか？」
 	set {q.hurt} = 1
 	set {asked} += 1
-	char_rete (smile): 춥습니다. 하지만 당신이 보고 있어서 괜찮습니다. #id:d1o024
-	@en It is. But you're watching, so it's all right.
-	@ja 寒いです。でも、あなたが見ているので平気です。
+	char_rete (smile): 춥습니다. 하지만 아가씨가 보고 계시니 괜찮습니다. #id:d1o024
+	@en It is. But you're watching, my lady, so it's all right.
+	@ja 寒いです。でも、お嬢様が見ていてくださるので平気です。
 	관찰 기록: 체온 낮음. 추위에 대한 반응 없음. #id:d1o025
 	@en Observation log: body temperature low. No response to the cold.
 	@ja 観察記録：体温低め。寒さへの反応なし。
@@ -163,9 +163,9 @@ if {asked} >= 3:
 @ja 「ここに来てどれくらいですか？」
 	set {q.how_long} = 1
 	set {asked} += 1
-	char_rete (blank): 석 달 하고 나흘입니다. 당신이 오기 전까지는, 세지 않았습니다. #id:d1o026
-	@en Three months and four days. Until you came, I wasn't counting.
-	@ja 三か月と四日です。あなたが来るまでは、数えていませんでした。
+	char_rete (blank): 석 달 하고 나흘입니다. 아가씨가 오시기 전까지는, 세지 않았습니다. #id:d1o026
+	@en Three months and four days. Until you came, my lady, I wasn't counting.
+	@ja 三か月と四日です。お嬢様がいらっしゃるまでは、数えていませんでした。
 	…그럼 오늘부터 세기 시작했다는 말인가. 이상한 대답이다. #id:d1o027
 	@en …So he started counting today? A strange answer.
 	@ja ……では今日から数えはじめたということ？ 奇妙な答えだ。
@@ -179,9 +179,9 @@ if {asked} >= 3:
 	char_rete (sad): 오래전에 맺은 계약 때문입니다. #id:d1o028
 	@en Because of a contract I made long ago.
 	@ja ずっと昔に結んだ契約のせいです。
-	char_rete (blank): 그 이상은 묻지 않는 게 좋습니다. 저는 대답할 수밖에 없고, 그 대답은 당신을 다치게 할 테니까요. #id:d1o029
-	@en It would be better not to ask more. I would have to answer, and the answer would hurt you.
-	@ja それ以上は聞かないほうがいい。僕は答えるしかないし、その答えはあなたを傷つけるでしょうから。
+	char_rete (blank): 그 이상은 묻지 않는 게 좋습니다. 저는 대답할 수밖에 없고, 그 대답은 아가씨를 다치게 할 테니까요. #id:d1o029
+	@en It would be better not to ask more. I would have to answer, and the answer would hurt you, my lady.
+	@ja それ以上は聞かないほうがいい。僕は答えるしかないし、その答えはお嬢様を傷つけるでしょうから。
 	jump questions
 - “쇼의 열병을 알아요?” | [if {q.fever} == 0] [else="hide"] #id:d1c010
 @en “Do you know about the Show Fever?”
@@ -201,9 +201,9 @@ if {asked} >= 3:
 	set {asked} = 3
 	jump questions
 label after_questions
-char_rete (smile): 내일도 오시겠지요. #id:d1o033
-@en You'll come again tomorrow, won't you.
-@ja 明日も、いらっしゃいますよね。
+char_rete (smile): 내일도 오시겠지요, 아가씨. #id:d1o033
+@en You'll come again tomorrow, won't you, my lady.
+@ja 明日も、いらっしゃいますよね、お嬢様。
 질문이 아니었다. 그는 이미 알고 있다는 듯이 말했다. #id:d1o034
 @en It wasn't a question. He said it as if he already knew.
 @ja 質問ではなかった。彼は、もう知っているかのように言った。
@@ -321,9 +321,9 @@ do GameState.unlock_keepsake("rete_2")
 do Stage.nvl(false)
 do ScreenFX.glitch(0.6, 0.5)
 join char_rete (eerie) center [animation="fade in" length="1.4"]
-char_rete (eerie): 읽으셨군요. #id:d1o054
-@en You've read it.
-@ja 読まれたんですね。
+char_rete (eerie): 읽으셨군요, 아가씨. #id:d1o054
+@en You've read it, my lady.
+@ja 読まれたんですね、お嬢様。
 유리벽 바로 너머, 어둠 속에 그가 서 있었다. 언제부터였는지 알 수 없었다. #id:d1o055
 @en He was standing right behind the glass, in the dark. I couldn't tell how long he had been there.
 @ja ガラスのすぐ向こう、暗闇の中に彼が立っていた。いつからいたのか、わからなかった。
@@ -334,16 +334,16 @@ char_rete (smile): 오늘 질문은 끝났지만… 하나쯤은, 대답해 드�
 @en “…Do you know me?”
 @ja 「……あなた、私を知っているの？」
 	set {truth} += 1
-	char_rete (smile): 네. 당신보다, 더 오래. #id:d1o057
-	@en Yes. For longer than you have.
-	@ja はい。あなたよりも、ずっと長く。
+	char_rete (smile): 네. 아가씨보다, 더 오래. #id:d1o057
+	@en Yes. For longer than you have, my lady.
+	@ja はい。お嬢様よりも、ずっと長く。
 - 대답을 듣지 않고, 뒤돌아 계단을 뛰어오른다 #id:d1c016
 @en Don't wait for an answer. Turn and run up the stairs
 @ja 答えを聞かずに、振り返って階段を駆け上がる
 	set {suspicion} += 1
-	char_rete (sad): 내일 뵙겠습니다, 연구원님. 열한 시 사십 분에 오시겠지요. 늘 그러셨으니까. #id:d1o058
-	@en I'll see you tomorrow, Researcher. You'll come at eleven forty. You always have.
-	@ja 明日お会いしましょう、研究員さん。十一時四十分にいらっしゃるでしょう。いつもそうでしたから。
+	char_rete (sad): 내일 뵙겠습니다, 아가씨. 열한 시 사십 분에 오시겠지요. 늘 그러셨으니까. #id:d1o058
+	@en I'll see you tomorrow, my lady. You'll come at eleven forty. You always have.
+	@ja 明日お会いしましょう、お嬢様。十一時四十分にいらっしゃるでしょう。いつもそうでしたから。
 leave --All-- [animation="fade out" length="1.0"]
 [background arg="" fade="1.0" wait="true"]
 do Stage.end_card(1)

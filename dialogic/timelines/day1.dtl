@@ -55,31 +55,31 @@ leave --All-- [animation="fade out" length="0.4"]
 돌계단을 내려가자 공기가 차가워졌다. 벽을 따라 늘어선 유리병 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
 그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓고. #id:d1o015
 join char_rete (smile) center [animation="fade in" length="0.9"]
-char_rete: 좋은 아침입니다, 연구원님. #id:d1o016
+char_rete: 좋은 아침입니다, 아가씨. #id:d1o016
 그의 시선이 아주 잠깐, 내 얼굴 위에서 멈췄다가 흔들렸다. 처음 보는 사람을 보는 눈은 아니었다. 그런 생각이 들었다가, 금세 잊었다. #id:d1o017
 첫 돌봄이다. 아침 식사를 어떻게 줄까. #id:d1o018
 - 규칙대로, 급식구로 식판을 밀어 넣는다 #id:d1c005
 	set {research} += 1
-	char_rete (smile): 감사합니다. 당신이 보는 앞에서 먹겠습니다. #id:d1o019
+	char_rete (smile): 감사합니다. 아가씨가 보시는 앞에서 먹겠습니다. #id:d1o019
 - 식판을 넣고, 그가 다 먹을 때까지 지켜본다 #id:d1c006
 	set {affection_rete} += 2
-	char_rete (blush): …끝까지 봐 주시는군요. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
+	char_rete (blush): …끝까지 봐 주시는군요, 아가씨. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
 첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 맥박과 호흡과 체온을 적는다. #id:d1o021
 그는 한 시간 내내 거의 움직이지 않았다. 눈을 깜박이는 것조차 잊은 것처럼, 한 번도 내 얼굴에서 눈을 떼지 않았다. #id:d1o022
-char_rete (smile): 오늘의 질문은 세 개입니다. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
+char_rete (smile): 오늘의 질문은 세 개입니다, 아가씨. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
 label questions
 if {asked} >= 3:
 	jump after_questions
 - “거기, 춥지 않아요?” | [if {q.hurt} == 0] [else="hide"] #id:d1c007
 	set {q.hurt} = 1
 	set {asked} += 1
-	char_rete (smile): 춥습니다. 하지만 당신이 보고 있어서 괜찮습니다. #id:d1o024
+	char_rete (smile): 춥습니다. 하지만 아가씨가 보고 계시니 괜찮습니다. #id:d1o024
 	관찰 기록: 체온 낮음. 추위에 대한 반응 없음. #id:d1o025
 	jump questions
 - “여기 온 지 얼마나 됐어요?” | [if {q.how_long} == 0] [else="hide"] #id:d1c008
 	set {q.how_long} = 1
 	set {asked} += 1
-	char_rete (blank): 석 달 하고 나흘입니다. 당신이 오기 전까지는, 세지 않았습니다. #id:d1o026
+	char_rete (blank): 석 달 하고 나흘입니다. 아가씨가 오시기 전까지는, 세지 않았습니다. #id:d1o026
 	…그럼 오늘부터 세기 시작했다는 말인가. 이상한 대답이다. #id:d1o027
 	jump questions
 - “당신은 왜 죽지 않아요?” | [if {q.alive} == 0] [else="hide"] #id:d1c009
@@ -87,7 +87,7 @@ if {asked} >= 3:
 	set {asked} += 1
 	set {research} += 2
 	char_rete (sad): 오래전에 맺은 계약 때문입니다. #id:d1o028
-	char_rete (blank): 그 이상은 묻지 않는 게 좋습니다. 저는 대답할 수밖에 없고, 그 대답은 당신을 다치게 할 테니까요. #id:d1o029
+	char_rete (blank): 그 이상은 묻지 않는 게 좋습니다. 저는 대답할 수밖에 없고, 그 대답은 아가씨를 다치게 할 테니까요. #id:d1o029
 	jump questions
 - “쇼의 열병을 알아요?” | [if {q.fever} == 0] [else="hide"] #id:d1c010
 	set {q.fever} = 1
@@ -99,7 +99,7 @@ if {asked} >= 3:
 	set {asked} = 3
 	jump questions
 label after_questions
-char_rete (smile): 내일도 오시겠지요. #id:d1o033
+char_rete (smile): 내일도 오시겠지요, 아가씨. #id:d1o033
 질문이 아니었다. 그는 이미 알고 있다는 듯이 말했다. #id:d1o034
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_study.webp" fade="1.2" wait="true"]
@@ -153,15 +153,15 @@ do GameState.unlock_keepsake("rete_2")
 do Stage.nvl(false)
 do ScreenFX.glitch(0.6, 0.5)
 join char_rete (eerie) center [animation="fade in" length="1.4"]
-char_rete (eerie): 읽으셨군요. #id:d1o054
+char_rete (eerie): 읽으셨군요, 아가씨. #id:d1o054
 유리벽 바로 너머, 어둠 속에 그가 서 있었다. 언제부터였는지 알 수 없었다. #id:d1o055
 char_rete (smile): 오늘 질문은 끝났지만… 하나쯤은, 대답해 드리겠습니다. #id:d1o056
 - “…당신, 나를 알아요?” #id:d1c015
 	set {truth} += 1
-	char_rete (smile): 네. 당신보다, 더 오래. #id:d1o057
+	char_rete (smile): 네. 아가씨보다, 더 오래. #id:d1o057
 - 대답을 듣지 않고, 뒤돌아 계단을 뛰어오른다 #id:d1c016
 	set {suspicion} += 1
-	char_rete (sad): 내일 뵙겠습니다, 연구원님. 열한 시 사십 분에 오시겠지요. 늘 그러셨으니까. #id:d1o058
+	char_rete (sad): 내일 뵙겠습니다, 아가씨. 열한 시 사십 분에 오시겠지요. 늘 그러셨으니까. #id:d1o058
 leave --All-- [animation="fade out" length="1.0"]
 [background arg="" fade="1.0" wait="true"]
 do Stage.end_card(1)
