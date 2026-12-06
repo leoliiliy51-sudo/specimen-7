@@ -1,0 +1,120 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="The Specimen's Diary"
+config/name_localized={
+"en": "The Specimen's Diary",
+"ja": "標本七号の観察日誌",
+"ko": "표본 7호의 관찰 일지"
+}
+config/description="A Victorian gothic yandere visual novel. You observe the immortal Specimen No. 7 — and he has been observing you for twelve years."
+run/main_scene="res://scenes/boot/boot.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0.05, 0.04, 0.1, 1)
+boot_splash/image="res://assets/ui/boot_splash.png"
+
+[autoload]
+
+Dialogic="*uid://ds2q0uclmolvu"
+GameState="*res://autoload/game_state.gd"
+Locale="*res://autoload/locale.gd"
+ScreenFX="*res://autoload/screen_fx.gd"
+Settings="*res://autoload/settings.gd"
+Menus="*res://autoload/menus.gd"
+LogBook="*res://autoload/log_book.gd"
+ContentPack="*res://autoload/content_pack.gd"
+Sound="*res://autoload/sound.gd"
+
+[dialogic]
+
+directories/dch_directory={
+"char_graves": "res://dialogic/characters/char_graves.dch",
+"char_rete": "res://dialogic/characters/char_rete.dch",
+"char_seth": "res://dialogic/characters/char_seth.dch"
+}
+directories/dtl_directory={
+"ep1": "res://dialogic/timelines/ep1.dtl"
+}
+variables={
+"affection_rete": 0,
+"affection_seth": 0,
+"audio_amb": "",
+"audio_bgm": "",
+"current_minute": 0,
+"debug_ending": 0,
+"debug_route": 0,
+"encroachment": 0,
+"fx": {
+"black": "08030d",
+"crimson": "bf1a33",
+"dawn": "fff2d9",
+"gold": "ffdb8c",
+"steel": "99a6cc",
+"violet": "a37ae0"
+},
+"mc_name": "엘리노어",
+"reality_anchor": 0,
+"research": 0,
+"seth_trust": 0,
+"sibling": 0,
+"suspicion": 0,
+"truth": 0,
+"watch_late": 0
+}
+layout/default_style="res://dialogic/styles/amour_style.tres"
+layout/style_list=["res://dialogic/styles/amour_style.tres"]
+layout/style_directory={
+"": "res://dialogic/styles/amour_style.tres",
+"Amour": "res://dialogic/styles/amour_style.tres"
+}
+translation/enabled=true
+translation/original_locale="ko"
+translation/locales=["ko", "en", "ja"]
+translation/id_counter=4096
+text/letter_speed=0.025
+text/autopauses={
+"!": 0.2,
+".": 0.2,
+"?": 0.2,
+"…": 0.25,
+"。": 0.2
+}
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/dialogic/plugin.cfg")
+
+[importer_defaults]
+
+texture={
+"compress/lossy_quality": 0.85,
+"compress/mode": 1
+}
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://localization/dialogue.ko.translation", "res://localization/dialogue.en.translation", "res://localization/dialogue.ja.translation", "res://localization/ui.ko.translation", "res://localization/ui.en.translation", "res://localization/ui.ja.translation", "res://localization/ui_menu.ko.translation", "res://localization/ui_menu.en.translation", "res://localization/ui_menu.ja.translation", "res://localization/ui_ledger.ko.translation", "res://localization/ui_ledger.en.translation", "res://localization/ui_ledger.ja.translation")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true

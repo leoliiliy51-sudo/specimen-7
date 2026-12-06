@@ -1,0 +1,67 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+"_translation_id": "seth",
+"color": Color(0.35, 0.55, 0.85, 1),
+"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": ""
+},
+"default_portrait": "smile",
+"description": "",
+"display_name": "세스",
+"mirror": false,
+"nicknames": [""],
+"offset": Vector2(0, 100),
+"portraits": {
+"smile": {
+"export_overrides": {
+"image": "\"res://assets/characters/seth/packed/seth_base.webp\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"sly": {
+"export_overrides": {
+"image": "\"res://assets/characters/seth/packed/seth_base.webp\"",
+"reaction": "\"lean\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"blank": {
+"export_overrides": {
+"image": "\"res://assets/characters/seth/packed/seth_base.webp\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"serious": {
+"export_overrides": {
+"image": "\"res://assets/characters/seth/packed/seth_base.webp\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"grin": {
+"export_overrides": {
+"image": "\"res://assets/characters/seth/packed/seth_base.webp\"",
+"reaction": "\"shake\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+}
+},
+"scale": 1.1
+}

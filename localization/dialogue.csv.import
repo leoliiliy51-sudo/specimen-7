@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://clocjfnfl6puh"
+
+[deps]
+
+files=["res://localization/dialogue.ko.translation", "res://localization/dialogue.en.translation", "res://localization/dialogue.ja.translation"]
+
+source_file="res://localization/dialogue.csv"
+dest_files=["res://localization/dialogue.ko.translation", "res://localization/dialogue.en.translation", "res://localization/dialogue.ja.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

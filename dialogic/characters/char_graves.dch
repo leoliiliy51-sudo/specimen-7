@@ -1,0 +1,39 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+"_translation_id": "graves",
+"color": Color(0.6, 0.6, 0.62, 1),
+"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": ""
+},
+"default_portrait": "blank",
+"description": "",
+"display_name": "그레이브스 소장",
+"mirror": false,
+"nicknames": [""],
+"offset": Vector2(0, 100),
+"portraits": {
+"blank": {
+"export_overrides": {
+"image": "\"res://assets/characters/graves/packed/graves_base.webp\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"displeased": {
+"export_overrides": {
+"image": "\"res://assets/characters/graves/packed/graves_base.webp\"",
+"reaction": "\"shake\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+}
+},
+"scale": 1.1
+}

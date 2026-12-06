@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/portraits/amour_portrait.gd" id="1_script"]
+
+[node name="AmourPortrait" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="Rig" type="Node2D" parent="."]
+
+[node name="Prev" type="Sprite2D" parent="Rig"]
+visible = false
+centered = false
+
+[node name="Base" type="Sprite2D" parent="Rig"]
+centered = false
+
+[node name="Blink" type="Sprite2D" parent="Rig"]
+visible = false
+centered = false
+
+[node name="Talk" type="Sprite2D" parent="Rig"]
+visible = false
+centered = false

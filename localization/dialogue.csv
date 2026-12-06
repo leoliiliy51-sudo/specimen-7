@@ -1,0 +1,33 @@
+keys,ko,en,ja
+Character/rete/name,표본 7호,Specimen No. 7,標本七号
+Character/seth/name,세스,Seth,セス
+Character/graves/name,그레이브스 소장,Director Graves,グレイヴス所長
+Text/e1o001/text,"사각, 사각. 어둠 속에서 연필이 종이를 긁는 소리가 났다.","Scritch, scritch. In the dark, a pencil scraped across paper.",カリ、カリ。暗闇の中で、鉛筆が紙を引っかく音がした。
+Text/e1o002/text,"[i]오늘, 그녀가 온다.[/i]","[i]Today, she comes.[/i]",[i]今日、彼女が来る。[/i]
+Text/e1o003/text,"1891년, 안개 낀 항구 도시. 오늘부터 나는 이 박물학 연구소의 연구원이다.","1891, a harbour city wrapped in fog. As of today, I am a researcher at this institute of natural history.",1891年、霧の港町。今日から私は、この博物学研究所の研究員だ。
+Text/e1o004/text,연구소에 여자 연구원은 나 하나. 그래도 상관없다. 동생의 병을 고칠 방법만 찾을 수 있다면.,I'm the only woman researcher here. I don't care. Not if it means finding a way to cure my brother.,研究所に女性の研究員は私ひとり。それでも構わない。弟の病を治す方法さえ見つかるなら。
+Text/e1o005/text,이름은.,Name.,名前は。
+Text/e1o006/text,{mc_name}. 자네에게 표본 7호를 맡기겠네. 규칙은 세 가지야.,{mc_name}. I am assigning you Specimen No. 7. There are three rules.,{mc_name}。君に標本七号を任せる。規則は三つだ。
+Text/e1o007/text,표본에게 이름을 알려주지 말 것. 질문은 하루 세 개까지. 밤에는 관찰실에 들어가지 말 것.,Do not tell the specimen your name. No more than three questions a day. Never enter the observation room at night.,標本に名前を教えないこと。質問は一日三つまで。夜は観察室に入らないこと。
+Text/e1o008/text,"두꺼운 유리벽 너머에, 남자가 앉아 있었다. 붕대 감긴 손을 무릎 위에 가지런히 올려놓고.","Behind a thick wall of glass sat a man, his bandaged hands folded neatly in his lap.",分厚いガラスの壁の向こうに、男が座っていた。包帯を巻いた手を、膝の上にきちんと揃えて。
+Text/e1o009/text,"좋은 아침입니다, 연구원님.","Good morning, Researcher.",おはようございます、研究員さん。
+Text/e1o010/text,"그의 시선이 아주 잠깐, 내 얼굴 위에서 멈췄다가 흔들렸다. 처음 보는 사람을 보는 눈은 아니었다. 그런 생각이 들었다가, 금세 잊었다.","His gaze stopped on my face for the briefest moment, and wavered. Not the look you give a stranger, I thought. Then I forgot about it.",彼の視線が、ほんの一瞬だけ私の顔の上で止まり、揺れた。初対面の人を見る目ではない。そう思って、すぐに忘れた。
+Text/e1o011/text,첫 돌봄이다. 아침 식사를 어떻게 줄까.,The first care of the day. How should I give him his breakfast?,最初の世話だ。朝食をどう渡そう。
+Choice/e1c001/text,"규칙대로, 급식구로 식판을 밀어 넣는다",Follow the rules and slide the tray through the hatch,規則どおり、給食口からトレーを差し入れる
+Text/e1o012/text,감사합니다. 당신이 보는 앞에서 먹겠습니다.,Thank you. I'll eat while you watch.,ありがとうございます。あなたが見ている前で食べます。
+Choice/e1c002/text,"식판을 넣고, 그가 먹는 걸 끝까지 지켜본다","Slide the tray in, and watch him until he finishes",トレーを入れて、彼が食べ終えるまで見守る
+Text/e1o013/text,…끝까지 봐 주시는군요. 다른 연구원들은 식판만 넣고 가 버립니다.,…You're watching until the end. The others just push the tray in and leave.,……最後まで見ていてくださるんですね。他の研究員は、トレーを入れたら行ってしまうのに。
+Text/e1o014/text,"첫 실험. 메스가 그의 손등을 가르자, 상처가 눈앞에서 천천히 닫혔다.","The first experiment. The scalpel opened the back of his hand, and the wound slowly closed before my eyes.",最初の実験。メスが彼の手の甲を裂くと、傷は目の前でゆっくりと閉じていった。
+Choice/e1c003/text,아프세요?,Does it hurt?,痛みますか？
+Text/e1o015/text,네. 하지만 당신이 보고 있어서 괜찮습니다.,"Yes. But you're watching, so it's all right.",はい。でも、あなたが見ているので平気です。
+Text/e1o016/text,관찰 기록: 통증 반응 있음. 행동 변화 없음.,Observation log: pain response present. No change in behaviour.,観察記録：痛覚反応あり。行動の変化なし。
+Choice/e1c004/text,말없이 기록만 한다,Say nothing and just take notes,何も言わずに記録だけする
+Text/e1o017/text,…오늘의 질문은 아직 세 개 남았습니다.,…You still have three questions left today.,……今日の質問は、まだ三つ残っています。
+Text/e1o018/text,"오, 당신이 새 담당자로군요, 아가씨. 아직 시간 있어요. 저녁 식사, 어때요?","Oh, so you're the new keeper, miss. There's still time. How about dinner?",おや、あなたが新しい担当者ですね、お嬢さん。まだ時間はありますよ。夕食でもいかが？
+Text/e1o019/text,동생분 기침은 좀 어때요?,And how is your brother's cough?,弟さんの咳は、いかがです？
+Text/e1o020/text,"동생 이야기를 한 적은 없다. 조끼에 매달린 회중시계 하나가, 째깍, 거꾸로 한 칸 움직였다.","I had never mentioned my brother. One of the pocket watches on his waistcoat ticked, once, backwards.",弟の話をしたことはない。チョッキに下がった懐中時計のひとつが、カチリと一目盛り、逆に動いた。
+Text/e1o021/text,"그날 밤, 두고 온 관찰 일지를 가지러 금지된 관찰실에 들어갔다.","That night, I went into the forbidden observation room to fetch the journal I had left behind.",その夜、置き忘れた観察日誌を取りに、禁じられた観察室に入った。
+Text/e1o022/text,"유리방 안, 침대 옆에 낡은 공책이 놓여 있었다. 연필로 꾹꾹 눌러 쓴 글씨. 첫 장의 날짜는 12년 전이었다.","Inside the glass room, beside the bed, lay a worn notebook. The pencil had been pressed hard into the page. The first date was twelve years ago.",ガラスの部屋の中、ベッドの脇に古びたノートがあった。鉛筆で強く押しつけた文字。最初のページの日付は、十二年前だった。
+Text/e1o023/text,마지막 장은 오늘 날짜였다. [i]오늘도 그녀는 내 이름을 묻지 않았다. 내일은 물어 주기를.[/i],"The last page was dated today. [i]She didn't ask my name today, either. I hope she asks tomorrow.[/i]",最後のページは今日の日付だった。[i]今日も彼女は僕の名前を聞かなかった。明日は聞いてくれますように。[/i]
+Text/e1o024/text,"읽으셨군요. 오늘 질문은, 아직 하나 남았습니다.",You've read it. You still have one question left today.,読まれたんですね。今日の質問は、まだひとつ残っています。
+Text/e1o025/text,— 에피소드 1 · 표본 7호 끝 —,— Episode 1 · Specimen No. 7 · End —,— エピソード1・標本七号 終 —

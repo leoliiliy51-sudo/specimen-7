@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c2e4v4sy08ukq"
+
+[deps]
+
+files=["res://localization/ui_ledger.ko.translation", "res://localization/ui_ledger.en.translation", "res://localization/ui_ledger.ja.translation"]
+
+source_file="res://localization/ui_ledger.csv"
+dest_files=["res://localization/ui_ledger.ko.translation", "res://localization/ui_ledger.en.translation", "res://localization/ui_ledger.ja.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

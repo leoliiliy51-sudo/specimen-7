@@ -1,0 +1,90 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  GODOT_VERSION: 4.7.2
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: true
+      matrix:
+        locale: [ko, en, ja]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Godot ${{ env.GODOT_VERSION }}
+        run: |
+          curl -sSL -o godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          unzip -q godot.zip && sudo mv "Godot_v${GODOT_VERSION}-stable_linux.x86_64" /usr/local/bin/godot
+      - name: Static checks (every displayed character exists in the fonts; dialogue table complete)
+        run: |
+          pip install --quiet fonttools
+          python3 tools/check_glyphs.py
+          python3 tools/check_translations.py
+      - name: Subset fonts like the Web build (so the tofu check sees the shipped glyphs)
+        run: python3 tools/subset_fonts.py --in-place
+      - name: Import project
+        # the editor occasionally aborts during a cold headless import; a second pass succeeds (same as tools/build_web.sh)
+        run: godot --headless --path . --import || godot --headless --path . --import || godot --headless --path . --import
+      - name: Self-tests (input advance, save/load round trip)
+        run: |
+          set -e
+          timeout 60 godot --headless --path . res://scenes/tests/input_advance.tscn | tee t1.log
+          grep -q "\[test\] input_advance OK" t1.log
+          timeout 120 godot --headless --path . res://scenes/tests/save_roundtrip.tscn | tee t2.log
+          grep -q "\[test\] save_roundtrip OK" t2.log
+          if grep "\[fontcheck\] MISSING" t2.log; then echo "::error::missing glyphs (tofu)"; exit 1; fi
+      - name: Play episode 1 (${{ matrix.locale }}, every first-level choice)
+        run: |
+          set -e
+          for C in 0 1; do
+            echo "::group::locale=${{ matrix.locale }} choice=$C"
+            timeout 600 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C | tee run.log
+            grep -q "\[autoplay\] END" run.log
+            grep -q "\[fontcheck\] enabled" run.log
+            if grep "SCRIPT ERROR" run.log; then echo "::error::script error"; exit 1; fi
+            if grep "\[fontcheck\] MISSING" run.log; then echo "::error::missing glyphs (tofu)"; exit 1; fi
+            echo "::endgroup::"
+          done
+          # extras menus open without script errors (they aren't reached by autoplay)
+          for M in gallery keepsakes; do
+            timeout 120 godot --headless --path . --quit-after 240 -- --menu=$M --locale=${{ matrix.locale }} 2>&1 | tee menu.log
+            if grep -E "SCRIPT ERROR|Parse Error|Invalid call|Invalid access" menu.log; then echo "::error::menu $M"; exit 1; fi
+          done
+
+  web:
+    needs: smoke-test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Godot + export templates
+        run: |
+          curl -sSL -o godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          unzip -q godot.zip && sudo mv "Godot_v${GODOT_VERSION}-stable_linux.x86_64" /usr/local/bin/godot
+          curl -sSL -o tpl.tpz "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_export_templates.tpz"
+          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable"
+          # only the Web templates are needed (the archive is ~1.3 GB)
+          unzip -q tpl.tpz 'templates/web_nothreads_*' 'templates/version.txt' -d tpl
+          mv tpl/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable/"
+      - name: Build Web (boot pack + streamed content pack)
+        run: |
+          pip install --quiet fonttools
+          GODOT=godot tools/build_web.sh build/web
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+      - id: deploy
+        uses: actions/deploy-pages@v4

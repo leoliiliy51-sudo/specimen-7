@@ -1,0 +1,17 @@
+# Godot
+.godot/
+*.translation
+/build/
+/android/
+*.tmp
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+# Python
+__pycache__/
+content_manifest.cfg
+
+# Music/SFX are licensed for use in the game only (OpenTracks): they live in the
+# private leoliiliy51-sudo/amor-hotel-audio repo and are checked out here at build time.
+assets/audio/

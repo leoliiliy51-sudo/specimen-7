@@ -1,0 +1,41 @@
+keys,ko,en,ja
+ui/ledger/_owner,숙박부·청소 일지,Ledger & log,宿帳・清掃日誌
+ui/ledger/title,숙박부,Guest Register,宿帳
+ui/ledger/tab_save,체크인 · 저장,Check In · Save,記帳・セーブ
+ui/ledger/tab_load,열람 · 불러오기,Look Up · Load,閲覧・ロード
+ui/ledger/vacant,빈 객실,Vacant,空室
+ui/ledger/vacant_hint,빈 객실 — 여기에 체크인,Vacant — check in here,空室 — ここにチェックイン
+ui/ledger/stamp,체크인,CHECKED IN,宿泊
+ui/ledger/confirm_overwrite,%s에 적힌 기록을 지금의 밤으로 덮어쓸까요?,Overwrite the record in %s with tonight?,%sの記録を今夜の記録で上書きしますか？
+ui/ledger/confirm_load,이 기록의 밤으로 돌아갈까요? 저장하지 않은 진행은 사라집니다.,Return to the night in this record? Unsaved progress will be lost.,この記録の夜に戻りますか？保存していない進行は失われます。
+ui/ledger/confirm_delete,%s의 기록을 지울까요? 되돌릴 수 없습니다.,Erase the record in %s? This cannot be undone.,%sの記録を消しますか？元には戻せません。
+ui/ledger/yes,예,Yes,はい
+ui/ledger/no,아니요,No,いいえ
+ui/ledger/hint,← → 페이지   ·   Enter 선택   ·   Del 지우기   ·   Esc 닫기,← → turn pages   ·   Enter select   ·   Del erase   ·   Esc close,← → ページ　·　Enter 決定　·　Del 削除　·　Esc 閉じる
+ui/ledger/chapter/day1,첫째 밤,The First Night,一日目の夜
+ui/ledger/chapter/day2,둘째 밤,The Second Night,二日目の夜
+ui/ledger/chapter/day3,셋째 밤,The Third Night,三日目の夜
+ui/ledger/chapter/day4_phantom,넷째 밤 · 팬텀,The Fourth Night · Phantom,四日目の夜・ファントム
+ui/ledger/chapter/day5_phantom,다섯째 밤 · 팬텀,The Fifth Night · Phantom,五日目の夜・ファントム
+ui/ledger/chapter/day6_phantom,여섯째 밤 · 팬텀,The Sixth Night · Phantom,六日目の夜・ファントム
+ui/ledger/chapter/day7_phantom,마지막 밤 · 팬텀,The Last Night · Phantom,最後の夜・ファントム
+ui/ledger/chapter/day4_jester,넷째 밤 · 제스터,The Fourth Night · Jester,四日目の夜・ジェスター
+ui/ledger/chapter/day5_jester,다섯째 밤 · 제스터,The Fifth Night · Jester,五日目の夜・ジェスター
+ui/ledger/chapter/day6_jester,여섯째 밤 · 제스터,The Sixth Night · Jester,六日目の夜・ジェスター
+ui/ledger/chapter/day7_jester,마지막 밤 · 제스터,The Last Night · Jester,最後の夜・ジェスター
+ui/ledger/chapter/day4_owner,넷째 밤 · 오너,The Fourth Night · The Owner,四日目の夜・オーナー
+ui/ledger/chapter/day5_owner,다섯째 밤 · 오너,The Fifth Night · The Owner,五日目の夜・オーナー
+ui/ledger/chapter/day6_owner,여섯째 밤 · 오너,The Sixth Night · The Owner,六日目の夜・オーナー
+ui/ledger/chapter/day7_owner,마지막 밤 · 오너,The Last Night · The Owner,最後の夜・オーナー
+ui/ledger/chapter/day4_rabbit,넷째 밤 · 시계토끼,The Fourth Night · White Rabbit,四日目の夜・時計ウサギ
+ui/ledger/chapter/day5_rabbit,다섯째 밤 · 시계토끼,The Fifth Night · White Rabbit,五日目の夜・時計ウサギ
+ui/ledger/chapter/day6_rabbit,여섯째 밤 · 시계토끼,The Sixth Night · White Rabbit,六日目の夜・時計ウサギ
+ui/ledger/chapter/day7_rabbit,마지막 밤 · 시계토끼,The Last Night · White Rabbit,最後の夜・時計ウサギ
+ui/ledger/wonderland,원더랜드,Wonderland,ワンダーランド
+ui/ledger/reality,현실,Reality,現実
+ui/ledger/log_title,청소 일지,Cleaning Log,清掃日誌
+ui/ledger/log_empty,아직 적힌 기록이 없습니다.,Nothing has been logged yet.,まだ何も記されていません。
+ui/ledger/log_chose,선택,Chose,選択
+ui/ledger/log_hint,휠 · 드래그로 넘기기   ·   끝에서 한 번 더 내리면 닫기   ·   Esc 닫기,Wheel or drag to scroll   ·   scroll past the end to close   ·   Esc close,ホイール・ドラッグでスクロール　·　最後でもう一度下へで閉じる　·　Esc 閉じる
+ui/ledger/before_midnight,자정 전,Before midnight,零時前
+ui/ledger/auto_note,자동 기록은 장이 바뀌거나 중요한 순간마다 저절로 남습니다. 퀵 기록은 퀵 저장으로 남깁니다.,Auto records are written by themselves at chapter breaks and key moments. Quick records come from Quick Save.,オート記録は章の切り替わりや大事な場面で自動的に残ります。クイック記録はクイックセーブで残ります。

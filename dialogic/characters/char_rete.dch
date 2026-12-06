@@ -1,0 +1,78 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+"_translation_id": "rete",
+"color": Color(0.93, 0.88, 0.8, 1),
+"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": ""
+},
+"default_portrait": "smile",
+"description": "",
+"display_name": "표본 7호",
+"mirror": false,
+"nicknames": [""],
+"offset": Vector2(0, 100),
+"portraits": {
+"smile": {
+"export_overrides": {
+"image": "\"res://assets/characters/rete/packed/rete_base.webp\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"blank": {
+"export_overrides": {
+"image": "\"res://assets/characters/rete/packed/rete_base.webp\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"blush": {
+"export_overrides": {
+"image": "\"res://assets/characters/rete/packed/rete_base.webp\"",
+"reaction": "\"hop\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"sad": {
+"export_overrides": {
+"image": "\"res://assets/characters/rete/packed/rete_base.webp\"",
+"reaction": "\"drop\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"surprised": {
+"export_overrides": {
+"image": "\"res://assets/characters/rete/packed/rete_base.webp\"",
+"reaction": "\"flash\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+},
+"eerie": {
+"export_overrides": {
+"image": "\"res://assets/characters/rete/packed/rete_base.webp\"",
+"reaction": "\"lean\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://scenes/portraits/amour_portrait.tscn"
+}
+},
+"scale": 1.1
+}
