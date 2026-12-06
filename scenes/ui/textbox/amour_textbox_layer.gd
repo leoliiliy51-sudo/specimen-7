@@ -1,35 +1,41 @@
 @tool
 extends DialogicLayoutLayer
-## Hotel Amour textbox: a cinematic lower band instead of a boxed panel.
+## The Specimen's Diary textbox. Two modes:
 ##
-## Motion:
-## - show: band rises 46 px and fades in (expo out), the gold hairline draws
-##   itself from the ornament outward, the ornament spins into place
-## - new speaker: name slides in from the left, the accent bar grows, the
-##   hairline and ornament shift to the speaker's colour
-## - narration: name block folds away, text turns warm grey
-## - waiting for input: a clock hand ticks in the corner
-## - text messages (`〈Sender〉 …` lines) go to a phone overlay instead of the band
+## ADV — a dark specimen-label panel across the bottom with deckled (torn
+##   paper) edges, a slanted name tab in the speaker's colour that overlaps the
+##   top edge, and a small rotated "NEXT" tag that appears while waiting.
+## NVL — full-screen narration: the scene is dimmed and the lines pile up from
+##   the top-left like a page of a diary, until `do Stage.nvl_page()` turns
+##   the page. Switched with `do Stage.nvl(true/false)`.
+##
+## A round badge in the top-left corner shows AUTO / SKIP while either is on.
 
-const BAND_HEIGHT := 300.0
-const TEXT_LEFT := 236.0
-const GOLD := Color(0.86, 0.69, 0.38)
-const IVORY := Color(0.96, 0.93, 0.88)
-const NARRATION := Color(0.83, 0.79, 0.74)
+const PANEL_HEIGHT := 250.0
+const PANEL_MARGIN := 150.0
+const TEXT_LEFT := 250.0
+const INK := Color(0.05, 0.055, 0.08, 0.88)
+const AMBER := Color(0.84, 0.6, 0.25)
+const IVORY := Color(0.95, 0.92, 0.86)
+const NARRATION := Color(0.82, 0.8, 0.76)
+const NVL_LEFT := 210.0
+const NVL_TOP := 120.0
 
 var _band: Control
-var _hairline: ColorRect
-var _ornament: Ornament
-var _name_block: Control
-var _accent: ColorRect
-var _name_label: DialogicNode_NameLabel
+var _panel: Panel
+var _tab: NameTab
 var _role_label: Label
+var _name_label: DialogicNode_NameLabel
 var _text: DialogicNode_DialogText
-var _next: NextHand
+var _next: NextTag
 var _speaker_id := "__none__"
-var _accent_color := GOLD
-var _phone: PhoneOverlay
-var _phone_mode := false
+
+var _nvl_root: Control
+var _nvl_box: VBoxContainer
+var _nvl_history: RichTextLabel
+var _nvl := false
+var _nvl_lines := 0
+var _badge: ModeBadge
 
 
 func _ready() -> void:
@@ -41,18 +47,28 @@ func _ready() -> void:
 	text_system.animation_textbox_show.connect(_on_show)
 	text_system.animation_textbox_hide.connect(_on_hide)
 	text_system.about_to_show_text.connect(_on_about_to_show_text)
-	text_system.text_started.connect(func(_i: Dictionary) -> void: _next.hide_hand())
-	text_system.text_finished.connect(func(_i: Dictionary) -> void: _next.show_hand())
-	# a reply picked from the choice cards is "sent" from the phone
-	DialogicUtil.autoload().Choices.choice_selected.connect(func(info: Dictionary) -> void:
-		var t := str(info.get("text", ""))
-		if _phone_mode and _phone.is_message(t):
-			_phone.show_line(t, true))
-	DialogicUtil.autoload().timeline_ended.connect(func() -> void: _set_phone_mode(false))
+	text_system.text_started.connect(func(_i: Dictionary) -> void: _next.set_waiting(false))
+	text_system.text_finished.connect(func(_i: Dictionary) -> void: _next.set_waiting(true))
+	var stage := get_node_or_null(^"/root/Stage")
+	if stage:
+		stage.nvl_changed.connect(_set_nvl)
+		stage.nvl_page_turned.connect(_turn_page)
 	var locale := get_node_or_null(^"/root/Locale")
 	if locale:
 		locale.locale_changed.connect(func(_c: String) -> void: _apply_fonts())
 	_apply_fonts()
+
+
+func _process(_delta: float) -> void:
+	if Engine.is_editor_hint() or _badge == null:
+		return
+	var inputs = DialogicUtil.autoload().Inputs
+	var mode := ""
+	if bool(inputs.auto_skip.enabled):
+		mode = "SKIP"
+	elif inputs.auto_advance.is_enabled():
+		mode = "AUTO"
+	_badge.set_mode(mode)
 
 
 func _build() -> void:
@@ -62,99 +78,117 @@ func _build() -> void:
 	root.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(root)
 
+	# --- NVL page (under the band, above the portraits)
+	_nvl_root = Control.new()
+	_nvl_root.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_nvl_root.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_nvl_root.modulate.a = 0.0
+	_nvl_root.visible = false
+	root.add_child(_nvl_root)
+	var dim := ColorRect.new()
+	dim.color = Color(0.0, 0.0, 0.01, 0.8)
+	dim.set_anchors_preset(Control.PRESET_FULL_RECT)
+	dim.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_nvl_root.add_child(dim)
+	_nvl_box = VBoxContainer.new()
+	_nvl_box.position = Vector2(NVL_LEFT, NVL_TOP)
+	_nvl_box.size = Vector2(1920 - NVL_LEFT * 2, 880)
+	_nvl_box.add_theme_constant_override(&"separation", 26)
+	_nvl_box.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_nvl_root.add_child(_nvl_box)
+	_nvl_history = RichTextLabel.new()
+	_nvl_history.bbcode_enabled = true
+	_nvl_history.fit_content = true
+	_nvl_history.scroll_active = false
+	_nvl_history.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_nvl_history.custom_minimum_size = Vector2(1920 - NVL_LEFT * 2, 0)
+	_nvl_history.add_theme_color_override(&"default_color", Color(NARRATION, 0.78))
+	_nvl_history.add_theme_constant_override(&"line_separation", 14)
+	_nvl_history.add_theme_constant_override(&"paragraph_separation", 26)
+	_nvl_history.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_nvl_box.add_child(_nvl_history)
+
+	# --- ADV band
 	_band = Control.new()
 	_band.name = "Band"
 	_band.anchor_left = 0.0
 	_band.anchor_right = 1.0
 	_band.anchor_top = 1.0
 	_band.anchor_bottom = 1.0
-	_band.offset_top = -BAND_HEIGHT
+	_band.offset_top = -PANEL_HEIGHT - 40
 	_band.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.add_child(_band)
-	_phone = PhoneOverlay.new()
-	_phone.name = "Phone"
-	root.add_child(_phone)
 
-	var shade := TextureRect.new()
-	shade.set_anchors_preset(Control.PRESET_FULL_RECT)
-	shade.offset_top = -110
-	shade.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	var g := Gradient.new()
-	g.offsets = PackedFloat32Array([0.0, 0.32, 1.0])
-	g.colors = PackedColorArray([Color(0.03, 0.02, 0.08, 0.0), Color(0.03, 0.02, 0.08, 0.74), Color(0.015, 0.01, 0.04, 0.95)])
-	var gt := GradientTexture2D.new()
-	gt.gradient = g
-	gt.fill_from = Vector2(0, 0)
-	gt.fill_to = Vector2(0, 1)
-	gt.width = 4
-	gt.height = 256
-	shade.texture = gt
-	shade.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	shade.stretch_mode = TextureRect.STRETCH_SCALE
-	_band.add_child(shade)
+	_panel = DeckledPanel.new()
+	_panel.position = Vector2(PANEL_MARGIN, 30)
+	_panel.size = Vector2(1920 - PANEL_MARGIN * 2, PANEL_HEIGHT - 30)
+	_band.add_child(_panel)
 
-	_hairline = ColorRect.new()
-	_hairline.color = GOLD
-	_hairline.position = Vector2(TEXT_LEFT - 40, 72)
-	_hairline.size = Vector2(1920 - (TEXT_LEFT - 40) * 2, 2)
-	_hairline.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_band.add_child(_hairline)
-
-	_ornament = Ornament.new()
-	_ornament.position = Vector2(TEXT_LEFT - 72, 73 - 16)
-	_ornament.size = Vector2(32, 32)
-	_ornament.pivot_offset = Vector2(16, 16)
-	_band.add_child(_ornament)
-
-	_name_block = Control.new()
-	_name_block.name = "NameBlock"
-	_name_block.position = Vector2(TEXT_LEFT, -6)
-	_name_block.size = Vector2(1100, 74)
-	_name_block.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_band.add_child(_name_block)
-
-	_accent = ColorRect.new()
-	_accent.color = GOLD
-	_accent.position = Vector2(-22, 14)
-	_accent.size = Vector2(5, 50)
-	_accent.pivot_offset = Vector2(2.5, 50)
-	_accent.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_name_block.add_child(_accent)
-
-	_role_label = Label.new()
-	_role_label.position = Vector2(2, -2)
-	_role_label.add_theme_color_override(&"font_color", Color(GOLD, 0.85))
-	_role_label.add_theme_font_size_override(&"font_size", 22)
-	_role_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_name_block.add_child(_role_label)
+	_tab = NameTab.new()
+	_tab.position = Vector2(PANEL_MARGIN + 60, 0)
+	_tab.size = Vector2(440, 62)
+	_band.add_child(_tab)
 
 	_name_label = DialogicNode_NameLabel.new()
-	_name_label.name_label_root = _name_block
+	_name_label.name_label_root = _tab
 	_name_label.use_character_color = false
-	_name_label.position = Vector2(0, 16)
+	_name_label.position = Vector2(46, 4)
 	_name_label.add_theme_color_override(&"font_color", IVORY)
 	_name_label.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.6))
 	_name_label.add_theme_constant_override(&"shadow_offset_y", 2)
 	_name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_name_block.add_child(_name_label)
+	_tab.add_child(_name_label)
+
+	_role_label = Label.new()
+	_role_label.position = Vector2(PANEL_MARGIN + 520, 22)
+	_role_label.add_theme_color_override(&"font_color", Color(AMBER, 0.85))
+	_role_label.add_theme_font_size_override(&"font_size", 22)
+	_role_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_band.add_child(_role_label)
 
 	_text = DialogicNode_DialogText.new()
 	_text.name = "DialogText"
 	_text.textbox_root = _band
-	_text.position = Vector2(TEXT_LEFT, 96)
-	_text.size = Vector2(1920 - TEXT_LEFT * 2, 180)
-	_text.scroll_active = false
 	_text.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_text.add_theme_color_override(&"default_color", IVORY)
 	_text.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.55))
 	_text.add_theme_constant_override(&"shadow_offset_y", 2)
-	_text.add_theme_constant_override(&"line_separation", 10)
+	_text.add_theme_constant_override(&"line_separation", 12)
 	_band.add_child(_text)
+	_place_text_adv()
 
-	_next = NextHand.new()
-	_next.position = Vector2(1920 - TEXT_LEFT + 6, 232)
-	_next.size = Vector2(48, 48)
+	_next = NextTag.new()
+	_next.position = Vector2(1920 - PANEL_MARGIN - 120, PANEL_HEIGHT - 66)
+	_next.size = Vector2(96, 40)
 	_band.add_child(_next)
+
+	_badge = ModeBadge.new()
+	_badge.position = Vector2(36, 30)
+	_badge.size = Vector2(96, 96)
+	root.add_child(_badge)
+
+
+func _place_text_adv() -> void:
+	if _text.get_parent() != _band:
+		_text.get_parent().remove_child(_text)
+		_band.add_child(_text)
+		_band.move_child(_text, _next.get_index() if _next else -1)
+	_text.textbox_root = _band
+	_text.fit_content = false
+	_text.scroll_active = false
+	_text.custom_minimum_size = Vector2.ZERO
+	_text.position = Vector2(TEXT_LEFT, 96)
+	_text.size = Vector2(1920 - TEXT_LEFT * 2, 150)
+
+
+func _place_text_nvl() -> void:
+	if _text.get_parent() != _nvl_box:
+		_text.get_parent().remove_child(_text)
+		_nvl_box.add_child(_text)
+	_text.textbox_root = _nvl_box
+	_text.fit_content = true
+	_text.scroll_active = false
+	_text.custom_minimum_size = Vector2(1920 - NVL_LEFT * 2, 0)
 
 
 func _apply_fonts() -> void:
@@ -162,25 +196,26 @@ func _apply_fonts() -> void:
 	if locale == null or _text == null:
 		return
 	locale.apply_rich_fonts(_text, locale.body_size())
+	locale.apply_rich_fonts(_nvl_history, locale.body_size())
 	_name_label.add_theme_font_override(&"font", locale.title_font)
-	_name_label.add_theme_font_size_override(&"font_size", 50 if locale.code != "en" else 56)
+	_name_label.add_theme_font_size_override(&"font_size", 40 if locale.code != "en" else 44)
 	_role_label.add_theme_font_override(&"font", locale.body_font)
 
 
 func _on_show() -> void:
 	var anim: Node = DialogicUtil.autoload().Animations
 	anim.start_animating()
+	if _nvl:
+		# finish on the next frame: Dialogic only starts awaiting after this handler returns
+		_band.modulate.a = 0.0
+		_nvl_box.visible = true
+		create_tween().tween_callback(anim.animation_finished).set_delay(0.05)
+		return
 	_band.modulate.a = 0.0
-	_band.position.y = _band_rest_y() + 46
-	_hairline.scale.x = 0.0
-	_ornament.rotation = -PI
-	_ornament.scale = Vector2.ZERO
+	_band.position.y = _band_rest_y() + 40
 	var t := create_tween().set_parallel(true)
-	t.tween_property(_band, "modulate:a", 0.0 if _phone_mode else 1.0, 0.35).set_trans(Tween.TRANS_SINE)
-	t.tween_property(_band, "position:y", _band_rest_y(), 0.5).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
-	t.tween_property(_hairline, "scale:x", 1.0, 0.7).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT).set_delay(0.12)
-	t.tween_property(_ornament, "rotation", 0.0, 0.6).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT).set_delay(0.05)
-	t.tween_property(_ornament, "scale", Vector2.ONE, 0.45).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT).set_delay(0.05)
+	t.tween_property(_band, "modulate:a", 1.0, 0.3).set_trans(Tween.TRANS_SINE)
+	t.tween_property(_band, "position:y", _band_rest_y(), 0.45).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 	t.chain().tween_callback(anim.animation_finished)
 
 
@@ -188,122 +223,191 @@ func _on_hide() -> void:
 	var anim: Node = DialogicUtil.autoload().Animations
 	anim.start_animating()
 	var t := create_tween().set_parallel(true)
-	t.tween_property(_band, "modulate:a", 0.0, 0.28)
-	t.tween_property(_band, "position:y", _band_rest_y() + 36, 0.3).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN)
-	t.tween_property(_hairline, "scale:x", 0.0, 0.25).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN)
+	t.tween_property(_band, "modulate:a", 0.0, 0.25)
+	t.tween_property(_band, "position:y", _band_rest_y() + 30, 0.28).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN)
 	t.chain().tween_callback(func() -> void:
 		_band.position.y = _band_rest_y()
 		anim.animation_finished())
 
 
 func _on_about_to_show_text(info: Dictionary) -> void:
-	var line := str(info.get("text", ""))
-	if _phone.is_message(line):
-		_set_phone_mode(true)
-		var fast := bool(DialogicUtil.autoload().Inputs.auto_skip.enabled)
-		_phone.show_line(line, fast)
-		return
-	_set_phone_mode(false)
 	var character: DialogicCharacter = info.get("character")
 	var id := character.get_identifier() if character else ""
+	if _nvl:
+		# the line on screen joins the page above; the new one is written under it
+		var prev := _text.text.strip_edges()
+		if prev != "":
+			_nvl_history.append_text(("\n" if _nvl_lines > 0 else "") + prev)
+			_nvl_lines += 1
+		_text.text = ""
 	_text.add_theme_color_override(&"default_color", IVORY if character else NARRATION)
 	if id == _speaker_id:
 		return
 	_speaker_id = id
 	if character == null:
-		_accent_color = GOLD
 		_role_label.text = ""
-	else:
-		_accent_color = character.color
-		_role_label.text = tr("ui/role/" + id).to_upper() if TranslationServer.get_locale() == "en" else tr("ui/role/" + id)
-	# speaker change motion
-	_name_block.modulate.a = 0.0
-	_name_block.position.x = TEXT_LEFT - 34
-	_accent.scale.y = 0.0
+		_tab.hide_tab()
+		return
+	_role_label.text = tr("ui/role/" + id).to_upper() if TranslationServer.get_locale() == "en" else tr("ui/role/" + id)
+	_tab.show_tab(character.color)
+	_role_label.modulate.a = 0.0
+	create_tween().tween_property(_role_label, "modulate:a", 1.0, 0.35).set_delay(0.12)
+
+
+func _set_nvl(on: bool) -> void:
+	if on == _nvl:
+		return
+	_nvl = on
+	_nvl_history.text = ""
+	_nvl_lines = 0
+	_text.text = ""
 	var t := create_tween().set_parallel(true)
-	t.tween_property(_name_block, "modulate:a", 1.0, 0.3)
-	t.tween_property(_name_block, "position:x", TEXT_LEFT, 0.42).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
-	t.tween_property(_accent, "scale:y", 1.0, 0.36).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT).set_delay(0.08)
-	t.tween_property(_accent, "color", _accent_color, 0.3)
-	t.tween_property(_hairline, "color", _accent_color.lerp(GOLD, 0.45), 0.4)
-	t.tween_property(_ornament, "tint", _accent_color.lerp(GOLD, 0.3), 0.4)
-	t.tween_property(_ornament, "rotation", _ornament.rotation + TAU / 4.0, 0.45).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	if on:
+		_place_text_nvl()
+		_nvl_root.visible = true
+		t.tween_property(_nvl_root, "modulate:a", 1.0, 0.5)
+		t.tween_property(_band, "modulate:a", 0.0, 0.3)
+	else:
+		_place_text_adv()
+		t.tween_property(_nvl_root, "modulate:a", 0.0, 0.4)
+		t.tween_property(_band, "modulate:a", 1.0, 0.35)
+		t.chain().tween_callback(func() -> void: _nvl_root.visible = _nvl)
+
+
+func _turn_page() -> void:
+	if not _nvl:
+		return
+	var t := create_tween()
+	t.tween_property(_nvl_box, "modulate:a", 0.0, 0.25)
+	t.tween_callback(func() -> void:
+		_nvl_history.text = ""
+		_nvl_lines = 0
+		_text.text = "")
+	t.tween_property(_nvl_box, "modulate:a", 1.0, 0.2)
 
 
 func _band_rest_y() -> float:
-	return _band.get_parent_area_size().y - BAND_HEIGHT if _band.get_parent() else 1080.0 - BAND_HEIGHT
+	return _band.get_parent_area_size().y - PANEL_HEIGHT - 40 if _band.get_parent() else 1080.0 - PANEL_HEIGHT - 40
 
 
-## Diamond + clock-hand ornament at the left end of the hairline.
-class Ornament extends Control:
-	var tint := Color(0.86, 0.69, 0.38):
+## Dark panel with torn-paper (deckled) top and bottom edges and an amber rule.
+class DeckledPanel extends Panel:
+	var _top := PackedFloat32Array()
+	var _bottom := PackedFloat32Array()
+
+	func _init() -> void:
+		mouse_filter = Control.MOUSE_FILTER_IGNORE
+		add_theme_stylebox_override(&"panel", StyleBoxEmpty.new())
+		var rng := RandomNumberGenerator.new()
+		rng.seed = 7
+		for i in 81:
+			_top.append(rng.randf_range(0.0, 7.0))
+			_bottom.append(rng.randf_range(0.0, 7.0))
+
+	func _draw() -> void:
+		var pts := PackedVector2Array()
+		var n := _top.size() - 1
+		for i in n + 1:
+			pts.append(Vector2(size.x * i / n, _top[i]))
+		for i in range(n, -1, -1):
+			pts.append(Vector2(size.x * i / n, size.y - _bottom[i]))
+		draw_colored_polygon(pts, INK)
+		draw_line(Vector2(36, 20), Vector2(size.x - 36, 20), Color(AMBER, 0.45), 1.5)
+		# faint index-card ruling
+		for k in 3:
+			var y := 92.0 + k * 52.0
+			draw_line(Vector2(80, y), Vector2(size.x - 80, y), Color(1, 1, 1, 0.035), 1.0)
+
+
+## Slanted name tab that slides in over the panel's top edge.
+class NameTab extends Control:
+	var _color := AMBER
+	var _shown := 0.0:
 		set(v):
-			tint = v
+			_shown = v
 			queue_redraw()
 
 	func _init() -> void:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 
+	func show_tab(c: Color) -> void:
+		_color = c.lerp(Color(0.1, 0.08, 0.1), 0.35)
+		modulate.a = 1.0
+		_shown = 0.0
+		create_tween().tween_property(self, "_shown", 1.0, 0.38).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
+		for ch in get_children():
+			ch.modulate.a = 0.0
+			create_tween().tween_property(ch, "modulate:a", 1.0, 0.3).set_delay(0.1)
+
+	func hide_tab() -> void:
+		create_tween().tween_property(self, "modulate:a", 0.0, 0.18)
+
 	func _draw() -> void:
-		var c := size / 2.0
-		var r := size.x * 0.5
-		var outer := PackedVector2Array([c + Vector2(0, -r), c + Vector2(r, 0), c + Vector2(0, r), c + Vector2(-r, 0)])
-		draw_colored_polygon(outer, Color(0.04, 0.03, 0.09, 0.9))
-		outer.append(outer[0])
-		draw_polyline(outer, tint, 2.0, true)
-		var inner_r := r * 0.45
-		var inner := PackedVector2Array([c + Vector2(0, -inner_r), c + Vector2(inner_r, 0), c + Vector2(0, inner_r), c + Vector2(-inner_r, 0)])
-		draw_colored_polygon(inner, tint)
-		draw_line(c, c + Vector2(0, -r * 0.95), Color(tint, 0.9), 1.5, true)
+		var w := size.x * _shown
+		var h := size.y
+		var poly := PackedVector2Array([Vector2(18, 0), Vector2(18 + w, 0), Vector2(w, h), Vector2(0, h)])
+		draw_colored_polygon(poly, Color(_color, 0.95))
+		poly.append(poly[0])
+		draw_polyline(poly, Color(1, 1, 1, 0.25), 1.5, true)
+		draw_line(Vector2(26, h - 8), Vector2(w - 6, h - 8), Color(0, 0, 0, 0.25), 2.0)
 
 
-## Ticking clock hand shown while the game waits for input.
-class NextHand extends Control:
-	var _visible_t := 0.0
-	var _shown := false
-	var _angle := 0.0
-	var _tick_timer := 0.0
+## Small rotated "NEXT" tag that blinks while the game waits for input.
+class NextTag extends Control:
+	var _waiting := false
+	var _t := 0.0
+
+	func _init() -> void:
+		mouse_filter = Control.MOUSE_FILTER_IGNORE
+		rotation = deg_to_rad(-8)
+
+	func set_waiting(on: bool) -> void:
+		_waiting = on
+
+	func _process(delta: float) -> void:
+		_t += delta
+		modulate.a = move_toward(modulate.a, (0.65 + 0.35 * sin(_t * 4.0)) if _waiting else 0.0, delta * 6.0)
+		queue_redraw()
+
+	func _draw() -> void:
+		var r := Rect2(Vector2.ZERO, size)
+		draw_rect(r, Color(AMBER, 0.9), false, 2.0)
+		draw_rect(r.grow(-4), Color(AMBER, 0.15))
+		var f := ThemeDB.fallback_font
+		var loc := get_node_or_null(^"/root/Locale")
+		if loc and loc.display_font:
+			f = loc.display_font
+		draw_string(f, Vector2(14, 29), "NEXT", HORIZONTAL_ALIGNMENT_LEFT, -1, 22, IVORY)
+
+
+## Round pocket-watch badge in the corner while AUTO or SKIP is on.
+class ModeBadge extends Control:
+	var _mode := ""
+	var _a := 0.0
 
 	func _init() -> void:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 
-	func show_hand() -> void:
-		_shown = true
+	func set_mode(m: String) -> void:
+		if m != "":
+			_mode = m
 
-	func hide_hand() -> void:
-		_shown = false
-
-	func _process(delta: float) -> void:
-		_visible_t = move_toward(_visible_t, 1.0 if _shown else 0.0, delta * 5.0)
-		if _visible_t > 0.0:
-			_tick_timer -= delta
-			if _tick_timer <= 0.0:
-				_tick_timer = 0.5
-				var tw := create_tween()
-				tw.tween_property(self, "_angle", _angle + TAU / 12.0, 0.18).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		_a = move_toward(_a, 1.0 if m != "" else 0.0, 0.08)
 		queue_redraw()
 
 	func _draw() -> void:
-		if _visible_t <= 0.0:
+		if _a <= 0.0:
 			return
 		var c := size / 2.0
-		var a := _visible_t
-		draw_arc(c, 19.0, 0, TAU, 40, Color(0.86, 0.69, 0.38, 0.6 * a), 2.0, true)
-		for i in 4:
-			var d := Vector2(0, -1).rotated(i * PI / 2.0)
-			draw_line(c + d * 15.0, c + d * 19.0, Color(0.86, 0.69, 0.38, 0.8 * a), 2.0, true)
-		var tip := c + Vector2(0, -15).rotated(_angle)
-		var tail := c + Vector2(0, 6).rotated(_angle)
-		draw_line(tail, tip, Color(0.96, 0.9, 0.78, a), 3.0, true)
-		draw_circle(c, 3.0, Color(0.86, 0.69, 0.38, a))
-
-
-## Text messages: hide the band (the phone shows the line), bring it back after.
-func _set_phone_mode(on: bool) -> void:
-	if on == _phone_mode:
-		return
-	_phone_mode = on
-	var t := create_tween()
-	t.tween_property(_band, "modulate:a", 0.0 if on else 1.0, 0.25)
-	if not on:
-		_phone.close()
+		draw_circle(c, 44, Color(0.04, 0.04, 0.06, 0.8 * _a))
+		draw_arc(c, 44, 0, TAU, 48, Color(AMBER, _a), 2.5, true)
+		draw_arc(c, 36, 0, TAU, 48, Color(AMBER, 0.4 * _a), 1.0, true)
+		var ang := Time.get_ticks_msec() / 1000.0 * (6.0 if _mode == "SKIP" else 1.5)
+		draw_line(c, c + Vector2(0, -26).rotated(ang), Color(IVORY, _a), 2.5, true)
+		draw_circle(c, 3, Color(AMBER, _a))
+		var f := ThemeDB.fallback_font
+		var loc := get_node_or_null(^"/root/Locale")
+		if loc and loc.display_font:
+			f = loc.display_font
+		var w := f.get_string_size(_mode, HORIZONTAL_ALIGNMENT_LEFT, -1, 18).x
+		draw_string(f, Vector2(c.x - w / 2, c.y + 30), _mode, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(IVORY, _a))

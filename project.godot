@@ -33,20 +33,23 @@ Menus="*res://autoload/menus.gd"
 LogBook="*res://autoload/log_book.gd"
 ContentPack="*res://autoload/content_pack.gd"
 Sound="*res://autoload/sound.gd"
+Stage="*res://autoload/stage.gd"
 
 [dialogic]
 
 directories/dch_directory={
 "char_graves": "res://dialogic/characters/char_graves.dch",
 "char_rete": "res://dialogic/characters/char_rete.dch",
-"char_seth": "res://dialogic/characters/char_seth.dch"
+"char_seth": "res://dialogic/characters/char_seth.dch",
+"char_timmy": "res://dialogic/characters/char_timmy.dch"
 }
 directories/dtl_directory={
-"ep1": "res://dialogic/timelines/ep1.dtl"
+"day1": "res://dialogic/timelines/day1.dtl"
 }
 variables={
 "affection_rete": 0,
 "affection_seth": 0,
+"asked": 0,
 "audio_amb": "",
 "audio_bgm": "",
 "current_minute": 0,
@@ -62,8 +65,15 @@ variables={
 "violet": "a37ae0"
 },
 "mc_name": "엘리노어",
+"q": {
+"alive": 0,
+"fever": 0,
+"how_long": 0,
+"hurt": 0
+},
 "reality_anchor": 0,
 "research": 0,
+"seth_dinner": 0,
 "seth_trust": 0,
 "sibling": 0,
 "suspicion": 0,

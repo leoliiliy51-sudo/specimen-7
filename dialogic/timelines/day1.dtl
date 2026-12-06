@@ -1,0 +1,166 @@
+# Day 1 — Specimen No. 7. generated from story/day1.src.
+# Structure after the reference prologue: cold open (glitch) → full-screen narration of the incident →
+# DAY card → morning at home → the institute → first care, first experiment, first questions →
+# the show's director → home → the forbidden night and his diary.
+do GameState.reset_night()
+set {asked} = 0
+set {q.hurt} = 0
+set {q.how_long} = 0
+set {q.alive} = 0
+set {q.fever} = 0
+set {seth_dinner} = 0
+[background arg="" fade="0.0"]
+do Stage.nvl(true)
+[wait time="0.6"]
+사각, 사각. #id:d1n001
+어둠 속에서 연필이 종이를 긁는 소리가 난다. 아주 천천히, 한 글자도 틀리지 않으려는 것처럼. #id:d1n002
+do ScreenFX.glitch(0.7, 0.6)
+[i]1891년 10월 3일. 맑음.[/i] #id:d1n003
+[i]오늘, 그녀가 온다.[/i] #id:d1n004
+do Stage.nvl_page()
+[background arg="res://assets/bg/bg_lobby.webp" fade="1.6" wait="true"]
+석 달 전, 안개 낀 항구 도시 애쉬포드에 떠돌이 공연단이 왔다. #id:d1n005
+유리병이 가득한 마차, 보랏빛 천막, 무엇이든 낫게 한다는 “기적의 비약”. 사람들은 앞다투어 약을 샀다. #id:d1n006
+쇼가 떠나고 일주일 뒤, 아이들이 하나둘 열병으로 쓰러지기 시작했다. #id:d1n007
+의사들은 병에 이름조차 붙이지 못했다. 사람들은 그것을 “쇼의 열병”이라고 불렀다. #id:d1n008
+그리고 그 열병은, 내 동생도 데려가려 하고 있다. #id:d1n009
+do Stage.nvl(false)
+do Stage.day_card(1)
+[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+아침. 하숙집 이층의 좁은 방. #id:d1o001
+char_timmy: 누나, 오늘 첫 출근이지? 콜록… 머리, 삐뚤어졌어. #id:d1o002
+열 살짜리가 열에 들뜬 얼굴로 내 머리핀을 고쳐 준다. 손끝이 뜨겁다. #id:d1o003
+char_timmy: 연구소에 괴물이 있다며? 죽지 않는 남자. 무섭지 않아? #id:d1o004
+- “괴물이 아니라 표본이야. 무서울 거 없어.” #id:d1c001
+	set {research} += 2
+	char_timmy: 역시 누나. 그럼 그 사람한테 물어봐. 내 병, 어떻게 고치는지. #id:d1o005
+- “조금 무서워. 그래도 너를 위해서라면 괜찮아.” #id:d1c002
+	set {sibling} += 2
+	char_timmy: …나 때문에 무리하지 마. 약속. #id:d1o006
+죽지 않는 남자. 그 피 한 방울이라도 연구할 수 있다면, 이 아이의 열을 내릴 방법을 찾을 수 있을지도 모른다. #id:d1o007
+[background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
+애쉬포드 박물학 연구소. 여자 연구원은 나 하나뿐이다. 그래도 상관없다. #id:d1o008
+join char_graves (blank) center [animation="fade in up" length="0.6"]
+char_graves: 이름은. #id:d1o009
+do ScreenFX.ask_name()
+char_graves: {mc_name}. 자네의 담당은 지하의 표본 7호일세. 전임자는 사흘 만에 그만뒀지. #id:d1o010
+char_graves (displeased): 규칙은 세 가지. 표본에게 자네 이름을 알려주지 말 것. 질문은 하루 세 개까지. 밤에는 관찰실에 들어가지 말 것. #id:d1o011
+- “이름을 알려주면 안 되는 이유가 있나요?” #id:d1c003
+	char_graves: 이유를 묻는 연구원은 오래 못 가더군. 표본은 표본으로만 보게. #id:d1o012
+	set {suspicion} += 1
+- “알겠습니다. 규칙은 지키겠습니다.” #id:d1c004
+	char_graves: 좋아. 그 말을, 사흘 뒤에도 할 수 있기를 바라네. #id:d1o013
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
+돌계단을 내려가자 공기가 차가워졌다. 벽을 따라 늘어선 유리병 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
+그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 붕대 감긴 손을 무릎 위에 가지런히 올려놓고. #id:d1o015
+join char_rete (smile) center [animation="fade in" length="0.9"]
+char_rete: 좋은 아침입니다, 연구원님. #id:d1o016
+그의 시선이 아주 잠깐, 내 얼굴 위에서 멈췄다가 흔들렸다. 처음 보는 사람을 보는 눈은 아니었다. 그런 생각이 들었다가, 금세 잊었다. #id:d1o017
+첫 돌봄이다. 아침 식사를 어떻게 줄까. #id:d1o018
+- 규칙대로, 급식구로 식판을 밀어 넣는다 #id:d1c005
+	set {research} += 1
+	char_rete (smile): 감사합니다. 당신이 보는 앞에서 먹겠습니다. #id:d1o019
+- 식판을 넣고, 그가 다 먹을 때까지 지켜본다 #id:d1c006
+	set {affection_rete} += 2
+	char_rete (blush): …끝까지 봐 주시는군요. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
+첫 실험. 소장의 지시대로, 메스로 그의 손등을 가른다. #id:d1o021
+do ScreenFX.shake(5.0, 0.3)
+피가 맺혔다가, 상처가 눈앞에서 천천히 닫혔다. 그는 그동안 한 번도 내 얼굴에서 눈을 떼지 않았다. #id:d1o022
+char_rete (smile): 오늘의 질문은 세 개입니다. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
+label questions
+if {asked} >= 3:
+	jump after_questions
+- “아파요?” | [if {q.hurt} == 0] [else="hide"] #id:d1c007
+	set {q.hurt} = 1
+	set {asked} += 1
+	char_rete (smile): 네. 하지만 당신이 보고 있어서 괜찮습니다. #id:d1o024
+	관찰 기록: 통증 반응 있음. 행동 변화 없음. #id:d1o025
+	jump questions
+- “여기 온 지 얼마나 됐어요?” | [if {q.how_long} == 0] [else="hide"] #id:d1c008
+	set {q.how_long} = 1
+	set {asked} += 1
+	char_rete (blank): 석 달 하고 나흘입니다. 당신이 오기 전까지는, 세지 않았습니다. #id:d1o026
+	…그럼 오늘부터 세기 시작했다는 말인가. 이상한 대답이다. #id:d1o027
+	jump questions
+- “당신은 왜 죽지 않아요?” | [if {q.alive} == 0] [else="hide"] #id:d1c009
+	set {q.alive} = 1
+	set {asked} += 1
+	set {research} += 2
+	char_rete (sad): 오래전에 맺은 계약 때문입니다. #id:d1o028
+	char_rete (blank): 그 이상은 묻지 않는 게 좋습니다. 저는 대답할 수밖에 없고, 그 대답은 당신을 다치게 할 테니까요. #id:d1o029
+	jump questions
+- “쇼의 열병을 알아요?” | [if {q.fever} == 0] [else="hide"] #id:d1c010
+	set {q.fever} = 1
+	set {asked} += 1
+	set {truth} += 1
+	char_rete (blank): 네. #id:d1o030
+	char_rete (sad): 그 병을 낫게 하는 방법도 압니다. #id:d1o031
+	심장이 크게 뛰었다. 다음 질문을 하려는 순간, 회중시계가 정오를 알렸다. 오늘 몫의 질문은, 여기까지다. #id:d1o032
+	set {asked} = 3
+	jump questions
+label after_questions
+char_rete (smile): 내일도 오시겠지요. #id:d1o033
+질문이 아니었다. 그는 이미 알고 있다는 듯이 말했다. #id:d1o034
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_study.webp" fade="1.2" wait="true"]
+연구실로 돌아와 첫 관찰 일지를 펼쳤다. 오늘 무엇을 적을까. #id:d1o035
+- “표본 7호. 재생 속도 약 40초. 통증 반응 있음.” #id:d1c011
+	set {research} += 2
+	숫자만 적었다. 연구원은 그래야 한다. #id:d1o036
+- “표본은 실험 내내 연구원의 얼굴을 보았다.” #id:d1c012
+	set {affection_rete} += 1
+	set {suspicion} += 1
+	적고 나서야, 그것이 실험 결과가 아니라 내 느낌이라는 걸 깨달았다. #id:d1o037
+[background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
+퇴근길 현관에서, 누군가 길을 막아섰다. #id:d1o038
+join char_seth (smile) center [animation="fade in up" length="0.7"]
+char_seth: 오, 당신이 새 담당자로군요, 아가씨. 연구소의 새 후원자, 세스라고 해요. #id:d1o039
+뒤로 휘어진 검은 뿔. 하얀 얼굴에 동그란 볼터치. 웃을 때마다 뾰족한 이빨이 보였다. 아무도 그 모습을 이상하게 여기지 않는 것 같았다. #id:d1o040
+char_seth (sly): 동생분 기침은 좀 어때요? 기적의 비약이라면, 한 병으로 나을 텐데. #id:d1o041
+동생 이야기를 한 적은 없다. #id:d1o042
+char_seth (smile): 걱정 마요. 저는 거짓말을 못 하는 사람이거든요. #id:d1o043
+째깍. 그의 조끼에 매달린 회중시계 하나가, 거꾸로 한 칸 움직였다. #id:d1o044
+char_seth (grin): 저녁 식사, 어때요? 아직 시간 있어요. #id:d1o045
+- 초대에 응한다 #id:d1c013
+	set {seth_trust} += 3
+	set {seth_dinner} = 1
+	char_seth (smile): 현명해요. 그럼 내일 밤에. 비약 이야기를 천천히 해 드리죠. #id:d1o046
+- “동생이 기다려서요.” 거절한다 #id:d1c014
+	set {sibling} += 1
+	char_seth (sly): 그래요, 그래요. 기다리는 사람이 있다는 건 좋은 일이죠. …오래 기다리게 하지 않는다면요. #id:d1o047
+leave --All-- [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+그날 밤, 티미의 열은 내리지 않았다. #id:d1o048
+char_timmy: 누나… 그 사람한테, 물어봤어? #id:d1o049
+“내일 물어볼게.” 대답하고 가방을 열었을 때, 관찰 일지가 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
+밤에는 관찰실에 들어가지 말 것. 소장의 목소리가 떠올랐다. #id:d1o051
+[background arg="res://assets/bg/bg_lab_night.webp" fade="1.6" wait="true"]
+가스등이 하나만 켜진 지하. 유리벽 너머의 침대는 비어 있는 것처럼 보였다. #id:d1o052
+내 일지는 급식구 옆에 놓여 있었다. 그리고 그 옆에, 낯선 공책이 한 권 더 있었다. #id:d1o053
+do Stage.nvl(true)
+연필로 꾹꾹 눌러 쓴 글씨. 첫 장의 날짜는, 12년 전이었다. #id:d1n010
+[i]1879년 9월. 비. 쇼가 머문 작은 마을에서, 우산 없이 서 있던 여자아이를 보았다.[/i] #id:d1n011
+[i]그 아이는 피투성이인 나를 보고도 도망치지 않았다. 사탕을 하나 주었다.[/i] #id:d1n012
+기억에 없는 일이다. 그런데 그 마을의 이름은, 내가 태어난 마을이었다. #id:d1n013
+do Stage.nvl_page()
+페이지를 넘길 때마다, 내가 있었다. 학교에 가는 나. 이사하는 나. 연구소 문 앞에 선 나. #id:d1n014
+마지막 장은 오늘 날짜였다. #id:d1n015
+[i]오늘 그녀가 왔다. 나를 “표본”이라고 불렀다. 그래도 좋았다.[/i] #id:d1n016
+[i]오늘도 그녀는 내 이름을 묻지 않았다. 내일은 물어 주기를.[/i] #id:d1n017
+do Stage.nvl(false)
+do ScreenFX.glitch(0.6, 0.5)
+join char_rete (eerie) center [animation="fade in" length="1.4"]
+char_rete (eerie): 읽으셨군요. #id:d1o054
+유리벽 바로 너머, 어둠 속에 그가 서 있었다. 언제부터였는지 알 수 없었다. #id:d1o055
+char_rete (smile): 오늘 질문은 끝났지만… 하나쯤은, 대답해 드리겠습니다. #id:d1o056
+- “…당신, 나를 알아요?” #id:d1c015
+	set {truth} += 1
+	char_rete (smile): 네. 당신보다, 더 오래. #id:d1o057
+- 대답을 듣지 않고, 뒤돌아 계단을 뛰어오른다 #id:d1c016
+	set {suspicion} += 1
+	char_rete (sad): 내일 뵙겠습니다, 연구원님. 열한 시 사십 분에 오시겠지요. 늘 그러셨으니까. #id:d1o058
+leave --All-- [animation="fade out" length="1.0"]
+[background arg="" fade="1.0" wait="true"]
+do Stage.end_card(1)
+[end_timeline]

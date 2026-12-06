@@ -25,7 +25,7 @@ func _ready() -> void:
 	if not InputMap.has_action(&"dialogic_default_action"):
 		_finish("input action dialogic_default_action is missing")
 		return
-	Dialogic.start("ep1")
+	Dialogic.start("day1")
 	await _wait_lines(1)
 	await get_tree().create_timer(0.8).timeout
 	_press_key(KEY_ENTER)

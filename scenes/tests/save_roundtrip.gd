@@ -29,7 +29,7 @@ func _ready() -> void:
 			_fail("timeline ended before the specimen spoke"))
 	get_tree().create_timer(TIMEOUT).timeout.connect(func() -> void: _fail("timed out"))
 	SaveService.delete_slot(SLOT)
-	Dialogic.start("ep1")
+	Dialogic.start("day1")
 
 
 func _on_question_shown(info: Dictionary) -> void:
@@ -64,7 +64,7 @@ func _on_text_started(info: Dictionary) -> void:
 	_check(slot_info.get("speaker_id") == "char_rete", "info.speaker_id = %s" % slot_info.get("speaker_id"))
 	_check(str(slot_info.get("tr_key", "")).begins_with("Text/"), "info.tr_key = %s" % slot_info.get("tr_key"))
 	_check(slot_info.get("clock") == GameState.clock_text(), "info.clock mismatch")
-	_check(slot_info.get("timeline") == "ep1", "info.timeline = %s" % slot_info.get("timeline"))
+	_check(slot_info.get("timeline") == "day1", "info.timeline = %s" % slot_info.get("timeline"))
 	if _done:
 		return
 

@@ -9,7 +9,7 @@ SPEAKER_RE = re.compile(r"^(?P<who>char_\w+)\s*(\([^)]*\))?\s*:\s*(?P<text>.*)$"
 CHOICE_RE = re.compile(r"^-\s*(?P<text>(?:\\\||[^|])*?)\s*(\|.*)?$")
 rows = {}
 errors = []
-for src in sorted(SRC.glob("ep*.src")):
+for src in sorted(SRC.glob("*.src")):
     out = []
     lines = src.read_text(encoding="utf-8").splitlines()
     i = 0
@@ -52,6 +52,7 @@ CHARACTERS = [
     ["Character/rete/name", "표본 7호", "Specimen No. 7", "標本七号"],
     ["Character/seth/name", "세스", "Seth", "セス"],
     ["Character/graves/name", "그레이브스 소장", "Director Graves", "グレイヴス所長"],
+    ["Character/timmy/name", "티미", "Timmy", "ティミー"],
 ]
 with csv_path.open("w", encoding="utf-8", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
@@ -64,7 +65,7 @@ print(f"{len(rows)} lines")
 
 # --- endings list for the Keepsakes menu (ui/ending/<file:label> in ui_menu.csv + endings_list.gd)
 import re as _re
-_order = sorted(p.stem for p in (REPO / "tools/story").glob("ep*.src"))
+_order = sorted(p.stem for p in (REPO / "tools/story").glob("*.src"))
 _endings = []
 for stem in _order:
     p = REPO / "tools/story" / (stem + ".src")
