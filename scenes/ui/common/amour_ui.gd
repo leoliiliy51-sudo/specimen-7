@@ -1,17 +1,24 @@
 extends RefCounted
-## Shared palette, fonts and drawing helpers for Hotel Amour's menus
-## (title, front desk, gallery, quick menu). Preload it as a const:
+## Shared palette, fonts and drawing helpers for The Specimen's Diary menus
+## (title, settings, register, plates, quick menu). The look is a Victorian
+## natural-history laboratory: lamp-lit brass, slate benches, formalin green,
+## catalogue-card paper and red registrar's ink. (Constant names are kept from
+## the framework so every screen picks the palette up.) Preload it as a const:
 ##   const UI := preload("res://scenes/ui/common/amour_ui.gd")
 
-const GOLD := Color(0.86, 0.69, 0.38)
-const GOLD_BRIGHT := Color(1.0, 0.88, 0.62)
-const GOLD_DIM := Color(0.86, 0.69, 0.38, 0.45)
-const IVORY := Color(0.96, 0.93, 0.88)
-const IVORY_DIM := Color(0.78, 0.74, 0.72)
-const MUTED := Color(0.6, 0.56, 0.64)
-const MIDNIGHT := Color(0.035, 0.025, 0.08)
-const PLUM := Color(0.11, 0.07, 0.19)
-const CRIMSON := Color(0.78, 0.2, 0.28)
+const GOLD := Color(0.78, 0.66, 0.43)          ## lamp-lit brass
+const GOLD_BRIGHT := Color(0.96, 0.87, 0.66)
+const GOLD_DIM := Color(0.78, 0.66, 0.43, 0.45)
+const IVORY := Color(0.93, 0.91, 0.85)
+const IVORY_DIM := Color(0.74, 0.74, 0.70)
+const MUTED := Color(0.52, 0.58, 0.56)         ## pewter
+const MIDNIGHT := Color(0.028, 0.038, 0.040)   ## unlit laboratory
+const PLUM := Color(0.072, 0.092, 0.094)       ## slate bench
+const CRIMSON := Color(0.70, 0.17, 0.15)       ## registrar's red ink
+const FORMALIN := Color(0.62, 0.72, 0.44)      ## specimen-jar green
+const PAPER := Color(0.90, 0.87, 0.78)         ## catalogue card
+const PAPER_DARK := Color(0.80, 0.76, 0.66)
+const INK := Color(0.13, 0.12, 0.11)           ## iron-gall ink
 
 const LANGS := [["ko", "한국어", "KOREAN"], ["en", "English", "ENGLISH"], ["ja", "日本語", "JAPANESE"]]
 
@@ -111,30 +118,85 @@ static func chamfer_points(r: Rect2, cut: float) -> PackedVector2Array:
 		Vector2(p.x, e.y - cut), Vector2(p.x, p.y + cut), Vector2(p.x + cut, p.y)])
 
 
-## Double gold frame with cut corners and corner diamonds.
+## Instrument-plate frame: square brass border, hairline inner rule, reticle
+## corner brackets and a measuring scale along the top edge. (Name kept so
+## every menu picks it up; `cut` sets the bracket length.)
 static func frame(ci: CanvasItem, r: Rect2, color: Color, cut := 18.0, fill := Color(0, 0, 0, 0)) -> void:
 	if fill.a > 0.0:
-		var pts := chamfer_points(r, cut)
-		pts.remove_at(pts.size() - 1)
-		ci.draw_colored_polygon(pts, fill)
-	ci.draw_polyline(chamfer_points(r, cut), color, 1.6, true)
-	var inner := r.grow(-7.0)
-	ci.draw_polyline(chamfer_points(inner, maxf(cut - 5.0, 2.0)), Color(color, color.a * 0.45), 1.0, true)
-	for c in [r.position, Vector2(r.end.x, r.position.y), r.end, Vector2(r.position.x, r.end.y)]:
-		var toward: Vector2 = (r.get_center() - c).normalized()
-		diamond(ci, c + toward * cut * 0.5, 4.0, color)
+		ci.draw_rect(r, fill)
+	ci.draw_rect(r, Color(color, color.a * 0.55), false, 1.2)
+	ci.draw_rect(r.grow(-6.0), Color(color, color.a * 0.22), false, 1.0)
+	corner_brackets(ci, r.grow(4.0), maxf(cut, 10.0) + 8.0, color, 2.0)
+	scale_bar(ci, Vector2(r.position.x + cut + 30.0, r.position.y), minf(r.size.x * 0.28, 320.0), Color(color, color.a * 0.5), 1)
 
 
-## Horizontal gold rule with a centre diamond, drawn from the middle out (`t` 0..1).
+## L-shaped reticle brackets at the four corners of `r` (microscope / plate mount).
+static func corner_brackets(ci: CanvasItem, r: Rect2, len: float, color: Color, width := 1.6) -> void:
+	var p := r.position
+	var e := r.end
+	ci.draw_polyline(PackedVector2Array([p + Vector2(0, len), p, p + Vector2(len, 0)]), color, width, true)
+	ci.draw_polyline(PackedVector2Array([Vector2(e.x - len, p.y), Vector2(e.x, p.y), Vector2(e.x, p.y + len)]), color, width, true)
+	ci.draw_polyline(PackedVector2Array([Vector2(e.x, e.y - len), e, Vector2(e.x - len, e.y)]), color, width, true)
+	ci.draw_polyline(PackedVector2Array([Vector2(p.x + len, e.y), Vector2(p.x, e.y), Vector2(p.x, e.y - len)]), color, width, true)
+
+
+## A ruler scale: ticks every 8 px, taller every 5th, along +x from `at`.
+## `dir` 1 = ticks hang below the line, -1 = rise above it.
+static func scale_bar(ci: CanvasItem, at: Vector2, length: float, color: Color, dir := 1) -> void:
+	ci.draw_line(at, at + Vector2(length, 0), color, 1.0, true)
+	var n := int(length / 8.0)
+	for i in n + 1:
+		var h := 9.0 if i % 5 == 0 else 4.0
+		var x := at.x + i * 8.0
+		ci.draw_line(Vector2(x, at.y), Vector2(x, at.y + h * dir), color, 1.0, true)
+
+
+## Faint graph-paper grid over `r` (fine every `step`, bolder every 5th).
+static func grid(ci: CanvasItem, r: Rect2, step: float, color: Color) -> void:
+	var nx := int(r.size.x / step)
+	var ny := int(r.size.y / step)
+	for i in nx + 1:
+		var x := r.position.x + i * step
+		ci.draw_line(Vector2(x, r.position.y), Vector2(x, r.end.y), Color(color, color.a * (1.0 if i % 5 == 0 else 0.45)), 1.0)
+	for j in ny + 1:
+		var y := r.position.y + j * step
+		ci.draw_line(Vector2(r.position.x, y), Vector2(r.end.x, y), Color(color, color.a * (1.0 if j % 5 == 0 else 0.45)), 1.0)
+
+
+## Horizontal rule with a small crosshair in the middle, drawn from the middle out (`t` 0..1).
 static func rule(ci: CanvasItem, center: Vector2, half_width: float, color: Color, t := 1.0) -> void:
 	var w := half_width * t
 	if w <= 0.5:
 		return
-	ci.draw_line(center - Vector2(w, 0), center - Vector2(10, 0), color, 1.4, true)
-	ci.draw_line(center + Vector2(10, 0), center + Vector2(w, 0), color, 1.4, true)
-	diamond(ci, center, 5.0 * t, color)
-	diamond(ci, center - Vector2(w, 0), 2.5, color)
-	diamond(ci, center + Vector2(w, 0), 2.5, color)
+	ci.draw_line(center - Vector2(w, 0), center - Vector2(9, 0), color, 1.2, true)
+	ci.draw_line(center + Vector2(9, 0), center + Vector2(w, 0), color, 1.2, true)
+	ci.draw_arc(center, 4.5 * t, 0.0, TAU, 20, color, 1.2, true)
+	ci.draw_line(center - Vector2(0, 8) * t, center + Vector2(0, 8) * t, color, 1.0, true)
+	ci.draw_line(center - Vector2(w, 4), center - Vector2(w, -4), color, 1.0, true)
+	ci.draw_line(center + Vector2(w, -4), center + Vector2(w, 4), color, 1.0, true)
+
+
+## Round-bottomed flask (laboratory emblem) centred on `c`, `s` ≈ half height.
+static func flask_icon(ci: CanvasItem, c: Vector2, s: float, color: Color, width := 1.6, fill := 0.0) -> void:
+	var neck_w := s * 0.22
+	var bulb_c := c + Vector2(0, s * 0.35)
+	var bulb_r := s * 0.62
+	if fill > 0.0:
+		ci.draw_circle(bulb_c, bulb_r * 0.92, Color(FORMALIN, 0.35 * fill))
+	var a0 := -PI / 2.0 + asin(clampf(neck_w / bulb_r, 0.0, 1.0))
+	ci.draw_arc(bulb_c, bulb_r, a0, a0 + TAU - 2.0 * (a0 + PI / 2.0), 40, color, width, true)
+	var top := c.y - s
+	ci.draw_line(Vector2(c.x - neck_w, top), Vector2(c.x - neck_w, bulb_c.y - sqrt(maxf(bulb_r * bulb_r - neck_w * neck_w, 0.0))), color, width, true)
+	ci.draw_line(Vector2(c.x + neck_w, top), Vector2(c.x + neck_w, bulb_c.y - sqrt(maxf(bulb_r * bulb_r - neck_w * neck_w, 0.0))), color, width, true)
+	ci.draw_line(Vector2(c.x - neck_w * 1.6, top), Vector2(c.x + neck_w * 1.6, top), color, width, true)
+
+
+## Magnifying lens icon.
+static func lens_icon(ci: CanvasItem, c: Vector2, s: float, color: Color, width := 1.6) -> void:
+	var lc := c + Vector2(-s * 0.15, -s * 0.15)
+	ci.draw_arc(lc, s * 0.55, 0.0, TAU, 32, color, width, true)
+	var d := Vector2(1, 1).normalized()
+	ci.draw_line(lc + d * s * 0.55, lc + d * s * 1.15, color, width * 1.8, true)
 
 
 static func radial_texture(size := 64, inner := Color(1, 1, 1, 1), outer := Color(1, 1, 1, 0)) -> GradientTexture2D:
@@ -164,7 +226,7 @@ static func linear_texture(colors: PackedColorArray, offsets: PackedFloat32Array
 	return t
 
 
-## Bell icon (front desk), used for settings buttons.
+## Bell icon (kept for compatibility; menus now use flask_icon / lens_icon).
 static func bell_icon(ci: CanvasItem, c: Vector2, s: float, color: Color) -> void:
 	var pts := PackedVector2Array()
 	for i in 13:

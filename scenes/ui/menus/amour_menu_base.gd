@@ -1,6 +1,6 @@
 extends Control
-## Shared shell for Hotel Amour's full-screen menus (front desk, gallery):
-## blurred backdrop, art-deco gold panel, header (kicker / title / subtitle),
+## Shared shell for the full-screen menus (settings, plates, collection):
+## blurred backdrop, slate laboratory panel with brass instrument frame, header (kicker / title / subtitle),
 ## footer with close hint and buttons, open/close motion, live relabel on
 ## language change. Follows the Menus contract (see autoload/menus.gd).
 ##
@@ -135,13 +135,13 @@ func add_footer_button(key: String, cb: Callable, primary := false) -> Button:
 	b.pressed.connect(cb)
 	b.draw.connect(func() -> void:
 		var hot := b.is_hovered() or b.has_focus()
-		var r := Rect2(Vector2(2, 4), b.size - Vector2(4, 8))
-		var pts := UI.chamfer_points(r, 10.0)
+		var r := Rect2(Vector2(2, 6), b.size - Vector2(4, 12))
 		if hot:
-			var fill := pts.duplicate()
-			fill.remove_at(fill.size() - 1)
-			b.draw_colored_polygon(fill, Color(UI.GOLD, 0.14))
-		b.draw_polyline(pts, Color(UI.GOLD, 0.9 if hot else (0.55 if primary else 0.3)), 1.4, true))
+			b.draw_rect(r, Color(UI.GOLD, 0.12))
+		b.draw_rect(r, Color(UI.GOLD, 0.9 if hot else (0.55 if primary else 0.3)), false, 1.2)
+		# brass rivets at the ends of the plate
+		for x in [r.position.x + 8.0, r.end.x - 8.0]:
+			b.draw_circle(Vector2(x, r.get_center().y), 2.0, Color(UI.GOLD, 0.8 if hot else 0.4)))
 	b.mouse_entered.connect(b.queue_redraw)
 	b.mouse_exited.connect(b.queue_redraw)
 	b.focus_entered.connect(b.queue_redraw)
@@ -246,22 +246,21 @@ func _play_open() -> void:
 
 func _draw_panel() -> void:
 	var r := Rect2(Vector2.ZERO, panel_size)
-	var pts := UI.chamfer_points(r, 26.0)
-	pts.remove_at(pts.size() - 1)
-	var cols := PackedColorArray()
-	for p in pts:
-		cols.append(Color(0.1, 0.065, 0.17, 0.96).lerp(Color(0.03, 0.02, 0.07, 0.97), p.y / panel_size.y))
-	_panel.draw_polygon(pts, cols)
-	UI.frame(_panel, r, Color(UI.GOLD, 0.9), 26.0)
+	var top := Color(0.085, 0.105, 0.105, 0.97)
+	var bot := Color(0.03, 0.04, 0.042, 0.98)
+	_panel.draw_polygon(PackedVector2Array([r.position, Vector2(r.end.x, 0), r.end, Vector2(0, r.end.y)]),
+		PackedColorArray([top, top, bot, bot]))
+	# faint graph-paper grid inside, like a dissection board
+	UI.grid(_panel, r.grow(-14.0), 24.0, Color(UI.FORMALIN, 0.035))
+	UI.frame(_panel, r, Color(UI.GOLD, 0.9), 22.0)
 	# header and footer rules
 	UI.rule(_panel, Vector2(panel_size.x / 2.0, 150), (panel_size.x - 120) / 2.0, Color(UI.GOLD, 0.7), _rule_t)
 	var fy := panel_size.y - 100
 	_panel.draw_line(Vector2(60, fy), Vector2(60 + (panel_size.x - 120) * _rule_t, fy), Color(UI.GOLD, 0.25), 1.0, true)
-	# a faint clock arc in the top-right corner of the panel
+	# a flask emblem in a ring of graduation marks, top-right
 	var c := Vector2(panel_size.x - 110, 92)
 	_panel.draw_arc(c, 40.0, -PI / 2.0, -PI / 2.0 + TAU * _rule_t, 48, Color(UI.GOLD, 0.35), 1.2, true)
-	for i in 12:
-		var d := Vector2(0, -1).rotated(TAU * i / 12.0)
-		_panel.draw_line(c + d * 34.0, c + d * 40.0, Color(UI.GOLD, 0.35 * _rule_t), 1.0, true)
-	_panel.draw_line(c, c + Vector2(0, -28), Color(UI.GOLD, 0.6 * _rule_t), 2.0, true)
-	_panel.draw_line(c, c + Vector2(18, 4), Color(UI.GOLD, 0.6 * _rule_t), 2.0, true)
+	for i in 24:
+		var d := Vector2(0, -1).rotated(TAU * i / 24.0)
+		_panel.draw_line(c + d * (33.0 if i % 6 == 0 else 36.0), c + d * 40.0, Color(UI.GOLD, 0.35 * _rule_t), 1.0, true)
+	UI.flask_icon(_panel, c + Vector2(0, -3), 20.0, Color(UI.GOLD, 0.7 * _rule_t), 1.6, _rule_t)

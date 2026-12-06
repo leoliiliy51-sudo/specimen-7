@@ -1,11 +1,11 @@
 extends Control
-## A red rubber-stamp impression ("CHECKED IN" / 「宿泊」 / 체크인).
+## The registrar's red rubber stamp ("RECORDED" / 「記録済」 / 기록됨) with the institute name.
 ## `slam()` drops it onto the page: big and light -> hits -> ink ring spreads.
 
-const INK := Color(0.66, 0.08, 0.13)
+const INK := Color(0.66, 0.13, 0.12)
 const RADIUS := 80.0
 
-var text := "CHECKED IN"
+var text := "RECORDED"
 var subtext := ""
 var font: Font
 var small_font: Font
@@ -49,9 +49,12 @@ func _draw() -> void:
 	draw_arc(c, RADIUS - 11.0, 0, TAU, 72, col, 2.0, true)
 	draw_line(c + Vector2(-RADIUS * 0.8, -22), c + Vector2(RADIUS * 0.8, -22), col, 2.0)
 	draw_line(c + Vector2(-RADIUS * 0.8, 28), c + Vector2(RADIUS * 0.8, 28), col, 2.0)
-	for s in [-1.0, 1.0]:
-		_star(c + Vector2(s * RADIUS * 0.66, -36), 5.0, col)
-		_star(c + Vector2(s * RADIUS * 0.66, 44), 5.0, col)
+	# graduation ticks around the inner ring, like a measuring dial
+	for i in 36:
+		var a := TAU * i / 36.0
+		var d := Vector2(cos(a), sin(a))
+		if absf(d.y) < 0.55:
+			draw_line(c + d * (RADIUS - 11.0), c + d * (RADIUS - (17.0 if i % 3 == 0 else 14.0)), col, 1.5)
 	if font:
 		var fs := 36
 		while fs > 18 and font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x > RADIUS * 1.5:
@@ -61,17 +64,8 @@ func _draw() -> void:
 	if small_font and subtext != "":
 		var w2 := small_font.get_string_size(subtext, HORIZONTAL_ALIGNMENT_LEFT, -1, 17).x
 		draw_string(small_font, c + Vector2(-w2 * 0.5, 50), subtext, HORIZONTAL_ALIGNMENT_LEFT, -1, 17, col)
-		var w3 := small_font.get_string_size("HOTEL AMOUR", HORIZONTAL_ALIGNMENT_LEFT, -1, 15).x
-		draw_string(small_font, c + Vector2(-w3 * 0.5, -30), "HOTEL AMOUR", HORIZONTAL_ALIGNMENT_LEFT, -1, 15, col)
+		var w3 := small_font.get_string_size("ASHFORD INST.", HORIZONTAL_ALIGNMENT_LEFT, -1, 15).x
+		draw_string(small_font, c + Vector2(-w3 * 0.5, -30), "ASHFORD INST.", HORIZONTAL_ALIGNMENT_LEFT, -1, 15, col)
 	# worn texture: paper showing through
 	for s in _specks:
-		draw_circle(c + Vector2(s.x, s.y), s.z, Color(0.95, 0.91, 0.82, 0.55))
-
-
-func _star(p: Vector2, r: float, col: Color) -> void:
-	var pts := PackedVector2Array()
-	for i in 10:
-		var a := -PI * 0.5 + i * PI / 5.0
-		var rr := r if i % 2 == 0 else r * 0.45
-		pts.append(p + Vector2(cos(a), sin(a)) * rr)
-	draw_colored_polygon(pts, col)
+		draw_circle(c + Vector2(s.x, s.y), s.z, Color(0.91, 0.89, 0.81, 0.55))

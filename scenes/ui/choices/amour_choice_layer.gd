@@ -1,18 +1,18 @@
 @tool
 extends DialogicLayoutLayer
-## Choices as a fanned hand of playing cards.
+## Choices as a column of specimen tags pinned over the scene.
 ##
-## Motion (reference: the close-up on choice moments):
+## Motion:
 ## - question: the scene dims and the camera eases into a slight close-up on
-##   the characters; cards fly up from below one by one and fan out
-## - hover/focus: the card lifts, straightens and glows
-## - choose: the chosen card bursts forward and dissolves, the camera eases back
+##   the characters; tags slide in from the left one after another
+## - hover/focus: the tag slides out a little and its checkbox gets a red tick
+## - choose: the chosen tag is ticked and drifts off as the camera eases back
 
 const ChoiceCard := preload("res://scenes/ui/choices/amour_choice_button.gd")
 const MAX_CHOICES := 4
-## Card row centre: low enough that the cards clear the clock HUD and the dawn
-## warning in the top-right corner (they end around y = 255) even when a card lifts on hover.
-const ROW_Y := 405.0
+## Vertical centre of the tag column (clear of the textbox at the bottom).
+const COLUMN_Y := 420.0
+const GAP := 22.0
 const ZOOM := 1.07
 const ZOOM_PIVOT := Vector2(960, 430)
 ## Space kept between the outer cards and the screen edges.
@@ -37,14 +37,14 @@ func _ready() -> void:
 
 	_dim = ColorRect.new()
 	_dim.set_anchors_preset(Control.PRESET_FULL_RECT)
-	_dim.color = Color(0.02, 0.01, 0.05, 0.0)
+	_dim.color = Color(0.01, 0.025, 0.022, 0.0)
 	_dim.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_root.add_child(_dim)
 
 	for i in MAX_CHOICES:
 		var card: Button = ChoiceCard.new()
 		card.name = "Card%d" % i
-		card.suit = i % 4
+		card.index = i
 		_root.add_child(card)
 		_cards.append(card)
 
@@ -62,7 +62,7 @@ func _apply_fonts() -> void:
 	if locale == null:
 		return
 	for card in _cards:
-		card.apply_fonts(locale.body_font, 33 if locale.code != "en" else 38)
+		card.apply_fonts(locale.body_font, 32 if locale.code != "en" else 36, locale.display_font)
 
 
 func _visible_cards() -> Array:
@@ -74,55 +74,33 @@ func _on_question_shown(_info: Dictionary) -> void:
 	var n := shown.size()
 	if n == 0:
 		return
-	# Lay the fan out around the real screen centre (the stage widens on wide
-	# monitors: stretch aspect "expand"), and keep every card on screen.
+	# Stack the tags around the real screen centre (the stage widens on wide
+	# monitors: stretch aspect "expand").
 	var view_w := _root.size.x if _root.size.x > 0.0 else 1920.0
-	var center_x := view_w / 2.0
-	var card_scale := 1.0 if n <= 3 else 0.9
-	var card_w: float = shown[0].size.x * card_scale
-	var spacing := 580.0 if n <= 3 else 470.0
-	if n > 1:
-		spacing = minf(spacing, (minf(view_w, 2200.0) - 2.0 * SIDE_MARGIN - card_w) / float(n - 1))
-	# A text-message reply: stack the cards beside the phone instead of across it.
-	var phone := PhoneOverlay.active_rect
-	var beside := phone.has_area()
-	var col_x := 0.0
-	var col_top := 0.0
-	var col_step := 0.0
-	if beside:
-		card_scale = 0.78
-		var cw: float = shown[0].size.x * card_scale
-		var ch: float = shown[0].size.y * card_scale
-		col_step = ch + 20.0
-		var right_room := view_w - phone.end.x
-		var left_room := phone.position.x
-		col_x = phone.end.x + 48.0 + cw / 2.0 if right_room >= left_room else phone.position.x - 48.0 - cw / 2.0
-		col_top = phone.get_center().y - (col_step * n - 20.0) / 2.0 + ch / 2.0
+	var center_x := view_w / 2.0 + 40.0
+	var card_scale := 1.0 if n <= 3 else 0.92
+	var h: float = shown[0].size.y * card_scale
+	var top := COLUMN_Y - (h * n + GAP * (n - 1)) / 2.0
 	for i in n:
 		var card: Button = shown[i]
-		var k := i - (n - 1) / 2.0
 		card.base_scale = card_scale
 		card.scale = Vector2.ONE * card_scale
-		if beside:
-			card.base_position = Vector2(col_x, col_top + i * col_step) - card.size / 2.0
-			card.base_rotation = deg_to_rad(k * 1.2)
-		else:
-			card.base_position = Vector2(center_x + k * spacing, ROW_Y + abs(k) * 16.0) - card.size / 2.0
-			card.base_rotation = deg_to_rad(k * 3.2)
+		card.base_position = Vector2(center_x - card.size.x * card_scale / 2.0, top + i * (h + GAP))
+		card.base_rotation = deg_to_rad([-0.6, 0.4, -0.3, 0.7][i % 4])
 		card.intro_lock = true
 		card.hover = 0.0
-		card.position = card.base_position + Vector2(0, 420)
-		card.rotation = card.base_rotation * 3.0
+		card.position = card.base_position + Vector2(-260, 0)
+		card.rotation = card.base_rotation - 0.05
 		card.modulate.a = 0.0
 	if _intro_tween:
 		_intro_tween.kill()
 	_intro_tween = create_tween().set_parallel(true)
-	_intro_tween.tween_property(_dim, "color:a", 0.42, 0.4)
+	_intro_tween.tween_property(_dim, "color:a", 0.5, 0.4)
 	for i in n:
 		var card: Button = shown[i]
-		var delay := 0.08 * i
-		_intro_tween.tween_property(card, "position", card.base_position, 0.55).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT).set_delay(delay)
-		_intro_tween.tween_property(card, "rotation", card.base_rotation, 0.55).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT).set_delay(delay)
+		var delay := 0.07 * i
+		_intro_tween.tween_property(card, "position", card.base_position, 0.5).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT).set_delay(delay)
+		_intro_tween.tween_property(card, "rotation", card.base_rotation, 0.5).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT).set_delay(delay)
 		_intro_tween.tween_property(card, "modulate:a", 1.0, 0.25).set_delay(delay)
 	_intro_tween.chain().tween_callback(func() -> void:
 		for c in shown:
@@ -142,12 +120,13 @@ func _on_choice_selected(info: Dictionary) -> void:
 	_zoom_scene(false)
 	var fx := get_node_or_null(^"/root/ScreenFX")
 	if fx:
-		fx.flash(Color(1.0, 0.9, 0.7), 0.25, 0.35)
+		fx.flash(Color(0.9, 0.95, 0.85), 0.18, 0.3)
 
 
 func _spawn_ghost(card: Button) -> void:
 	var ghost := CardGhost.new()
-	ghost.suit = card.suit
+	ghost.index = card.index
+	ghost.code_font = card._code_font
 	ghost.text = card.text_node.text
 	ghost.font = card.text_node.get_theme_font(&"font")
 	ghost.font_size = card.text_node.get_theme_font_size(&"font_size")
@@ -158,10 +137,10 @@ func _spawn_ghost(card: Button) -> void:
 	ghost.scale = card.scale
 	_root.add_child(ghost)
 	var t := create_tween().set_parallel(true)
-	t.tween_property(ghost, "scale", Vector2.ONE * 1.28, 0.5).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
-	t.tween_property(ghost, "position:y", ghost.position.y - 60, 0.5).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
-	t.tween_property(ghost, "rotation", 0.0, 0.4)
-	t.tween_property(ghost, "modulate:a", 0.0, 0.5).set_delay(0.12)
+	ghost.position.x += 22.0
+	t.tween_property(ghost, "position:x", ghost.position.x + 140.0, 0.6).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN).set_delay(0.25)
+	t.tween_property(ghost, "rotation", 0.04, 0.6).set_delay(0.25)
+	t.tween_property(ghost, "modulate:a", 0.0, 0.4).set_delay(0.45)
 	t.chain().tween_callback(ghost.queue_free)
 
 
@@ -187,20 +166,21 @@ func _zoom_scene(zoom_in: bool) -> void:
 		_zoom_tween.tween_property(c, "scale", to, 0.9 if zoom_in else 0.6).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 
 
-## The chosen card, flying forward after Dialogic hides the real buttons.
+## The chosen tag: ticked, held for a beat, then slid away after Dialogic hides the buttons.
 class CardGhost extends Control:
-	var suit := 0
+	var index := 0
 	var text := ""
 	var font: Font
+	var code_font: Font
 	var font_size := 30
 
 	func _init() -> void:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 	func _draw() -> void:
-		ChoiceCard.draw_card(self, Rect2(Vector2.ZERO, size), suit, 1.0)
+		ChoiceCard.draw_tag(self, Rect2(Vector2.ZERO, size), index, 1.0, false, code_font, true)
 		if font:
-			var w := size.x - 96
-			var lines := font.get_multiline_string_size(text, HORIZONTAL_ALIGNMENT_CENTER, w, font_size)
-			var y := (size.y - lines.y) / 2.0 + font.get_ascent(font_size)
-			draw_multiline_string(font, Vector2(48, y), text, HORIZONTAL_ALIGNMENT_CENTER, w, font_size, -1, Color(0.96, 0.93, 0.88))
+			var w := size.x - 280
+			var lines := font.get_multiline_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, w, font_size)
+			var y := (size.y - lines.y) / 2.0 + font.get_ascent(font_size) + 2.0
+			draw_multiline_string(font, Vector2(210, y), text, HORIZONTAL_ALIGNMENT_LEFT, w, font_size, -1, ChoiceCard.INK)

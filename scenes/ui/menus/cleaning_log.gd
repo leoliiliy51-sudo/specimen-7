@@ -1,5 +1,6 @@
 extends Control
-## "청소 일지" — the backlog, drawn as the cleaner's spiral notebook.
+## "관찰 기록" — the backlog, drawn as the researcher's bound laboratory notebook
+## (bookcloth cover, sewn spine, graph-ruled page).
 ## Opened through Menus: Menus.open(&"backlog") (also wheel-up in game).
 ##
 ## Entries come from LogBook (Dialogic simple history, tagged with ids), shown
@@ -9,7 +10,6 @@ extends Control
 signal close_requested
 
 const BACKDROP_SHADER := preload("res://scenes/ui/menus/menu_backdrop.gdshader")
-const ChoiceCardScript := preload("res://scenes/ui/choices/amour_choice_button.gd")
 
 const COVER := Rect2(296, 34, 1328, 1004)
 const PAPER := Rect2(380, 54, 1214, 966)
@@ -19,14 +19,14 @@ const TEXT_W := 900.0
 const ROW_PAD := 14.0
 const MARGIN_X := 34.0 + NAME_W + 12.0   ## red margin line, relative to VIEW
 
-const CLOTH := Color(0.09, 0.11, 0.21)
-const PAPER_COL := Color(0.95, 0.92, 0.84)
+const CLOTH := Color(0.07, 0.13, 0.11)          ## bottle-green bookcloth
+const PAPER_COL := Color(0.93, 0.91, 0.83)
 const INK := Color(0.17, 0.12, 0.10)
 const INK_SOFT := Color(0.42, 0.35, 0.30)
 const RED_INK := Color(0.62, 0.11, 0.16)
-const GILT := Color(0.83, 0.66, 0.36)
+const GILT := Color(0.78, 0.66, 0.43)
 const IVORY := Color(0.96, 0.93, 0.88)
-const WIRE := Color(0.72, 0.70, 0.66)
+const GRID := Color(0.30, 0.48, 0.50)            ## graph-paper ruling
 
 var _backdrop_mat: ShaderMaterial
 var _stage: Control
@@ -163,19 +163,39 @@ func _apply_fonts() -> void:
 	_style(_title, Locale.title_font, 56 if code != "en" else 60, INK)
 	_title.text = tr("ui/ledger/log_title")
 	_style(_subtitle, Locale.display_font, 19, Color(INK_SOFT, 0.9))
-	_subtitle.text = "NIGHT  SHIFT  LOG   ·   HOTEL  AMOUR"
-	_style(_clock, Locale.display_font, 44, RED_INK)
-	_clock.text = "%s A.M." % GameState.clock_text()
+	_subtitle.text = "FIELD  NOTES   ·   SPECIMEN  No. 7"
+	_style(_clock, Locale.body_font, 30 if code != "en" else 32, RED_INK)
+	_clock.text = _date_line()
 	_style(_status, Locale.body_font, 22 if code != "en" else 25, INK_SOFT)
 	_status.text = tr("ui/ledger/wonderland") if GameState.is_wonderland else tr("ui/ledger/reality")
 	_style(_empty, Locale.body_font, 30, Color(INK_SOFT, 0.8))
 	_empty.text = tr("ui/ledger/log_empty")
 	_style(_end_mark, Locale.display_font, 20, Color(INK_SOFT, 0.0))
-	_end_mark.text = "—   ◆   —"
+	_end_mark.text = "—   ·   —"
 	_style(_hint, Locale.body_font, 20 if code != "en" else 22, Color(IVORY, 0.7))
 	_hint.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.85))
 	_hint.add_theme_constant_override(&"shadow_offset_y", 2)
 	_hint.text = tr("ui/ledger/log_hint")
+
+
+## Date of the day being observed: "1891년 10월 3일 · 토요일" from ui/day/<n>,
+## where n comes from the running timeline name (day1, day2 …).
+func _date_day() -> int:
+	var n := 1
+	var d := get_node_or_null(^"/root/Dialogic")
+	if d and d.current_timeline:
+		var path: String = d.current_timeline.resource_path.get_file().get_basename()
+		var digits := path.trim_prefix("day").split("_")[0]
+		if digits.is_valid_int():
+			n = int(digits)
+	return n
+
+
+func _date_line() -> String:
+	var n := _date_day()
+	var key := "ui/day/%d" % n
+	var t := tr(key)
+	return ("DAY %d" % n) if t == key else t
 
 
 func _style(l: Label, f: Font, sz: int, col: Color) -> void:
@@ -356,7 +376,7 @@ func _set_backdrop(v: float) -> void:
 
 # --- pieces -----------------------------------------------------------------------
 
-## One logged line: name column + text (choices get the dealt card's suit).
+## One logged line: name column + text (choices get a red-ink tick on the margin).
 class LogRow extends Control:
 	var kind := "Text"
 	var suit := -1
@@ -413,11 +433,13 @@ class LogRow extends Control:
 		while x < size.x:
 			draw_line(Vector2(x, y), Vector2(x + 5, y), Color(INK, 0.16), 1.0)
 			x += 11.0
-		if _is_choice and suit >= 0:
-			# the dealt card's suit sits on the red margin line
+		if _is_choice:
+			# a red-ink tick box sitting on the margin line
 			var c := Vector2(MARGIN_X, ROW_PAD + 20)
-			draw_circle(c, 15.0, PAPER_COL)
-			ChoiceCardScript.draw_suit(self, c, 10.0, suit, RED_INK)
+			var box := Rect2(c - Vector2(11, 11), Vector2(22, 22))
+			draw_rect(box.grow(4), PAPER_COL)
+			draw_rect(box, Color(RED_INK, 0.85), false, 1.6)
+			draw_polyline(PackedVector2Array([c + Vector2(-7, 0), c + Vector2(-2, 6), c + Vector2(10, -10)]), RED_INK, 2.6, true)
 
 
 ## Paper-coloured fades so rows melt into the header rule and page bottom.
@@ -433,7 +455,7 @@ class EdgeFade extends Control:
 			PackedColorArray([Color(PAPER_COL, 0), Color(PAPER_COL, 0), PAPER_COL, PAPER_COL]))
 
 
-## Notebook body: cloth cover, spiral wire, paper, header rules, margin line,
+## Notebook body: cloth cover, sewn spine, graph paper, header rules, margin line,
 ## scrollbar and the row-hover wash.
 class NotebookArt extends Control:
 	var owner_log: Control
@@ -446,7 +468,7 @@ class NotebookArt extends Control:
 			draw_rect(Rect2(COVER.position + Vector2(16, 22), COVER.size).grow(i * 6.0), Color(0, 0, 0, 0.07))
 		var sb := StyleBoxFlat.new()
 		sb.bg_color = CLOTH
-		sb.set_corner_radius_all(16)
+		sb.set_corner_radius_all(4)
 		sb.border_color = CLOTH.darkened(0.5)
 		sb.set_border_width_all(3)
 		draw_style_box(sb, COVER)
@@ -461,6 +483,20 @@ class NotebookArt extends Control:
 		var shade := PAPER_COL.darkened(0.12)
 		draw_polygon(PackedVector2Array([PAPER.position, PAPER.position + Vector2(70, 0), Vector2(PAPER.position.x + 70, PAPER.end.y), Vector2(PAPER.position.x, PAPER.end.y)]),
 			PackedColorArray([shade, Color(PAPER_COL, 0), Color(PAPER_COL, 0), shade]))
+		# graph ruling (fine 0.5 cm grid, bold every 5)
+		var g0 := PAPER.position + Vector2(56, 14)
+		var gx := g0.x
+		var gi := 0
+		while gx < PAPER.end.x - 12:
+			draw_line(Vector2(gx, g0.y), Vector2(gx, PAPER.end.y - 12), Color(GRID, 0.16 if gi % 5 == 0 else 0.07), 1.0)
+			gx += 22.0
+			gi += 1
+		var gy := g0.y
+		gi = 0
+		while gy < PAPER.end.y - 12:
+			draw_line(Vector2(g0.x, gy), Vector2(PAPER.end.x - 12, gy), Color(GRID, 0.16 if gi % 5 == 0 else 0.07), 1.0)
+			gy += 22.0
+			gi += 1
 		# header rules
 		var hy := VIEW.position.y - 12
 		draw_line(Vector2(PAPER.position.x + 60, hy), Vector2(PAPER.end.x - 30, hy), Color(RED_INK, 0.75), 2.0)
@@ -475,7 +511,7 @@ class NotebookArt extends Control:
 				var r := Rect2(VIEW.position + row.position + list.position, row.size)
 				if r.position.y <= hover_y and r.end.y > hover_y:
 					var clip := r.intersection(VIEW)
-					draw_rect(clip.grow_individual(-24, 0, -36, 0), Color(0.78, 0.6, 0.33, 0.10))
+					draw_rect(clip.grow_individual(-24, 0, -36, 0), Color(0.62, 0.72, 0.44, 0.12))
 					break
 		# scrollbar
 		if owner_log:
@@ -488,22 +524,28 @@ class NotebookArt extends Control:
 				tsb.bg_color = Color(GILT, 0.85)
 				tsb.set_corner_radius_all(5)
 				draw_style_box(tsb, th)
-		# spiral binding over the left edge
-		var y := PAPER.position.y + 34
+		# sewn spine: dark leather strip with stitch marks and a brass corner
+		var spine := Rect2(COVER.position.x, COVER.position.y, PAPER.position.x - COVER.position.x - 6, COVER.size.y)
+		draw_rect(spine.grow_individual(0, -2, 0, -2), CLOTH.darkened(0.45))
+		draw_line(Vector2(spine.end.x, COVER.position.y + 10), Vector2(spine.end.x, COVER.end.y - 10), Color(0, 0, 0, 0.5), 3.0)
+		var y := PAPER.position.y + 30
 		while y < PAPER.end.y - 20:
-			draw_circle(Vector2(PAPER.position.x + 26, y), 9.0, CLOTH.darkened(0.3))
-			draw_arc(Vector2(PAPER.position.x + 8, y), 22.0, PI * 0.62, PI * 1.38, 16, Color(0, 0, 0, 0.35), 6.0, true)
-			draw_arc(Vector2(PAPER.position.x + 6, y - 2), 22.0, PI * 0.62, PI * 1.38, 16, WIRE, 4.0, true)
-			draw_line(Vector2(PAPER.position.x + 26, y), Vector2(PAPER.position.x + 2, y - 4), WIRE.darkened(0.2), 3.0, true)
-			y += 46.0
-		# little tag on the cover
-		var tag := Rect2(COVER.end.x - 210, COVER.position.y - 8, 150, 44)
-		var tsb2 := StyleBoxFlat.new()
-		tsb2.bg_color = GILT.darkened(0.15)
-		tsb2.corner_radius_bottom_left = 8
-		tsb2.corner_radius_bottom_right = 8
-		draw_style_box(tsb2, tag)
+			draw_line(Vector2(PAPER.position.x + 10, y), Vector2(PAPER.position.x + 10, y + 14), Color(INK, 0.35), 1.4)
+			draw_circle(Vector2(PAPER.position.x + 10, y), 1.6, Color(INK, 0.4))
+			y += 38.0
+		for i in 3:
+			var by := COVER.position.y + 140 + i * (COVER.size.y - 280) / 2.0
+			draw_line(Vector2(spine.position.x + 14, by), Vector2(spine.end.x - 14, by), Color(GILT, 0.55), 2.0)
+		# brass corner protectors on the cover
+		for cc in [Vector2(COVER.end.x, COVER.position.y), COVER.end]:
+			var sx := -1.0
+			var sy := 1.0 if cc.y == COVER.position.y else -1.0
+			draw_colored_polygon(PackedVector2Array([cc, cc + Vector2(36 * sx, 0), cc + Vector2(0, 36 * sy)]), Color(GILT, 0.75))
+		# paper label on the cover (accession number of the volume)
+		var tag := Rect2(COVER.end.x - 214, COVER.position.y - 8, 154, 44)
+		draw_rect(tag, PAPER_COL.darkened(0.06))
+		draw_rect(tag.grow(-3), Color(INK, 0.5), false, 1.0)
 		if Locale.display_font:
-			var s := "No. %02d" % maxi(1, GameState.current_minute / 60 + 1)
+			var s := "VOL. %s" % ["I", "II", "III", "IV", "V", "VI", "VII"][clampi(int(owner_log._date_day()) - 1, 0, 6)] if owner_log else "VOL. I"
 			var w := Locale.display_font.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 22).x
-			draw_string(Locale.display_font, Vector2(tag.get_center().x - w * 0.5, tag.end.y - 12), s, HORIZONTAL_ALIGNMENT_LEFT, -1, 22, CLOTH)
+			draw_string(Locale.display_font, Vector2(tag.get_center().x - w * 0.5, tag.end.y - 13), s, HORIZONTAL_ALIGNMENT_LEFT, -1, 22, INK)

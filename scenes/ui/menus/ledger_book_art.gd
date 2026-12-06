@@ -1,7 +1,10 @@
 extends Control
-## Draws the guest register itself: leather covers, gilt edges, cream pages,
-## index tabs, ribbon bookmark, the cover swinging open and page turns.
+## Draws the observation register: bottle-green cloth boards with brass corner
+## caps, catalogue-paper pages on a faint graph grid, index tabs, a ribbon
+## bookmark, the cover swinging open and page turns.
 ## Pure drawing; the ledger controller drives `open_t`, `flip_t`, `spread`.
+
+const UI := preload("res://scenes/ui/common/amour_ui.gd")
 
 const BOOK := Rect2(150, 96, 1620, 904)
 const SPINE_X := 960.0
@@ -9,21 +12,22 @@ const LEFT_PAGE := Rect2(178, 120, 772, 856)
 const RIGHT_PAGE := Rect2(970, 120, 772, 856)
 const HEADER_H := 118.0
 
-const LEATHER := Color(0.25, 0.05, 0.09)
-const LEATHER_DARK := Color(0.11, 0.02, 0.04)
-const LINING := Color(0.33, 0.09, 0.12)
-const GILT := Color(0.83, 0.66, 0.36)
-const GILT_DARK := Color(0.52, 0.37, 0.16)
-const PAPER := Color(0.95, 0.91, 0.82)
-const PAPER_EDGE := Color(0.84, 0.78, 0.66)
-const INK := Color(0.17, 0.12, 0.10)
-const RED_INK := Color(0.62, 0.11, 0.16)
-const RULE := Color(0.36, 0.46, 0.62, 0.22)
-const RIBBON := Color(0.58, 0.06, 0.12)
+const LEATHER := Color(0.085, 0.16, 0.13)       ## bottle-green book cloth
+const LEATHER_DARK := Color(0.03, 0.06, 0.05)
+const LINING := Color(0.55, 0.50, 0.40)          ## marbled-board endpaper tone
+const GILT := Color(0.78, 0.66, 0.43)            ## brass
+const GILT_DARK := Color(0.46, 0.37, 0.20)
+const PAPER := Color(0.91, 0.89, 0.81)
+const PAPER_EDGE := Color(0.80, 0.77, 0.67)
+const INK := Color(0.13, 0.12, 0.11)
+const RED_INK := Color(0.66, 0.15, 0.13)
+const RULE := Color(0.30, 0.44, 0.36, 0.20)      ## formalin-green register rules
+const GRID := Color(0.30, 0.44, 0.36, 0.07)
+const RIBBON := Color(0.46, 0.10, 0.09)
 
 const TAB_COLORS := [
-	Color(0.48, 0.09, 0.14), Color(0.13, 0.19, 0.38), Color(0.12, 0.30, 0.22),
-	Color(0.52, 0.37, 0.10), Color(0.30, 0.28, 0.33),
+	Color(0.42, 0.13, 0.11), Color(0.16, 0.24, 0.30), Color(0.16, 0.30, 0.22),
+	Color(0.46, 0.37, 0.16), Color(0.28, 0.30, 0.30),
 ]
 const TAB_LABELS := ["I", "II", "III", "IV", "A"]
 const TAB_W := 64.0
@@ -43,7 +47,7 @@ var tab_hover := -1:
 	set(v): tab_hover = v; queue_redraw()
 var close_hover := false:
 	set(v): close_hover = v; queue_redraw()
-var cover_title := "Guest Register"
+var cover_title := "Observation Register"
 var page_labels := PackedStringArray()
 var title_font: Font
 var display_font: Font
@@ -127,20 +131,28 @@ func _cover(theta: float) -> void:
 
 
 func _cover_face(r: Rect2) -> void:
-	var inner := r.grow(-34)
-	draw_rect(inner, GILT, false, 3.0)
-	draw_rect(inner.grow(-12), GILT_DARK, false, 1.5)
-	# corner fleurons
-	for p in [inner.position, Vector2(inner.end.x, inner.position.y), inner.end, Vector2(inner.position.x, inner.end.y)]:
-		_diamond(p, 14.0, GILT)
-	var cx := inner.get_center().x
-	var top := inner.position.y + inner.size.y * 0.30
+	# brass corner caps on the fore-edge corners
+	for corner in [Vector2(r.end.x, r.position.y), r.end]:
+		var dy := 1.0 if corner.y == r.position.y else -1.0
+		draw_colored_polygon(PackedVector2Array([corner, corner + Vector2(-86, 0), corner + Vector2(0, 86 * dy)]), GILT_DARK)
+		draw_polyline(PackedVector2Array([corner + Vector2(-86, 0), corner + Vector2(0, 86 * dy)]), GILT, 2.0, true)
+	var cx := r.get_center().x + 10.0
+	var top := r.position.y + r.size.y * 0.24
+	# a recessed paper label on the board, like a laboratory register
+	var lbl := Rect2(cx - 250, top - 70, 500, 300)
+	draw_rect(lbl.grow(6), Color(0, 0, 0, 0.35))
+	draw_rect(lbl, PAPER.darkened(0.08))
+	draw_rect(lbl.grow(-10), Color(INK, 0.7), false, 2.0)
+	draw_rect(lbl.grow(-16), Color(INK, 0.35), false, 1.0)
 	if display_font:
-		_text_centered(display_font, "HOTEL AMOUR", Vector2(cx, top), 34, GILT)
+		_text_centered(display_font, "ASHFORD INSTITUTE", Vector2(cx, lbl.position.y + 62), 24, Color(INK, 0.75))
+		_text_centered(display_font, "OF NATURAL HISTORY", Vector2(cx, lbl.position.y + 92), 18, Color(INK, 0.6))
 	if title_font:
-		_text_centered(title_font, cover_title, Vector2(cx, top + 92), 64, GILT)
-	draw_line(Vector2(cx - 150, top + 128), Vector2(cx + 150, top + 128), GILT_DARK, 1.5)
-	_keyhole(Vector2(cx, top + 250), 34.0, GILT)
+		_text_centered(title_font, cover_title, Vector2(cx, lbl.position.y + 178), 54, INK)
+	draw_line(Vector2(cx - 160, lbl.position.y + 206), Vector2(cx + 160, lbl.position.y + 206), Color(RED_INK, 0.8), 1.5)
+	if display_font:
+		_text_centered(display_font, "SPECIMEN No. 7  ·  MDCCCXCI", Vector2(cx, lbl.position.y + 246), 18, Color(INK, 0.6))
+	_flask_seal(Vector2(cx, lbl.end.y + 190), 58.0, GILT)
 
 
 func _leather(r: Rect2, col: Color) -> void:
@@ -150,16 +162,16 @@ func _leather(r: Rect2, col: Color) -> void:
 	sb.border_color = col.darkened(0.45)
 	sb.set_border_width_all(3)
 	draw_style_box(sb, r)
-	# faint grain: diagonal hairlines
-	var step := 22.0
-	var x := r.position.x - r.size.y
-	while x < r.end.x:
-		var a := Vector2(maxf(x, r.position.x), r.position.y + maxf(0.0, r.position.x - x))
-		var b := Vector2(minf(x + r.size.y, r.end.x), r.position.y + minf(r.size.y, r.end.x - x))
-		if a.x < b.x:
-			draw_line(a, b, Color(1, 1, 1, 0.018), 1.0)
-		x += step
-	draw_rect(r.grow(-10), Color(GILT, 0.35), false, 1.0)
+	# book-cloth weave: fine crossing threads
+	var y := r.position.y + 6.0
+	while y < r.end.y - 6.0:
+		draw_line(Vector2(r.position.x + 6, y), Vector2(r.end.x - 6, y), Color(1, 1, 1, 0.016), 1.0)
+		y += 5.0
+	var x := r.position.x + 6.0
+	while x < r.end.x - 6.0:
+		draw_line(Vector2(x, r.position.y + 6), Vector2(x, r.end.y - 6), Color(0, 0, 0, 0.05), 1.0)
+		x += 7.0
+	draw_rect(r.grow(-10), Color(GILT, 0.22), false, 1.0)
 
 
 func _page(r: Rect2, side: int) -> void:
@@ -172,7 +184,12 @@ func _page(r: Rect2, side: int) -> void:
 	draw_polygon(pts, PackedColorArray([shade, PAPER, PAPER, shade]))
 	draw_polygon(PackedVector2Array([Vector2(gutter, r.position.y), Vector2(mid, r.position.y), Vector2(mid, r.end.y), Vector2(gutter, r.end.y)]),
 		PackedColorArray([shade, Color(PAPER, 0.0), Color(PAPER, 0.0), shade]))
-	# Header double rule in red ink, faint blue register rules below.
+	# faint graph-paper grid across the page
+	var gx := r.position.x + 30.0
+	while gx < r.end.x - 30.0:
+		draw_line(Vector2(gx, r.position.y + 20), Vector2(gx, r.end.y - 20), GRID, 1.0)
+		gx += 19.0
+	# Header double rule in red ink, faint green register rules below.
 	var hy := r.position.y + HEADER_H
 	draw_line(Vector2(r.position.x + 30, hy), Vector2(r.end.x - 30, hy), Color(RED_INK, 0.75), 2.0)
 	draw_line(Vector2(r.position.x + 30, hy + 5), Vector2(r.end.x - 30, hy + 5), Color(RED_INK, 0.5), 1.0)
@@ -285,18 +302,26 @@ func _page_turn() -> void:
 	draw_set_transform_matrix(Transform2D.IDENTITY)
 
 
-## Spread A has only two records; the right page carries the hotel seal.
+## Spread A has only two records; the right page carries the institute seal.
 func _auto_emblem() -> void:
 	var c := Vector2(RIGHT_PAGE.get_center().x, RIGHT_PAGE.position.y + 420)
-	draw_arc(c, 96.0, 0, TAU, 72, Color(GILT_DARK, 0.55), 2.0, true)
-	draw_arc(c, 84.0, 0, TAU, 72, Color(GILT_DARK, 0.35), 1.0, true)
-	_keyhole(c + Vector2(0, -6), 30.0, Color(GILT_DARK, 0.6))
-	for i in 12:
-		var a := TAU * i / 12.0
-		draw_line(c + Vector2(cos(a), sin(a)) * 100.0, c + Vector2(cos(a), sin(a)) * 110.0, Color(GILT_DARK, 0.5), 2.0)
+	_flask_seal(c, 96.0, Color(GILT_DARK, 0.6))
 	for s in [-1.0, 1.0]:
 		draw_line(c + Vector2(s * 130, 0), c + Vector2(s * 250, 0), Color(GILT_DARK, 0.4), 1.0)
-		_diamond(c + Vector2(s * 256, 0), 6.0, Color(GILT_DARK, 0.5))
+		draw_arc(c + Vector2(s * 256, 0), 4.0, 0, TAU, 16, Color(GILT_DARK, 0.5), 1.2, true)
+	if display_font:
+		_text_centered(display_font, "ASHFORD INSTITUTE  ·  1891", c + Vector2(0, 150), 20, Color(GILT_DARK, 0.6))
+
+
+## Round seal: graduated ring with a round-bottomed flask in the middle.
+func _flask_seal(c: Vector2, r: float, col: Color) -> void:
+	draw_arc(c, r, 0, TAU, 72, Color(col, 0.75), 2.0, true)
+	draw_arc(c, r - 12.0, 0, TAU, 72, Color(col, 0.45), 1.0, true)
+	for i in 48:
+		var a := TAU * i / 48.0
+		var d := Vector2(cos(a), sin(a))
+		draw_line(c + d * (r - 12.0), c + d * (r - (4.0 if i % 4 else 0.0)), Color(col, 0.5), 1.0)
+	UI.flask_icon(self, c + Vector2(0, -r * 0.08), r * 0.5, col, 2.0, 0.6)
 
 
 func _soft_shadow(r: Rect2, a: float) -> void:
@@ -308,16 +333,6 @@ func _soft_shadow(r: Rect2, a: float) -> void:
 func _gradient_h(r: Rect2, from: Color, to: Color) -> void:
 	draw_polygon(PackedVector2Array([r.position, Vector2(r.end.x, r.position.y), r.end, Vector2(r.position.x, r.end.y)]),
 		PackedColorArray([from, to, to, from]))
-
-
-func _diamond(c: Vector2, s: float, col: Color) -> void:
-	draw_colored_polygon(PackedVector2Array([c + Vector2(0, -s), c + Vector2(s * 0.7, 0), c + Vector2(0, s), c + Vector2(-s * 0.7, 0)]), col)
-
-
-func _keyhole(c: Vector2, r: float, col: Color) -> void:
-	draw_arc(c, r * 1.6, 0, TAU, 48, Color(col, 0.6), 1.5, true)
-	draw_circle(c + Vector2(0, -r * 0.25), r * 0.42, col)
-	draw_colored_polygon(PackedVector2Array([c + Vector2(-r * 0.22, 0), c + Vector2(r * 0.22, 0), c + Vector2(r * 0.36, r * 0.9), c + Vector2(-r * 0.36, r * 0.9)]), col)
 
 
 func _text_centered(font: Font, s: String, pos: Vector2, size: int, col: Color) -> void:

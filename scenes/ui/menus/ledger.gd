@@ -1,12 +1,12 @@
 extends Control
-## "숙박부" — the hotel guest register used as the save/load menu.
+## "관찰 기록부" — the institute's observation register used as the save/load menu.
 ## Opened through Menus: Menus.open(&"save") / Menus.open(&"load").
 ##
-## Spreads I–IV hold the 24 manual rooms (6 per spread, 3 per page), spread A
+## Spreads I–IV hold the 24 manual entries (6 per spread, 3 per page), spread A
 ## holds the auto and quick records. Mouse, wheel and keyboard all work:
-##   ← → ↑ ↓  move between rooms (past the edge turns the page)
+##   ← → ↑ ↓  move between entries (past the edge turns the page)
 ##   Q / E, PageUp / PageDown, wheel   turn pages      1–5  jump to a tab
-##   Enter / Space  check in (save) or open (load)      Delete  erase
+##   Enter / Space  record (save) or open (load)      Delete  erase
 ##   Esc / right-click  close (or cancel a confirmation)
 
 signal close_requested
@@ -20,11 +20,11 @@ const BACKDROP_SHADER := preload("res://scenes/ui/menus/menu_backdrop.gdshader")
 const SPREADS := 5
 const PER_SPREAD := 6
 const AUTO_SPREAD := 4
-const INK := Color(0.17, 0.12, 0.10)
-const INK_SOFT := Color(0.40, 0.32, 0.27)
-const RED_INK := Color(0.62, 0.11, 0.16)
-const IVORY := Color(0.96, 0.93, 0.88)
-const GILT := Color(0.83, 0.66, 0.36)
+const INK := Color(0.13, 0.12, 0.11)
+const INK_SOFT := Color(0.34, 0.34, 0.30)
+const RED_INK := Color(0.66, 0.15, 0.13)
+const IVORY := Color(0.93, 0.91, 0.85)
+const GILT := Color(0.78, 0.66, 0.43)
 
 var mode := "load"
 
@@ -172,7 +172,7 @@ func _build() -> void:
 	_veil = ColorRect.new()
 	_veil.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_veil.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_veil.color = Color(0.02, 0.015, 0.04, 0.0)
+	_veil.color = Color(0.015, 0.025, 0.025, 0.0)
 	add_child(_veil)
 
 
@@ -200,7 +200,7 @@ func _apply_fonts() -> void:
 	_art.cover_title = tr("ui/ledger/title")
 	_style(_header.title, title, 54 if code != "en" else 58, INK)
 	_style(_header.subtitle, display, 19, Color(INK_SOFT, 0.9))
-	_header.subtitle.text = "HOTEL  AMOUR   ·   GUEST  REGISTER"
+	_header.subtitle.text = "ASHFORD  INSTITUTE   ·   OBSERVATION  REGISTER"
 	_style(_header.spread, display, 26, Color(INK, 0.7))
 	for k in ["mode_save", "mode_load"]:
 		_style(_header[k], title, 29 if code != "en" else 33, INK_SOFT)
@@ -290,7 +290,7 @@ func _card_texts(slot: String, info: Dictionary) -> Dictionary:
 	match slot:
 		SaveService.AUTO: out.room = "AUTO"
 		SaveService.QUICK: out.room = "QUICK"
-		_: out.room = "ROOM %s" % slot.trim_prefix("slot_")
+		_: out.room = "No. %s" % slot.trim_prefix("slot_")
 	if info.is_empty():
 		var writable := slot != SaveService.AUTO and slot != SaveService.QUICK
 		out.vacant = Locale.keep_words(tr("ui/ledger/vacant_hint") if mode == "save" and writable and _can_save else tr("ui/ledger/vacant"))
@@ -475,7 +475,7 @@ func _do_save(i: int) -> void:
 	var t := create_tween()
 	t.tween_property(card, "develop", 0.0, 0.9).set_delay(0.12).set_trans(Tween.TRANS_SINE)
 	_stamp.text = tr("ui/ledger/stamp")
-	_stamp.subtext = "%s A.M." % GameState.clock_text()
+	_stamp.subtext = card.index_room()
 	_stamp.visible = true
 	_stamp.slam(card.position + SlotCard.THUMB.end - Vector2(34, 36))
 	await get_tree().create_timer(0.2).timeout

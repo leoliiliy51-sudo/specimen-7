@@ -1,6 +1,6 @@
 extends Button
 ## One title-menu entry: localized label + small Latin kicker. Highlights on
-## hover or keyboard focus with a gold underline that draws in from the left.
+## hover or keyboard focus with a brass measuring line that draws in from the left.
 
 signal highlighted(item: Button)
 
@@ -106,4 +106,10 @@ func _draw() -> void:
 	var y := h - 6.0
 	var w := (right - _main.position.x) * _hl
 	draw_line(Vector2(_main.position.x, y), Vector2(_main.position.x + w, y), Color(UI.GOLD, 0.85 * _hl), 1.5, true)
-	UI.diamond(self, Vector2(_main.position.x + w + 6.0, y), 3.0 * _hl, Color(UI.GOLD_BRIGHT, _hl))
+	# millimetre ticks along the line, and a red ink tick at its end
+	var x := _main.position.x
+	while x <= _main.position.x + w:
+		draw_line(Vector2(x, y), Vector2(x, y - 4.0), Color(UI.GOLD, 0.5 * _hl), 1.0, true)
+		x += 10.0
+	var e := Vector2(_main.position.x + w + 10.0, y - 6.0)
+	draw_polyline(PackedVector2Array([e + Vector2(-5, 0), e + Vector2(-1, 5), e + Vector2(7, -8)]), Color(UI.CRIMSON, _hl), 2.2, true)

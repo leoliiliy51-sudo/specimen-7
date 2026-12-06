@@ -1,6 +1,7 @@
 extends Control
-## One register row in the guest register: thumbnail "photo", room number,
-## night clock, chapter, real-world date and a line excerpt.
+## One catalogue entry in the observation register: thumbnail mounted like a
+## plate (an empty one is a blank glass slide), entry number, time, chapter,
+## real-world date and a line excerpt.
 
 signal activated(card: Control)
 signal delete_requested(card: Control)
@@ -11,14 +12,16 @@ const THUMB := Rect2(18, 28, 288, 162)
 const TEXT_X := 334.0
 const DEL_RADIUS := 15.0
 
-const INK := Color(0.17, 0.12, 0.10)
-const INK_SOFT := Color(0.40, 0.32, 0.27)
-const RED_INK := Color(0.62, 0.11, 0.16)
-const GILT := Color(0.80, 0.62, 0.32)
-const PHOTO := Color(0.99, 0.97, 0.93)
+const UI := preload("res://scenes/ui/common/amour_ui.gd")
+const INK := Color(0.13, 0.12, 0.11)
+const INK_SOFT := Color(0.34, 0.34, 0.30)
+const RED_INK := Color(0.66, 0.15, 0.13)
+const GILT := Color(0.66, 0.54, 0.32)
+const PHOTO := Color(0.86, 0.84, 0.76)       ## card mount
+const GLASS := Color(0.80, 0.86, 0.84)
 
 var slot := ""
-var index_label := ""           ## "ROOM 01", "AUTO", "QUICK"
+var index_label := ""           ## "No. 01", "AUTO", "QUICK"
 var info: Dictionary = {}
 var thumb: Texture2D
 var enabled := true
@@ -149,49 +152,36 @@ func _gui_input(event: InputEvent) -> void:
 func _draw() -> void:
 	var h := _hover_t
 	var r := Rect2(Vector2.ZERO, SIZE)
-	# Hover wash + gilt accent bar.
+	# Hover wash + red-ink accent bar in the margin.
 	if h > 0.001:
-		var sb := StyleBoxFlat.new()
-		sb.bg_color = Color(0.78, 0.60, 0.33, 0.13 * h)
-		sb.set_corner_radius_all(8)
-		draw_style_box(sb, r.grow_individual(4, 2, 4, 2))
-		draw_rect(Rect2(-6, 14, 4, (SIZE.y - 28) * h), Color(GILT, h))
+		draw_rect(r.grow_individual(4, 2, 4, 2), Color(0.30, 0.44, 0.36, 0.10 * h))
+		draw_rect(Rect2(-6, 14, 3, (SIZE.y - 28) * h), Color(RED_INK, 0.85 * h))
 	# Register row rules.
 	draw_line(Vector2(0, SIZE.y - 1), Vector2(SIZE.x, SIZE.y - 1), Color(INK, 0.22), 1.0)
 	draw_line(Vector2(0, SIZE.y + 3), Vector2(SIZE.x, SIZE.y + 3), Color(INK, 0.10), 1.0)
-	draw_line(Vector2(TEXT_X - 14, 18), Vector2(TEXT_X - 14, SIZE.y - 18), Color(0.62, 0.11, 0.16, 0.25), 1.0)
+	draw_line(Vector2(TEXT_X - 14, 18), Vector2(TEXT_X - 14, SIZE.y - 18), Color(RED_INK, 0.25), 1.0)
 
-	# The "photo": white border, shadow, gold corners.
+	# The plate: a card mount with a thin ink border, the image (or a blank glass slide) set in it.
 	var lift := 2.0 * h
 	var tr := Rect2(THUMB.position - Vector2(0, lift), THUMB.size)
-	draw_rect(Rect2(tr.position + Vector2(5, 7 + lift), tr.size).grow(6), Color(0, 0, 0, 0.16 + 0.08 * h))
-	draw_rect(tr.grow(7), PHOTO)
+	draw_rect(Rect2(tr.position + Vector2(4, 6 + lift), tr.size).grow(7), Color(0, 0, 0, 0.14 + 0.08 * h))
+	draw_rect(tr.grow(8), PHOTO)
+	draw_rect(tr.grow(5), Color(INK, 0.45), false, 1.0)
 	if thumb and not info.is_empty():
 		var tsz := thumb.get_size()
 		var zoom := 1.0 - 0.045 * h
 		var src := Rect2(tsz * (1.0 - zoom) * 0.5, tsz * zoom)
 		draw_texture_rect_region(thumb, tr, src)
 		if develop > 0.0:
-			draw_rect(tr, Color(1, 0.98, 0.94, develop))
+			draw_rect(tr, Color(0.96, 0.95, 0.90, develop))
 	elif not info.is_empty():
-		# Saved without a picture (headless/tests): night-blue placeholder.
-		draw_rect(tr, Color(0.10, 0.08, 0.18))
-		_moon(tr.get_center(), 26.0, Color(0.86, 0.69, 0.38, 0.8))
+		# Saved without a picture (headless/tests): slate plate with the flask mark.
+		draw_rect(tr, Color(0.07, 0.10, 0.10))
+		UI.flask_icon(self, tr.get_center(), 30.0, Color(GILT, 0.8), 2.0, 0.6)
 	else:
-		draw_rect(tr, Color(0.90, 0.86, 0.77))
-		var x := tr.position.x - tr.size.y
-		while x < tr.end.x:
-			var a := Vector2(maxf(x, tr.position.x), tr.position.y + maxf(0.0, tr.position.x - x))
-			var b := Vector2(minf(x + tr.size.y, tr.end.x), tr.position.y + minf(tr.size.y, tr.end.x - x))
-			if a.x < b.x:
-				draw_line(a, b, Color(INK, 0.06), 1.0)
-			x += 14.0
-		_keyhole(tr.get_center(), 22.0, Color(INK_SOFT, 0.35 + 0.3 * h))
-	for c in [tr.position, Vector2(tr.end.x, tr.position.y), tr.end, Vector2(tr.position.x, tr.end.y)]:
-		var sx: float = 1.0 if c.x <= tr.position.x + 1 else -1.0
-		var sy: float = 1.0 if c.y <= tr.position.y + 1 else -1.0
-		var o: Vector2 = c + Vector2(-7 * sx, -7 * sy)
-		draw_colored_polygon(PackedVector2Array([o, o + Vector2(30 * sx, 0), o + Vector2(0, 30 * sy)]), Color(GILT, 0.9))
+		_blank_slide(tr, h)
+	# brass reticle brackets that close in on hover
+	UI.corner_brackets(self, tr.grow(3.0 + 3.0 * (1.0 - h)), 22.0, Color(GILT, 0.55 + 0.45 * h), 2.0)
 
 	# Delete mark.
 	if deletable and not info.is_empty() and h > 0.01:
@@ -202,11 +192,26 @@ func _draw() -> void:
 		draw_line(dc + Vector2(-6, 6), dc + Vector2(6, -6), col, 2.0, true)
 
 
-func _keyhole(c: Vector2, r: float, col: Color) -> void:
-	draw_circle(c + Vector2(0, -r * 0.3), r * 0.45, col)
-	draw_colored_polygon(PackedVector2Array([c + Vector2(-r * 0.24, -r * 0.05), c + Vector2(r * 0.24, -r * 0.05), c + Vector2(r * 0.4, r * 0.95), c + Vector2(-r * 0.4, r * 0.95)]), col)
-
-
-func _moon(c: Vector2, r: float, col: Color) -> void:
-	draw_circle(c, r, col)
-	draw_circle(c + Vector2(r * 0.42, -r * 0.18), r * 0.88, Color(0.10, 0.08, 0.18))
+## An empty glass microscope slide on the mount: pale glass, a paper label
+## strip on the left, an empty cover-slip square and a faint scale.
+func _blank_slide(tr: Rect2, h: float) -> void:
+	draw_rect(tr, Color(0.82, 0.80, 0.72))
+	var g := Rect2(tr.position + Vector2(10, tr.size.y * 0.27), Vector2(tr.size.x - 20, tr.size.y * 0.46))
+	draw_rect(Rect2(g.position + Vector2(3, 4), g.size), Color(0, 0, 0, 0.10))
+	draw_rect(g, Color(GLASS, 0.85))
+	draw_rect(g, Color(INK, 0.30), false, 1.0)
+	# glint
+	draw_line(g.position + Vector2(g.size.x * 0.55, 4), g.position + Vector2(g.size.x * 0.42, g.size.y - 4), Color(1, 1, 1, 0.45), 3.0)
+	# label strip
+	var lab := Rect2(g.position + Vector2(6, 6), Vector2(g.size.x * 0.24, g.size.y - 12))
+	draw_rect(lab, Color(0.95, 0.93, 0.86))
+	for i in 3:
+		var y := lab.position.y + 14.0 + i * 13.0
+		if y < lab.end.y - 4.0:
+			draw_line(Vector2(lab.position.x + 6, y), Vector2(lab.end.x - 6, y), Color(INK, 0.25), 1.0)
+	# empty cover slip where a specimen would sit
+	var cs := g.size.y - 18.0
+	var cr := Rect2(Vector2(g.position.x + g.size.x * 0.62 - cs * 0.5, g.position.y + 9.0), Vector2(cs, cs))
+	draw_rect(cr, Color(INK, 0.22 + 0.25 * h), false, 1.0)
+	draw_line(cr.get_center() - Vector2(7, 0), cr.get_center() + Vector2(7, 0), Color(INK, 0.25 + 0.3 * h), 1.0)
+	draw_line(cr.get_center() - Vector2(0, 7), cr.get_center() + Vector2(0, 7), Color(INK, 0.25 + 0.3 * h), 1.0)

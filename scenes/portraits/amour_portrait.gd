@@ -1,6 +1,6 @@
 @tool
 extends DialogicPortrait
-## Hotel Amour half-body portrait.
+## Half-body character portrait.
 ##
 ## - Expression changes of the same character cross-fade inside this scene
 ##   instead of swapping scenes, with an optional reaction move ("hop",

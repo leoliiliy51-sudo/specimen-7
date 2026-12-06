@@ -7,7 +7,7 @@ ui/menu/new_game,첫 출근,First Day,初出勤
 ui/menu/continue,이어하기,Continue,つづきから
 ui/menu/load,관찰 일지,Journals,観察日誌
 ui/menu/settings,연구실,Study,研究室
-ui/menu/gallery,갤러리,Gallery,ギャラリー
+ui/menu/gallery,도판,Plates,図版
 ui/menu/quit,퇴근,Leave,退勤する
 ui/menu/language,언어,Language,言語
 ui/menu/qm_auto,자동,Auto,オート
@@ -16,8 +16,8 @@ ui/menu/qm_log,기록,Log,ログ
 ui/menu/qm_save,저장,Save,セーブ
 ui/menu/qm_load,불러오기,Load,ロード
 ui/menu/qm_settings,설정,Settings,設定
-ui/menu/fd_title,프런트 데스크,Front Desk,フロントデスク
-ui/menu/fd_sub,근무 환경을 조정합니다,Adjust the conditions of your shift,勤務環境を整えます
+ui/menu/fd_title,실험 조건,Lab Conditions,実験条件
+ui/menu/fd_sub,관찰 환경을 조정합니다,Adjust the conditions of observation,観察の環境を整えます
 ui/menu/fd_tab_text,텍스트,Text,テキスト
 ui/menu/fd_tab_sound,사운드,Sound,サウンド
 ui/menu/fd_tab_screen,화면,Display,画面
@@ -43,70 +43,24 @@ ui/menu/on,켜짐,On,オン
 ui/menu/off,꺼짐,Off,オフ
 ui/menu/instant,즉시,Instant,瞬間
 ui/menu/seconds,%.1f초,%.1f s,%.1f秒
-ui/menu/gal_title,갤러리,Gallery,ギャラリー
-ui/menu/gal_sub,한밤의 기억이 걸린 회랑,A corridor hung with midnight memories,真夜中の記憶が飾られた回廊
-ui/menu/gal_locked,아직 열리지 않은 방입니다,This room is still locked,まだ開かない部屋です
+ui/menu/gal_title,도판,Plates,図版
+ui/menu/gal_sub,관찰하며 그려 둔 도판들,Plates drawn during observation,観察しながら描いた図版
+ui/menu/gal_locked,아직 그리지 않은 도판입니다,This plate hasn't been drawn yet,まだ描いていない図版です
 ui/menu/gal_unknown,???,???,？？？
-ui/menu/keepsakes,수집품,Keepsakes,コレクション
-ui/keep/title,수집품,Keepsakes,コレクション
-ui/keep/sub,주머니에 남은 한밤의 물건들,Midnight things left in my pockets,ポケットに残った真夜中の品々
-ui/keep/rabbit,시계토끼의 회중시계,The White Rabbit's Pocket Watch,時計ウサギの懐中時計
-ui/keep/jester,제스터의 조커 카드,The Jester's Joker Cards,ジェスターのジョーカー
-ui/keep/phantom,팬텀의 스케치북,The Phantom's Sketchbook,ファントムのスケッチブック
-ui/keep/owner,오너의 서랍,The Owner's Drawers,オーナーの引き出し
-ui/keep/endings,엔딩 · 복도의 초상화,Endings · Portraits in the Corridor,エンディング・廊下の肖像画
-ui/keep/locked,아직 손에 넣지 못했습니다.,Not found yet.,まだ手に入れていません。
+ui/menu/keepsakes,채집함,Collection,採集箱
+ui/keep/title,채집함,Collection,採集箱
+ui/keep/sub,관찰하는 동안 주머니에 넣어 둔 것들,Things I pocketed while observing,観察の合間にポケットへしまったもの
+ui/keep/endings,엔딩 · 기록 보관소,Endings · Case Files,エンディング・記録保管庫
+ui/keep/locked,아직 채집하지 못했습니다.,Not collected yet.,まだ採集していません。
 ui/keep/ending_seen,이 결말을 보았습니다.,You've seen this ending.,この結末を見ました。
 ui/keep/ending_hint,아직 보지 못한 결말입니다.,An ending you haven't seen yet.,まだ見ていない結末です。
-ui/keep/rabbit_1/t,첫째 밤 · 엽서를 버리지 않은 사람,Night 1 · The One Who Kept the Postcards,一夜目・葉書を捨てなかった人
-ui/keep/rabbit_1/d,"뚜껑 안쪽에 처음 새겨진 시각. 잊어버리지 않게, 라고 그는 말했다.","The first time engraved inside the lid. So I won't forget, he said.",蓋の内側に初めて刻まれた時刻。忘れないように、と彼は言った。
-ui/keep/rabbit_2/t,둘째 밤 · 1분 늦는 종,Night 2 · The Bell That's a Minute Late,二夜目・一分遅れる鐘
-ui/keep/rabbit_2/d,"제 종은 늘 1분 늦어요. 그 경고가 사실은 고백이었다는 건, 한참 뒤에 알았다.",My bell is always a minute late. Only much later did I realize the warning was a confession.,僕の鐘はいつも一分遅れます。その警告が本当は告白だったと知ったのは、ずっと後のことだった。
-ui/keep/rabbit_3/t,셋째 밤 · 그래서예요,Night 3 · That's Why,三夜目・だからです
-ui/keep/rabbit_3/d,"그날 시각이 아직 있다고, 그는 뚜껑을 엄지로 쓰다듬었다.","The time from that night is still there, he said, stroking the lid with his thumb.",あの夜の時刻がまだあると、彼は親指で蓋をなでた。
-ui/keep/rabbit_4/t,넷째 밤 · 두 번째 찻잔,Night 4 · The Second Teacup,四夜目・ふたつ目のカップ
-ui/keep/rabbit_4/d,창틀에 남은 찻잔 자국. 백 년 동안 비워 둔 자리.,A tea ring on the windowsill. A place kept empty for a hundred years.,窓枠に残ったカップの跡。百年空けておいた場所。
-ui/keep/rabbit_5/t,다섯째 밤 · 각설탕 세 개,Night 5 · Three Sugar Cubes,五夜目・角砂糖三つ
-ui/keep/rabbit_5/d,그분도 세 개였어요. 19년 만에 다시 맞춘 단맛.,She took three as well. A sweetness matched again after nineteen years.,あの方も三つでした。十九年ぶりにまた揃った甘さ。
-ui/keep/rabbit_6/t,여섯째 밤 · 끊어진 종 줄,Night 6 · The Severed Bell Rope,六夜目・切れた鐘の綱
-ui/keep/rabbit_6/d,"치지 않으려고 자른 줄. 그래도 줄은, 다시 이어질 수 있었다.","A rope cut so the bell would never ring. Even so, it could be tied again.",鳴らさないために切った綱。それでも綱は、また繋がることができた。
-ui/keep/rabbit_7/t,일곱째 밤 · 6시 59분,Night 7 · 6:59,七夜目・六時五十九分
-ui/keep/rabbit_7/d,"뚜껑 안의 일곱 번째 시각. 기다리는 쪽이 아니라, 1분 일찍 도착한 쪽의 시각.","The seventh time inside the lid. Not the time of the one waiting, but of the one who arrived a minute early.",蓋の中の七つ目の時刻。待つ側ではなく、一分早く着いた側の時刻。
-ui/keep/jester_1/t,첫 번째 카드 · 내일 꼭 와~,Card 1 · Come Back Tomorrow~,一枚目・明日も絶対来てね〜
-ui/keep/jester_1/d,붉은 다이아몬드 조커. 길을 잃으면 던지라고 준 카드의 뒷면.,A red-diamond joker. The back of the card he gave me to throw if I got lost.,赤いダイヤのジョーカー。道に迷ったら投げてと渡されたカードの裏。
-ui/keep/jester_2/t,두 번째 카드 · 이름 후보 탈락!,Card 2 · Name Guesses: Wrong!,二枚目・名前候補はずれ！
-ui/keep/jester_2/d,"1번 탈락, 2번도 탈락. 크레용 글씨가 하루 만에 늘어 있었다.","Guess one, wrong. Guess two, wrong. The crayon had multiplied overnight.",一番はずれ、二番もはずれ。クレヨンの字が一日で増えていた。
-ui/keep/jester_3/t,립스틱 · 눈물 그리는 용,The Lipstick · For Drawing Tears,口紅・涙を描く用
-ui/keep/jester_3/d,웃는 입 옆에 그려 준 눈물 한 방울. 둘 다 있어야 얼굴이니까.,The single tear I drew beside the smile. A face needs both.,笑った口の横に描いた涙ひと粒。両方あって顔だから。
-ui/keep/jester_4/t,"세 번째 카드 · 후보 4, 5, 6번","Card 3 · Guesses 4, 5, 6",三枚目・候補四、五、六番
-ui/keep/jester_4/d,"전부 탈락. 그래도 끝에는 늘, 내일 또!",All wrong. But it always ended with: again tomorrow!,全部はずれ。それでも最後はいつも、また明日！
-ui/keep/jester_5/t,네 번째 카드 · 정답,Card 4 · The Answer,四枚目・正解
-ui/keep/jester_5/d,아가씨가 알려 줌. 내가 짐. 근데 이긴 것 같음.,Miss told me. I lost. But it feels like I won.,お嬢さんが教えてくれた。僕の負け。でも勝った気がする。
-ui/keep/jester_6/t,마지막 카드 · 막 없는 공연,The Last Card · A Show With No Curtain,最後の一枚・幕のない公演
-ui/keep/jester_6/d,"다음 공연 예고. 내일 아침 7시, 편의점 앞 벤치. 관객 두 명.","Next show: tomorrow, 7 a.m., the bench outside the store. Audience of two.",次回公演予告。明日朝七時、コンビニ前のベンチ。観客ふたり。
-ui/keep/phantom_1/t,첫 장 · 덜 그려진 옆얼굴,Page 1 · An Unfinished Profile,一枚目・描きかけの横顔
-ui/keep/phantom_1/d,악보 뒷면에 목탄으로. 마지막 선만 비어 있었다.,In charcoal on the back of a score. Only the last line was missing.,楽譜の裏に木炭で。最後の線だけが空いていた。
-ui/keep/phantom_2/t,둘째 장 · 번진 마지막 마디,Page 2 · The Smudged Last Bar,二枚目・にじんだ最後の小節
-ui/keep/phantom_2/d,지우지 않은 실패. 그는 그 장을 오래 내려다보았다.,A failure left unerased. He looked down at that page for a long time.,消さなかった失敗。彼はそのページを長いあいだ見下ろしていた。
-ui/keep/phantom_3/t,셋째 장 · 외운 얼굴,Page 3 · A Face Learned by Heart,三枚目・覚えた顔
-ui/keep/phantom_3/d,손끝으로 짚어 외운 선. 눈을 감아도 그릴 수 있다고 했다.,Lines memorized by fingertip. He said he could draw them with his eyes closed.,指先でなぞって覚えた線。目を閉じても描けると言った。
-ui/keep/phantom_4/t,넷째 장 · 반음 낮은 자장가,Page 4 · A Lullaby a Half Step Flat,四枚目・半音低い子守唄
-ui/keep/phantom_4/d,엄마의 음정 그대로 받아 적은 악보. 세상에 하나뿐인 음정.,"My mother's pitch, transcribed exactly. A pitch found nowhere else.",母の音程をそのまま書き留めた楽譜。世界にひとつだけの音程。
-ui/keep/phantom_5/t,다섯째 장 · 쉼표,Page 5 · A Rest,五枚目・休符
-ui/keep/phantom_5/d,"끝이 아니라, 잠시 쉰다는 표시. 그 곡에 생긴 두 번째 다음.","Not an ending, a mark for a pause. The second 'next' that piece ever had.",終わりではなく、少し休むという印。あの曲にできた二つ目の続き。
-ui/keep/phantom_6/t,마지막 장 · 제목 없는 곡,The Last Page · A Piece With No Title,最後の一枚・題名のない曲
-ui/keep/phantom_6/d,"처음부터 끝까지 쉬지 않고 쓴 곡. 제목은, 내일 함께 붙이기로 했다.",A piece written from start to finish without a pause. We'll name it together tomorrow.,最初から最後まで休まず書いた曲。題名は、明日一緒につけることにした。
-ui/keep/owner_1/t,놀이터 창 · 손바닥 자국,The Playground Window · A Palm Print,公園の窓・手のひらの跡
-ui/keep/owner_1/d,유리 안쪽에서 오래 대고 있던 손. 열 살의 나를 처음 본 밤부터.,A hand pressed to the inside of the glass for a long time. Ever since the night he first saw me at ten.,ガラスの内側に長く押し当てていた手。十歳の私を初めて見た夜から。
-ui/keep/owner_2/t,10세부터 15세 · 잃어버린 것들,Ages 10 to 15 · Things I Lost,十歳から十五歳・失くしたもの
-ui/keep/owner_2/d,"한 짝뿐인 털장갑, 반쯤 쓴 크레용, 버스 카드, 끊어진 머리끈. 버려진 것은 하나도 없었다.","A single mitten, a half-used crayon, a bus card, a snapped hair tie. Not one was thrown away.",片方だけの手袋、半分使ったクレヨン、バスのカード、切れた髪ゴム。捨てられたものはひとつもなかった。
-ui/keep/owner_3/t,17세 · 반쯤 탄 편지,Age 17 · A Half-Burned Letter,十七歳・半分焼けた手紙
-ui/keep/owner_3/d,"누가 나 좀 봐 줬으면 좋겠다. 수신인 없는 편지는, 보는 사람이 받는 것.",I wish someone would look at me. A letter with no addressee belongs to whoever is watching.,誰か、私を見てくれたらいいのに。宛名のない手紙は、見ている者が受け取るもの。
-ui/keep/owner_4/t,초상화 뒷면 · 붉은 7,Behind the Portrait · A Red 7,肖像画の裏・赤い7
-ui/keep/owner_4/d,그 애한테 아침을 전해 줘요. 엄마가 남긴 마지막 숫자.,Bring my child her mornings. The last number my mother left.,あの子に朝を届けてあげて。母が残した最後の数字。
-ui/keep/owner_5/t,흰 장갑 한 짝,A Single White Glove,白い手袋の片方
-ui/keep/owner_5/d,손바닥에 잉크로 한 줄. 문으로 가겠습니다.,One line in ink on the palm: I'll come by the door.,手のひらにインクで一行。扉から参ります。
-ui/keep/owner_6/t,22세의 다음 칸 · 좋은 아침,The Drawer After 22 · Good Morning,二十二歳の次の段・おはよう
-ui/keep/owner_6/d,이제 서랍은 필요 없다. 앞에서 봐 주는 사람이 생겼으니까.,No more drawers are needed. Now someone looks at me to my face.,もう引き出しは要らない。正面から見てくれる人ができたから。
 ui/day/1,1891년 10월 3일 · 토요일,"Saturday, October 3rd, 1891",1891年10月3日・土曜日
 ui/day_end,— 끝 —,— End —,— 終 —
+ui/keep/rete,표본 7호의 일지,Specimen No. 7's Journal,標本七号の日誌
+ui/keep/seth,단장의 주머니,The Showman's Pockets,座長のポケット
+ui/keep/rete_1/t,첫째 날 · 1879년의 첫 장,"Day 1 · The First Page, 1879",一日目・一八七九年の一頁目
+ui/keep/rete_1/d,"그의 일지 첫 장에 적힌 것은 연구소가 아니라, 12년 전 내 고향 마을이었다.","The first page of his journal was not the institute. It was my home village, twelve years ago.",彼の日誌の一頁目に記されていたのは研究所ではなく、十二年前の私の故郷だった。
+ui/keep/rete_2/t,첫째 날 · 마지막 장,Day 1 · The Last Page,一日目・最後の頁
+ui/keep/rete_2/d,잉크가 아직 덜 마른 한 줄. 오늘도 그녀는 내 이름을 묻지 않았다. 내일은 물어 주기를.,"One line, the ink not yet dry. She didn't ask my name today, either. I hope she asks tomorrow.",まだ乾ききらないインクの一行。今日も彼女は僕の名前を聞かなかった。明日は聞いてくれますように。
+ui/keep/seth_1/t,첫째 날 · 거꾸로 간 초침,Day 1 · The Hand That Ticked Back,一日目・逆に進んだ秒針
+ui/keep/seth_1/d,"저는 거짓말을 못 해요, 라고 그가 웃던 순간. 회중시계의 바늘이 한 칸 뒤로 물러났다.","The moment he smiled and said he couldn't lie, his watch hand ticked one step back.",嘘はつけないんです、と彼が笑ったその瞬間。懐中時計の針がひとつ後ろへ戻った。

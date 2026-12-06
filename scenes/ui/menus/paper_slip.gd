@@ -1,16 +1,17 @@
 extends Control
-## Confirmation slip in the register's paper style (예 / 아니요).
+## Confirmation slip: a punched catalogue card in the register's style (예 / 아니요).
 ## Usage: var slip := PaperSlip.new(); add_child(slip); slip.ask(msg, yes, no)
 ##        var yes: bool = await slip.answered
 
 signal answered(yes: bool)
 
 const SIZE := Vector2(620, 300)
-const PAPER := Color(0.97, 0.94, 0.86)
-const INK := Color(0.17, 0.12, 0.10)
-const INK_SOFT := Color(0.40, 0.32, 0.27)
-const RED_INK := Color(0.62, 0.11, 0.16)
-const GILT := Color(0.80, 0.62, 0.32)
+const PAPER := Color(0.92, 0.90, 0.82)
+const INK := Color(0.13, 0.12, 0.11)
+const INK_SOFT := Color(0.34, 0.34, 0.30)
+const RED_INK := Color(0.66, 0.15, 0.13)
+const GILT := Color(0.78, 0.66, 0.43)
+const RULE := Color(0.30, 0.44, 0.36, 0.22)
 
 var choice := 1:          ## 0 = yes, 1 = no (default to the safe answer)
 	set(v): choice = v; queue_redraw()
@@ -139,25 +140,31 @@ func _gui_input(event: InputEvent) -> void:
 
 
 func _draw() -> void:
-	draw_rect(Rect2(Vector2.ZERO, size), Color(0.05, 0.02, 0.04, 0.38))
+	draw_rect(Rect2(Vector2.ZERO, size), Color(0.01, 0.02, 0.02, 0.42))
 	var r := _slip_rect()
 	for i in 5:
 		draw_rect(Rect2(r.position + Vector2(8, 12), r.size).grow(float(i) * 4.0), Color(0, 0, 0, 0.07))
 	draw_rect(r, PAPER)
-	draw_rect(r.grow(-12), Color(RED_INK, 0.8), false, 2.0)
-	draw_rect(r.grow(-18), Color(RED_INK, 0.45), false, 1.0)
-	# torn-ticket notches
-	for s in [0.0, 1.0]:
-		draw_circle(Vector2(r.position.x + s * r.size.x, r.position.y + r.size.y * 0.62), 14.0, Color(0.05, 0.02, 0.04, 0.9))
+	# catalogue-card rules: red header line, faint green margin rule
+	draw_line(Vector2(r.position.x + 22, r.position.y + 30), Vector2(r.end.x - 22, r.position.y + 30), Color(RED_INK, 0.75), 2.0)
+	draw_line(Vector2(r.position.x + 22, r.position.y + 35), Vector2(r.end.x - 22, r.position.y + 35), Color(RED_INK, 0.4), 1.0)
+	draw_line(Vector2(r.position.x + 44, r.position.y + 40), Vector2(r.position.x + 44, r.end.y - 14), RULE, 1.0)
+	draw_rect(r.grow(-6), Color(INK, 0.35), false, 1.0)
+	# filing-drawer punch hole at the bottom centre
+	draw_circle(Vector2(r.get_center().x, r.end.y - 18), 9.0, Color(0.01, 0.02, 0.02, 0.85))
+	draw_arc(Vector2(r.get_center().x, r.end.y - 18), 9.0, 0, TAU, 24, Color(INK, 0.4), 1.0, true)
+	# answer divider
 	var sep_y := r.position.y + r.size.y * 0.62
 	var x := r.position.x + 26
 	while x < r.end.x - 26:
 		draw_line(Vector2(x, sep_y), Vector2(x + 8, sep_y), Color(INK, 0.3), 1.5)
 		x += 16
+	# the chosen answer: underlined and ticked in red ink
 	var orr := _opt_rect(choice)
 	draw_line(Vector2(orr.position.x + 40, orr.end.y - 6), Vector2(orr.end.x - 40, orr.end.y - 6), RED_INK, 2.0)
-	_diamond(Vector2(orr.position.x + 26, orr.get_center().y + 2), 7.0, RED_INK)
+	_tick(Vector2(orr.position.x + 24, orr.get_center().y + 2), RED_INK)
 
 
-func _diamond(c: Vector2, s: float, col: Color) -> void:
-	draw_colored_polygon(PackedVector2Array([c + Vector2(0, -s), c + Vector2(s * 0.7, 0), c + Vector2(0, s), c + Vector2(-s * 0.7, 0)]), col)
+func _tick(c: Vector2, col: Color) -> void:
+	draw_rect(Rect2(c - Vector2(9, 9), Vector2(18, 18)), Color(INK, 0.55), false, 1.2)
+	draw_polyline(PackedVector2Array([c + Vector2(-6, 0), c + Vector2(-1, 6), c + Vector2(9, -9)]), col, 2.5, true)

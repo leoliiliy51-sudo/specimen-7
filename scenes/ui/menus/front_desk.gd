@@ -3,7 +3,7 @@ extends "res://scenes/ui/menus/amour_menu_base.gd"
 ## every control writes through Settings.set_value immediately; the file is
 ## saved when the desk closes.
 ##
-## Motion: rows cascade in; the tab marker (a small key-bow diamond) glides
+## Motion: rows cascade in; the tab marker (a lens over a ruled line) glides
 ## between tabs; switching sections slides the old page out and the new in;
 ## the text preview types itself at the chosen speed, then a clock arc counts
 ## down the auto-advance wait; moving the effects slider previews a glitch.
@@ -43,7 +43,7 @@ var _effects_debounce := -1.0
 
 func _init() -> void:
 	panel_size = Vector2(1300, 820)
-	kicker_text = "FRONT DESK"
+	kicker_text = "CONDITIONS"
 	title_key = "ui/menu/fd_title"
 	sub_key = "ui/menu/fd_sub"
 
@@ -91,7 +91,8 @@ func _build_content(area: Control) -> void:
 	divider.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	divider.draw.connect(func() -> void:
 		divider.draw_line(Vector2.ZERO, Vector2(0, divider.size.y - 20), Color(UI.GOLD, 0.22), 1.0, true)
-		UI.diamond(divider, Vector2(0, 0), 3.0, Color(UI.GOLD, 0.6)))
+		for y in range(0, int(divider.size.y - 20), 24):
+			divider.draw_line(Vector2(0, y), Vector2(6 if (y / 24) % 5 == 0 else 3, y), Color(UI.GOLD, 0.3), 1.0))
 	area.add_child(divider)
 
 	var page_rect := Rect2(Vector2(340, 0), Vector2(area.size.x - 340, area.size.y))
@@ -322,9 +323,8 @@ func _set_marker_y(y: float) -> void:
 
 func _draw_marker() -> void:
 	var cy := 30.0
-	# key-bow diamond + shaft, like a master key resting beside the tab
-	UI.diamond(_marker, Vector2(12, cy), 8.0, UI.GOLD, false, 1.6)
-	UI.diamond(_marker, Vector2(12, cy), 3.0, UI.GOLD_BRIGHT)
+	# a small magnifying lens over a ruled line, resting beside the tab
+	UI.lens_icon(_marker, Vector2(12, cy), 12.0, UI.GOLD, 1.6)
 	_marker.draw_line(Vector2(22, cy + 22), Vector2(240, cy + 22), Color(UI.GOLD, 0.45), 1.0, true)
 	_marker.draw_rect(Rect2(Vector2(0, 2), Vector2(260, 56)), Color(UI.GOLD, 0.05))
 
@@ -409,10 +409,10 @@ func _draw_lang_card(card: Button) -> void:
 	var active: bool = card.get_meta(&"code") == UI.code()
 	var hot := card.is_hovered() or card.has_focus()
 	var r := Rect2(Vector2(4, 4), card.size - Vector2(8, 8))
-	var fill := Color(UI.GOLD, 0.16) if active else Color(0.02, 0.012, 0.05, 0.5 if not hot else 0.7)
+	var fill := Color(UI.GOLD, 0.16) if active else Color(0.015, 0.025, 0.025, 0.5 if not hot else 0.7)
 	UI.frame(card, r, Color(UI.GOLD, 1.0 if active else (0.7 if hot else 0.35)), 16.0, fill)
 	if active:
-		UI.diamond(card, Vector2(card.size.x / 2.0, 26), 6.0, UI.GOLD_BRIGHT)
+		UI.corner_brackets(card, r.grow(-10.0), 14.0, UI.GOLD_BRIGHT, 2.0)
 	(card.get_child(0) as Label).add_theme_color_override(&"font_color", UI.IVORY if active or hot else UI.IVORY_DIM)
 
 

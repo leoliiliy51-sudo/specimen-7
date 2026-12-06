@@ -49,14 +49,17 @@ func _ready() -> void:
 	_edit.text = tr("ui/name_default")
 	_edit.custom_minimum_size = Vector2(760, 84)
 	_edit.add_theme_font_size_override(&"font_size", 44)
-	_edit.add_theme_color_override(&"font_color", IVORY)
-	_edit.add_theme_color_override(&"font_placeholder_color", Color(IVORY, 0.35))
-	_edit.add_theme_color_override(&"caret_color", GOLD)
+	# the field is a line on a catalogue card in the researchers' register
+	_edit.add_theme_color_override(&"font_color", Color(0.13, 0.12, 0.11))
+	_edit.add_theme_color_override(&"font_placeholder_color", Color(0.13, 0.12, 0.11, 0.35))
+	_edit.add_theme_color_override(&"caret_color", Color(0.70, 0.17, 0.15))
+	_edit.add_theme_color_override(&"selection_color", Color(0.70, 0.17, 0.15, 0.25))
+	_edit.add_theme_color_override(&"font_selected_color", Color(0.13, 0.12, 0.11))
 	if font:
 		_edit.add_theme_font_override(&"font", font)
 	var sb := StyleBoxFlat.new()
-	sb.bg_color = Color(0.08, 0.06, 0.14, 0.9)
-	sb.border_color = Color(GOLD, 0.7)
+	sb.bg_color = Color(0.90, 0.87, 0.78, 0.97)
+	sb.border_color = Color(0.70, 0.17, 0.15, 0.8)
 	sb.set_border_width_all(0)
 	sb.border_width_bottom = 2
 	sb.content_margin_left = 18

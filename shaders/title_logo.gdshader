@@ -13,7 +13,7 @@ uniform float sweep = -1.0;
 uniform float sweep_width = 0.09;
 uniform float gradient = 0.0;
 uniform vec4 top_color : source_color = vec4(1.0, 0.93, 0.74, 1.0);
-uniform vec4 bottom_color : source_color = vec4(0.80, 0.58, 0.28, 1.0);
+uniform vec4 bottom_color : source_color = vec4(0.74, 0.58, 0.32, 1.0);
 
 varying vec2 local_pos;
 

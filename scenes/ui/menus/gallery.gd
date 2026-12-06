@@ -1,17 +1,18 @@
 extends "res://scenes/ui/menus/amour_menu_base.gd"
-## Gallery shell — a corridor of framed CG slots. Locked frames show a gilt
-## keyhole and a card suit; unlocked ids come from user://gallery.cfg
+## Plates — CG slots shown as mounted specimen plates (glass over a card mount
+## with a catalogue label). Locked plates are blank, hatched mounts with only
+## their plate number; unlocked ids come from user://gallery.cfg
 ## ([gallery] unlocked = ["cg_01", ...]) and show
 ## res://assets/cg/<id>_thumb.webp when that file exists.
 ##
 ## Motion: frames cascade in row by row; hover lifts a frame and brightens
-## its border; clicking a locked frame rattles the keyhole and shows a note.
+## its border; clicking a locked plate jolts it and shows a note.
 
 const GALLERY_CFG := "user://gallery.cfg"
 const COLS := 4
 const ROWS := 3
 const FRAME := Vector2(244, 150)
-const SUITS := ["heart", "spade", "diamond", "club"]
+const ROMAN := ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
 
 var _unlocked: PackedStringArray = []
 var _frames: Array[Button] = []
@@ -22,7 +23,7 @@ var _toast_tween: Tween
 
 func _init() -> void:
 	panel_size = Vector2(1300, 840)
-	kicker_text = "GALLERY"
+	kicker_text = "PLATES"
 	title_key = "ui/menu/gal_title"
 	sub_key = "ui/menu/gal_sub"
 
@@ -123,58 +124,49 @@ func _draw_frame(b: Button) -> void:
 	var rattle: float = b.get_meta(&"rattle")
 	var i: int = b.get_meta(&"index")
 	var r := Rect2(Vector2(3, 3), b.size - Vector2(6, 6))
-	# shadow + inner wall
-	b.draw_rect(Rect2(r.position + Vector2(0, 8), r.size), Color(0, 0, 0, 0.25 + 0.15 * hv))
-	var inner := r.grow(-10)
-	var cols := PackedColorArray([Color(0.13, 0.08, 0.2), Color(0.13, 0.08, 0.2), Color(0.05, 0.03, 0.1), Color(0.05, 0.03, 0.1)])
-	b.draw_polygon(PackedVector2Array([inner.position, Vector2(inner.end.x, inner.position.y), inner.end, Vector2(inner.position.x, inner.end.y)]), cols)
-	if b.has_meta(&"thumb"):
-		b.draw_texture_rect(b.get_meta(&"thumb"), inner, false)
-	# ornate frame: thick gilt border + inner bead line
-	b.draw_rect(r, Color(UI.GOLD, 0.55 + 0.4 * hv), false, 3.0)
-	b.draw_rect(r.grow(-6), Color(UI.GOLD, 0.3 + 0.3 * hv), false, 1.0)
-	for c in [r.position, Vector2(r.end.x, r.position.y), r.end, Vector2(r.position.x, r.end.y)]:
-		UI.diamond(b, c, 6.0 + 2.0 * hv, Color(UI.GOLD.lerp(UI.GOLD_BRIGHT, hv), 1.0))
-	if b.has_meta(&"thumb"):
-		return
-	# keyhole (rattles when tried)
-	var c0 := inner.get_center() + Vector2(0, -6)
-	b.draw_set_transform(c0, rattle * 0.25, Vector2.ONE)
-	var key_col := Color(UI.GOLD, 0.35 + 0.45 * hv)
-	b.draw_circle(Vector2(0, -8), 13.0, key_col)
-	b.draw_colored_polygon(PackedVector2Array([Vector2(-6, -2), Vector2(6, -2), Vector2(10, 26), Vector2(-10, 26)]), key_col)
-	b.draw_circle(Vector2(0, -8), 5.0, Color(0.05, 0.03, 0.1, 0.9))
+	b.draw_set_transform(r.get_center(), rattle * 0.04, Vector2.ONE)
+	r.position -= r.get_center()
+	var got := b.has_meta(&"thumb")
+	# shadow, then the card mount
+	b.draw_rect(Rect2(r.position + Vector2(0, 7), r.size), Color(0, 0, 0, 0.35 + 0.15 * hv))
+	b.draw_rect(r, UI.PAPER_DARK.darkened(0.55 - 0.08 * hv) if not got else UI.PAPER_DARK.darkened(0.35))
+	# window (the glass) and the catalogue label strip under it
+	var label_h := 30.0
+	var win := Rect2(r.position + Vector2(12, 12), r.size - Vector2(24, 24 + label_h))
+	if got:
+		b.draw_texture_rect(b.get_meta(&"thumb"), win, false)
+	else:
+		b.draw_rect(win, Color(0.06, 0.075, 0.075))
+		# diagonal hatching: nothing mounted yet
+		var step := 14.0
+		var k := -win.size.y
+		while k < win.size.x:
+			var p0 := Vector2(win.position.x + maxf(k, 0.0), win.position.y + maxf(-k, 0.0))
+			var p1x := minf(k + win.size.y, win.size.x)
+			var p1 := Vector2(win.position.x + p1x, win.position.y + (p1x - k))
+			b.draw_line(p0, p1, Color(UI.FORMALIN, 0.07 + 0.05 * hv), 1.0)
+			k += step
+		# reticle in the centre
+		var c := win.get_center()
+		b.draw_arc(c, 18.0, 0.0, TAU, 32, Color(UI.GOLD, 0.25 + 0.3 * hv), 1.0, true)
+		b.draw_line(c - Vector2(28, 0), c + Vector2(28, 0), Color(UI.GOLD, 0.2 + 0.3 * hv), 1.0)
+		b.draw_line(c - Vector2(0, 28), c + Vector2(0, 28), Color(UI.GOLD, 0.2 + 0.3 * hv), 1.0)
+	# glass sheen + edge
+	b.draw_colored_polygon(PackedVector2Array([win.position, win.position + Vector2(win.size.x * 0.35, 0), win.position + Vector2(win.size.x * 0.12, win.size.y), Vector2(win.position.x, win.end.y)]), Color(1, 1, 1, 0.035 + 0.03 * hv))
+	b.draw_rect(win, Color(UI.IVORY, 0.18 + 0.2 * hv), false, 1.0)
+	UI.corner_brackets(b, win.grow(4.0), 10.0, Color(UI.GOLD, 0.45 + 0.45 * hv), 1.4)
+	# label strip: plate number left, title or ??? right
+	var ly := r.end.y - 12.0
+	var f := UI.figures_font(2)
+	var pl := "PL. %s" % ROMAN[i % ROMAN.size()]
+	b.draw_string(f, Vector2(r.position.x + 14, ly), pl, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(UI.GOLD.lerp(UI.GOLD_BRIGHT, hv), 0.7 + 0.3 * hv))
+	var q := "No. %02d" % (i + 1) if got else tr("ui/menu/gal_unknown")
+	var bf := UI.figures_font(1) if got else UI.body_font()
+	var w := bf.get_string_size(q, HORIZONTAL_ALIGNMENT_LEFT, -1, 18).x
+	b.draw_string(bf, Vector2(r.end.x - 14 - w, ly), q, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(UI.MUTED, 0.85))
+	# outer brass edge, brighter on hover
+	b.draw_rect(r, Color(UI.GOLD, 0.35 + 0.5 * hv), false, 1.2)
 	b.draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
-	b.draw_arc(c0 + Vector2(0, 4), 34.0, 0, TAU, 40, Color(UI.GOLD, 0.15 + 0.2 * hv), 1.0, true)
-	# suit pip in the corner + plate number
-	_pip(b, inner.position + Vector2(18, 18), 7.0, SUITS[i % 4], Color(UI.GOLD, 0.5 + 0.3 * hv))
-	var f := UI.figures_font(1)
-	var label := "No. %02d" % (i + 1)
-	var fs := 18
-	var w := f.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
-	b.draw_string(f, Vector2(inner.end.x - w - 12, inner.end.y - 10), label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, Color(UI.GOLD, 0.55 + 0.3 * hv))
-	var q := tr("ui/menu/gal_unknown")
-	var bf := UI.body_font()
-	b.draw_string(bf, Vector2(inner.position.x + 12, inner.end.y - 10), q, HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(UI.MUTED, 0.7))
-
-
-func _pip(ci: CanvasItem, c: Vector2, s: float, suit: String, col: Color) -> void:
-	match suit:
-		"diamond":
-			UI.diamond(ci, c, s, col)
-		"heart":
-			ci.draw_circle(c + Vector2(-s * 0.45, -s * 0.25), s * 0.5, col)
-			ci.draw_circle(c + Vector2(s * 0.45, -s * 0.25), s * 0.5, col)
-			ci.draw_colored_polygon(PackedVector2Array([c + Vector2(-s * 0.93, -s * 0.05), c + Vector2(s * 0.93, -s * 0.05), c + Vector2(0, s * 0.95)]), col)
-		"spade":
-			ci.draw_circle(c + Vector2(-s * 0.45, s * 0.2), s * 0.5, col)
-			ci.draw_circle(c + Vector2(s * 0.45, s * 0.2), s * 0.5, col)
-			ci.draw_colored_polygon(PackedVector2Array([c + Vector2(-s * 0.93, s * 0.1), c + Vector2(s * 0.93, s * 0.1), c + Vector2(0, -s * 0.95)]), col)
-		_:
-			ci.draw_circle(c + Vector2(0, -s * 0.42), s * 0.42, col)
-			ci.draw_circle(c + Vector2(-s * 0.45, s * 0.12), s * 0.42, col)
-			ci.draw_circle(c + Vector2(s * 0.45, s * 0.12), s * 0.42, col)
-
 
 
 ## Full-screen viewer for an unlocked CG: fades in over the gallery, any click,

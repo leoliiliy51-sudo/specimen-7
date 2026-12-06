@@ -1,28 +1,27 @@
 extends Control
-## Title screen: the hotel on its hill at 11:58 P.M.
+## Title screen: the basement observation room of the Ashford Institute, 1891.
 ##
 ## Motion (staged intro, ~3.6 s; any click/key fast-forwards it):
 ##   fade from black while the background settles (slow Ken Burns pull-back)
-##   → the clock face draws itself and its hands race to 11:58
-##   → "HOTEL AMOUR" kicker tightens its letter-spacing into place
-##   → title lines wipe in left→right with a glowing edge, a gold rule draws out
-##   → menu entries slide in one by one; a clock-hand cursor follows focus
-## Idle: fog drifts, cards tumble, gold dust rises, the hotel clock and moon
-## breathe, a light sweep crosses the logo every few seconds, mouse parallax.
-## New shift: the hands race to midnight, a gold bell flash, fade to black,
-## then the first night (day1) starts.
+##   → the measuring scales and microscope reticle draw themselves in
+##   → the institute kicker tightens its letter-spacing into place
+##   → title lines wipe in left→right with a glowing edge, a brass rule draws out
+##   → menu entries slide in one by one; a lens cursor follows focus
+## Idle: formalin haze drifts, motes rise in the lamp light, the oil lamp
+## flickers, a light sweep crosses the logo every few seconds, mouse parallax.
+## First day: the reticle closes in on the specimen, a cold flash, fade to
+## black, then day1 starts.
 
 const UI := preload("res://scenes/ui/common/amour_ui.gd")
 const MenuItem := preload("res://scenes/title/title_menu_item.gd")
-const ClockDial := preload("res://scenes/title/clock_dial.gd")
-const DriftCards := preload("res://scenes/title/drift_cards.gd")
+const LabOverlay := preload("res://scenes/title/lab_overlay.gd")
 const LOGO_SHADER := preload("res://shaders/title_logo.gdshader")
 const FOG_SHADER := preload("res://shaders/title_fog.gdshader")
 
 const BG_PATH := "res://assets/bg/bg_title.webp"
 const EMBLEM_PATH := "res://assets/ui/title_emblem.webp"
-## The crest beside the logo (and its drawn-dial fallback) is switched off: the
-## title reads cleaner with the wordmark alone over the hotel.
+## The crest beside the logo is switched off: the title reads cleaner with the
+## wordmark alone.
 const SHOW_EMBLEM := false
 const SAVE_SERVICE_PATH := "res://scenes/ui/menus/save_service.gd"
 const FIRST_TIMELINE := "day1"
@@ -30,10 +29,9 @@ const VERSION := "v0.3 · vertical slice"
 
 const STAGE := Vector2(1920, 1080)
 const LOGO_X := 150.0
-const DIAL_CENTER := Vector2(720, 330)
-## Where the painted hotel clock and moon sit in bg_title.webp (image pixels).
-const HOTEL_CLOCK := Vector2(1332, 404)
-const MOON := Vector2(1644, 104)
+## The oil lamp's pool of light, and the haze over the specimen glass (stage px).
+const LAMP := Vector2(1060, 150)
+const GLASS := Vector2(1380, 470)
 
 ## Per-locale logo sizes: [line1, line2, tagline]
 const LOGO_SIZES := {"ko": [58, 158, 30], "ja": [52, 96, 29], "en": [58, 132, 32]}
@@ -41,11 +39,10 @@ const LOGO_SIZES := {"ko": [58, 158, 30], "ja": [52, 96, 29], "en": [58, 132, 32
 var _stage: Control
 var _bg_layer: Control
 var _fog: ColorRect
-var _dial: ClockDial
+var _lab: Control
 var _emblem: TextureRect
 var _emblem_glow: TextureRect
 var _emblem_base := Vector2.ZERO
-var _cards: Control
 var _logo: Control
 var _kicker: Label
 var _kicker_font: FontVariation
@@ -118,8 +115,8 @@ func _build() -> void:
 	bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_bg_layer.add_child(bg)
-	_glows.append(_add_glow(_bg_layer, HOTEL_CLOCK, 220.0, Color(1.0, 0.8, 0.45, 0.55)))
-	_glows.append(_add_glow(_bg_layer, MOON, 420.0, Color(0.78, 0.74, 1.0, 0.32)))
+	_glows.append(_add_glow(_bg_layer, LAMP, 520.0, Color(1.0, 0.76, 0.42, 0.42)))
+	_glows.append(_add_glow(_bg_layer, GLASS, 720.0, Color(0.55, 0.75, 0.5, 0.22)))
 
 	_fog = ColorRect.new()
 	_fog.size = STAGE + Vector2(80, 0)
@@ -140,20 +137,17 @@ func _build() -> void:
 	_fog.material = fog_mat
 	_stage.add_child(_fog)
 
-	_cards = DriftCards.new()
-	_cards.size = STAGE
-	_stage.add_child(_cards)
 
 	# legibility: darken the left (logo + menu) and the bottom edge
 	var left := TextureRect.new()
-	left.texture = UI.linear_texture(PackedColorArray([Color(0.02, 0.01, 0.06, 0.86), Color(0.02, 0.01, 0.06, 0.55), Color(0.02, 0.01, 0.06, 0.0)]), PackedFloat32Array([0.0, 0.42, 1.0]))
+	left.texture = UI.linear_texture(PackedColorArray([Color(0.015, 0.022, 0.024, 0.86), Color(0.015, 0.022, 0.024, 0.55), Color(0.015, 0.022, 0.024, 0.0)]), PackedFloat32Array([0.0, 0.42, 1.0]))
 	left.size = Vector2(1250, STAGE.y)
 	left.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	left.stretch_mode = TextureRect.STRETCH_SCALE
 	left.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_stage.add_child(left)
 	var bottom := TextureRect.new()
-	bottom.texture = UI.linear_texture(PackedColorArray([Color(0.02, 0.01, 0.06, 0.0), Color(0.02, 0.01, 0.06, 0.7)]), PackedFloat32Array([0.0, 1.0]), false)
+	bottom.texture = UI.linear_texture(PackedColorArray([Color(0.015, 0.022, 0.024, 0.0), Color(0.015, 0.022, 0.024, 0.7)]), PackedFloat32Array([0.0, 1.0]), false)
 	bottom.position = Vector2(0, STAGE.y - 260)
 	bottom.size = Vector2(STAGE.x, 260)
 	bottom.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
@@ -161,18 +155,13 @@ func _build() -> void:
 	bottom.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_stage.add_child(bottom)
 
-	_dial = ClockDial.new()
-	_dial.size = Vector2(560, 560)
-	_dial.position = DIAL_CENTER - _dial.size / 2.0
-	_dial.pivot_offset = _dial.size / 2.0
-	_dial.minutes_to_midnight = 180.0
-	_stage.add_child(_dial)
-	_dial.visible = SHOW_EMBLEM
+	_lab = LabOverlay.new()
+	_lab.size = STAGE
+	_lab.reticle_center = GLASS
+	_stage.add_child(_lab)
 
 	if SHOW_EMBLEM and ResourceLoader.exists(EMBLEM_PATH):
-		# the hotel crest sits beside the wordmark (placed in _relabel once the
-		# title is measured); the drawn dial is only a fallback without it
-		_dial.visible = false
+		# the crest sits beside the wordmark (placed in _relabel once the title is measured)
 		_emblem_glow = _add_glow(_stage, Vector2.ZERO, 520.0, Color(1.0, 0.78, 0.45, 0.0))
 		_emblem = TextureRect.new()
 		_emblem.texture = load(EMBLEM_PATH)
@@ -192,7 +181,7 @@ func _build() -> void:
 	var footer_font := UI.spaced(UI.display_font(), 3)
 	footer_font.opentype_features = UI.lining_figures()
 	_footer = UI.label(VERSION, footer_font, 18, Color(UI.MUTED, 0.75), false)
-	_footer.position = Vector2(LOGO_X, STAGE.y - 52)
+	_footer.position = Vector2(STAGE.x - 700, STAGE.y - 46)
 	_stage.add_child(_footer)
 
 	_dust = CPUParticles2D.new()
@@ -212,7 +201,7 @@ func _build() -> void:
 	_dust.scale_amount_max = 0.3
 	var ramp := Gradient.new()
 	ramp.offsets = PackedFloat32Array([0.0, 0.2, 0.75, 1.0])
-	ramp.colors = PackedColorArray([Color(1.0, 0.86, 0.55, 0.0), Color(1.0, 0.86, 0.55, 0.85), Color(0.9, 0.78, 1.0, 0.5), Color(0.9, 0.78, 1.0, 0.0)])
+	ramp.colors = PackedColorArray([Color(1.0, 0.84, 0.55, 0.0), Color(1.0, 0.84, 0.55, 0.75), Color(0.7, 0.85, 0.6, 0.45), Color(0.7, 0.85, 0.6, 0.0)])
 	_dust.color_ramp = ramp
 	var add := CanvasItemMaterial.new()
 	add.blend_mode = CanvasItemMaterial.BLEND_MODE_ADD
@@ -253,7 +242,7 @@ func _build_logo() -> void:
 
 	_kicker_font = UI.spaced(UI.display_font(), 14)
 	_kicker_font.opentype_features = UI.lining_figures()
-	_kicker = UI.label("HOTEL AMOUR  ·  00:00 — 06:00", _kicker_font, 24, UI.GOLD, false)
+	_kicker = UI.label("ASHFORD INSTITUTE OF NATURAL HISTORY  ·  1891", _kicker_font, 20, UI.GOLD, false)
 	_logo.add_child(_kicker)
 
 	_line1 = UI.label("", UI.title_font(), 58, UI.IVORY)
@@ -261,7 +250,7 @@ func _build_logo() -> void:
 	_logo.add_child(_line1)
 
 	_line2 = UI.label("", UI.title_font(), 158, Color.WHITE)
-	_line2.add_theme_color_override(&"font_shadow_color", Color(0.05, 0.02, 0.1, 0.85))
+	_line2.add_theme_color_override(&"font_shadow_color", Color(0.01, 0.02, 0.02, 0.85))
 	_line2.add_theme_constant_override(&"shadow_offset_y", 5)
 	_line2.add_theme_constant_override(&"shadow_outline_size", 10)
 	var m2 := _logo_material(1.0)
@@ -297,8 +286,8 @@ func _build_menu() -> void:
 		["ui/menu/continue", "CONTINUE", _continue_latest],
 		["ui/menu/load", "JOURNALS", _open_menu.bind(&"load")],
 		["ui/menu/settings", "STUDY", _open_menu.bind(&"settings")],
-		["ui/menu/gallery", "GALLERY", _open_menu.bind(&"gallery")],
-		["ui/menu/keepsakes", "KEEPSAKES", _open_menu.bind(&"keepsakes")],
+		["ui/menu/gallery", "PLATES", _open_menu.bind(&"gallery")],
+		["ui/menu/keepsakes", "COLLECTION", _open_menu.bind(&"keepsakes")],
 		["ui/menu/quit", "LEAVE", _quit],
 	]
 	for e in entries:
@@ -325,15 +314,15 @@ func _build_menu() -> void:
 
 
 func _draw_cursor() -> void:
+	# a small magnifying lens; the handle tips as it moves
 	var c := _cursor.size / 2.0
 	var ang: float = _cursor.get_meta(&"angle")
-	_cursor.draw_arc(c, 14.0, 0, TAU, 36, Color(UI.GOLD, 0.75), 1.6, true)
-	for i in 4:
-		var d := Vector2(0, -1).rotated(i * PI / 2.0)
-		_cursor.draw_line(c + d * 11.0, c + d * 14.0, Color(UI.GOLD, 0.9), 1.6, true)
-	var tip := c + Vector2(0, -12).rotated(ang)
-	_cursor.draw_line(c - Vector2(0, -4).rotated(ang), tip, UI.GOLD_BRIGHT, 2.4, true)
-	_cursor.draw_circle(c, 2.6, UI.GOLD_BRIGHT)
+	var lc := c + Vector2(-2, -2)
+	_cursor.draw_circle(lc, 9.0, Color(UI.FORMALIN, 0.12))
+	_cursor.draw_arc(lc, 10.0, 0, TAU, 32, Color(UI.GOLD, 0.9), 1.8, true)
+	var d := Vector2(1, 1).normalized().rotated(ang)
+	_cursor.draw_line(lc + d * 10.0, lc + d * 17.0, UI.GOLD_BRIGHT, 3.0, true)
+	_cursor.draw_arc(lc, 6.0, -2.6, -1.6, 8, Color(UI.IVORY, 0.55), 1.2, true)
 
 
 func _build_lang_bar() -> void:
@@ -363,14 +352,14 @@ func _build_lang_bar() -> void:
 		b.pressed.connect(_set_language.bind(lang[0]))
 		b.draw.connect(func() -> void:
 			if b.get_meta(&"code") == UI.code():
-				UI.diamond(b, Vector2(b.size.x / 2.0, b.size.y + 2.0), 4.0, UI.GOLD))
+				b.draw_line(Vector2(b.size.x / 2.0 - 9.0, b.size.y + 2.0), Vector2(b.size.x / 2.0 + 9.0, b.size.y + 2.0), UI.CRIMSON, 2.0, true))
 		_lang_bar.add_child(b)
 		_lang_buttons.append(b)
 
 #endregion
 
 
-## Size and place the crest in the sky between the wordmark and the hotel.
+## Size and place the crest beside the wordmark.
 func _place_emblem() -> void:
 	if _emblem == null:
 		return
@@ -470,9 +459,7 @@ func _play_intro() -> void:
 	_intro = create_tween().set_parallel(true)
 	_intro.tween_property(_black, "color:a", 0.0, 1.6).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	_intro.tween_property(_bg_layer, "scale", Vector2(1.05, 1.05), 3.4).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
-	_intro.tween_property(_dial, "reveal", 1.0, 1.6).set_delay(0.5).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
-	_intro.tween_property(_dial, "minutes_to_midnight", 2.0, 2.2).set_delay(0.5).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
-	_intro.tween_property(_dial, "hand_strength", 0.3, 1.4).set_delay(1.9).set_trans(Tween.TRANS_SINE)
+	_intro.tween_property(_lab, "reveal", 1.0, 2.0).set_delay(0.5).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
 	if _emblem:
 		_emblem.scale = Vector2(0.86, 0.86)
 		_emblem.rotation = -0.06
@@ -548,12 +535,12 @@ func _process(delta: float) -> void:
 	_parallax = _parallax.lerp(target, clampf(delta * 2.0, 0.0, 1.0))
 	_bg_layer.position = -_parallax * 14.0
 	_fog.position = Vector2(-40, 0) - _parallax * 22.0
-	_cards.position = _parallax * 26.0
-	_dial.position = DIAL_CENTER - _dial.size / 2.0 + _parallax * 6.0
+	_lab.position = _parallax * 8.0
 	_dust.position = STAGE / 2.0 + Vector2(0, 120) + _parallax * 34.0
 	# breathing light sources
-	_glows[0].modulate.a = 0.42 + 0.16 * sin(_time * 1.7)
-	_glows[1].modulate.a = 0.26 + 0.06 * sin(_time * 0.6 + 1.0)
+	# the oil lamp flickers; the glass glows slowly
+	_glows[0].modulate.a = 0.36 + 0.06 * sin(_time * 7.3) * sin(_time * 2.1) + 0.05 * sin(_time * 1.3)
+	_glows[1].modulate.a = 0.18 + 0.05 * sin(_time * 0.6 + 1.0)
 	_glows[1].scale = Vector2.ONE * (1.0 + 0.03 * sin(_time * 0.6))
 	if _emblem and _intro_done and not _busy:
 		_emblem.position = _emblem_base + Vector2(0, sin(_time * 0.8) * 4.0) + _parallax * 9.0
@@ -620,19 +607,19 @@ func _start_new_game() -> void:
 	t.tween_property(_lang_bar, "modulate:a", 0.0, 0.3)
 	t.tween_property(_footer, "modulate:a", 0.0, 0.3)
 	t.tween_property(_tagline, "modulate:a", 0.0, 0.4)
-	create_tween().tween_property(_dial, "hand_strength", 1.0, 0.5)
 	if _emblem:
 		var e := create_tween().set_parallel(true)
 		e.tween_property(_emblem, "scale", Vector2(1.08, 1.08), 1.1).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_IN_OUT)
 		e.tween_property(_emblem_glow, "modulate:a", 0.9, 1.0).set_trans(Tween.TRANS_SINE)
 		e.tween_property(_emblem_glow, "scale", Vector2(1.25, 1.25), 1.1).set_trans(Tween.TRANS_SINE)
 		e.tween_method(_logo_param_rect.bind(_emblem, "sweep"), -0.2, 1.25, 1.0).set_trans(Tween.TRANS_SINE)
-	await _dial.spin_to_midnight(1.15).finished
-	# midnight strikes
+	await _lab.focus_in(1.15).finished
+	# the reticle locks on the specimen
 	if has_node(^"/root/ScreenFX"):
-		ScreenFX.flash(Color(1.0, 0.86, 0.55), 0.45, 0.9)
+		ScreenFX.flash(Color(0.82, 0.92, 0.8), 0.4, 0.9)
 	var out := create_tween().set_parallel(true)
 	out.tween_property(_logo, "modulate:a", 0.0, 0.9).set_trans(Tween.TRANS_SINE)
+	out.tween_property(_lab, "modulate:a", 0.0, 1.0).set_delay(0.2)
 	if _emblem:
 		out.tween_property(_emblem, "modulate:a", 0.0, 1.0).set_delay(0.1)
 		out.tween_property(_emblem_glow, "modulate:a", 0.0, 1.0).set_delay(0.1)

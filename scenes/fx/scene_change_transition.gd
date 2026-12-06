@@ -1,5 +1,5 @@
 extends DialogicBackgroundTransition
-## Default background transition for Hotel Amour (set as Dialogic's
+## Default background transition for The Specimen's Diary (set as Dialogic's
 ## default_transition at boot): drift + ink dissolve + violet dip.
 ## Instant changes (fade 0) stay instant.
 

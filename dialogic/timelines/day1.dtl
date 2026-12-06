@@ -121,6 +121,7 @@ char_seth (sly): 동생분 기침은 좀 어때요? 기적의 비약이라면, �
 동생 이야기를 한 적은 없다. #id:d1o042
 char_seth (smile): 걱정 마요. 저는 거짓말을 못 하는 사람이거든요. #id:d1o043
 째깍. 그의 조끼에 매달린 회중시계 하나가, 거꾸로 한 칸 움직였다. #id:d1o044
+do GameState.unlock_keepsake("seth_1")
 char_seth (grin): 저녁 식사, 어때요? 아직 시간 있어요. #id:d1o045
 - 초대에 응한다 #id:d1c013
 	set {seth_trust} += 3
@@ -141,6 +142,7 @@ char_timmy: 누나… 그 사람한테, 물어봤어? #id:d1o049
 do Stage.nvl(true)
 연필로 꾹꾹 눌러 쓴 글씨. 첫 장의 날짜는, 12년 전이었다. #id:d1n010
 [i]1879년 9월. 비. 쇼가 머문 작은 마을에서, 우산 없이 서 있던 여자아이를 보았다.[/i] #id:d1n011
+do GameState.unlock_keepsake("rete_1")
 [i]그 아이는 피투성이인 나를 보고도 도망치지 않았다. 사탕을 하나 주었다.[/i] #id:d1n012
 기억에 없는 일이다. 그런데 그 마을의 이름은, 내가 태어난 마을이었다. #id:d1n013
 do Stage.nvl_page()
@@ -148,6 +150,7 @@ do Stage.nvl_page()
 마지막 장은 오늘 날짜였다. #id:d1n015
 [i]오늘 그녀가 왔다. 나를 “표본”이라고 불렀다. 그래도 좋았다.[/i] #id:d1n016
 [i]오늘도 그녀는 내 이름을 묻지 않았다. 내일은 물어 주기를.[/i] #id:d1n017
+do GameState.unlock_keepsake("rete_2")
 do Stage.nvl(false)
 do ScreenFX.glitch(0.6, 0.5)
 join char_rete (eerie) center [animation="fade in" length="1.4"]

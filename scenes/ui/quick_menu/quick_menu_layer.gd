@@ -246,11 +246,11 @@ class QuickButton extends Button:
 				draw_colored_polygon(PackedVector2Array([c + Vector2(-4, -3), c + Vector2(4, -3), c + Vector2(0, -8)]), col)
 				draw_polyline(PackedVector2Array([c + Vector2(-8, 3), c + Vector2(-8, 8), c + Vector2(8, 8), c + Vector2(8, 3)]), col, 1.4, true)
 			"settings":
-				UIx.bell_icon(self, c + Vector2(0, -1), 10.0, col)
+				UIx.flask_icon(self, c + Vector2(0, -1), 9.0, col, 1.5)
 		if active:
 			var y := size.y - 3.0
 			draw_line(Vector2(30, y), Vector2(size.x - 4, y), Color(UIx.GOLD, 0.8), 1.4, true)
 			var pulse := 0.5 + 0.5 * sin(_t * 5.0)
-			UIx.diamond(self, Vector2(size.x + 2, 6), 2.5, Color(UIx.GOLD_BRIGHT, 0.4 + 0.6 * pulse))
+			draw_circle(Vector2(size.x + 2, 6), 2.5, Color(UIx.CRIMSON, 0.4 + 0.6 * pulse))
 		if separator:
-			UIx.diamond(self, Vector2(size.x + 7, size.y / 2.0), 2.0, Color(UIx.GOLD, 0.45))
+			draw_line(Vector2(size.x + 7, size.y / 2.0 - 6), Vector2(size.x + 7, size.y / 2.0 + 6), Color(UIx.GOLD, 0.35), 1.0)

@@ -1,6 +1,6 @@
 extends Control
-## Hotel-gold toggle: a slim pill whose diamond slides across and fills with
-## light when on. Click, Space/Enter when focused.
+## Laboratory toggle: a brass knife switch on a slate plate — the lever
+## swings from OFF to ON and a red ink tick appears. Click, Space/Enter when focused.
 
 signal toggled(on: bool)
 
@@ -57,17 +57,29 @@ func _gui_input(event: InputEvent) -> void:
 
 func _draw() -> void:
 	var e := ease(_t, -2.2)
-	var h := 26.0
+	var h := 28.0
 	var w := 84.0
 	var r := Rect2(Vector2(4, (size.y - h) / 2.0), Vector2(w, h))
 	var cy := r.get_center().y
-	var fill := Color(UI.GOLD, 0.08 + 0.3 * e)
-	var pts := UI.chamfer_points(r, h / 2.0)
-	pts.remove_at(pts.size() - 1)
-	draw_colored_polygon(pts, fill)
-	draw_polyline(UI.chamfer_points(r, h / 2.0), Color(UI.GOLD.lerp(UI.GOLD_BRIGHT, _hover * 0.6), 0.55 + 0.35 * e), 1.5, true)
-	var kx := lerpf(r.position.x + h / 2.0, r.end.x - h / 2.0, e)
+	var brass := UI.GOLD.lerp(UI.GOLD_BRIGHT, _hover * 0.6)
+	# base plate with rivets
+	draw_rect(r, Color(0, 0, 0, 0.45))
+	draw_rect(r, Color(brass, 0.45 + 0.35 * e), false, 1.2)
+	draw_circle(r.position + Vector2(6, 6), 1.6, Color(brass, 0.6))
+	draw_circle(Vector2(r.end.x - 6, r.end.y - 6), 1.6, Color(brass, 0.6))
+	# contact: a formalin lamp that lights when on
+	var lamp := Vector2(r.end.x - 16, cy)
+	draw_circle(lamp, 6.0, Color(UI.FORMALIN, 0.12 + 0.7 * e))
+	draw_arc(lamp, 6.0, 0.0, TAU, 20, Color(brass, 0.7), 1.2, true)
+	if e > 0.0:
+		draw_circle(lamp, 12.0, Color(UI.FORMALIN, 0.12 * e))
+	# lever pivots at the left and swings up toward the contact
+	var pivot := Vector2(r.position.x + 14, cy)
+	var ang := lerpf(-0.95, 0.0, e)
+	var tip := pivot + Vector2(cos(ang), sin(ang)) * (w - 38.0)
 	if _hover > 0.0:
-		draw_circle(Vector2(kx, cy), 18.0, Color(UI.GOLD, 0.1 * _hover))
-	UI.diamond(self, Vector2(kx, cy), 10.0, UI.MIDNIGHT.lerp(UI.GOLD_BRIGHT, e))
-	UI.diamond(self, Vector2(kx, cy), 10.0, UI.GOLD_BRIGHT, false, 1.5)
+		draw_line(pivot, tip, Color(UI.GOLD, 0.15 * _hover), 7.0, true)
+	draw_line(pivot, tip, brass, 2.6, true)
+	draw_circle(tip, 3.2, brass)
+	draw_circle(pivot, 4.5, UI.MIDNIGHT)
+	draw_arc(pivot, 4.5, 0.0, TAU, 20, brass, 1.5, true)
