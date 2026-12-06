@@ -71,9 +71,9 @@ char_timmy: 연구소에 괴물이 있다며? 죽지 않는 남자. 무섭지 �
 	char_timmy: …나 때문에 무리하지 마. 약속. #id:d1o006
 	@en …Don't push yourself because of me. Promise.
 	@ja ……僕のせいで無理しないでよ。約束。
-죽지 않는 남자. 그 피 한 방울이라도 연구할 수 있다면, 이 아이의 열을 내릴 방법을 찾을 수 있을지도 모른다. #id:d1o007
-@en A man who doesn't die. If I can study even a drop of his blood, I might find a way to bring this child's fever down.
-@ja 死なない男。その血の一滴でも研究できれば、この子の熱を下げる方法が見つかるかもしれない。
+죽지 않는 남자. 그를 곁에서 지켜볼 수 있다면, 이 아이의 열을 내릴 방법을 찾을 수 있을지도 모른다. #id:d1o007
+@en A man who doesn't die. If I can watch him up close, I might find a way to bring this child's fever down.
+@ja 死なない男。そばで彼を観察できれば、この子の熱を下げる方法が見つかるかもしれない。
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
 애쉬포드 박물학 연구소. 여자 연구원은 나 하나뿐이다. 그래도 상관없다. #id:d1o008
 @en The Ashford Institute of Natural History. I am the only woman researcher here. I don't care.
@@ -107,9 +107,9 @@ leave --All-- [animation="fade out" length="0.4"]
 돌계단을 내려가자 공기가 차가워졌다. 벽을 따라 늘어선 유리병 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
 @en The air grew colder as I went down the stone stairs. In the jars along the walls, nameless things watched me.
 @ja 石段を下りると空気が冷たくなった。壁に並ぶガラス瓶の中から、名も知らぬものたちが私を見ていた。
-그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 붕대 감긴 손을 무릎 위에 가지런히 올려놓고. #id:d1o015
-@en And in the middle of the room, behind a thick wall of glass, sat a man, his bandaged hands folded neatly on his knees.
-@ja そして部屋の真ん中、分厚いガラスの壁の向こうに、男が座っていた。包帯を巻いた手を、膝の上にきちんと揃えて。
+그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓고. #id:d1o015
+@en And in the middle of the room, behind a thick wall of glass, sat a man, his hands folded neatly on his knees.
+@ja そして部屋の真ん中、分厚いガラスの壁の向こうに、男が座っていた。両手を膝の上にきちんと揃えて。
 join char_rete (smile) center [animation="fade in" length="0.9"]
 char_rete: 좋은 아침입니다, 연구원님. #id:d1o016
 @en Good morning, Researcher.
@@ -134,30 +134,29 @@ char_rete: 좋은 아침입니다, 연구원님. #id:d1o016
 	char_rete (blush): …끝까지 봐 주시는군요. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
 	@en …You're watching until the end. The others just pushed the tray in and left.
 	@ja ……最後まで見ていてくださるんですね。他の研究員は、トレーを入れたら行ってしまいました。
-첫 실험. 소장의 지시대로, 메스로 그의 손등을 가른다. #id:d1o021
-@en The first experiment. As the director ordered, I open the back of his hand with a scalpel.
-@ja 最初の実験。所長の指示どおり、メスで彼の手の甲を裂く。
-do ScreenFX.shake(5.0, 0.3)
-피가 맺혔다가, 상처가 눈앞에서 천천히 닫혔다. 그는 그동안 한 번도 내 얼굴에서 눈을 떼지 않았다. #id:d1o022
-@en Blood welled up, and then the wound slowly closed before my eyes. Not once did he look away from my face.
-@ja 血がにじみ、やがて傷は目の前でゆっくりと閉じていった。その間、彼は一度も私の顔から目を離さなかった。
+첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 맥박과 호흡과 체온을 적는다. #id:d1o021
+@en The first observation. As the director ordered, I spend an hour watching him through the glass, noting his pulse, his breathing, his temperature.
+@ja 最初の観察。所長の指示どおり、一時間、ガラス越しに彼を見つめ、脈と呼吸と体温を書き留める。
+그는 한 시간 내내 거의 움직이지 않았다. 눈을 깜박이는 것조차 잊은 것처럼, 한 번도 내 얼굴에서 눈을 떼지 않았다. #id:d1o022
+@en For the whole hour he barely moved. As if he had forgotten even to blink, not once did he look away from my face.
+@ja 一時間のあいだ、彼はほとんど動かなかった。瞬きさえ忘れたように、一度も私の顔から目を離さなかった。
 char_rete (smile): 오늘의 질문은 세 개입니다. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
 @en You have three questions today. And I will answer anything truthfully.
 @ja 今日の質問は三つです。僕は、何でも本当のことを答えます。
 label questions
 if {asked} >= 3:
 	jump after_questions
-- “아파요?” | [if {q.hurt} == 0] [else="hide"] #id:d1c007
-@en “Does it hurt?”
-@ja 「痛みますか？」
+- “거기, 춥지 않아요?” | [if {q.hurt} == 0] [else="hide"] #id:d1c007
+@en “Isn't it cold in there?”
+@ja 「そこ、寒くありませんか？」
 	set {q.hurt} = 1
 	set {asked} += 1
-	char_rete (smile): 네. 하지만 당신이 보고 있어서 괜찮습니다. #id:d1o024
-	@en Yes. But you're watching, so it's all right.
-	@ja はい。でも、あなたが見ているので平気です。
-	관찰 기록: 통증 반응 있음. 행동 변화 없음. #id:d1o025
-	@en Observation log: pain response present. No change in behaviour.
-	@ja 観察記録：痛覚反応あり。行動の変化なし。
+	char_rete (smile): 춥습니다. 하지만 당신이 보고 있어서 괜찮습니다. #id:d1o024
+	@en It is. But you're watching, so it's all right.
+	@ja 寒いです。でも、あなたが見ているので平気です。
+	관찰 기록: 체온 낮음. 추위에 대한 반응 없음. #id:d1o025
+	@en Observation log: body temperature low. No response to the cold.
+	@ja 観察記録：体温低め。寒さへの反応なし。
 	jump questions
 - “여기 온 지 얼마나 됐어요?” | [if {q.how_long} == 0] [else="hide"] #id:d1c008
 @en “How long have you been here?”
@@ -213,19 +212,19 @@ leave --All-- [animation="fade out" length="0.4"]
 연구실로 돌아와 첫 관찰 일지를 펼쳤다. 오늘 무엇을 적을까. #id:d1o035
 @en Back in my study, I opened my first observation journal. What should I write today?
 @ja 研究室に戻り、最初の観察日誌を開いた。今日は何を書こう。
-- “표본 7호. 재생 속도 약 40초. 통증 반응 있음.” #id:d1c011
-@en “Specimen No. 7. Regeneration in about forty seconds. Pain response present.”
-@ja 「標本七号。再生時間は約四十秒。痛覚反応あり」
+- “표본 7호. 맥박 분당 41회. 체온 낮음. 한 시간 동안 거의 움직이지 않음.” #id:d1c011
+@en “Specimen No. 7. Pulse 41 per minute. Temperature low. Barely moved in an hour.”
+@ja 「標本七号。脈拍毎分四十一。体温低め。一時間ほぼ動かず」
 	set {research} += 2
 	숫자만 적었다. 연구원은 그래야 한다. #id:d1o036
 	@en I wrote only numbers. That is what a researcher should do.
 	@ja 数字だけを書いた。研究員とは、そうあるべきだ。
-- “표본은 실험 내내 연구원의 얼굴을 보았다.” #id:d1c012
-@en “Throughout the experiment, the specimen watched the researcher's face.”
-@ja 「標本は実験の間じゅう、研究員の顔を見ていた」
+- “표본은 관찰 내내 연구원의 얼굴을 보았다.” #id:d1c012
+@en “Throughout the observation, the specimen watched the researcher's face.”
+@ja 「標本は観察の間じゅう、研究員の顔を見ていた」
 	set {affection_rete} += 1
 	set {suspicion} += 1
-	적고 나서야, 그것이 실험 결과가 아니라 내 느낌이라는 걸 깨달았다. #id:d1o037
+	적고 나서야, 그것이 관찰 결과가 아니라 내 느낌이라는 걸 깨달았다. #id:d1o037
 	@en Only after I'd written it did I realise it wasn't a result. It was a feeling.
 	@ja 書いてから、それが実験結果ではなく私の感覚だと気づいた。
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]

@@ -20,7 +20,7 @@ Choice/d1c001/text,“괴물이 아니라 표본이야. 무서울 거 없어.”
 Text/d1o005/text,"역시 누나. 그럼 그 사람한테 물어봐. 내 병, 어떻게 고치는지.",That's my sis. Then ask him how to cure me.,さすが姉さん。じゃあその人に聞いてよ。僕の病気、どうやったら治るのか。
 Choice/d1c002/text,“조금 무서워. 그래도 너를 위해서라면 괜찮아.”,"“A little. But for you, I'll be fine.”",「少し怖い。でも、あなたのためなら平気よ」
 Text/d1o006/text,…나 때문에 무리하지 마. 약속.,…Don't push yourself because of me. Promise.,……僕のせいで無理しないでよ。約束。
-Text/d1o007/text,"죽지 않는 남자. 그 피 한 방울이라도 연구할 수 있다면, 이 아이의 열을 내릴 방법을 찾을 수 있을지도 모른다.","A man who doesn't die. If I can study even a drop of his blood, I might find a way to bring this child's fever down.",死なない男。その血の一滴でも研究できれば、この子の熱を下げる方法が見つかるかもしれない。
+Text/d1o007/text,"죽지 않는 남자. 그를 곁에서 지켜볼 수 있다면, 이 아이의 열을 내릴 방법을 찾을 수 있을지도 모른다.","A man who doesn't die. If I can watch him up close, I might find a way to bring this child's fever down.",死なない男。そばで彼を観察できれば、この子の熱を下げる方法が見つかるかもしれない。
 Text/d1o008/text,애쉬포드 박물학 연구소. 여자 연구원은 나 하나뿐이다. 그래도 상관없다.,The Ashford Institute of Natural History. I am the only woman researcher here. I don't care.,アッシュフォード博物学研究所。女性の研究員は私ひとりだけ。それでも構わない。
 Text/d1o009/text,이름은.,Name.,名前は。
 Text/d1o010/text,{mc_name}. 자네의 담당은 지하의 표본 7호일세. 전임자는 사흘 만에 그만뒀지.,{mc_name}. You are assigned to Specimen No. 7 in the basement. Your predecessor quit after three days.,{mc_name}。君の担当は地下の標本七号だ。前任者は三日で辞めたよ。
@@ -30,7 +30,7 @@ Text/d1o012/text,이유를 묻는 연구원은 오래 못 가더군. 표본은 �
 Choice/d1c004/text,“알겠습니다. 규칙은 지키겠습니다.”,“Understood. I'll keep to the rules.”,「わかりました。規則は守ります」
 Text/d1o013/text,"좋아. 그 말을, 사흘 뒤에도 할 수 있기를 바라네.",Good. I hope you can still say that in three days.,よろしい。その言葉を、三日後にも言えることを願うよ。
 Text/d1o014/text,"돌계단을 내려가자 공기가 차가워졌다. 벽을 따라 늘어선 유리병 속에서, 이름 모를 것들이 나를 보고 있었다.","The air grew colder as I went down the stone stairs. In the jars along the walls, nameless things watched me.",石段を下りると空気が冷たくなった。壁に並ぶガラス瓶の中から、名も知らぬものたちが私を見ていた。
-Text/d1o015/text,"그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 붕대 감긴 손을 무릎 위에 가지런히 올려놓고.","And in the middle of the room, behind a thick wall of glass, sat a man, his bandaged hands folded neatly on his knees.",そして部屋の真ん中、分厚いガラスの壁の向こうに、男が座っていた。包帯を巻いた手を、膝の上にきちんと揃えて。
+Text/d1o015/text,"그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓고.","And in the middle of the room, behind a thick wall of glass, sat a man, his hands folded neatly on his knees.",そして部屋の真ん中、分厚いガラスの壁の向こうに、男が座っていた。両手を膝の上にきちんと揃えて。
 Text/d1o016/text,"좋은 아침입니다, 연구원님.","Good morning, Researcher.",おはようございます、研究員さん。
 Text/d1o017/text,"그의 시선이 아주 잠깐, 내 얼굴 위에서 멈췄다가 흔들렸다. 처음 보는 사람을 보는 눈은 아니었다. 그런 생각이 들었다가, 금세 잊었다.","His gaze stopped on my face for the briefest moment, and wavered. Not the look you give a stranger, I thought. Then I forgot about it.",彼の視線が、ほんの一瞬だけ私の顔の上で止まり、揺れた。初対面の人を見る目ではない。そう思って、すぐに忘れた。
 Text/d1o018/text,첫 돌봄이다. 아침 식사를 어떻게 줄까.,The first care of the day. How should I give him his breakfast?,最初の世話だ。朝食をどう渡そう。
@@ -38,12 +38,12 @@ Choice/d1c005/text,"규칙대로, 급식구로 식판을 밀어 넣는다",Follo
 Text/d1o019/text,감사합니다. 당신이 보는 앞에서 먹겠습니다.,Thank you. I'll eat while you watch.,ありがとうございます。あなたが見ている前で食べます。
 Choice/d1c006/text,"식판을 넣고, 그가 다 먹을 때까지 지켜본다","Slide the tray in, and watch until he has finished",トレーを入れて、彼が食べ終えるまで見守る
 Text/d1o020/text,…끝까지 봐 주시는군요. 다른 연구원들은 식판만 넣고 가 버렸습니다.,…You're watching until the end. The others just pushed the tray in and left.,……最後まで見ていてくださるんですね。他の研究員は、トレーを入れたら行ってしまいました。
-Text/d1o021/text,"첫 실험. 소장의 지시대로, 메스로 그의 손등을 가른다.","The first experiment. As the director ordered, I open the back of his hand with a scalpel.",最初の実験。所長の指示どおり、メスで彼の手の甲を裂く。
-Text/d1o022/text,"피가 맺혔다가, 상처가 눈앞에서 천천히 닫혔다. 그는 그동안 한 번도 내 얼굴에서 눈을 떼지 않았다.","Blood welled up, and then the wound slowly closed before my eyes. Not once did he look away from my face.",血がにじみ、やがて傷は目の前でゆっくりと閉じていった。その間、彼は一度も私の顔から目を離さなかった。
+Text/d1o021/text,"첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 맥박과 호흡과 체온을 적는다.","The first observation. As the director ordered, I spend an hour watching him through the glass, noting his pulse, his breathing, his temperature.",最初の観察。所長の指示どおり、一時間、ガラス越しに彼を見つめ、脈と呼吸と体温を書き留める。
+Text/d1o022/text,"그는 한 시간 내내 거의 움직이지 않았다. 눈을 깜박이는 것조차 잊은 것처럼, 한 번도 내 얼굴에서 눈을 떼지 않았다.","For the whole hour he barely moved. As if he had forgotten even to blink, not once did he look away from my face.",一時間のあいだ、彼はほとんど動かなかった。瞬きさえ忘れたように、一度も私の顔から目を離さなかった。
 Text/d1o023/text,"오늘의 질문은 세 개입니다. 저는, 무엇이든 사실대로 대답합니다.",You have three questions today. And I will answer anything truthfully.,今日の質問は三つです。僕は、何でも本当のことを答えます。
-Choice/d1c007/text,“아파요?”,“Does it hurt?”,「痛みますか？」
-Text/d1o024/text,네. 하지만 당신이 보고 있어서 괜찮습니다.,"Yes. But you're watching, so it's all right.",はい。でも、あなたが見ているので平気です。
-Text/d1o025/text,관찰 기록: 통증 반응 있음. 행동 변화 없음.,Observation log: pain response present. No change in behaviour.,観察記録：痛覚反応あり。行動の変化なし。
+Choice/d1c007/text,"“거기, 춥지 않아요?”",“Isn't it cold in there?”,「そこ、寒くありませんか？」
+Text/d1o024/text,춥습니다. 하지만 당신이 보고 있어서 괜찮습니다.,"It is. But you're watching, so it's all right.",寒いです。でも、あなたが見ているので平気です。
+Text/d1o025/text,관찰 기록: 체온 낮음. 추위에 대한 반응 없음.,Observation log: body temperature low. No response to the cold.,観察記録：体温低め。寒さへの反応なし。
 Choice/d1c008/text,“여기 온 지 얼마나 됐어요?”,“How long have you been here?”,「ここに来てどれくらいですか？」
 Text/d1o026/text,"석 달 하고 나흘입니다. 당신이 오기 전까지는, 세지 않았습니다.","Three months and four days. Until you came, I wasn't counting.",三か月と四日です。あなたが来るまでは、数えていませんでした。
 Text/d1o027/text,…그럼 오늘부터 세기 시작했다는 말인가. 이상한 대답이다.,…So he started counting today? A strange answer.,……では今日から数えはじめたということ？ 奇妙な答えだ。
@@ -57,10 +57,10 @@ Text/d1o032/text,"심장이 크게 뛰었다. 다음 질문을 하려는 순간,
 Text/d1o033/text,내일도 오시겠지요.,"You'll come again tomorrow, won't you.",明日も、いらっしゃいますよね。
 Text/d1o034/text,질문이 아니었다. 그는 이미 알고 있다는 듯이 말했다.,It wasn't a question. He said it as if he already knew.,質問ではなかった。彼は、もう知っているかのように言った。
 Text/d1o035/text,연구실로 돌아와 첫 관찰 일지를 펼쳤다. 오늘 무엇을 적을까.,"Back in my study, I opened my first observation journal. What should I write today?",研究室に戻り、最初の観察日誌を開いた。今日は何を書こう。
-Choice/d1c011/text,“표본 7호. 재생 속도 약 40초. 통증 반응 있음.”,“Specimen No. 7. Regeneration in about forty seconds. Pain response present.”,「標本七号。再生時間は約四十秒。痛覚反応あり」
+Choice/d1c011/text,“표본 7호. 맥박 분당 41회. 체온 낮음. 한 시간 동안 거의 움직이지 않음.”,“Specimen No. 7. Pulse 41 per minute. Temperature low. Barely moved in an hour.”,「標本七号。脈拍毎分四十一。体温低め。一時間ほぼ動かず」
 Text/d1o036/text,숫자만 적었다. 연구원은 그래야 한다.,I wrote only numbers. That is what a researcher should do.,数字だけを書いた。研究員とは、そうあるべきだ。
-Choice/d1c012/text,“표본은 실험 내내 연구원의 얼굴을 보았다.”,"“Throughout the experiment, the specimen watched the researcher's face.”",「標本は実験の間じゅう、研究員の顔を見ていた」
-Text/d1o037/text,"적고 나서야, 그것이 실험 결과가 아니라 내 느낌이라는 걸 깨달았다.",Only after I'd written it did I realise it wasn't a result. It was a feeling.,書いてから、それが実験結果ではなく私の感覚だと気づいた。
+Choice/d1c012/text,“표본은 관찰 내내 연구원의 얼굴을 보았다.”,"“Throughout the observation, the specimen watched the researcher's face.”",「標本は観察の間じゅう、研究員の顔を見ていた」
+Text/d1o037/text,"적고 나서야, 그것이 관찰 결과가 아니라 내 느낌이라는 걸 깨달았다.",Only after I'd written it did I realise it wasn't a result. It was a feeling.,書いてから、それが実験結果ではなく私の感覚だと気づいた。
 Text/d1o038/text,"퇴근길 현관에서, 누군가 길을 막아섰다.","At the entrance on my way home, someone stepped into my path.",帰りがけの玄関で、誰かが行く手をふさいだ。
 Text/d1o039/text,"오, 당신이 새 담당자로군요, 아가씨. 연구소의 새 후원자, 세스라고 해요.","Oh, so you're the new keeper, miss. I'm Seth, the institute's new patron.",おや、あなたが新しい担当者ですね、お嬢さん。研究所の新しい後援者、セスと申します。
 Text/d1o040/text,뒤로 휘어진 검은 뿔. 하얀 얼굴에 동그란 볼터치. 웃을 때마다 뾰족한 이빨이 보였다. 아무도 그 모습을 이상하게 여기지 않는 것 같았다.,Black horns curling back. Round rouge on a white face. Pointed teeth whenever he smiled. No one else seemed to find any of it strange.,後ろへ反った黒い角。白い顔に丸い頬紅。笑うたびに尖った歯が見えた。誰もその姿を不思議に思っていないようだった。

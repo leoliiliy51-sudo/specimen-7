@@ -37,7 +37,7 @@ char_timmy: 연구소에 괴물이 있다며? 죽지 않는 남자. 무섭지 �
 - “조금 무서워. 그래도 너를 위해서라면 괜찮아.” #id:d1c002
 	set {sibling} += 2
 	char_timmy: …나 때문에 무리하지 마. 약속. #id:d1o006
-죽지 않는 남자. 그 피 한 방울이라도 연구할 수 있다면, 이 아이의 열을 내릴 방법을 찾을 수 있을지도 모른다. #id:d1o007
+죽지 않는 남자. 그를 곁에서 지켜볼 수 있다면, 이 아이의 열을 내릴 방법을 찾을 수 있을지도 모른다. #id:d1o007
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
 애쉬포드 박물학 연구소. 여자 연구원은 나 하나뿐이다. 그래도 상관없다. #id:d1o008
 join char_graves (blank) center [animation="fade in up" length="0.6"]
@@ -53,7 +53,7 @@ char_graves (displeased): 규칙은 세 가지. 표본에게 자네 이름을 �
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
 돌계단을 내려가자 공기가 차가워졌다. 벽을 따라 늘어선 유리병 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
-그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 붕대 감긴 손을 무릎 위에 가지런히 올려놓고. #id:d1o015
+그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓고. #id:d1o015
 join char_rete (smile) center [animation="fade in" length="0.9"]
 char_rete: 좋은 아침입니다, 연구원님. #id:d1o016
 그의 시선이 아주 잠깐, 내 얼굴 위에서 멈췄다가 흔들렸다. 처음 보는 사람을 보는 눈은 아니었다. 그런 생각이 들었다가, 금세 잊었다. #id:d1o017
@@ -64,18 +64,17 @@ char_rete: 좋은 아침입니다, 연구원님. #id:d1o016
 - 식판을 넣고, 그가 다 먹을 때까지 지켜본다 #id:d1c006
 	set {affection_rete} += 2
 	char_rete (blush): …끝까지 봐 주시는군요. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
-첫 실험. 소장의 지시대로, 메스로 그의 손등을 가른다. #id:d1o021
-do ScreenFX.shake(5.0, 0.3)
-피가 맺혔다가, 상처가 눈앞에서 천천히 닫혔다. 그는 그동안 한 번도 내 얼굴에서 눈을 떼지 않았다. #id:d1o022
+첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 맥박과 호흡과 체온을 적는다. #id:d1o021
+그는 한 시간 내내 거의 움직이지 않았다. 눈을 깜박이는 것조차 잊은 것처럼, 한 번도 내 얼굴에서 눈을 떼지 않았다. #id:d1o022
 char_rete (smile): 오늘의 질문은 세 개입니다. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
 label questions
 if {asked} >= 3:
 	jump after_questions
-- “아파요?” | [if {q.hurt} == 0] [else="hide"] #id:d1c007
+- “거기, 춥지 않아요?” | [if {q.hurt} == 0] [else="hide"] #id:d1c007
 	set {q.hurt} = 1
 	set {asked} += 1
-	char_rete (smile): 네. 하지만 당신이 보고 있어서 괜찮습니다. #id:d1o024
-	관찰 기록: 통증 반응 있음. 행동 변화 없음. #id:d1o025
+	char_rete (smile): 춥습니다. 하지만 당신이 보고 있어서 괜찮습니다. #id:d1o024
+	관찰 기록: 체온 낮음. 추위에 대한 반응 없음. #id:d1o025
 	jump questions
 - “여기 온 지 얼마나 됐어요?” | [if {q.how_long} == 0] [else="hide"] #id:d1c008
 	set {q.how_long} = 1
@@ -105,13 +104,13 @@ char_rete (smile): 내일도 오시겠지요. #id:d1o033
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_study.webp" fade="1.2" wait="true"]
 연구실로 돌아와 첫 관찰 일지를 펼쳤다. 오늘 무엇을 적을까. #id:d1o035
-- “표본 7호. 재생 속도 약 40초. 통증 반응 있음.” #id:d1c011
+- “표본 7호. 맥박 분당 41회. 체온 낮음. 한 시간 동안 거의 움직이지 않음.” #id:d1c011
 	set {research} += 2
 	숫자만 적었다. 연구원은 그래야 한다. #id:d1o036
-- “표본은 실험 내내 연구원의 얼굴을 보았다.” #id:d1c012
+- “표본은 관찰 내내 연구원의 얼굴을 보았다.” #id:d1c012
 	set {affection_rete} += 1
 	set {suspicion} += 1
-	적고 나서야, 그것이 실험 결과가 아니라 내 느낌이라는 걸 깨달았다. #id:d1o037
+	적고 나서야, 그것이 관찰 결과가 아니라 내 느낌이라는 걸 깨달았다. #id:d1o037
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
 퇴근길 현관에서, 누군가 길을 막아섰다. #id:d1o038
 join char_seth (smile) center [animation="fade in up" length="0.7"]
