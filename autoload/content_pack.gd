@@ -161,12 +161,12 @@ func _show_veil() -> void:
 	_veil.layer = 95
 	add_child(_veil)
 	var bg := ColorRect.new()
-	bg.color = Color(0.03, 0.02, 0.06, 0.92)
+	bg.color = Color(0.03, 0.042, 0.045, 0.94)
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_veil.add_child(bg)
 	_veil_label = Label.new()
 	_veil_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_veil_label.add_theme_color_override(&"font_color", Color(1.0, 0.86, 0.55))
+	_veil_label.add_theme_color_override(&"font_color", Color(0.90, 0.87, 0.78))
 	_veil_label.add_theme_font_size_override(&"font_size", 30)
 	# Controls under a CanvasLayer don't inherit the root theme Locale sets,
 	# so without this the label falls back to the engine font (no Hangul/kana).
@@ -178,12 +178,12 @@ func _show_veil() -> void:
 	_veil_label.text = tr("ui/content_loading")
 	_veil.add_child(_veil_label)
 	var track := ColorRect.new()
-	track.color = Color(1, 1, 1, 0.12)
+	track.color = Color(0.78, 0.66, 0.43, 0.2)
 	track.size = Vector2(420, 3)
 	track.position = Vector2(750, 570)
 	_veil.add_child(track)
 	_veil_bar = ColorRect.new()
-	_veil_bar.color = Color(1.0, 0.82, 0.45)
+	_veil_bar.color = Color(0.62, 0.72, 0.44)
 	_veil_bar.size = Vector2(420.0 * _ratio, 3)
 	_veil_bar.position = track.position
 	_veil.add_child(_veil_bar)

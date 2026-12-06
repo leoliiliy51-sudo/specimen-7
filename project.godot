@@ -19,7 +19,7 @@ config/name_localized={
 config/description="A Victorian gothic yandere visual novel. You observe the immortal Specimen No. 7 — and he has been observing you for twelve years."
 run/main_scene="res://scenes/boot/boot.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-boot_splash/bg_color=Color(0.05, 0.04, 0.1, 1)
+boot_splash/bg_color=Color(0.04, 0.055, 0.06, 1)
 boot_splash/image="res://assets/ui/boot_splash.png"
 
 [autoload]
