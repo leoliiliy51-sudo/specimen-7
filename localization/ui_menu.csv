@@ -61,6 +61,6 @@ ui/keep/seth,단장의 주머니,The Showman's Pockets,座長のポケット
 ui/keep/rete_1/t,첫째 날 · 12년 전의 첫 장,"Day 1 · The First Page, Twelve Years Ago",一日目・十二年前の一頁目
 ui/keep/rete_1/d,"그의 일지 첫 장에 적힌 것은 연구소가 아니라, 12년 전 내 고향 마을이었다.","The first page of his journal was not the institute. It was my home village, twelve years ago.",彼の日誌の一頁目に記されていたのは研究所ではなく、十二年前の私の故郷だった。
 ui/keep/rete_2/t,첫째 날 · 마지막 장,Day 1 · The Last Page,一日目・最後の頁
-ui/keep/rete_2/d,연필 자국이 아직 선명한 한 줄. 오늘도 그녀는 내 이름을 묻지 않았다. 내일은 물어 주기를.,"One line, the pencil still sharp on the page. She didn't ask my name today, either. I hope she asks tomorrow.",鉛筆の跡がまだくっきりと残る一行。今日も彼女は僕の名前を聞かなかった。明日は聞いてくれますように。
+ui/keep/rete_2/d,연필 자국이 아직 선명한 한 줄. 오늘도 {mc_she}(은)는 내 이름을 묻지 않았다. 내일은 물어 주기를.,"One line, the pencil still sharp on the page. {mc_She} didn't ask my name today, either. I hope {mc_she} asks tomorrow.",鉛筆の跡がまだくっきりと残る一行。今日も{mc_she}は僕の名前を聞かなかった。明日は聞いてくれますように。
 ui/keep/seth_1/t,첫째 날 · 거꾸로 간 초침,Day 1 · The Hand That Ticked Back,一日目・逆に進んだ秒針
 ui/keep/seth_1/d,"저는 거짓말을 못 해요, 라고 그가 웃던 순간. 회중시계의 바늘이 한 칸 뒤로 물러났다.","The moment he smiled and said he couldn't lie, his watch hand ticked one step back.",嘘はつけないんです、と彼が笑ったその瞬間。懐中時計の針がひとつ後ろへ戻った。

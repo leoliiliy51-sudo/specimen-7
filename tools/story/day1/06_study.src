@@ -54,7 +54,7 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 @ja 「特記事項なし」
 	set {research} += 1
 	거짓말이었다. 오늘 하루는 특이 사항으로만 이루어져 있었다. 하지만 첫날부터 이상한 보고서를 올리는 연구원이 되고 싶지는 않았다. #id:d1p6_008
-	@en It was a lie. The whole day had been made of nothing but notable observations. But I didn't want to be the researcher who filed a strange report on her first day.
+	@en It was a lie. The whole day had been made of nothing but notable observations. But I didn't want to be the researcher who filed a strange report on day one.
 	@ja 嘘だった。今日一日は、特記事項だけでできていた。けれど、初日から奇妙な報告書を上げる研究員にはなりたくなかった。
 	그가 들었다면 뭐라고 했을까. 거짓말을 하지 못하는 사람 앞에서, 나는 너무 쉽게 거짓말을 했다. #id:d1p6_009
 	@en What would he have said, if he'd heard? In front of a man who couldn't lie, I'd lied so easily.
@@ -146,9 +146,9 @@ char_rete: …오천사백이십일. 오천사백이십이. 오천사백이십�
 char_warden: 표본은 초를 세고 있습니다. 12시 06분부터 일 초도 어긋나지 않았습니다. #id:d1p6_027
 @en The specimen is counting seconds. He has not been off by a single second since 12:06.
 @ja 標本は秒を数えています。十二時六分から、一秒も狂っていません。
-아가씨가 오시기 전까지는, 세지 않았습니다. 오전의 대답이 귓가에서 다시 울렸다. #id:d1p6_028
+{mc_ad}(이)가 오시기 전까지는, 세지 않았습니다. 오전의 대답이 귓가에서 다시 울렸다. #id:d1p6_028
 @en Until you came, I wasn't counting. His answer from the morning rang in my ears again.
-@ja お嬢様がいらっしゃるまでは、数えていませんでした。午前の答えが、耳元でまた響いた。
+@ja {mc_ad}がいらっしゃるまでは、数えていませんでした。午前の答えが、耳元でまた響いた。
 그는 내가 오기 전에는 세지 않았다. 그리고 내가 사라지자, 내가 돌아올 때까지의 시간을 세고 있었다. #id:d1p6_029
 @en He hadn't counted before I came. And the moment I was gone, he had counted the time until I came back.
 @ja 彼は私が来る前は数えていなかった。そして私がいなくなると、私が戻るまでの時間を数えていた。

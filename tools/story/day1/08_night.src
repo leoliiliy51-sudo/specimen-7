@@ -105,49 +105,49 @@ do Stage.nvl(true)
 연필로 꾹꾹 눌러 쓴 글씨. 첫 장의 날짜는, 12년 전이었다. #id:d1n010
 @en Letters pressed hard into the page in pencil. The first date was twelve years ago.
 @ja 鉛筆で強く押しつけた文字。最初のページの日付は、十二年前だった。
-[i]2XXX년 9월. 비. 쇼가 머문 작은 마을에서, 우산 없이 서 있던 여자아이를 보았다.[/i] #id:d1n011
-@en [i]September 2XXX. Rain. In the little town where the show stayed, I saw a girl standing without an umbrella.[/i]
-@ja [i]2XXX年9月。雨。一座が泊まった小さな村で、傘もささずに立っている女の子を見た。[/i]
+[i]2XXX년 9월. 비. 쇼가 머문 작은 마을에서, 우산 없이 서 있던 {mc_child}를 보았다.[/i] #id:d1n011
+@en [i]September 2XXX. Rain. In the little town where the show stayed, I saw a {mc_child} standing without an umbrella.[/i]
+@ja [i]2XXX年9月。雨。一座が泊まった小さな村で、傘もささずに立っている{mc_child}を見た。[/i]
 do GameState.unlock_keepsake("rete_1")
 [i]그 아이는 피투성이인 나를 보고도 도망치지 않았다. 사탕을 하나 주었다.[/i] #id:d1n012
-@en [i]She saw me covered in blood and did not run. She gave me a sweet.[/i]
+@en [i]{mc_She} saw me covered in blood and did not run. {mc_She} gave me a sweet.[/i]
 @ja [i]その子は血まみれの僕を見ても逃げなかった。飴をひとつくれた。[/i]
 [i]레몬 맛. 신 걸 먹은 건 처음이었다. 그 아이는 내가 얼굴을 찡그리자 웃었다.[/i] #id:d1p8_024
-@en [i]Lemon. It was the first sour thing I had ever eaten. When I made a face, she laughed.[/i]
+@en [i]Lemon. It was the first sour thing I had ever eaten. When I made a face, {mc_she} laughed.[/i]
 @ja [i]レモン味。酸っぱいものを食べたのは初めてだった。僕が顔をしかめると、その子は笑った。[/i]
 기억에 없는 일이다. 그런데 그 마을의 이름은, 내가 태어난 마을이었다. #id:d1n013
 @en I have no memory of it. But the name of that town was the town where I was born.
 @ja 覚えのない出来事だ。けれどその村の名前は、私の生まれた村だった。
 do Stage.nvl_page()
 [i]9월 12일. 비. 그 아이가 또 왔다. 천막 뒤, 내가 묶여 있는 곳까지.[/i] #id:d1p8_025
-@en [i]September 12th. Rain. She came again. Behind the tent, all the way to where I was tied.[/i]
+@en [i]September 12th. Rain. {mc_She} came again. Behind the tent, all the way to where I was tied.[/i]
 @ja [i]9月12日。雨。あの子がまた来た。天幕の裏、僕が繋がれている場所まで。[/i]
 [i]내 상처를 막으려고, 작은 손으로 꽉 눌렀다. 깨진 병 조각에 그 아이의 손바닥이 베였다.[/i] #id:d1p8_026
-@en [i]She pressed my wound with her small hands to stop the bleeding. A shard of broken bottle cut her palm.[/i]
+@en [i]{mc_She} pressed my wound with {mc_his} small hands to stop the bleeding. A shard of broken bottle cut {mc_his} palm.[/i]
 @ja [i]僕の傷を塞ごうと、小さな手でぎゅっと押さえた。割れた瓶のかけらで、その子の手のひらが切れた。[/i]
 [i]그 아이의 피와 내 피가 섞였다. 그 아이는 울지 않았다. 나는 울었다.[/i] #id:d1p8_027
-@en [i]Her blood and mine mixed together. She didn't cry. I did.[/i]
+@en [i]{mc_His} blood and mine mixed together. {mc_She} didn't cry. I did.[/i]
 @ja [i]あの子の血と僕の血が混ざった。あの子は泣かなかった。僕が泣いた。[/i]
 do Stage.nvl_page()
 왼손 바닥의 흉터가, 욱신, 하고 뛰었다. #id:d1p8_028
 @en The scar on my left palm gave a sudden throb.
 @ja 左の手のひらの傷痕が、ずきん、と脈打った。
 [i]9월 14일. 쇼가 떠나는 날. 그 아이는 오지 않았다. 그 아이는 나를 잊게 될 거라고, 단장이 웃으며 말했다.[/i] #id:d1p8_029
-@en [i]September 14th. The day the show left. She didn't come. She would forget me, the director said, smiling.[/i]
+@en [i]September 14th. The day the show left. {mc_She} didn't come. {mc_She} would forget me, the director said, smiling.[/i]
 @ja [i]9月14日。一座が発つ日。あの子は来なかった。あの子は僕を忘れるだろうと、座長が笑って言った。[/i]
 [i]괜찮다. 그 아이가 잊어도, 내가 기억하면 된다. 전부. 하나도 빠짐없이.[/i] #id:d1p8_030
-@en [i]It's all right. Even if she forgets, I'll remember. All of it. Every last thing.[/i]
+@en [i]It's all right. Even if {mc_she} forgets, I'll remember. All of it. Every last thing.[/i]
 @ja [i]大丈夫。あの子が忘れても、僕が覚えていればいい。全部。ひとつ残らず。[/i]
 do Stage.nvl_page()
-[i]7년 전 봄. 그녀가 머리를 짧게 잘랐다. 미용실 바닥에서 한 가닥을 주웠다. 아직 가지고 있다.[/i] #id:d1p8_071
-@en [i]Seven years ago, spring. She cut her hair short. I picked up a single strand from the salon floor. I still have it.[/i]
-@ja [i]七年前の春。彼女が髪を短く切った。美容院の床から一本拾った。今も持っている。[/i]
-[i]5년 전 여름. 그녀가 혼자 옥상에 앉아 별을 세고 있었다. 나도 건너편 옥상에서 같이 셌다. 오리온은 겨울 별자리다.[/i] #id:d1p8_072
-@en [i]Five years ago, summer. She sat alone on a rooftop counting stars. From the rooftop across the way, I counted with her. Orion is a winter constellation.[/i]
-@ja [i]五年前の夏。彼女はひとりで屋上に座り、星を数えていた。僕も向かいの屋上で一緒に数えた。オリオンは冬の星座だ。[/i]
-[i]그녀는 “연구원이 되고 싶어. 아무도 못 고치는 병을 고치는.” 이라고 말했다. 나는 그 말을 백 번 적었다.[/i] #id:d1p8_073
-@en [i]She said, “I want to be a researcher. One who cures what no one else can.” I wrote it down a hundred times.[/i]
-@ja [i]彼女は「研究員になりたい。誰にも治せない病気を治せる」と言った。僕はその言葉を百回書いた。[/i]
+[i]7년 전 봄. {mc_she}(이)가 머리를 짧게 잘랐다. 미용실 바닥에서 한 가닥을 주웠다. 아직 가지고 있다.[/i] #id:d1p8_071
+@en [i]Seven years ago, spring. {mc_She} cut {mc_his} hair short. I picked up a single strand from the salon floor. I still have it.[/i]
+@ja [i]七年前の春。{mc_she}が髪を短く切った。美容院の床から一本拾った。今も持っている。[/i]
+[i]5년 전 여름. {mc_she}(이)가 혼자 옥상에 앉아 별을 세고 있었다. 나도 건너편 옥상에서 같이 셌다. 오리온은 겨울 별자리다.[/i] #id:d1p8_072
+@en [i]Five years ago, summer. {mc_She} sat alone on a rooftop counting stars. From the rooftop across the way, I counted with {mc_her}. Orion is a winter constellation.[/i]
+@ja [i]五年前の夏。{mc_she}はひとりで屋上に座り、星を数えていた。僕も向かいの屋上で一緒に数えた。オリオンは冬の星座だ。[/i]
+[i]{mc_she}(은)는 “연구원이 되고 싶어. 아무도 못 고치는 병을 고치는.” 이라고 말했다. 나는 그 말을 백 번 적었다.[/i] #id:d1p8_073
+@en [i]{mc_She} said, “I want to be a researcher. One who cures what no one else can.” I wrote it down a hundred times.[/i]
+@ja [i]{mc_she}は「研究員になりたい。誰にも治せない病気を治せる」と言った。僕はその言葉を百回書いた。[/i]
 숨을 쉬는 걸 잊고 있었다. 혼자 옥상에서 별을 세던 밤. 그건, 분명히 내가 기억하는 밤이었다. #id:d1p8_074
 @en I had forgotten to breathe. The night I counted stars alone on the rooftop. That one, I definitely remembered.
 @ja 息をするのを忘れていた。ひとりで屋上の星を数えた夜。それは確かに、私が覚えている夜だった。
@@ -155,16 +155,16 @@ do Stage.nvl_page()
 페이지를 넘길 때마다, 내가 있었다. 학교에 가는 나. 이사하는 나. 연구소 문 앞에 선 나. #id:d1n014
 @en Every page I turned, there I was. Me going to school. Me moving house. Me standing at the institute's door.
 @ja ページをめくるたびに、私がいた。学校へ行く私。引っ越す私。研究所の扉の前に立つ私。
-[i]4년 전 3월. 그녀가 대학에 들어갔다. 강의실 창밖의 나무에서, 하루 종일 보았다.[/i] #id:d1p8_031
-@en [i]Four years ago, March. She started university. I watched all day from a tree outside the lecture hall.[/i]
-@ja [i]四年前の三月。彼女が大学に入った。講義室の窓の外の木から、一日中見ていた。[/i]
-[i]2년 전 11월. 그녀가 혼자 이 도시로 이사 왔다. 우산을 씌워 주고 싶었다. 멀리서, 비를 같이 맞았다.[/i] #id:d1p8_032
-@en [i]Two years ago, November. She moved to this city alone. I wanted to hold an umbrella over her. From far away, I stood in the rain with her.[/i]
-@ja [i]二年前の十一月。彼女がひとりでこの街に越してきた。傘をさしかけてあげたかった。遠くから、一緒に雨に打たれた。[/i]
+[i]4년 전 3월. {mc_she}(이)가 대학에 들어갔다. 강의실 창밖의 나무에서, 하루 종일 보았다.[/i] #id:d1p8_031
+@en [i]Four years ago, March. {mc_She} started university. I watched all day from a tree outside the lecture hall.[/i]
+@ja [i]四年前の三月。{mc_she}が大学に入った。講義室の窓の外の木から、一日中見ていた。[/i]
+[i]2년 전 11월. {mc_she}(이)가 혼자 이 도시로 이사 왔다. 우산을 씌워 주고 싶었다. 멀리서, 비를 같이 맞았다.[/i] #id:d1p8_032
+@en [i]Two years ago, November. {mc_She} moved to this city alone. I wanted to hold an umbrella over {mc_her}. From far away, I stood in the rain with {mc_her}.[/i]
+@ja [i]二年前の十一月。{mc_she}がひとりでこの街に越してきた。傘をさしかけてあげたかった。遠くから、一緒に雨に打たれた。[/i]
 do Stage.nvl_page()
-[i]석 달 전. 쇼가 이 도시에 왔다. 이 연구소가 살아 있는 표본을 갖게 된다면, 그 담당자는 그녀가 될 것이다.[/i] #id:d1p8_033
-@en [i]Three months ago. The show came to this city. If this institute were to have a living specimen, she would be the one put in charge of it.[/i]
-@ja [i]三か月前。一座がこの街に来た。この研究所が生きた標本を手に入れれば、その担当は彼女になるだろう。[/i]
+[i]석 달 전. 쇼가 이 도시에 왔다. 이 연구소가 살아 있는 표본을 갖게 된다면, 그 담당자는 {mc_she}(이)가 될 것이다.[/i] #id:d1p8_033
+@en [i]Three months ago. The show came to this city. If this institute were to have a living specimen, {mc_she} would be the one put in charge of it.[/i]
+@ja [i]三か月前。一座がこの街に来た。この研究所が生きた標本を手に入れれば、その担当は{mc_she}になるだろう。[/i]
 [i]그래서, 나를 이곳에 두었다.[/i] #id:d1p8_034
 @en [i]So I put myself here.[/i]
 @ja [i]だから、僕は自分をここに置いた。[/i]
@@ -175,25 +175,25 @@ do Stage.nvl_page()
 마지막 장은 오늘 날짜였다. #id:d1n015
 @en The last page was dated today.
 @ja 最後のページは今日の日付だった。
-[i]오늘 그녀가 왔다. 나를 ‘당신’이라고 불렀다. 그것만으로 좋았다.[/i] #id:d1n016
-@en [i]She came today. She called me “you.” That alone was enough.[/i]
-@ja [i]今日、彼女が来た。僕を「あなた」と呼んだ。それだけでよかった。[/i]
+[i]오늘 {mc_she}(이)가 왔다. 나를 ‘당신’이라고 불렀다. 그거면 충분했다.[/i] #id:d1n016
+@en [i]{mc_She} came today. {mc_She} called me “you.” That alone was enough.[/i]
+@ja [i]今日、{mc_she}が来た。僕を「あなた」と呼んだ。それだけでよかった。[/i]
 [i]아침으로 탄 토스트 반쪽과 식은 커피를 억지로 넘겼다. 오른쪽 어깨만 안개에 젖어 있었다. 머리를 한 번 다시 묶었다.[/i] #id:d1p8_036
-@en [i]For breakfast she forced down half a slice of burnt toast and cold coffee. Only her right shoulder was damp with fog. She retied her hair once.[/i]
+@en [i]For breakfast {mc_she} forced down half a slice of burnt toast and cold coffee. Only {mc_his} right shoulder was damp with fog. {mc_She} retied {mc_his} hair once.[/i]
 @ja [i]朝食に焦げたトーストを半分と、冷めたコーヒーを無理に流し込んだ。右肩だけが霧に濡れていた。髪を一度結び直した。[/i]
 [i]내가 말할 때마다, 펜을 쥔 손에 힘을 주었다. 무서웠던 것 같다. 그래도 도망치지 않았다. 그때처럼.[/i] #id:d1p8_037
-@en [i]Every time I spoke, she gripped her pen tighter. I think she was afraid. Still, she didn't run. Just like back then.[/i]
+@en [i]Every time I spoke, {mc_she} gripped {mc_his} pen tighter. I think {mc_she} was afraid. Still, {mc_she} didn't run. Just like back then.[/i]
 @ja [i]僕が話すたびに、ペンを握る手に力を込めていた。怖かったのだと思う。それでも逃げなかった。あの時のように。[/i]
-[i]오늘도 그녀는 내 이름을 묻지 않았다. 내일은 물어 주기를.[/i] #id:d1n017
-@en [i]She didn't ask my name today, either. I hope she asks tomorrow.[/i]
-@ja [i]今日も彼女は僕の名前を聞かなかった。明日は聞いてくれますように。[/i]
+[i]오늘도 {mc_she}(은)는 내 이름을 묻지 않았다. 내일은 물어 주기를.[/i] #id:d1n017
+@en [i]{mc_She} didn't ask my name today, either. I hope {mc_she} asks tomorrow.[/i]
+@ja [i]今日も{mc_she}は僕の名前を聞かなかった。明日は聞いてくれますように。[/i]
 do GameState.unlock_keepsake("rete_2")
 do Stage.nvl(false)
 do ScreenFX.glitch(0.6, 0.5)
 join char_rete (eerie) center [animation="fade in" length="1.4"]
-char_rete (eerie): 읽으셨군요, 아가씨. #id:d1o054
-@en You've read it, my lady.
-@ja 読まれたんですね、お嬢様。
+char_rete (eerie): 읽으셨군요, {mc_ad}. #id:d1o054
+@en You've read it, {mc_ad}.
+@ja 読まれたんですね、{mc_ad}。
 유리벽 바로 너머, 어둠 속에 그가 서 있었다. 언제부터였는지 알 수 없었다. #id:d1o055
 @en He was standing right behind the glass, in the dark. I couldn't tell how long he had been there.
 @ja ガラスのすぐ向こう、暗闇の中に彼が立っていた。いつからいたのか、わからなかった。
@@ -206,9 +206,9 @@ char_rete (eerie): 읽으셨군요, 아가씨. #id:d1o054
 “…이건, 뭐예요?” #id:d1p8_040
 @en “…What is this?”
 @ja 「……これは、何なの？」
-char_rete (smile): 제 관찰 일지입니다. 아가씨께서 저를 기록하시듯, 저도 아가씨를 기록합니다. #id:d1p8_041
-@en My observation journal. Just as you record me, my lady, I record you.
-@ja 僕の観察日誌です。お嬢様が僕を記録なさるように、僕もお嬢様を記録しています。
+char_rete (smile): 제 관찰 일지입니다. {mc_ad}께서 저를 기록하시듯, 저도 {mc_ad}(을)를 기록합니다. #id:d1p8_041
+@en My observation journal. Just as you record me, {mc_ad}, I record you.
+@ja 僕の観察日誌です。{mc_ad}が僕を記録なさるように、僕も{mc_ad}を記録しています。
 char_rete (smile): 다만 저는, 조금 더 일찍 시작했을 뿐입니다. #id:d1p8_042
 @en I simply started a little earlier.
 @ja ただ僕は、少しだけ早く始めただけです。
@@ -218,9 +218,9 @@ char_rete (smile): 다만 저는, 조금 더 일찍 시작했을 뿐입니다. #
 char_rete (blank): 두고 가신 걸 보고, 치우지 않았을 뿐입니다. #id:d1p8_044
 @en I saw that you had left it, and I simply didn't put it away.
 @ja 置いていかれたのを見て、片付けなかっただけです。
-char_rete (blank): 그리고 제 일지를, 그 옆에 두었습니다. 아가씨가 돌아오실 테니까. #id:d1p8_045
+char_rete (blank): 그리고 제 일지를, 그 옆에 두었습니다. {mc_ad}(이)가 돌아오실 테니까. #id:d1p8_045
 @en And I set my journal beside it. Because you would come back.
-@ja そして僕の日誌を、その隣に置きました。お嬢様は戻っていらっしゃるはずでしたから。
+@ja そして僕の日誌を、その隣に置きました。{mc_ad}は戻っていらっしゃるはずでしたから。
 거짓말을 못 하는 입이, 너무도 담담하게 말했다. 그래서 더 소름이 끼쳤다. #id:d1p8_046
 @en The mouth that could not lie said it so calmly. That was what made my skin crawl.
 @ja 嘘のつけない口が、あまりにも淡々と言った。だからこそ、ぞっとした。
@@ -245,15 +245,15 @@ char_rete (blush): …기계는 눈치가 없군요. #id:d1p8_050
 char_rete (blank): 다른 아이들은 돌을 던졌습니다. #id:d1p8_084
 @en The other children threw stones.
 @ja ほかの子どもたちは、石を投げました。
-char_rete (smile): 아가씨만, 사탕을 주셨습니다. 그걸로 충분했습니다. 지금도, 앞으로도. #id:d1p8_085
+char_rete (smile): {mc_ad}만, 사탕을 주셨습니다. 그걸로 충분했습니다. 지금도, 앞으로도. #id:d1p8_085
 @en Only you gave me a sweet. That was enough. It still is, and it always will be.
-@ja お嬢様だけが、飴をくださいました。それで十分でした。今も、これからも。
+@ja {mc_ad}だけが、飴をくださいました。それで十分でした。今も、これからも。
 “내 손바닥의 흉터… 그 일지에 적힌 게, 정말이에요?” #id:d1p8_052
 @en “The scar on my palm… is what's written in there true?”
 @ja 「私の手のひらの傷……その日誌に書いてあることは、本当なの？」
-char_rete (sad): 저는 거짓을 적을 수 없습니다. 말할 수도 없습니다. 아가씨도, 오늘 보셨잖아요. #id:d1p8_053
-@en I cannot write a falsehood. Nor speak one. You saw that for yourself today, my lady.
-@ja 僕は偽りを書けません。口にすることもできません。お嬢様も、今日ご覧になったでしょう。
+char_rete (sad): 저는 거짓을 적을 수 없습니다. 말할 수도 없습니다. {mc_ad}도, 오늘 보셨잖아요. #id:d1p8_053
+@en I cannot write a falsehood. Nor speak one. You saw that for yourself today, {mc_ad}.
+@ja 僕は偽りを書けません。口にすることもできません。{mc_ad}も、今日ご覧になったでしょう。
 char_rete (sad): 그 상처는, 저 때문에 생긴 것입니다. 죄송합니다. 열두 해 동안, 그 말을 하고 싶었습니다. #id:d1p8_054
 @en That wound was my fault. I'm sorry. For twelve years, I have wanted to say that.
 @ja その傷は、僕のせいでできたものです。申し訳ありません。十二年間、それを言いたかった。
@@ -293,12 +293,12 @@ char_rete (smile): 오늘 질문은 끝났지만… 하나쯤은, 대답해 드�
 @en “…Do you know me?”
 @ja 「……あなた、私を知っているの？」
 	set {truth} += 1
-	char_rete (smile): 네. 아가씨보다, 더 오래. #id:d1o057
-	@en Yes. For longer than you have, my lady.
-	@ja はい。お嬢様よりも、ずっと長く。
-	char_rete (smile): 아가씨가 잃어버린 여름도, 저는 전부 가지고 있습니다. 언젠가 돌려 드리고 싶습니다. #id:d1p8_056
+	char_rete (smile): 네. {mc_ad}보다, 더 오래. #id:d1o057
+	@en Yes. For longer than you have, {mc_ad}.
+	@ja はい。{mc_ad}よりも、ずっと長く。
+	char_rete (smile): {mc_ad}(이)가 잃어버린 여름도, 저는 전부 가지고 있습니다. 언젠가 돌려 드리고 싶습니다. #id:d1p8_056
 	@en The summer you lost, I have all of it. Someday I'd like to give it back to you.
-	@ja お嬢様が失くした夏も、僕は全部持っています。いつか、お返ししたいのです。
+	@ja {mc_ad}が失くした夏も、僕は全部持っています。いつか、お返ししたいのです。
 	char_rete (blush): 그러니… 내일도 와 주세요. 그리고, 이번에는 제 이름을. #id:d1p8_057
 	@en So… please come tomorrow as well. And this time, my name.
 	@ja ですから……明日も来てください。そして、今度こそ僕の名前を。
@@ -315,9 +315,9 @@ char_rete (smile): 오늘 질문은 끝났지만… 하나쯤은, 대답해 드�
 	공책을 선반에 내던지고 돌아섰다. 비상계단의 철문을 밀어젖히자, 등 뒤에서 그의 목소리가 따라왔다. #id:d1p8_059
 	@en I flung the notebook onto the shelf and turned. As I shoved open the steel door to the emergency stairs, his voice followed me.
 	@ja ノートを棚に投げ出して踵を返した。非常階段の鉄扉を押し開けると、背後から彼の声が追ってきた。
-	char_rete (sad): 내일 뵙겠습니다, 아가씨. 여덟 시 사십 분에 오시겠지요. 오늘처럼. #id:d1o058
-	@en I'll see you tomorrow, my lady. You'll come at eight forty. Like today.
-	@ja 明日お会いしましょう、お嬢様。八時四十分にいらっしゃるでしょう。今日のように。
+	char_rete (sad): 내일 뵙겠습니다, {mc_ad}. 여덟 시 사십 분에 오시겠지요. 오늘처럼. #id:d1o058
+	@en I'll see you tomorrow, {mc_ad}. You'll come at eight forty. Like today.
+	@ja 明日お会いしましょう、{mc_ad}。八時四十分にいらっしゃるでしょう。今日のように。
 	오늘 아침 내가 관찰실 문을 연 시각. 그는 그것조차 세고 있었다. #id:d1p8_060
 	@en The time I had opened the observation-room door this morning. He had been counting even that.
 	@ja 今朝、私が観察室の扉を開けた時刻。彼はそれさえも数えていた。

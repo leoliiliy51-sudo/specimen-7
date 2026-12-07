@@ -210,3 +210,16 @@ river and a boy's voice, and a six-note tune she knows without knowing why.
   and his sealed records; Graves' unexplained contract with No. 7; the B2-07
   messages on her wrist terminal; the Show Fever samples that don't decay; the
   name the boy says in her dream.
+
+## Player-chosen pronouns (REVISION 3 — authoritative)
+At the very start of Day 1 WARDEN registers the keeper and the player picks
+그녀 / 그 / 그것 (she / he / it) → `{mc_gender}` 0 / 1 / 2. Never write a gendered
+word for the MC directly; use the tokens from autoload/pronouns.gd:
+- `{mc_ad}` / `{mc_Ad}` — No. 7's address: 아가씨 / 도련님 / 당신 · my lady / young master / dear · お嬢様 / 坊ちゃま / あなた
+- `{mc_seth}` / `{mc_Seth}` — Seth's address: 연구원 양 / 연구원 군 / 연구원님 · Miss / Mister / Researcher
+- `{mc_she}` `{mc_She}` `{mc_her}` `{mc_His}`… — pronouns (ko 그녀/그/그것, ja 彼女/彼/それ)
+- `{mc_child}` — 여자아이 / 남자아이 / 아이
+- Korean particles after a token carry both forms: `{mc_she}(이)가`, `(은)는`, `(을)를`,
+  `(과)와`, `(으)로`, bare `(이)` before 라고 etc. — fixed at display time.
+English verb agreement needs no change (she/he/it are all singular). Avoid
+other gendered words for the MC (woman, ma'am, 여자 연구원…).

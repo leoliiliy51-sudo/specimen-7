@@ -26,9 +26,9 @@ join char_rete (smile) center [animation="fade in" length="0.9"]
 호박색 눈이었다. 수조의 푸른 빛 속에서도, 그 눈만은 따뜻한 색으로 보였다. #id:d1p4_008
 @en His eyes were amber. Even in the blue light of the tanks, only those eyes looked a warm colour.
 @ja 琥珀色の瞳だった。水槽の青い光の中でも、その目だけは温かい色に見えた。
-char_rete: 좋은 아침입니다, 아가씨. #id:d1o016
-@en Good morning, my lady.
-@ja おはようございます、お嬢様。
+char_rete: 좋은 아침입니다, {mc_ad}. #id:d1o016
+@en Good morning, {mc_ad}.
+@ja おはようございます、{mc_ad}。
 그의 시선이 아주 잠깐, 내 얼굴 위에서 멈췄다가 흔들렸다. 처음 보는 사람을 보는 눈은 아니었다. 그런 생각이 들었다가, 금세 잊었다. #id:d1o017
 @en His gaze stopped on my face for the briefest moment, and wavered. Not the look you give a stranger, I thought. Then I forgot about it.
 @ja 彼の視線が、ほんの一瞬だけ私の顔の上で止まり、揺れた。初対面の人を見る目ではない。そう思って、すぐに忘れた。
@@ -195,9 +195,9 @@ char_warden: 기침 한 번, 한숨 한 번, 펜을 내려놓는 소리 한 번.
 	식판을 밀어 넣고 한 걸음 물러섰다. 급식구의 이중문이 내 쪽에서 닫히고, 그의 쪽에서 열렸다. #id:d1p4_042
 	@en I slid the tray in and stepped back. The hatch's double door shut on my side and opened on his.
 	@ja トレーを差し入れて一歩下がった。給食口の二重扉がこちら側で閉まり、向こう側で開いた。
-	char_rete (smile): 감사합니다. 아가씨가 보시는 앞에서 먹겠습니다. #id:d1o019
-	@en Thank you. I'll eat while you watch, my lady.
-	@ja ありがとうございます。お嬢様の見ている前で食べます。
+	char_rete (smile): 감사합니다. {mc_ad}(이)가 보시는 앞에서 먹겠습니다. #id:d1o019
+	@en Thank you. I'll eat while you watch, {mc_ad}.
+	@ja ありがとうございます。{mc_ad}の見ている前で食べます。
 	그는 식판을 들고도, 내가 고개를 들 때까지 손을 대지 않았다. 눈이 마주치고 나서야, 블록 하나를 집었다. #id:d1p4_043
 	@en Even holding the tray, he didn't touch it until I looked up. Only when our eyes met did he pick up a block.
 	@ja 彼はトレーを手にしても、私が顔を上げるまで手をつけなかった。目が合ってからようやく、ブロックをひとつ手に取った。
@@ -208,9 +208,9 @@ char_warden: 기침 한 번, 한숨 한 번, 펜을 내려놓는 소리 한 번.
 	나는 식판을 넣고 그 자리에 섰다. 그는 천천히, 아주 천천히 먹었다. 이 시간이 길어지기를 바라는 것처럼. #id:d1p4_044
 	@en I slid the tray in and stayed where I was. He ate slowly, very slowly. As though he wanted this time to last.
 	@ja 私はトレーを入れて、その場に立っていた。彼はゆっくりと、とてもゆっくりと食べた。この時間が長く続くことを願うように。
-	char_rete (blush): …끝까지 봐 주시는군요, 아가씨. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
-	@en …You're watching until the end, my lady. The others just pushed the tray in and left.
-	@ja ……最後まで見ていてくださるんですね、お嬢様。他の研究員は、トレーを入れたら行ってしまいました。
+	char_rete (blush): …끝까지 봐 주시는군요, {mc_ad}. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
+	@en …You're watching until the end, {mc_ad}. The others just pushed the tray in and left.
+	@ja ……最後まで見ていてくださるんですね、{mc_ad}。他の研究員は、トレーを入れたら行ってしまいました。
 - 식판을 넣으며, 말을 건다 #id:d1p4_c03
 @en Talk to him as you pass the tray in
 @ja トレーを入れながら、話しかける
@@ -222,18 +222,18 @@ char_warden: 기침 한 번, 한숨 한 번, 펜을 내려놓는 소리 한 번.
 	그는 식판보다 내 입술을 먼저 보았다. 방금 그 말을 받아 적기라도 하듯이. #id:d1p4_046
 	@en He looked at my lips before he looked at the tray. As if he were taking down what I had just said.
 	@ja 彼はトレーよりも先に、私の唇を見た。今の言葉を書き取りでもするかのように。
-	char_rete (smile): 네. 아가씨가 그렇게 말씀하신다면, 남기지 않겠습니다. 한 조각도. #id:d1p4_047
-	@en Yes. If you say so, my lady, I won't leave any. Not a crumb.
-	@ja はい。お嬢様がそうおっしゃるなら、残しません。ひとかけらも。
+	char_rete (smile): 네. {mc_ad}(이)가 그렇게 말씀하신다면, 남기지 않겠습니다. 한 조각도. #id:d1p4_047
+	@en Yes. If you say so, {mc_ad}, I won't leave any. Not a crumb.
+	@ja はい。{mc_ad}がそうおっしゃるなら、残しません。ひとかけらも。
 그는 블록을 작게 떼어 입에 넣었다. 씹는 소리조차 나지 않았다. #id:d1p4_048
 @en He broke off small pieces of the block and put them in his mouth. He didn't even make a sound chewing.
 @ja 彼はブロックを小さくちぎって口に運んだ。噛む音さえしなかった。
 식판이 비자, 그가 문득 고개를 들었다. #id:d1p4_049
 @en When the tray was empty, he suddenly raised his head.
 @ja トレーが空になると、彼はふと顔を上げた。
-char_rete (blank): 아가씨는 아침을 거의 못 드셨군요. #id:d1p4_050
-@en You barely ate breakfast, my lady.
-@ja お嬢様は、朝食をほとんど召し上がっていませんね。
+char_rete (blank): {mc_ad}(은)는 아침을 거의 못 드셨군요. #id:d1p4_050
+@en You barely ate breakfast, {mc_ad}.
+@ja {mc_ad}は、朝食をほとんど召し上がっていませんね。
 “…네?” #id:d1p4_051
 @en “…Sorry?”
 @ja 「……え？」
@@ -261,9 +261,9 @@ char_rete (smile): 손목 안쪽에 커피 얼룩이 있습니다. 쓰레기통 
 그런데도, 나는 그가 나를 아주 오래전부터 보아 온 것 같은 기분을 떨칠 수 없었다. #id:d1p4_059
 @en And yet I couldn't shake the feeling that he had been watching me for a very long time.
 @ja それなのに私は、彼がずっと昔から私を見てきたような気がしてならなかった。
-char_rete (smile): 내일은, 드시고 오세요. 아가씨가 배고프신 건 싫습니다. #id:d1p4_060
-@en Tomorrow, please eat before you come. I don't like it when you're hungry, my lady.
-@ja 明日は、召し上がってからいらしてください。お嬢様がお腹を空かせているのは嫌です。
+char_rete (smile): 내일은, 드시고 오세요. {mc_ad}(이)가 배고프신 건 싫습니다. #id:d1p4_060
+@en Tomorrow, please eat before you come. I don't like it when you're hungry, {mc_ad}.
+@ja 明日は、召し上がってからいらしてください。{mc_ad}がお腹を空かせているのは嫌です。
 걱정이었다. 표본이, 담당 연구원의 아침밥을 걱정하고 있었다. 우스운 일이었다. 웃음은 나오지 않았다. #id:d1p4_061
 @en It was concern. A specimen worrying about his researcher's breakfast. It was absurd. I didn't laugh.
 @ja 心配だった。標本が、担当研究員の朝食を心配している。おかしな話だった。笑いは出なかった。
@@ -318,6 +318,6 @@ char_rete (sad): 그건… 질문 세션이 시작되면, 다시 물어 주세�
 char_warden: 다음 프로토콜은 질의 세션입니다. 하루 세 개의 질문이 허용됩니다. #id:d1p4_067
 @en The next protocol is the question session. Three questions are permitted per day.
 @ja 次のプロトコルは質疑セッションです。一日三つの質問が許可されています。
-char_rete (smile): 오늘의 질문은 세 개입니다, 아가씨. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
-@en You have three questions today, my lady. And I will answer anything truthfully.
-@ja 今日の質問は三つです、お嬢様。僕は、何でも本当のことを答えます。
+char_rete (smile): 오늘의 질문은 세 개입니다, {mc_ad}. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
+@en You have three questions today, {mc_ad}. And I will answer anything truthfully.
+@ja 今日の質問は三つです、{mc_ad}。僕は、何でも本当のことを答えます。

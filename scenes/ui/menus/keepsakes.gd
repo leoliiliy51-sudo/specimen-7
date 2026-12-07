@@ -112,7 +112,7 @@ func _entries() -> Array:
 	else:
 		for id in shelf["items"]:
 			var got: bool = id in _have
-			out.append([got, tr("ui/keep/%s/t" % id), tr("ui/keep/%s/d" % id) if got else tr("ui/keep/locked")])
+			out.append([got, Pronouns.parse(tr("ui/keep/%s/t" % id)), Pronouns.parse(tr("ui/keep/%s/d" % id)) if got else tr("ui/keep/locked")])
 	return out
 
 

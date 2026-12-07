@@ -15,9 +15,9 @@
 @en At the entrance on my way home, someone stepped into my path.
 @ja 帰りがけの玄関で、誰かが行く手をふさいだ。
 join char_seth (smile) center [animation="fade in up" length="0.7"]
-char_seth: 오, 당신이 새 담당자로군요, 연구원 양. 연구소의 새 후원자, 세스라고 해요. #id:d1o039
-@en Oh, so you're the new keeper, Miss Researcher. I'm Seth, the institute's new patron.
-@ja おや、あなたが新しい担当者ですね、研究員のお嬢さん。研究所の新しい後援者、セスと申します。
+char_seth: 오, 당신이 새 담당자로군요, {mc_seth}. 연구소의 새 후원자, 세스라고 해요. #id:d1o039
+@en Oh, so you're the new keeper, {mc_seth}. I'm Seth, the institute's new patron.
+@ja おや、あなたが新しい担当者ですね、{mc_seth}。研究所の新しい後援者、セスと申します。
 뒤로 휘어진 검은 뿔. 하얀 얼굴에 동그란 볼터치. 웃을 때마다 뾰족한 이빨이 보였다. 아무도 그 모습을 이상하게 여기지 않는 것 같았다. #id:d1o040
 @en Black horns curling back. Round rouge on a white face. Pointed teeth whenever he smiled. No one else seemed to find any of it strange.
 @ja 後ろへ反った黒い角。白い顔に丸い頬紅。笑うたびに尖った歯が見えた。誰もその姿を不思議に思っていないようだった。
@@ -60,9 +60,9 @@ char_seth (sly): 고향 강가의 비 냄새는 아직 기억나요? 볕 좋은 
 “…제 고향을 어떻게 아세요?” #id:d1p7_015
 @en “…How do you know where I'm from?”
 @ja 「……どうして私の故郷をご存じなんですか？」
-char_seth (smile): 강 하류의 작은 마을. {mc_name} 양, 열 살. 비 오는 날 강가에서 발견된 아이. 손바닥에 상처 하나. #id:d1p7_016
-@en A little village downriver. Miss {mc_name}, ten years old. The child they found by the river on a rainy day. One cut on her palm.
-@ja 川下の小さな村。{mc_name}嬢、十歳。雨の日に川辺で見つかった子。手のひらに傷がひとつ。
+char_seth (smile): 강 하류의 작은 마을. {mc_name}, 열 살. 비 오는 날 강가에서 발견된 아이. 손바닥에 상처 하나. #id:d1p7_016
+@en A little village downriver. {mc_name}, ten years old. The child they found by the river on a rainy day. One cut on {mc_his} palm.
+@ja 川下の小さな村。{mc_name}さん、十歳。雨の日に川辺で見つかった子。手のひらに傷がひとつ。
 char_seth (smile): 손님의 얼굴과 이름은 다 기억해요. 장사꾼의 기본이니까요. #id:d1p7_017
 @en I remember every customer's face and name. It's the first rule of trade.
 @ja お客様の顔と名前は、全部覚えていますよ。商売人の基本ですから。
@@ -113,9 +113,9 @@ char_seth (smile): 별것 아니에요. 꿀이랑, 약초 조금. 그게 전부�
 	차가울 줄 알았던 유리병은, 사람의 체온처럼 미지근했다. #id:d1p7_027
 	@en I had expected the glass to be cold. It was lukewarm, like skin.
 	@ja 冷たいと思っていたガラス瓶は、人肌のようにぬるかった。
-	char_seth (smile): 마시게 할지 말지는, 연구원 양이 정하세요. 저는 강요하지 않아요. 단 한 번도. #id:d1p7_028
-	@en Whether he drinks it is for you to decide, Miss Researcher. I never force anyone. Not once.
-	@ja 飲ませるかどうかは、研究員のお嬢さんが決めてください。僕は強要しませんよ。ただの一度も。
+	char_seth (smile): 마시게 할지 말지는, {mc_seth}이 정하세요. 저는 강요하지 않아요. 단 한 번도. #id:d1p7_028
+	@en Whether he drinks it is for you to decide, {mc_seth}. I never force anyone. Not once.
+	@ja 飲ませるかどうかは、{mc_seth}が決めてください。僕は強要しませんよ。ただの一度も。
 	시계는 움직이지 않았다. 그게 더 무서웠다. #id:d1p7_029
 	@en The watches didn't move. Somehow that frightened me more.
 	@ja 時計は動かなかった。それが余計に怖かった。
@@ -162,9 +162,9 @@ char_seth (sly): 그 애가 무슨 말을 하든, 너무 믿진 마세요. 정�
 “위험하다는 건, 무슨 뜻이에요?” #id:d1p7_086
 @en “What do you mean, dangerous?”
 @ja 「危険って、どういう意味ですか」
-char_seth (smile): 연구원 양. 이 세상의 모든 것에는 값이 있어요. 약에도, 시간에도, 사랑에도. #id:d1p7_087
-@en Miss Researcher. Everything in this world has a price. Medicine, time, love.
-@ja 研究員のお嬢さん。この世のすべてには値段があるんですよ。薬にも、時間にも、愛にも。
+char_seth (smile): {mc_seth}. 이 세상의 모든 것에는 값이 있어요. 약에도, 시간에도, 사랑에도. #id:d1p7_087
+@en {mc_Seth}. Everything in this world has a price. Medicine, time, love.
+@ja {mc_seth}。この世のすべてには値段があるんですよ。薬にも、時間にも、愛にも。
 char_seth (smile): 정직한 자는 값을 깎아 주지 않아요. 그게 문제죠. #id:d1p7_088
 @en An honest one never gives you a discount. That's the trouble.
 @ja 正直者は値引きしてくれません。そこが問題なんです。
@@ -198,9 +198,9 @@ char_seth (grin): 저녁 식사, 어때요? 아직 시간 있어요. #id:d1o045
 	char_seth (sly): 그래요, 그래요. 혼자 사는 집엔 일찍 들어가야죠. 기다리는 사람이 없어도, 기다리는 것은 있는 법이니까. #id:d1o047
 	@en Of course, of course. You should get home early when you live alone. Even with no one waiting, something always is.
 	@ja ええ、ええ。ひとり暮らしの家には早く帰らないと。待つ人がいなくても、待っているものはあるものですから。
-	char_seth (smile): 꿈은 밤에 찾아오는 법이니까요. 좋은 꿈 꿔요, 연구원 양. #id:d1p7_044
-	@en Dreams do come at night, after all. Sweet dreams, Miss Researcher.
-	@ja 夢は夜に訪れるものですからね。良い夢を、研究員のお嬢さん。
+	char_seth (smile): 꿈은 밤에 찾아오는 법이니까요. 좋은 꿈 꿔요, {mc_seth}. #id:d1p7_044
+	@en Dreams do come at night, after all. Sweet dreams, {mc_seth}.
+	@ja 夢は夜に訪れるものですからね。良い夢を、{mc_seth}。
 그는 모자를 벗듯 뿔 끝에 손가락을 대고, 우아하게 고개를 숙였다. #id:d1p7_045
 @en He touched a fingertip to the tip of a horn, as if tipping a hat, and bowed with great elegance.
 @ja 彼は帽子を取るように角の先へ指を添え、優雅に頭を下げた。
@@ -215,7 +215,7 @@ leave --All-- [animation="fade out" length="0.5"]
 @en The guard looked up from his monitor and gave me a puzzled look.
 @ja 警備員はモニターから目を離し、怪訝そうな顔で私を見た。
 “아까부터 혼자 서 계셨는데요, 연구원님.” #id:d1p7_049
-@en “You've been standing there alone this whole time, ma'am.”
+@en “You've been standing there alone this whole time, Researcher.”
 @ja 「さっきからお一人で立っていらっしゃいましたよ、研究員さん」
 [background arg="" fade="1.0" wait="true"]
 무인 트램은 안개 속을 미끄러지듯 달렸다. 승객은 나 하나뿐이었다. #id:d1p7_050

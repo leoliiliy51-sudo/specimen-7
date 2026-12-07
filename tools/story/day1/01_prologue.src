@@ -9,6 +9,24 @@ set {q.alive} = 0
 set {q.fever} = 0
 set {seth_dinner} = 0
 [background arg="" fade="0.0"]
+char_warden: 신규 담당 연구원 등록. 기록에 사용할 지칭을 선택해 주십시오. #id:d1p0_001
+@en New keeper registration. Please select how the records should refer to you.
+@ja 新規担当研究員の登録です。記録で用いる呼称を選択してください。
+- 그녀 #id:d1p0_c01
+@en she
+@ja 彼女
+	set {mc_gender} = 0
+- 그 #id:d1p0_c02
+@en he
+@ja 彼
+	set {mc_gender} = 1
+- 그것 #id:d1p0_c03
+@en it
+@ja それ
+	set {mc_gender} = 2
+char_warden: 등록했습니다. 지금부터, {mc_she}의 모든 것이 기록됩니다. #id:d1p0_002
+@en Registered. From now on, everything about {mc_her} will be recorded.
+@ja 登録しました。これより、{mc_she}のすべてが記録されます。
 do Stage.nvl(true)
 [wait time="0.6"]
 사각, 사각. #id:d1n001
@@ -34,30 +52,30 @@ do ScreenFX.glitch(0.7, 0.6)
 @en [i]I have decided on the first thing I will say. I cannot lie, so I must choose my words with care.[/i]
 @ja [i]最初に言う言葉は決めてある。僕は嘘がつけないから、言葉はよく選ばなければならない。[/i]
 do Stage.nvl_page()
-[i]그녀는 나를 기억하지 못할 것이다. 괜찮다. 나는 기억하고 있으니까.[/i] #id:d1p1_005
-@en [i]She will not remember me. That's all right. I remember enough for both of us.[/i]
-@ja [i]彼女は僕を覚えていないだろう。それでいい。僕が覚えているから。[/i]
-[i]그녀가 서게 될 자리를 생각했다. 유리 앞, 바닥의 노란 선에서 한 걸음 뒤.[/i] #id:d1p1_032
-@en [i]I thought about where she will stand. In front of the glass, one step behind the yellow line on the floor.[/i]
-@ja [i]彼女が立つ場所を考えた。ガラスの前、床の黄色い線から一歩うしろ。[/i]
+[i]{mc_she}(은)는 나를 기억하지 못할 것이다. 괜찮다. 나는 기억하고 있으니까.[/i] #id:d1p1_005
+@en [i]{mc_She} will not remember me. That's all right. I remember enough for both of us.[/i]
+@ja [i]{mc_she}は僕を覚えていないだろう。それでいい。僕が覚えているから。[/i]
+[i]{mc_she}(이)가 서게 될 자리를 생각했다. 유리 앞, 바닥의 노란 선에서 한 걸음 뒤.[/i] #id:d1p1_032
+@en [i]I thought about where {mc_she} will stand. In front of the glass, one step behind the yellow line on the floor.[/i]
+@ja [i]{mc_she}が立つ場所を考えた。ガラスの前、床の黄色い線から一歩うしろ。[/i]
 [i]사람들은 모두 그 자리에 선다. 그 이상 다가오는 사람은 없었다.[/i] #id:d1p1_033
 @en [i]Everyone stands there. No one has ever come closer.[/i]
 @ja [i]みんなそこに立つ。それ以上近づいた人はいなかった。[/i]
-[i]그러니 나는 그 정면에 서 있을 것이다. 그녀가 고개를 들면, 맨 처음 보는 것이 나이도록.[/i] #id:d1p1_034
-@en [i]So I will stand directly across from it. So that when she lifts her head, the first thing she sees is me.[/i]
-@ja [i]だから僕はその真正面に立っていよう。彼女が顔を上げたとき、最初に見るのが僕であるように。[/i]
-[i]그녀는 아침을 거르는 버릇이 있다. 오늘은 무언가 먹고 왔으면 좋겠다.[/i] #id:d1p1_035
-@en [i]She has a habit of skipping breakfast. I hope she eats something today.[/i]
-@ja [i]彼女は朝ごはんを抜く癖がある。今日は何か食べてきてくれるといい。[/i]
-[i]그리고 만약 그녀가 묻는다면,[/i] #id:d1p1_036
-@en [i]And if she asks,[/i]
-@ja [i]そしてもし彼女が尋ねたら、[/i]
+[i]그러니 나는 그 정면에 서 있을 것이다. {mc_she}(이)가 고개를 들면, 맨 처음 보는 것이 나이도록.[/i] #id:d1p1_034
+@en [i]So I will stand directly across from it. So that when {mc_she} lifts {mc_his} head, the first thing {mc_she} sees is me.[/i]
+@ja [i]だから僕はその真正面に立っていよう。{mc_she}が顔を上げたとき、最初に見るのが僕であるように。[/i]
+[i]{mc_she}(은)는 아침을 거르는 버릇이 있다. 오늘은 무언가 먹고 왔으면 좋겠다.[/i] #id:d1p1_035
+@en [i]{mc_She} has a habit of skipping breakfast. I hope {mc_she} eats something today.[/i]
+@ja [i]{mc_she}は朝ごはんを抜く癖がある。今日は何か食べてきてくれるといい。[/i]
+[i]그리고 만약 {mc_she}(이)가 묻는다면,[/i] #id:d1p1_036
+@en [i]And if {mc_she} asks,[/i]
+@ja [i]そしてもし{mc_she}が尋ねたら、[/i]
 사각, 사각. 연필이 잠시 멈춘다. 무언가를 오래 망설이는 것처럼. #id:d1p1_006
 @en Scritch, scritch. The pencil pauses, as if hesitating over something for a long time.
 @ja カリ、カリ。鉛筆がしばし止まる。何かを長いあいだためらうように。
-[i]오늘, 그녀가 온다.[/i] #id:d1n004
-@en [i]Today, she comes.[/i]
-@ja [i]今日、彼女が来る。[/i]
+[i]오늘, {mc_she}(이)가 온다.[/i] #id:d1n004
+@en [i]Today, {mc_she} comes.[/i]
+@ja [i]今日、{mc_she}が来る。[/i]
 do ScreenFX.glitch(0.5, 0.4)
 do Stage.nvl_page()
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.6" wait="true"]
@@ -236,17 +254,17 @@ do Stage.nvl_page()
 사각, 사각. #id:d1p1_060
 @en Scritch, scritch.
 @ja カリ、カリ。
-[i]여섯 시. 그녀가 일어났을 것이다. 알람이 두 번 울리기 전에.[/i] #id:d1p1_061
-@en [i]Six o'clock. She will be awake now. Before the alarm can sound twice.[/i]
-@ja [i]六時。彼女は起きたはずだ。アラームが二度鳴る前に。[/i]
-[i]그녀는 오늘도 그 꿈을 꾸었을 것이다. 비와, 강과, 이름을 부르는 목소리.[/i] #id:d1p1_221
-@en [i]She will have had the dream again today. The rain, the river, a voice calling her name.[/i]
-@ja [i]彼女は今日もあの夢を見ただろう。雨と、川と、名前を呼ぶ声。[/i]
-[i]그녀는 머리를 묶고, 그 핀을 꽂을 것이다.[/i] #id:d1p1_063
-@en [i]She will tie up her hair and put in that pin.[/i]
-@ja [i]彼女は髪を束ねて、あのピンを挿すだろう。[/i]
+[i]여섯 시. {mc_she}(이)가 일어났을 것이다. 알람이 두 번 울리기 전에.[/i] #id:d1p1_061
+@en [i]Six o'clock. {mc_She} will be awake now. Before the alarm can sound twice.[/i]
+@ja [i]六時。{mc_she}は起きたはずだ。アラームが二度鳴る前に。[/i]
+[i]{mc_she}(은)는 오늘도 그 꿈을 꾸었을 것이다. 비와, 강과, 이름을 부르는 목소리.[/i] #id:d1p1_221
+@en [i]{mc_She} will have had the dream again today. The rain, the river, a voice calling {mc_his} name.[/i]
+@ja [i]{mc_she}は今日もあの夢を見ただろう。雨と、川と、名前を呼ぶ声。[/i]
+[i]{mc_she}(은)는 머리를 묶고, 그 핀을 꽂을 것이다.[/i] #id:d1p1_063
+@en [i]{mc_She} will tie up {mc_his} hair and put in that pin.[/i]
+@ja [i]{mc_she}は髪を束ねて、あのピンを挿すだろう。[/i]
 [i]아직 가지고 있다는 걸, 나는 안다.[/i] #id:d1p1_064
-@en [i]I know she still has it.[/i]
+@en [i]I know {mc_she} still has it.[/i]
 @ja [i]まだ持っていることを、僕は知っている。[/i]
 연필이 멈췄다. 어둠 속에서 누군가 일어서는 소리. 맨발이 차가운 바닥을 디디는 소리. #id:d1p1_065
 @en The pencil stopped. In the dark, the sound of someone rising. Bare feet on a cold floor.
