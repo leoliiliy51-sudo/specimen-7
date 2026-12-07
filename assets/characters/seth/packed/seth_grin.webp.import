@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ggu4ah3odd71"
-path="res://.godot/imported/seth_base.webp-30d0a47690993becdb2e4077de8faee8.ctex"
+uid="uid://dudlcg24jw4u6"
+path="res://.godot/imported/seth_grin.webp-ee1367d625149fb839563d4b986a859d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/seth/packed/seth_base.webp"
-dest_files=["res://.godot/imported/seth_base.webp-30d0a47690993becdb2e4077de8faee8.ctex"]
+source_file="res://assets/characters/seth/packed/seth_grin.webp"
+dest_files=["res://.godot/imported/seth_grin.webp-ee1367d625149fb839563d4b986a859d.ctex"]
 
 [params]
 
