@@ -147,7 +147,7 @@ func _build() -> void:
 	_tab.add_child(_name_label)
 
 	_role_label = Label.new()
-	_role_label.position = Vector2(PANEL_MARGIN + 520, 22)
+	_role_label.position = Vector2(PANEL_MARGIN + 524, 40)
 	_role_label.add_theme_color_override(&"font_color", Color(AMBER, 0.85))
 	_role_label.add_theme_font_size_override(&"font_size", 22)
 	_role_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
