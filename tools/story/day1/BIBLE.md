@@ -195,3 +195,18 @@ river and a boy's voice, and a six-note tune she knows without knowing why.
 - The MC wakes from her recurring dream with the boy saying “울지 마. 나는 괜찮아.”;
   at the end of Day 1 the dream goes one second further (a bloodied small hand,
   a lemon sweet, the boy says a name she wakes before hearing).
+
+## Hooks for Day 2 (approved by the author)
+- **The seventh note.** The show's music box plays six rising notes and loops.
+  No. 7 knows the tune only up to the sixth note — the child who sang it to him in
+  the rain never knew what came next (Day 1, question “그 노래, 어디서 들었어요?”).
+  Yet the MC half-knows a seventh note: six notes rising, then one sinking a half
+  step (Day 1 parts 2 and 7; she can't bring herself to sing it). Where she heard
+  the ending is a Day 2 mystery. Leave it unexplained until then; candidates to
+  decide later: from Seth (the music box is his), or from somewhere inside her
+  missing three days that No. 7 doesn't know about.
+- Other open threads from Day 1: the seven-stroke scratch on the hairpin; Seth's
+  offer to return the lost three days for “a very small price”; the predecessor R
+  and his sealed records; Graves' unexplained contract with No. 7; the B2-07
+  messages on her wrist terminal; the Show Fever samples that don't decay; the
+  name the boy says in her dream.
