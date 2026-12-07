@@ -196,9 +196,9 @@ do Stage.nvl_page()
 @en For three months, a rumour had gone around the city. That in the institute's basement, they kept a man who opened his eyes again no matter how many times he was killed.
 @ja この三か月、街には噂が流れていた。研究所の地下に、何度殺されても再び目を開ける男が閉じ込められている、と。
 do Stage.nvl_page()
-나는 그 소문을 한 번도 믿은 적이 없었다. 공고를 보기 전까지는. #id:d1p1_024
-@en I had never once believed it. Not until I saw the notice.
-@ja 私はその噂を一度も信じたことがなかった。募集を見るまでは。
+그 소문을 진지하게 들은 적은 없었다. 공고를 보기 전까지는. #id:d1p1_024
+@en I had never paid the rumour much mind. Not until I saw the notice.
+@ja その噂を真に受けたことはなかった。募集を見るまでは。
 공고에는 사진이 딱 한 장 붙어 있었다. 초점이 나간, 누군가의 손. #id:d1p1_213
 @en The notice carried a single photograph. Out of focus: someone's hand.
 @ja 募集には写真が一枚だけ添えられていた。ピントの外れた、誰かの手。
@@ -215,9 +215,9 @@ do Stage.nvl_page()
 면접도, 서류 심사도 없었다. 사택 열쇠와 출근 날짜만이, 이미 정해져 있었던 것처럼 적혀 있었다. #id:d1p1_028
 @en No interview, no review. Only a key to staff housing and a start date, written down as if they had been decided long before.
 @ja 面接も書類審査もなかった。社宅の鍵と出勤日だけが、もうずっと前から決まっていたかのように書かれていた。
-그때 조금 더 이상하게 여겼어야 했는지도 모른다. #id:d1p1_029
-@en Perhaps I should have found that a little stranger than I did.
-@ja あのとき、もう少し不思議に思うべきだったのかもしれない。
+계약서 어디에도, 그 이유는 적혀 있지 않았다. #id:d1p1_029
+@en Nowhere in the contract was there any reason given.
+@ja 契約書のどこにも、その理由は書かれていなかった。
 통보를 읽는 동안, 왼쪽 손바닥의 오래된 흉터가 이유 없이 욱신거렸다. #id:d1p1_046
 @en While I read the message, the old scar on my left palm throbbed for no reason.
 @ja 通知を読んでいるあいだ、左の手のひらの古い傷痕が、わけもなく疼いた。
@@ -240,12 +240,12 @@ do Stage.nvl_page()
 책상 서랍에는 내가 쓰는 브랜드의 연필이 새것으로 한 다스 들어 있었다. 나는 그 이름을 서류 어디에도 적은 적이 없다. #id:d1p1_219
 @en In the desk drawer was a dozen new pencils of the brand I use. I had never written that name on any form.
 @ja 机の引き出しには、私が使っている銘柄の鉛筆が新品で一ダース入っていた。その名前を書類のどこにも書いたことはない。
-커튼은 옅은 회청색이었다. 내가 제일 좋아하는 색. 그것도, 누구에게 말한 적이 없었다. #id:d1p1_052
-@en The curtains were a pale blue-grey. My favourite colour. That, too, I had never told anyone.
-@ja カーテンは淡い青灰色だった。私のいちばん好きな色。それも、誰にも話したことはなかった。
-연구소의 복지가 좋은 거라고, 나는 생각하기로 했다. 그렇게 생각하지 않으면, 그 방에서 잠들 수 없을 것 같았다. #id:d1p1_053
-@en Good staff benefits, I decided. If I didn't decide that, I didn't think I could sleep in that room.
-@ja 研究所の福利厚生がいいのだと、私は思うことにした。そう思わなければ、あの部屋で眠れそうになかった。
+커튼은 옅은 회청색이었다. 내가 제일 좋아하는 색이었다. 그 색을 누구에게 말한 적은 없었다. #id:d1p1_052
+@en The curtains were a pale blue-grey. My favourite colour. I had never told anyone that.
+@ja カーテンは淡い青灰色だった。私のいちばん好きな色だった。その色を誰かに話したことはなかった。
+연필과 커튼은 그대로 두었다. 첫날 밤, 그 방에서 잠이 들었다. #id:d1p1_053
+@en I left the pencils and the curtains as they were. The first night, I slept in that room.
+@ja 鉛筆もカーテンも、そのままにしておいた。最初の夜、私はその部屋で眠った。
 그러니 나는 간다. 죽지 않는 남자를 보러. 내가 잃어버린 사흘을 찾으러. #id:d1p1_220
 @en So I go. To see the man who does not die. To find the three days I lost.
 @ja だから私は行く。死なない男に会いに。私が失くした三日間を探しに。

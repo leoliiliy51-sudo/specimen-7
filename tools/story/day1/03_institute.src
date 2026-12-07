@@ -53,15 +53,15 @@ char_warden: 생체 정보를 확인했습니다. 신규 직원 등록을 시작
 char_warden: 저는 B2 관찰 병동 관리 시스템, WARDEN입니다. 앞으로 연구원님의 모든 관찰에 동행합니다. #id:d1p3_009
 @en I am WARDEN, the management system of the B2 Observation Ward. From now on, I will accompany you in every observation.
 @ja 私はB2観察病棟管理システム、WARDENです。今後、研究員様のすべての観察に同行いたします。
-“동행이라니, 감시한다는 뜻인가요?” 나도 모르게 물었다. #id:d1p3_010
-@en “Accompany? You mean watch me?” I asked before I could stop myself.
-@ja 「同行って、監視するという意味ですか？」思わずそう聞いていた。
+“동행이라니, 감시한다는 뜻인가요?” #id:d1p3_010
+@en “Accompany? You mean watch me?”
+@ja 「同行というのは、監視するという意味ですか？」
 char_warden: 기록한다는 뜻입니다. 이 건물에서 일어나는 일은, 전부 기록됩니다. #id:d1p3_011
 @en It means I record. Everything that happens in this building is recorded.
 @ja 記録するという意味です。この建物で起きることは、すべて記録されます。
-그 대답이 위로인지 경고인지, 나는 판단하지 못했다. #id:d1p3_012
-@en I couldn't tell whether the answer was meant as reassurance or a warning.
-@ja その答えが慰めなのか警告なのか、私には判断がつかなかった。
+WARDEN은 그 이상 덧붙이지 않았다. #id:d1p3_012
+@en WARDEN added nothing more.
+@ja WARDENはそれ以上、何も付け加えなかった。
 등 뒤에서 구두 소리가 다가왔다. 서두르지도, 망설이지도 않는 걸음이었다. #id:d1p3_013
 @en Footsteps approached behind me. A stride that neither hurried nor hesitated.
 @ja 背後から革靴の音が近づいてきた。急ぎもせず、ためらいもしない足取りだった。
@@ -69,9 +69,9 @@ join char_graves (blank) center [animation="fade in up" length="0.6"]
 회색 머리를 빗어 넘긴 남자였다. 그가 다가오자, 주위의 직원들이 조금씩 걸음을 비켰다. #id:d1p3_014
 @en A man with grey hair combed straight back. As he came closer, the staff around us stepped quietly out of his way.
 @ja 灰色の髪を撫でつけた男だった。彼が近づくと、周りの職員たちが少しずつ道を空けた。
-그레이브스 소장. 연구소 홈페이지의 사진으로만 본 얼굴이었다. 실물은 사진보다 더 차가웠다. #id:d1p3_015
-@en Director Graves. I had only ever seen his face in a photo on the institute's website. In person he was colder than the photo.
-@ja グレイヴス所長。研究所のウェブサイトの写真でしか見たことのない顔だった。実物は写真よりも冷たかった。
+그레이브스 소장. 연구소 홈페이지의 사진으로만 본 얼굴이었다. #id:d1p3_015
+@en Director Graves. I had only ever seen his face in a photo on the institute’s website.
+@ja グレイブス所長。研究所のホームページの写真でしか見たことのない顔だった。
 그는 인사도 없이 단말기 화면을 내려다보았다. 공란으로 남은 칸이 하나 있었다. #id:d1p3_016
 @en He looked down at the terminal without a greeting. One field was still blank.
 @ja 彼は挨拶もなく端末の画面を見下ろした。空欄がひとつ残っていた。
@@ -115,21 +115,21 @@ char_graves: 좋은 대답이야. 이 층에서 그 이상을 바라는 사람�
 char_graves (blank): 그 이상의 이유는, 없나. #id:d1p3_126
 @en There's no reason beyond that?
 @ja それ以上の理由は、ないのかね。
-“없습니다.” #id:d1p3_127
-@en “None.”
-@ja 「ありません」
-거짓말이었다. 공고에 실린 흐릿한 사진 한 장. 그 손의 엄지 아래에, 내 왼손과 똑같은 흉터가 있었다. #id:d1p3_201
-@en It was a lie. The one blurred photo in the job notice. Under the thumb of that hand was a scar exactly like the one on my left hand.
-@ja 嘘だった。募集告知に載っていた、ぼやけた写真一枚。その手の親指の下に、私の左手と同じ傷痕があった。
+“…….” #id:d1p3_127
+@en “……”
+@ja 「……」
+공고에 실린 흐릿한 사진 한 장. 그 손의 엄지 아래에, 내 왼손과 똑같은 흉터가 있었다. #id:d1p3_201
+@en The one blurred photo in the job notice. Under the thumb of that hand was a scar exactly like the one on my left hand.
+@ja 募集に載っていた、ぼやけた写真が一枚。その手の親指の下に、私の左手と同じ傷跡があった。
 char_graves (blank): 그렇군. 사흘을 넘기면, 7호에 관한 건 전부 보여 주지. 자네가 보고 싶은 것까지. #id:d1p3_128
 @en I see. Last past three days, and I'll show you everything about No. 7. Even what you want to see.
 @ja そうか。三日を越えたら、七号のことはすべて見せてやろう。君が見たいものまでな。
 조건이었다. 그리고 소장은, 내가 무엇을 보고 싶어 하는지 이미 아는 사람처럼 말했다. #id:d1p3_129
 @en It was a condition. And the director spoke as if he already knew what I wanted to see.
 @ja 条件だった。そして所長は、私が何を見たがっているのかすでに知っている人のように言った。
-나는 서명란에 손가락을 댔다. 손끝이 조금 떨렸지만, 망설이지는 않았다. #id:d1p3_028
-@en I touched my finger to the signature field. My fingertip trembled a little, but I didn't hesitate.
-@ja 私は署名欄に指を置いた。指先が少し震えたが、ためらいはしなかった。
+나는 서명란에 손가락을 댔다. #id:d1p3_028
+@en I touched my finger to the signature field.
+@ja 私は署名欄に指を当てた。
 char_graves (blank): 솔직히 말하지. 자네 경력으로는 원래 이 자리에 앉을 수 없었네. 지원자는 마흔 명이 넘었어. #id:d1p3_109
 @en I'll be frank. With your record, you wouldn't normally be sitting in this chair. There were over forty applicants.
 @ja 率直に言おう。君の経歴なら、本来この席には座れなかった。応募者は四十人を超えていたよ。
@@ -207,9 +207,9 @@ char_graves (blank): 그리고 하나 더. 이건 규칙이 아니라 조언일�
 char_graves (displeased): 표본이 하는 말을 믿지 말게. 그것이 무슨 말을 하든. #id:d1p3_043
 @en Don't believe what the specimen tells you. Whatever it says.
 @ja 標本の言うことを信じるな。何を言われてもだ。
-믿지 말라는 말을, 소장은 마치 날씨 이야기처럼 했다. 그 말이 이 방에서 가장 무겁게 들렸다. #id:d1p3_130
-@en The director said not to believe it as if he were talking about the weather. It was the heaviest thing anyone said in that room.
-@ja 信じるな、という言葉を、所長はまるで天気の話でもするように口にした。それがこの部屋で一番重く響いた。
+믿지 말라는 말을, 소장은 날씨 이야기처럼 했다. #id:d1p3_130
+@en The director said not to believe it as if he were talking about the weather.
+@ja 信じるなという言葉を、所長は天気の話のように口にした。
 char_warden: 덧붙여, 관찰 프로토콜을 안내합니다. #id:d1p3_044
 @en In addition, I will outline the observation protocol.
 @ja 補足として、観察プロトコルをご案内します。
@@ -274,9 +274,9 @@ char_warden: 그리고 오늘 오전 6시 정각부터, 표본은 같은 자세�
 char_warden: 확인했습니다. 연관성은, 현재 데이터로는 판단할 수 없습니다. #id:d1p3_058
 @en Noted. With current data, a correlation cannot be determined.
 @ja 確認しました。関連性は、現在のデータでは判断できません。
-우연이다. 우연이어야 했다. 나는 출입 카드를 쥔 손에 조금 더 힘을 주었다. #id:d1p3_059
-@en A coincidence. It had to be. I gripped the card in my hand a little harder.
-@ja 偶然だ。偶然でなければならなかった。私は入館カードを握る手に、少しだけ力を込めた。
+6시 정각. 나는 출입 카드를 내려다보았다. #id:d1p3_059
+@en Six o’clock exactly. I looked down at my access card.
+@ja 六時ちょうど。私は入館カードを見下ろした。
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
 엘리베이터가 지하 2층에 멈추자 공기가 차가워졌다. 벽을 따라 늘어선 수조 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
 @en The air turned cold as the lift stopped at B2. In the tanks along the walls, nameless things watched me.

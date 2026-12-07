@@ -35,9 +35,9 @@ char_rete: 좋은 아침입니다, {mc_ad}. #id:d1o016
 목소리는 유리벽 위쪽의 스피커에서 나왔다. 기계를 한 번 거쳤는데도, 이상하리만치 가까이서 들렸다. #id:d1p4_009
 @en His voice came from a speaker above the glass. Even after passing through a machine, it sounded strangely close.
 @ja 声はガラスの壁の上のスピーカーから聞こえた。機械を一度通しているのに、不思議なほど近くで聞こえた。
-나는 콘솔의 통화 버튼을 눌렀다. 첫마디를 몇 번이나 연습했는데, 하나도 떠오르지 않았다. #id:d1p4_010
-@en I pressed the console's intercom button. I had rehearsed my first words many times, and not one of them came back to me.
-@ja 私はコンソールの通話ボタンを押した。最初の一言を何度も練習してきたのに、ひとつも思い出せなかった。
+나는 콘솔의 통화 버튼을 눌렀다. #id:d1p4_010
+@en I pressed the console’s intercom button.
+@ja 私はコンソールの通話ボタンを押した。
 “오늘부터 당신의 관찰을 맡게 된 연구원입니다.” #id:d1p4_011
 @en “I'm the researcher who will be in charge of observing you from today.”
 @ja 「今日からあなたの観察を担当する研究員です」
@@ -125,15 +125,15 @@ char_warden: 연구원님. 관찰 프로토콜에 따라, 첫 관찰 세션을 �
 나도 모르게 내 왼손을 쥐었다. 같은 자리에, 같은 모양의 흉터가 있었다. #id:d1p4_104
 @en Without meaning to, I closed my left hand. In the same place, I had a scar of the same shape.
 @ja 思わず自分の左手を握りしめた。同じ場所に、同じ形の傷痕があった。
-우연이다. 손바닥은 누구나 다치는 곳이니까. 나는 그 사실을, 관찰 일지에 적지 않았다. #id:d1p4_105
-@en A coincidence. Everyone hurts their palms. I didn't write that down in the observation log.
-@ja 偶然だ。手のひらは誰でも怪我をする場所だから。私はそのことを、観察日誌には書かなかった。
+같은 자리, 같은 모양. 나는 그 사실을 아직 관찰 일지에 적지 않았다. #id:d1p4_105
+@en The same place, the same shape. I had not yet written that in the observation log.
+@ja 同じ場所、同じ形。私はそのことを、まだ観察日誌に書いていなかった。
 그는 내가 주먹 쥔 손을 내려다보았다. 그리고 천천히, 유리에서 손을 떼었다. 무언가를 확인했다는 듯이. #id:d1p4_106
 @en He looked down at my clenched hand. Then, slowly, he took his own away from the glass. As though he had confirmed something.
 @ja 彼は私の握った手を見下ろした。それからゆっくりと、ガラスから手を離した。何かを確かめたとでもいうように。
-관찰하는 건 나였다. 그런데 사십 분쯤 지났을 때, 나는 그 사실이 잘 믿기지 않기 시작했다. #id:d1p4_027
-@en I was the one doing the observing. But after forty minutes or so, I began to find that hard to believe.
-@ja 観察しているのは私のほうだった。けれど四十分ほど経った頃、私はその事実がうまく信じられなくなり始めた。
+관찰하는 건 나였다. 사십 분쯤 지났을 때, 그는 여전히 나를 보고 있었다. #id:d1p4_027
+@en I was the one doing the observing. Forty minutes or so in, he was still watching me.
+@ja 観察しているのは私だった。四十分ほど経っても、彼はまだ私を見ていた。
 그 시선을 어떻게 받아야 할까. #id:d1p4_028
 @en How should I meet that gaze?
 @ja あの視線を、どう受け止めればいい。
@@ -182,9 +182,9 @@ char_warden: 기침 한 번, 한숨 한 번, 펜을 내려놓는 소리 한 번.
 [i]딩.[/i] 급식구 옆의 작은 불이 켜졌다. 배식 카트가 레일을 따라 내 쪽 벽 안으로 들어와 멈췄다. #id:d1p4_040
 @en [i]Ding.[/i] The small light beside the feeding hatch came on. A meal cart slid along a rail into the wall on my side and stopped.
 @ja [i]ポーン。[/i]給食口の横の小さなランプが点いた。配膳カートがレールに沿ってこちら側の壁の中に入り、止まった。
-식판 위에는 회색 영양 블록 두 개와, 물 한 컵. 사람의 식사라기보다는, 사육에 가까웠다. #id:d1p4_041
-@en On the tray, two grey nutrient blocks and a cup of water. Less like a meal for a person than feed.
-@ja トレーの上には灰色の栄養ブロックが二つと、水が一杯。人の食事というより、飼育に近かった。
+식판 위에는 회색 영양 블록 두 개와, 물 한 컵. #id:d1p4_041
+@en On the tray, two grey nutrient blocks and a cup of water.
+@ja トレーの上には、灰色の栄養ブロックが二つと、水が一杯。
 첫 돌봄이다. 아침 식사를 어떻게 줄까. #id:d1o018
 @en The first care of the day. How should I give him his breakfast?
 @ja 最初の世話だ。朝食をどう渡そう。
@@ -243,9 +243,9 @@ char_rete (blank): 식은 커피 향이 납니다. 설탕도 우유도 없이. �
 char_rete (sad): 혼자 드셨겠지요. 탄 토스트 반쪽. 나머지는 버리셨지요. #id:d1p4_053
 @en You ate alone, I imagine. Half a slice of burnt toast. The rest you threw away.
 @ja おひとりで召し上がったのでしょう。焦げたトーストを半分。残りは捨てられましたね。
-등줄기가 서늘해졌다. 그건 오늘 아침, 아무도 없는 내 부엌에서만 일어난 일이었다. #id:d1p4_054
-@en A chill ran down my spine. That had happened only this morning, in my kitchen, with no one else there.
-@ja 背筋が冷たくなった。それは今朝、誰もいない私の台所でだけ起きたことだった。
+그건 오늘 아침, 아무도 없는 내 부엌에서만 일어난 일이었다. #id:d1p4_054
+@en That had happened only this morning, in my kitchen, with no one else there.
+@ja それは今朝、誰もいない私の台所でだけ起きたことだった。
 “…버린 건, 어떻게 알았어요?” #id:d1p4_055
 @en “…How did you know I threw it away?”
 @ja 「……捨てたって、どうしてわかったんですか？」
@@ -264,9 +264,9 @@ char_rete (smile): 손목 안쪽에 커피 얼룩이 있습니다. 쓰레기통 
 char_rete (smile): 내일은, 드시고 오세요. {mc_ad}(이)가 배고프신 건 싫습니다. #id:d1p4_060
 @en Tomorrow, please eat before you come. I don't like it when you're hungry, {mc_ad}.
 @ja 明日は、召し上がってからいらしてください。{mc_ad}がお腹を空かせているのは嫌です。
-걱정이었다. 표본이, 담당 연구원의 아침밥을 걱정하고 있었다. 우스운 일이었다. 웃음은 나오지 않았다. #id:d1p4_061
-@en It was concern. A specimen worrying about his researcher's breakfast. It was absurd. I didn't laugh.
-@ja 心配だった。標本が、担当研究員の朝食を心配している。おかしな話だった。笑いは出なかった。
+표본이, 담당 연구원의 아침밥을 걱정하고 있었다. #id:d1p4_061
+@en The specimen was worrying about his researcher’s breakfast.
+@ja 標本が、担当研究員の朝食を心配していた。
 char_warden: 기록합니다. 표본, 식사 완료. 섭취량 100퍼센트. 석 달 만의 최고 수치입니다. #id:d1p4_062
 @en Recording. Specimen meal complete. Intake: one hundred percent. The highest figure in three months.
 @ja 記録します。標本、食事完了。摂取量百パーセント。この三か月で最高の数値です。
@@ -279,9 +279,9 @@ char_warden: 전임자의 담당 기간 사흘간, 섭취량은 0퍼센트였습
 사흘 동안 아무것도 먹지 않던 것이, 오늘은 한 조각도 남기지 않았다. 달라진 건 담당자 한 명뿐이다. #id:d1p4_124
 @en For three days it had eaten nothing, and today it hadn't left a crumb. The only thing that had changed was the person in charge.
 @ja 三日間何も口にしなかったものが、今日はひとかけらも残さなかった。変わったのは担当者ひとりだけだ。
-나는 그 사실을 기록하면서, 손끝이 조금 차가워지는 것을 느꼈다. #id:d1p4_125
-@en As I recorded the fact, I felt my fingertips go a little cold.
-@ja その事実を記録しながら、指先が少し冷たくなるのを感じた。
+나는 그 사실을 기록했다. #id:d1p4_125
+@en I recorded the fact.
+@ja 私はその事実を記録した。
 유리 너머의 그는, 빈 식판을 무릎 위에 올려놓은 채 나를 보고 있었다. 칭찬을 기다리는 아이처럼. 혹은, 아이를 기다리는 무언가처럼. #id:d1p4_065
 @en Behind the glass, he sat with the empty tray on his knees, watching me. Like a child waiting to be praised. Or like something waiting for a child.
 @ja ガラスの向こうの彼は、空のトレーを膝に載せたまま私を見ていた。褒められるのを待つ子どものように。あるいは、子どもを待つ何かのように。

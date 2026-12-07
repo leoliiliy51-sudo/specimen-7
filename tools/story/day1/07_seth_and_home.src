@@ -48,9 +48,9 @@ char_seth (smile): 문으로요. 대부분의 문은, 정중하게 부탁하면 
 char_seth (sly): 게다가 저는 후원자니까요. 이 연구소의 지하에 있는 것에, 꽤 많은 돈을 냈답니다. #id:d1p7_013
 @en Besides, I'm a patron. I've paid a great deal of money for what's in this institute's basement.
 @ja それに僕は後援者ですから。この研究所の地下にあるものに、かなりのお金を出したんですよ。
-지하. 그 단어에, 등이 서늘해졌다. #id:d1p7_014
-@en The basement. At that word, a chill ran down my back.
-@ja 地下。その言葉に、背中が冷たくなった。
+지하. 그는 그 단어를 아무렇지 않게 말했다. #id:d1p7_014
+@en The basement. He said the word as if it were nothing.
+@ja 地下。彼はその言葉を、何でもないことのように口にした。
 char_seth (sly): 고향 강가의 비 냄새는 아직 기억나요? 볕 좋은 여름이었는데, 사흘 내내 비가 왔었죠. #id:d1o041
 @en Do you still remember the smell of rain by the river back home? Such a sunny summer, and yet it rained for three days straight.
 @ja 故郷の川辺の雨の匂いは、まだ覚えていますか？よく晴れた夏だったのに、三日間ずっと雨でしたね。
@@ -116,9 +116,9 @@ char_seth (smile): 별것 아니에요. 꿀이랑, 약초 조금. 그게 전부�
 	char_seth (smile): 마시게 할지 말지는, {mc_seth}이 정하세요. 저는 강요하지 않아요. 단 한 번도. #id:d1p7_028
 	@en Whether he drinks it is for you to decide, {mc_seth}. I never force anyone. Not once.
 	@ja 飲ませるかどうかは、{mc_seth}が決めてください。僕は強要しませんよ。ただの一度も。
-	시계는 움직이지 않았다. 그게 더 무서웠다. #id:d1p7_029
-	@en The watches didn't move. Somehow that frightened me more.
-	@ja 時計は動かなかった。それが余計に怖かった。
+	시계는 움직이지 않았다. #id:d1p7_029
+	@en The watches didn’t move.
+	@ja 時計は動かなかった。
 - “필요 없어요.” 손을 거둔다 #id:d1p7_c02
 @en “I don't need it.” Pull my hand back
 @ja 「いりません」手を引っ込める
@@ -188,9 +188,9 @@ char_seth (grin): 저녁 식사, 어때요? 아직 시간 있어요. #id:d1o045
 	char_seth (grin): 장소는 걱정 마세요. 제가 찾아갈 테니까. 언제나 그렇듯이. #id:d1p7_042
 	@en Don't worry about where. I'll come and find you. I always do.
 	@ja 場所はご心配なく。僕のほうから伺いますから。いつものように。
-	약속을 해 버렸다. 그런데 그가 왜 오늘이 아니라 내일이라고 했는지, 나는 묻지 않았다. #id:d1p7_043
-	@en I had made a promise. And I never asked why he said tomorrow instead of tonight.
-	@ja 約束してしまった。けれど、なぜ彼が今夜ではなく明日と言ったのか、私は尋ねなかった。
+	그가 왜 오늘이 아니라 내일이라고 했는지, 나는 묻지 않았다. #id:d1p7_043
+	@en I didn’t ask why he said tomorrow instead of tonight.
+	@ja なぜ今日ではなく明日なのか、私は訊かなかった。
 - “오늘은 이만 가 볼게요.” 거절한다 #id:d1c014
 @en “I should be going.” Decline
 @ja 「今日はこれで失礼します」断る
@@ -267,18 +267,18 @@ leave --All-- [animation="fade out" length="0.5"]
 “지하에서 일한다면서요. 거기 사람들, 오래 못 버틴대. 그 남자가 쳐다보지도 않는다고.” #id:d1p7_205
 @en “They say you work in the basement. Folks down there never last, they say. That man won't even look at them.”
 @ja 「地下で働いてるんだって？あそこの人たち、長く続かないって。あの男が見向きもしないからって」
-“…저는 봐요. 계속.” 말해 놓고, 왜 그렇게 말했는지 알 수 없었다. #id:d1p7_206
-@en “…He looks at me. The whole time.” I said it before I knew why.
-@ja 「……私のことは見ます。ずっと」口にしてから、なぜそう言ったのか分からなかった。
+나는 냄비를 받아 들고, 대답하지 않았다. #id:d1p7_206
+@en I took the pot from her and didn’t answer.
+@ja 私は鍋を受け取り、答えなかった。
 아주머니는 잠시 나를 보더니, 국이 식기 전에 먹으라는 말만 남기고 돌아갔다. #id:d1p7_207
 @en She looked at me for a moment, then left with nothing but an order to eat before it got cold.
 @ja おばさんは少し私を見つめてから、冷めないうちに食べなさいとだけ言って帰っていった。
 국을 몇 숟가락 떠먹었다. 따뜻했다. 그런데 세 숟가락째에서 손이 멈췄다. #id:d1p7_091
 @en I ate a few spoonfuls of soup. It was warm. On the third spoonful my hand stopped.
 @ja スープを何さじか口に運んだ。温かかった。三さじ目で、手が止まった。
-내가 볼 때까지 식판에 손대지 않던 하얀 손가락이 떠올랐다. 고개를 저어 그 얼굴을 지웠다. #id:d1p7_092
-@en The white fingers that wouldn't touch the tray until I looked came back to me. I shook my head to erase that face.
-@ja 私が見るまで食器に触れなかった白い指が浮かんだ。首を振って、その顔を消した。
+내가 볼 때까지 식판에 손대지 않던 하얀 손가락이 떠올랐다. #id:d1p7_092
+@en The white fingers that wouldn’t touch the tray until I looked came back to me.
+@ja 私が見るまで食器に触れなかった、白い指が浮かんだ。
 창밖의 비는 그칠 기미가 없었다. 이런 밤이면 늘 같은 꿈을 꾼다. 비와 강, 그리고 이름을 부르는 소년의 목소리. #id:d1p7_208
 @en Beyond the window the rain showed no sign of stopping. On nights like this I always have the same dream. Rain, a river, and a boy's voice calling a name.
 @ja 窓の外の雨は、やむ気配がなかった。こんな夜は、いつも同じ夢を見る。雨と川と、名前を呼ぶ少年の声。
@@ -323,9 +323,9 @@ leave --All-- [animation="fade out" length="0.5"]
 기억을 찾으려고 이 일을 시작했다. 그런데 오늘, 그 기억을 쥔 사람이 둘이나 나타났다. 하나는 거짓말을 못 하고, 하나는 거짓말만 한다. #id:d1p7_213
 @en I took this job to find my memory. And today, two people holding it appeared. One cannot lie. The other does little else.
 @ja 記憶を探すためにこの仕事を始めた。なのに今日、その記憶を握る者がふたりも現れた。ひとりは嘘をつけず、ひとりは嘘ばかりつく。
-묻고 싶은 것은 산더미였다. 나를 아느냐고. 그 여름에 무슨 일이 있었느냐고. 오늘은 묻지 못했다. 아니, 묻지 않았다. #id:d1p7_076
-@en There were mountains of things I wanted to ask. Whether he knew me. What happened that summer. Today I couldn't. No — I didn't.
-@ja 聞きたいことは山ほどあった。私を知っているのか。あの夏に何があったのか。今日は聞けなかった。いや、聞かなかった。
+묻고 싶은 것은 산더미였다. 나를 아느냐고. 그 여름에 무슨 일이 있었느냐고. 오늘은 묻지 않았다. #id:d1p7_076
+@en There were mountains of things I wanted to ask. Whether he knew me. What happened that summer. Today I didn’t ask.
+@ja 訊きたいことは山ほどあった。私を知っているのか。あの夏に何があったのか。今日は訊かなかった。
 “내일은 물어볼 거야.” 혼잣말을 하고 가방을 열었을 때, 관찰용 태블릿이 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
 @en “Tomorrow I'll ask.” I said it to no one and opened my bag, and found my observation tablet was gone. I had left it in the observation room.
 @ja 「明日は聞く」とひとりごちて鞄を開けたとき、観察用のタブレットがないことに気づいた。観察室に置いてきたのだ。
@@ -355,9 +355,9 @@ leave --All-- [animation="fade out" length="0.5"]
 	침대에 누워 눈을 감았다. 내일 아침, 소장보다 먼저 가면 된다. #id:d1p7_081
 	@en I lay down on the bed and closed my eyes. Tomorrow morning I'd just get there before the director.
 	@ja ベッドに横になって目を閉じた。明日の朝、所長より先に行けばいい。
-	눈을 감자 유리 너머의 호박색 눈이 떠올랐다. 그 앞에 놓인 내 태블릿과, 내가 적은 모든 것. 결국 나는 코트를 집어 들었다. #id:d1p7_082
-	@en With my eyes shut, the amber eyes beyond the glass rose up. My tablet lying in front of them, and everything I had written. In the end, I picked up my coat.
-	@ja 目を閉じると、ガラスの向こうの琥珀色の目が浮かんだ。その前に置かれた私のタブレットと、私が書いたすべて。結局、私はコートを手に取った。
+	눈을 감고 있을 때, 손목 단말기가 짧게 떨렸다. [i]B2-07 관찰실: 미회수 장비 1건. 담당 연구원 확인 요망.[/i] 나는 코트를 집어 들었다. #id:d1p7_082
+	@en As I lay with my eyes shut, my wrist terminal gave a short buzz. [i]B2-07 observation room: 1 item of equipment not collected. Assigned researcher to confirm.[/i] I picked up my coat.
+	@ja 目を閉じていると、手首の端末が短く震えた。[i]B2-07観察室：未回収の機器1件。担当研究員の確認を要す。[/i]私はコートを手に取った。
 현관에 서서, 아무도 없는 방을 향해 습관처럼 말했다. “다녀올게.” 대답하는 사람은 없었다. #id:d1p7_083
 @en Standing at the door, out of habit I said to the empty room, “I'm heading out.” No one answered.
 @ja 玄関で、誰もいない部屋に向かって癖のように言った。「行ってきます」答える人はいなかった。

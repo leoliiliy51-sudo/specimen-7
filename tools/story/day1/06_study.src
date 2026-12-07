@@ -7,9 +7,9 @@ set {asked_predecessor} = 0
 B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 눈들이, 내 등에 닿았다가 떨어졌다. #id:d1p6_102
 @en The B2 badge was more conspicuous than I'd expected. Eyes watched me through gaps in doorways, touched my back, and fell away.
 @ja B2の入館証は思ったより目立った。扉の隙間から私を見る目が、背中に触れては離れていった。
-하루 종일 누군가에게 보여졌는데, 이 층의 시선은 전혀 달랐다. 그의 시선에는 적어도, 두려움이 없었다. #id:d1p6_103
-@en I'd been watched all day, but the eyes on this floor were nothing alike. In his gaze, at least, there had been no fear.
-@ja 一日じゅう誰かに見られていたのに、この階の視線はまるで違った。彼の視線には少なくとも、怯えがなかった。
+하루 종일 누군가에게 보여졌다. 이 층의 시선은, 지하의 시선과 달랐다. #id:d1p6_103
+@en I had been watched all day. The eyes on this floor were not like the eyes below.
+@ja 一日じゅう、誰かに見られていた。この階の視線は、地下の視線とは違った。
 내 연구실은 지상 3층 끝에 있었다. 책상 하나, 모니터 세 대, 그리고 안개에 잠긴 항구가 보이는 좁은 창. #id:d1p6_001
 @en My office was at the far end of the third floor. One desk, three monitors, and a narrow window onto the fog-drowned harbour.
 @ja 私の研究室は地上三階の突き当たりにあった。机がひとつ、モニターが三台、そして霧に沈んだ港が見える細い窓。
@@ -56,9 +56,9 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 	거짓말이었다. 오늘 하루는 특이 사항으로만 이루어져 있었다. 하지만 첫날부터 이상한 보고서를 올리는 연구원이 되고 싶지는 않았다. #id:d1p6_008
 	@en It was a lie. The whole day had been made of nothing but notable observations. But I didn't want to be the researcher who filed a strange report on day one.
 	@ja 嘘だった。今日一日は、特記事項だけでできていた。けれど、初日から奇妙な報告書を上げる研究員にはなりたくなかった。
-	그가 들었다면 뭐라고 했을까. 거짓말을 하지 못하는 사람 앞에서, 나는 너무 쉽게 거짓말을 했다. #id:d1p6_009
-	@en What would he have said, if he'd heard? In front of a man who couldn't lie, I'd lied so easily.
-	@ja 彼が聞いていたら、何と言っただろう。嘘をつけない人の前で、私はあまりにもたやすく嘘をついた。
+	그가 들었다면 뭐라고 했을까. #id:d1p6_009
+	@en What would he have said, if he’d heard?
+	@ja 彼が聞いていたら、何と言っただろう。
 - “표본은 질문에 지체 없이, 일관되게 답한다. 거짓을 말하는 징후 없음.” #id:d1p6_c02
 @en “The specimen answers questions without hesitation and consistently. No sign of deception.”
 @ja 「標本は質問に遅滞なく、一貫して答える。虚偽の兆候なし」
@@ -195,9 +195,9 @@ char_warden: 열람 가능한 항목만 표시합니다. #id:d1p6_040
 [i]표본은 나에게 아무것도 묻지 않는다. 그는 다른 누군가를 기다리고 있다.[/i] #id:d1p6_043
 @en [i]The specimen asks me nothing. He is waiting for someone else.[/i]
 @ja [i]標本は私に何も聞かない。彼は誰か別の人を待っている。[/i]
-등 뒤가 서늘해졌다. 오늘 그는, 나에게 질문을 했다. #id:d1p6_044
-@en A chill ran down my back. Today, he had asked me a question.
-@ja 背筋が冷たくなった。今日、彼は私に質問をした。
+오늘 그는, 나에게 질문을 했다. #id:d1p6_044
+@en Today, he had asked me a question.
+@ja 今日、彼は私に質問をした。
 “나머지 기록은?” #id:d1p6_045
 @en “And the rest of the record?”
 @ja 「残りの記録は？」
@@ -230,9 +230,9 @@ if {research} >= 4:
 	char_graves (blank): 숫자가 좋군. 깔끔해. 이 일에 필요한 건 숫자야. 감정은 숫자가 되지 않으니까. #id:d1p6_052
 	@en Good numbers. Clean. Numbers are what this job needs. Feelings don't turn into numbers.
 	@ja 数字がいいな。きれいだ。この仕事に必要なのは数字だよ。感情は数字にならんからな。
-	칭찬이었다. 그런데 이상하게, 기쁘지 않았다. #id:d1p6_053
-	@en It was praise. And yet, strangely, it didn't please me.
-	@ja 褒め言葉だった。なのに不思議と、嬉しくはなかった。
+	칭찬이었다. #id:d1p6_053
+	@en It was praise.
+	@ja 褒め言葉だった。
 else:
 	char_graves (displeased): ‘연구원의 얼굴을 보았다’라. 이건 보고서가 아니라 일기야. #id:d1p6_054
 	@en “Watched the researcher's face.” That's not a report. It's a diary.
@@ -247,9 +247,9 @@ if {reported_cure} == 1:
 	char_graves (displeased): 이 줄은 지우게. #id:d1p6_057
 	@en Delete this line.
 	@ja この行は消したまえ。
-	“하지만 그는, 거짓말을 하지 않아요. 심박 기록도—” #id:d1p6_058
-	@en “But he doesn't lie. The heart-rate record shows—”
-	@ja 「でも彼は、嘘をつきません。心拍の記録も――」
+	“…심박 기록은 첨부해 두었습니다.” #id:d1p6_058
+	@en “…I’ve attached the heart-rate record.”
+	@ja 「……心拍の記録は添付してあります」
 	char_graves (displeased): 세 번째 규칙을 벌써 잊었나. 표본의 말을 믿지 말 것. #id:d1p6_059
 	@en Have you already forgotten the third rule? Do not believe what the specimen says.
 	@ja もう三つ目の規則を忘れたのかね。標本の言葉を信じないこと。
@@ -263,9 +263,9 @@ if {reported_cure} == 1:
 char_graves (blank): 하나만 기억하게. 7호는 이 연구소가 가진 것 중 가장 값비싼 자산이야. 이 건물을 통째로 팔아도 그 값은 안 나오지. #id:d1p6_112
 @en Remember one thing. No. 7 is the most valuable asset this institute owns. Sell this whole building and you still wouldn't cover his price.
 @ja ひとつだけ覚えておきたまえ。七号はこの研究所が持つ中で最も高価な資産だ。この建物を丸ごと売っても、その値には届かん。
-자산. 아침에는 표본, 오후에는 보존, 그리고 이제는 자산. 그를 부르는 단어들 가운데, 사람을 가리키는 것은 하나도 없었다. #id:d1p6_113
-@en Asset. Specimen in the morning, preservation in the afternoon, and now an asset. Not one of the words they used for him referred to a person.
-@ja 資産。朝は標本、午後は保存、そして今度は資産。彼を指す言葉のどれひとつとして、人を指すものはなかった。
+자산. 아침에는 표본, 오후에는 보존, 그리고 이제는 자산. 그를 부르는 단어가, 하루 사이에 셋이 되었다. #id:d1p6_113
+@en Asset. Specimen in the morning, preservation in the afternoon, and now an asset. In a single day, the words for him had become three.
+@ja 資産。朝は標本、午後は保存、そして今は資産。彼を呼ぶ言葉が、一日で三つになった。
 char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 상대하지 말게. 요즘 로비에 허가 없는 잡상인이 드나든다는 보고가 있어. #id:d1p6_114
 @en And if a stranger speaks to you on your way out, don't engage. There have been reports of unlicensed pedlars wandering into the lobby lately.
 @ja それから、帰り道で見知らぬ者に話しかけられても相手にするな。最近、許可のない物売りがロビーに出入りしているという報告がある。
@@ -295,9 +295,9 @@ char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 �
 	char_graves (blank): 그리고 사흘째 아침, 그는 사직서를 냈지. 이유는 쓰지 않았어. #id:d1p6_067
 	@en And on the morning of the third day, he handed in his resignation. He didn't give a reason.
 	@ja そして三日目の朝、彼は辞表を出した。理由は書いていなかった。
-	아무 일도 없었다. 그게 사람을 사흘 만에 무너뜨렸다. 나는 그 말을 이해할 수 있을 것 같았다. 그래서 더 무서웠다. #id:d1p6_068
-	@en Nothing had happened. And that had broken a man in three days. I thought I could understand it. That was what frightened me.
-	@ja 何も起きなかった。それが、人を三日で壊した。その意味が分かる気がした。だからこそ、怖かった。
+	아무 일도 없었다. 그게 사람을 사흘 만에 무너뜨렸다. #id:d1p6_068
+	@en Nothing had happened. And that had broken a man in three days.
+	@ja 何も起きなかった。それが、人を三日で壊した。
 	char_graves (displeased): 자네 이름은, 지키게. #id:d1p6_069
 	@en Keep your name to yourself.
 	@ja 君の名前は、守りたまえ。
@@ -324,9 +324,9 @@ leave char_graves [animation="fade out" length="0.4"]
 그 병을 낫게 하는 방법도 압니다. 그 목소리가, 지워진 줄보다도 선명하게 남아 있었다. #id:d1p6_122
 @en I also know how to cure it. That voice remained clearer than any deleted line.
 @ja あの病を治す方法も、知っています。その声が、消された行よりもはっきりと残っていた。
-거짓말을 하지 못하는 남자. 믿지 말라는 규칙. 둘 중 하나는 틀렸다. 그리고 나는, 어느 쪽이 틀렸는지 이미 알고 있는 것 같았다. #id:d1p6_123
-@en A man who couldn't lie. A rule that said not to believe him. One of the two was wrong. And I felt I already knew which.
-@ja 嘘をつけない男。信じるなという規則。どちらかが間違っている。そして私は、どちらが間違っているのか、もう分かっている気がした。
+거짓말을 하지 못하는 남자. 믿지 말라는 규칙. 둘 중 하나는 틀렸다. #id:d1p6_123
+@en A man who couldn’t lie. A rule that said not to believe him. One of the two was wrong.
+@ja 嘘をつけない男。信じるなという規則。どちらかが間違っている。
 창밖의 안개가 짙어지고 있었다. 항구의 불빛이 하나둘 번지기 시작했다. #id:d1p6_073
 @en The fog outside the window was thickening. One by one, the harbour lights began to blur.
 @ja 窓の外の霧が濃くなっていた。港の灯りが、ひとつ、またひとつとにじみはじめた。

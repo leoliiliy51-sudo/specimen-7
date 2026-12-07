@@ -148,9 +148,9 @@ do Stage.nvl_page()
 [i]{mc_she}(은)는 “연구원이 되고 싶어. 아무도 못 고치는 병을 고치는.” 이라고 말했다. 나는 그 말을 백 번 적었다.[/i] #id:d1p8_073
 @en [i]{mc_She} said, “I want to be a researcher. One who cures what no one else can.” I wrote it down a hundred times.[/i]
 @ja [i]{mc_she}は「研究員になりたい。誰にも治せない病気を治せる」と言った。僕はその言葉を百回書いた。[/i]
-숨을 쉬는 걸 잊고 있었다. 혼자 옥상에서 별을 세던 밤. 그건, 분명히 내가 기억하는 밤이었다. #id:d1p8_074
-@en I had forgotten to breathe. The night I counted stars alone on the rooftop. That one, I definitely remembered.
-@ja 息をするのを忘れていた。ひとりで屋上の星を数えた夜。それは確かに、私が覚えている夜だった。
+혼자 옥상에서 별을 세던 밤. 그건, 분명히 내가 기억하는 밤이었다. #id:d1p8_074
+@en The night I counted stars alone on the rooftop. That one, I definitely remembered.
+@ja ひとり屋上で星を数えた夜。それは、確かに私が覚えている夜だった。
 do Stage.nvl_page()
 페이지를 넘길 때마다, 내가 있었다. 학교에 가는 나. 이사하는 나. 연구소 문 앞에 선 나. #id:d1n014
 @en Every page I turned, there I was. Me going to school. Me moving house. Me standing at the institute's door.
@@ -168,9 +168,9 @@ do Stage.nvl_page()
 [i]그래서, 나를 이곳에 두었다.[/i] #id:d1p8_034
 @en [i]So I put myself here.[/i]
 @ja [i]だから、僕は自分をここに置いた。[/i]
-한 줄 아래에는 숫자들이 빼곡했다. 하루에 하나씩 그은 선. 나는 그 선을 세지 않았다. 세고 싶지 않았다. #id:d1p8_035
-@en Below that line the page was crowded with tally marks, one stroke a day. I didn't count them. I didn't want to.
-@ja その一行の下には、数がびっしりと並んでいた。一日にひとつずつ引いた線。私は数えなかった。数えたくなかった。
+한 줄 아래에는 숫자들이 빼곡했다. 하루에 하나씩 그은 선. 나는 그 선을 세지 않았다. #id:d1p8_035
+@en Below that line the page was crowded with tally marks, one stroke a day. I didn’t count them.
+@ja 一行下には数字がびっしりと並んでいた。一日に一本ずつ引いた線。私はその線を数えなかった。
 do Stage.nvl_page()
 마지막 장은 오늘 날짜였다. #id:d1n015
 @en The last page was dated today.
@@ -200,9 +200,9 @@ char_rete (eerie): 읽으셨군요, {mc_ad}. #id:d1o054
 비상등의 붉은빛이 그의 흰 머리카락을 물들이고 있었다. 호박색 눈만이, 어둠 속에서 젖은 듯 빛났다. #id:d1p8_038
 @en The red emergency light stained his white hair. Only his amber eyes shone in the dark, as if wet.
 @ja 非常灯の赤い光が、彼の白い髪を染めていた。琥珀色の目だけが、闇の中で濡れたように光っていた。
-공책을 쥔 손이 떨렸다. 놓으려 했지만, 손가락이 말을 듣지 않았다. #id:d1p8_039
-@en The hand holding the notebook was shaking. I tried to let go, but my fingers wouldn't obey.
-@ja ノートを握る手が震えていた。離そうとしたのに、指が言うことを聞かなかった。
+공책은 아직 내 손에 들려 있었다. #id:d1p8_039
+@en The notebook was still in my hand.
+@ja ノートは、まだ私の手の中にあった。
 “…이건, 뭐예요?” #id:d1p8_040
 @en “…What is this?”
 @ja 「……これは、何なの？」
@@ -212,18 +212,18 @@ char_rete (smile): 제 관찰 일지입니다. {mc_ad}께서 저를 기록하시
 char_rete (smile): 다만 저는, 조금 더 일찍 시작했을 뿐입니다. #id:d1p8_042
 @en I simply started a little earlier.
 @ja ただ僕は、少しだけ早く始めただけです。
-“일부러 내놓은 거죠. 내가 태블릿을 두고 갈 걸 알고.” #id:d1p8_043
-@en “You put it out on purpose. You knew I'd leave the tablet behind.”
-@ja 「わざと出しておいたのね。私がタブレットを置いていくって知ってて」
+“…이걸, 왜 여기 두었어요?” #id:d1p8_043
+@en “…Why did you leave this here?”
+@ja 「……これを、どうしてここに置いたんですか」
 char_rete (blank): 두고 가신 걸 보고, 치우지 않았을 뿐입니다. #id:d1p8_044
 @en I saw that you had left it, and I simply didn't put it away.
 @ja 置いていかれたのを見て、片付けなかっただけです。
 char_rete (blank): 그리고 제 일지를, 그 옆에 두었습니다. {mc_ad}(이)가 돌아오실 테니까. #id:d1p8_045
 @en And I set my journal beside it. Because you would come back.
 @ja そして僕の日誌を、その隣に置きました。{mc_ad}は戻っていらっしゃるはずでしたから。
-거짓말을 못 하는 입이, 너무도 담담하게 말했다. 그래서 더 소름이 끼쳤다. #id:d1p8_046
-@en The mouth that could not lie said it so calmly. That was what made my skin crawl.
-@ja 嘘のつけない口が、あまりにも淡々と言った。だからこそ、ぞっとした。
+거짓말을 못 하는 입이, 담담하게 말했다. #id:d1p8_046
+@en The mouth that could not lie said it calmly.
+@ja 嘘をつけない口が、淡々と言った。
 천장의 스피커에서, 낮은 전자음이 끼어들었다. #id:d1p8_047
 @en A low electronic tone cut in from the ceiling speaker.
 @ja 天井のスピーカーから、低い電子音が割り込んだ。
