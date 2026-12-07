@@ -9,7 +9,7 @@ extends DialogicLayoutLayer
 ## - choose: the chosen entry flashes LOGGED and slides off as the camera eases back
 
 const ChoiceCard := preload("res://scenes/ui/choices/amour_choice_button.gd")
-const MAX_CHOICES := 4
+const MAX_CHOICES := 8
 ## Vertical centre of the tag column (clear of the textbox at the bottom).
 const COLUMN_Y := 420.0
 const GAP := 18.0
@@ -78,8 +78,10 @@ func _on_question_shown(_info: Dictionary) -> void:
 	# monitors: stretch aspect "expand").
 	var view_w := _root.size.x if _root.size.x > 0.0 else 1920.0
 	var center_x := view_w / 2.0 + 40.0
-	var card_scale := 1.0 if n <= 3 else 0.92
-	var h: float = shown[0].size.y * card_scale
+	# fit the column between the top HUD and the dialogue box (about 90..790 px)
+	var h0: float = shown[0].size.y
+	var card_scale := minf(1.0 if n <= 3 else 0.92, (700.0 - GAP * (n - 1)) / (h0 * n))
+	var h: float = h0 * card_scale
 	var top := COLUMN_Y - (h * n + GAP * (n - 1)) / 2.0
 	for i in n:
 		var card: Button = shown[i]

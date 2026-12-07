@@ -1,5 +1,6 @@
 set {q.stare} = 0
 set {q.sleep} = 0
+set {q.song} = 0
 set {care_touch} = 0
 set {care_blanket} = 0
 set {told_dream} = 0
@@ -12,21 +13,21 @@ char_warden: 질문 세션을 시작합니다. 모든 대화는 기록됩니다.
 char_warden: 안내합니다. 표본과의 대화는 인터폰으로만 가능합니다. 표본이 유리벽에 접촉할 경우, 경고음이 울립니다. #id:d1p5_101
 @en Notice. Conversation with the specimen is possible only through the intercom. If the specimen touches the glass, an alarm will sound.
 @ja ご案内します。標本との会話はインターホンでのみ可能です。標本がガラスの壁に接触した場合、警告音が鳴ります。
-경고음. 그 말을 듣고서야 알았다. 그는 오늘 한 번도 유리에 손을 대지 않았다. 바로 앞에 서 있을 때조차, 손가락 한 마디만큼의 거리를 정확히 남겨 두고. #id:d1p5_102
-@en An alarm. Only on hearing that did I realise: he hadn't touched the glass once today. Even standing right in front of it, he always left exactly a finger's width of space.
-@ja 警告音。それを聞いて初めて気づいた。彼は今日、一度もガラスに触れていない。すぐ目の前に立っている時でさえ、指一本分の距離をきっちり残して。
-마치 그 거리가 규칙이 아니라, 약속이라도 되는 것처럼. #id:d1p5_103
-@en As if that distance weren't a rule but a promise.
-@ja まるでその距離が規則ではなく、約束ででもあるかのように。
+경고음. 그 말을 듣고서야 이상하다는 걸 알았다. 아까 첫 관찰 때 그가 유리에 손바닥을 댔을 때, 경고음은 울리지 않았다. #id:d1p5_102
+@en An alarm. Only on hearing that did something strike me as wrong. This morning, when he laid his palm on the glass, no alarm had sounded.
+@ja 警告音。それを聞いて初めて、おかしいと気づいた。今朝の観察で彼がガラスに手のひらを当てたとき、警告音は鳴らなかった。
+그 뒤로 그는, 바로 앞에 서 있을 때조차 손가락 한 마디만큼의 거리를 정확히 남겨 두었다. 마치 그 거리가 규칙이 아니라, 약속이라도 되는 것처럼. #id:d1p5_103
+@en Since then, even standing right in front of it, he had left exactly a finger's width between himself and the glass. As if that distance weren't a rule but a promise.
+@ja それ以来彼は、すぐ目の前に立っている時でさえ、指一本分の距離をきっちり残していた。まるでその距離が規則ではなく、約束ででもあるかのように。
 버튼을 누르자 패널에 초록 불이 들어왔다. 내 숨소리가 저쪽 스피커로 넘어가는 게, 유리 너머 그의 얼굴에서 먼저 보였다. #id:d1p5_104
 @en When I pressed the button, a green light came on in the panel. I saw it on his face before I heard it: my breathing reaching the speaker on his side.
 @ja ボタンを押すと、パネルに緑の灯りがついた。私の息遣いが向こうのスピーカーに届いたのが、ガラス越しの彼の顔に先に表れた。
 그는 눈을 아주 조금 감았다. 좋아하는 음악의 첫 음을 들은 사람처럼. #id:d1p5_105
 @en He closed his eyes, just slightly. Like someone hearing the first note of a song he loved.
 @ja 彼はほんの少し目を閉じた。好きな音楽の最初の一音を聞いた人のように。
-세 개. 소장이 정한 숫자가 아니라, 그가 정한 숫자였다. 그런데 이상하게도, 그 숫자를 어기고 싶다는 생각은 들지 않았다. #id:d1p5_003
-@en Three. Not a number the director had set, but one he had. And strangely, it didn't occur to me to break it.
-@ja 三つ。所長が決めた数ではなく、彼が決めた数だった。なのに不思議と、それを破ろうという気にはならなかった。
+세 개. 소장이 정한 숫자였다. 그런데 그의 입에서 나오자, 마치 그가 나와 맺은 약속처럼 들렸다. #id:d1p5_003
+@en Three. The number the director had set. But from his mouth, it sounded like a promise he had made with me.
+@ja 三つ。所長が決めた数だった。なのに彼の口から出ると、まるで彼が私と交わした約束のように聞こえた。
 버튼 위에 엄지를 올린 채, 나는 무엇부터 물어야 할지 골랐다. #id:d1p5_004
 @en With my thumb resting on the button, I chose what to ask first.
 @ja ボタンに親指を乗せたまま、私は何から聞くべきかを選んだ。
@@ -74,9 +75,9 @@ if {asked} >= 3:
 	…그럼 오늘부터 세기 시작했다는 말인가. 이상한 대답이다. #id:d1o027
 	@en …So he started counting today? A strange answer.
 	@ja ……では今日から数えはじめたということ？ 奇妙な答えだ。
-	석 달 하고 나흘. 쇼가 이 도시를 떠난 것도, 정확히 석 달 전이었다. #id:d1p5_009
-	@en Three months and four days. The show had left this city exactly three months ago, too.
-	@ja 三か月と四日。一座がこの街を去ったのも、ちょうど三か月前だった。
+	석 달 하고 나흘. 쇼가 이 도시에 온 것도, 꼭 그 무렵이었다. #id:d1p5_009
+	@en Three months and four days. The show had come to this city at just about that time, too.
+	@ja 三か月と四日。一座がこの街に来たのも、ちょうどその頃だった。
 	char_rete (smile): 정확히는, 오늘 아침 여덟 시 사십 분부터 셌습니다. 아가씨의 발소리가 엘리베이터에서 내린 순간부터. #id:d1p5_010
 	@en To be precise, I've been counting since eight forty this morning. From the moment your footsteps left the lift.
 	@ja 正確には、今朝の八時四十分から数えています。お嬢様の足音がエレベーターを降りた瞬間から。
@@ -183,6 +184,31 @@ if {asked} >= 3:
 	@en Then it was 1.4 seconds. I don't lie, so thank you for correcting me.
 	@ja では、一・四秒でした。僕は嘘をつきませんから、訂正してくださってありがとうございます。
 	jump questions
+- “그 노래, 어디서 들었어요?” | [if {q.song} == 0] [else="hide"] #id:d1p5_c301
+@en “That song. Where did you hear it?”
+@ja 「あの歌、どこで聞いたんですか？」
+	set {q.song} = 1
+	set {asked} += 1
+	set {truth} += 1
+	char_rete (blank): 비 오는 강가에서요. #id:d1p5_301
+	@en By a river, in the rain.
+	@ja 雨の降る川辺で。
+	대답은 짧았다. 그런데 그 짧은 말에, 오늘 아침 꿈의 물소리가 겹쳐 들렸다. #id:d1p5_302
+	@en A short answer. Yet over it I heard the water from this morning's dream.
+	@ja 短い答えだった。なのにその短い言葉に、今朝の夢の水音が重なって聞こえた。
+	char_rete (sad): 제가 처음으로 배운 노래입니다. 어떤 아이가, 울지 말라고 불러 주었습니다. 아주 서툴게. #id:d1p5_303
+	@en It's the first song I ever learned. A child sang it to me, so I'd stop crying. Very clumsily.
+	@ja 僕が初めて覚えた歌です。ある子が、泣かないでと歌ってくれました。とても下手に。
+	char_rete (smile): 그 아이는 여섯 번째 음 다음을 몰랐습니다. 그래서 저도, 거기까지만 압니다. #id:d1p5_304
+	@en That child never knew what came after the sixth note. So I only know it that far, too.
+	@ja その子は、六つ目の音の次を知りませんでした。だから僕も、そこまでしか知りません。
+	여섯 번째 음 다음에서 막히는 노래. 그건, 내가 흥얼거리는 방식 그대로였다. #id:d1p5_305
+	@en A song that stalls after the sixth note. That was exactly how I hummed it.
+	@ja 六つ目の音の次で止まる歌。それは、私の口ずさみ方そのものだった。
+	“그 아이가 누군데요?” 하마터면 물을 뻔했다. 질문은, 아껴야 했다. #id:d1p5_306
+	@en “Who was that child?” I almost asked. I had to save my questions.
+	@ja 「その子って、誰ですか」と危うく聞きそうになった。質問は、取っておかなければならなかった。
+	jump questions
 - “쇼의 열병을 알아요?” | [if {q.fever} == 0] [else="hide"] #id:d1c010
 @en “Do you know about the Show Fever?”
 @ja 「一座の熱病を知っていますか？」
@@ -198,6 +224,11 @@ if {asked} >= 3:
 	char_rete (sad): 그 병을 낫게 하는 방법도 압니다. #id:d1o031
 	@en I also know how to cure it.
 	@ja あの病を治す方法も、知っています。
+	if {asked} < 3:
+		“어떻게요?” 물으려다 입을 다물었다. 그것도 또 하나의 질문이었다. 남은 질문은, 아껴 써야 했다. #id:d1p5_310
+		@en “How?” I almost asked, then shut my mouth. That would be another question. I had to spend the rest carefully.
+		@ja 「どうやって？」と聞きかけて、口をつぐんだ。それもまた一つの質問だった。残りの質問は、大事に使わなければならない。
+		jump questions
 	심장이 크게 뛰었다. 다음 질문을 하려는 순간, 손목 단말기가 정오를 알렸다. 오늘 몫의 질문은, 여기까지다. #id:d1o032
 	@en My heart leapt. Just as I opened my mouth to ask more, my wrist terminal chimed noon. That was all the questions I had for today.
 	@ja 心臓が大きく跳ねた。次の質問をしようとした瞬間、手首の端末が正午を告げた。今日の分の質問は、ここまでだ。
@@ -210,7 +241,6 @@ if {asked} >= 3:
 	유리 너머에서 그가 입 모양만으로 무언가를 말했다. 내일. 그렇게 보였다. #id:d1p5_033
 	@en Behind the glass he shaped something with his lips alone. Tomorrow. That's what it looked like.
 	@ja ガラスの向こうで、彼が口の形だけで何かを言った。明日。そう見えた。
-	set {asked} = 3
 	jump questions
 label after_questions
 char_warden: 질문 세션 종료. 다음 일정은 오후 두 시, 생체 측정입니다. #id:d1p5_034
@@ -457,9 +487,9 @@ char_warden: 참고 정보입니다. 오늘 표본이 발화한 단어는 214개
 “…그게 왜요?” #id:d1p5_134
 @en “…What about it?”
 @ja 「……それが何？」
-char_warden: 지난 석 달 동안의 합계는, 0개였습니다. #id:d1p5_135
-@en The total for the previous three months was zero.
-@ja 過去三か月の合計は、ゼロ語でした。
+char_warden: 석 달 동안의 합계는, 열한 개였습니다. 전부 입소하던 밤, 접수대 앞에서 한 말입니다. #id:d1p5_135
+@en The total for the previous three months was eleven. All of them spoken at the reception desk, the night he arrived.
+@ja 過去三か月の合計は、十一語でした。すべて、入所した夜に受付の前で発せられたものです。
 엘리베이터가 덜컹 움직이기 시작했다. 나는 그제야, 내가 숨을 참고 있었다는 걸 알았다. #id:d1p5_136
 @en The lift lurched into motion. Only then did I realise I'd been holding my breath.
 @ja エレベーターががたんと動き出した。その時になってようやく、自分が息を止めていたことに気づいた。

@@ -131,9 +131,9 @@ char_warden: 확인했습니다. 담당 연구원 부재 시간, 12시 06분부�
 그가 보고 있는 건 그 방의 어떤 것도 아니었다. 아직 열리지 않은 문, 아직 오지 않은 사람이었다. #id:d1p6_109
 @en What he was watching wasn't anything in that room. It was a door that hadn't opened yet. Someone who hadn't come yet.
 @ja 彼が見ているのは、その部屋のどんなものでもなかった。まだ開かない扉、まだ来ない人だった。
-char_warden: 13시 31분, 음성 입력이 감지되었습니다. 들으시겠습니까. #id:d1p6_023
-@en At 13:31, voice input was detected. Would you like to hear it?
-@ja 十三時三十一分、音声入力が検知されました。お聞きになりますか。
+char_warden: 13시 36분, 음성 입력이 감지되었습니다. 들으시겠습니까. #id:d1p6_023
+@en At 13:36, voice input was detected. Would you like to hear it?
+@ja 十三時三十六分、音声入力が検知されました。お聞きになりますか。
 “…틀어 줘.” #id:d1p6_024
 @en “…Play it.”
 @ja 「……流して」
@@ -292,9 +292,9 @@ char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 �
 	char_graves (blank): 아무 일도. 표본은 그 이름을 한 번도 부르지 않았네. 사흘 동안, 단 한 번도. #id:d1p6_066
 	@en Nothing. The specimen never once called him by it. Not once, in three days.
 	@ja 何も。標本はその名前を一度も呼ばなかった。三日のあいだ、ただの一度も。
-	char_graves (blank): 그리고 나흘째 아침, 그는 사직서를 냈지. 이유는 쓰지 않았어. #id:d1p6_067
-	@en And on the morning of the fourth day, he handed in his resignation. He didn't give a reason.
-	@ja そして四日目の朝、彼は辞表を出した。理由は書いていなかった。
+	char_graves (blank): 그리고 사흘째 아침, 그는 사직서를 냈지. 이유는 쓰지 않았어. #id:d1p6_067
+	@en And on the morning of the third day, he handed in his resignation. He didn't give a reason.
+	@ja そして三日目の朝、彼は辞表を出した。理由は書いていなかった。
 	아무 일도 없었다. 그게 사람을 사흘 만에 무너뜨렸다. 나는 그 말을 이해할 수 있을 것 같았다. 그래서 더 무서웠다. #id:d1p6_068
 	@en Nothing had happened. And that had broken a man in three days. I thought I could understand it. That was what frightened me.
 	@ja 何も起きなかった。それが、人を三日で壊した。その意味が分かる気がした。だからこそ、怖かった。

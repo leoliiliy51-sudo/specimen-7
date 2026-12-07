@@ -77,9 +77,9 @@ do Stage.nvl_page()
 처음 그 소리를 들었을 때, 나는 설거지를 하다 말고 손을 멈췄다. 아는 노래 같았다. 어디서 들었는지는 끝내 떠오르지 않았다. #id:d1p1_009
 @en The first time I heard it, I stopped in the middle of the dishes. It sounded like a song I knew. I never did remember where from.
 @ja 初めてその音を聞いたとき、私は皿洗いの手を止めた。知っている歌のような気がした。どこで聞いたのかは、とうとう思い出せなかった。
-나는 쇼에 가지 않았다. 시립 검사소의 야간 근무가 이어지던 때였다. #id:d1p1_010
-@en I never went to the show. Those were the weeks of night shifts at the municipal testing lab.
-@ja 私はショーには行かなかった。市立検査所の夜勤が続いていた頃だった。
+나는 쇼에 가지 않았다. 적어도, 가려고 한 적은 없었다. 시립 검사소의 야간 근무가 이어지던 때였다. #id:d1p1_010
+@en I never went to the show. At least, I never meant to. Those were the weeks of night shifts at the municipal testing lab.
+@ja 私はショーには行かなかった。少なくとも、行こうとしたことはなかった。市立検査所の夜勤が続いていた頃だった。
 대신 밤마다 창문을 조금 열어 두었다. 노래가 끝나는 곳을 들으려고. 하지만 오르골은 늘 여섯 번째 음에서 처음으로 돌아갔다. #id:d1p1_201
 @en Instead, every night I left the window open a crack, trying to hear where the song ended. But the music box always went back to the start after the sixth note.
 @ja 代わりに毎晩、窓を少しだけ開けておいた。歌の終わりを聞こうとして。けれどオルゴールはいつも、六つ目の音で最初に戻った。
@@ -174,9 +174,9 @@ do Stage.nvl_page()
 [i]생체 표본 관찰 연구원 1명 모집. 대상: 지하 2층 격리 표본. 특이사항: 사망하지 않음.[/i] #id:d1p1_022
 @en [i]Wanted: one researcher to observe a living specimen. Subject: isolated specimen, Basement 2. Notes: does not die.[/i]
 @ja [i]生体標本観察研究員一名募集。対象：地下二階隔離標本。特記事項：死亡しない。[/i]
-도시에는 오래전부터 소문이 있었다. 연구소 지하에, 몇 번을 죽여도 다시 눈을 뜨는 남자가 갇혀 있다고. #id:d1p1_023
-@en There had been rumours in the city for years. That in the institute's basement, they kept a man who opened his eyes again no matter how many times he died.
-@ja 街には昔から噂があった。研究所の地下に、何度殺されても再び目を開ける男が閉じ込められている、と。
+석 달 전부터, 도시에는 소문이 돌았다. 연구소 지하에, 몇 번을 죽여도 다시 눈을 뜨는 남자가 갇혀 있다고. #id:d1p1_023
+@en For three months, a rumour had gone around the city. That in the institute's basement, they kept a man who opened his eyes again no matter how many times he was killed.
+@ja この三か月、街には噂が流れていた。研究所の地下に、何度殺されても再び目を開ける男が閉じ込められている、と。
 do Stage.nvl_page()
 나는 그 소문을 한 번도 믿은 적이 없었다. 공고를 보기 전까지는. #id:d1p1_024
 @en I had never once believed it. Not until I saw the notice.

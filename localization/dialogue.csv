@@ -23,7 +23,7 @@ Text/d1n006/text,"유리병이 가득한 낡은 트레일러, 보랏빛 천막, 
 Text/d1p1_007/text,"천막은 폐쇄된 옛 부두의 공터에 세워졌다. 허가를 내준 사람은 아무도 없었는데, 아무도 그걸 이상하게 여기지 않았다.","The tent went up on the empty lot by the old, closed pier. No one had issued a permit, and no one thought that strange.",天幕は閉鎖された古い埠頭の空き地に立った。許可を出した者は誰もいなかったのに、誰もそれを不思議に思わなかった。
 Text/d1p1_008/text,"밤마다 항구 쪽에서 오르골 소리가 들려왔다. 단조로운 여섯 음이, 끝나지 않고 되풀이되었다.","Every night a music box could be heard from the harbour. Six plain notes, repeating without end.",毎晩、港のほうからオルゴールの音が聞こえてきた。単調な六つの音が、終わりなく繰り返された。
 Text/d1p1_009/text,"처음 그 소리를 들었을 때, 나는 설거지를 하다 말고 손을 멈췄다. 아는 노래 같았다. 어디서 들었는지는 끝내 떠오르지 않았다.","The first time I heard it, I stopped in the middle of the dishes. It sounded like a song I knew. I never did remember where from.",初めてその音を聞いたとき、私は皿洗いの手を止めた。知っている歌のような気がした。どこで聞いたのかは、とうとう思い出せなかった。
-Text/d1p1_010/text,나는 쇼에 가지 않았다. 시립 검사소의 야간 근무가 이어지던 때였다.,I never went to the show. Those were the weeks of night shifts at the municipal testing lab.,私はショーには行かなかった。市立検査所の夜勤が続いていた頃だった。
+Text/d1p1_010/text,"나는 쇼에 가지 않았다. 적어도, 가려고 한 적은 없었다. 시립 검사소의 야간 근무가 이어지던 때였다.","I never went to the show. At least, I never meant to. Those were the weeks of night shifts at the municipal testing lab.",私はショーには行かなかった。少なくとも、行こうとしたことはなかった。市立検査所の夜勤が続いていた頃だった。
 Text/d1p1_201/text,대신 밤마다 창문을 조금 열어 두었다. 노래가 끝나는 곳을 들으려고. 하지만 오르골은 늘 여섯 번째 음에서 처음으로 돌아갔다.,"Instead, every night I left the window open a crack, trying to hear where the song ended. But the music box always went back to the start after the sixth note.",代わりに毎晩、窓を少しだけ開けておいた。歌の終わりを聞こうとして。けれどオルゴールはいつも、六つ目の音で最初に戻った。
 Text/d1p1_202/text,"공연 마지막 날 밤, 야간 근무를 마치고 돌아오던 나는, 정신을 차려 보니 부두 공터에 서 있었다.","On the show's last night, walking home from my night shift, I came to and found myself standing on the pier lot.",公演最後の夜、夜勤を終えて帰る途中だった私は、気がつくと埠頭の空き地に立っていた。
 Text/d1p1_203/text,그쪽으로 가겠다고 마음먹은 기억은 없었다. 발이 먼저 그 노래를 따라간 것처럼.,I didn't remember deciding to go there. As if my feet had followed the song before I could.,そちらへ行こうと決めた覚えはなかった。足のほうが先に、あの歌を追いかけたように。
@@ -53,7 +53,7 @@ Text/d1p1_211/text,"그 무렵부터, 나는 같은 꿈을 꾸기 시작했다."
 Text/d1p1_212/text,"비가 오는 강가. 물에 잠긴 돌. 그리고 어디선가, 내 이름을 부르는 소년의 목소리.","A riverbank in the rain. Stones under the water. And from somewhere, a boy's voice calling my name.",雨の降る川辺。水に沈んだ石。そしてどこからか、私の名前を呼ぶ少年の声。
 Text/d1p1_021/text,"그 무렵, 애쉬포드 생명과학연구소가 공고를 하나 냈다.","Around that time, the Ashford Institute of Life Sciences posted a notice.",その頃、アッシュフォード生命科学研究所がひとつの募集を出した。
 Text/d1p1_022/text,[i]생체 표본 관찰 연구원 1명 모집. 대상: 지하 2층 격리 표본. 특이사항: 사망하지 않음.[/i],"[i]Wanted: one researcher to observe a living specimen. Subject: isolated specimen, Basement 2. Notes: does not die.[/i]",[i]生体標本観察研究員一名募集。対象：地下二階隔離標本。特記事項：死亡しない。[/i]
-Text/d1p1_023/text,"도시에는 오래전부터 소문이 있었다. 연구소 지하에, 몇 번을 죽여도 다시 눈을 뜨는 남자가 갇혀 있다고.","There had been rumours in the city for years. That in the institute's basement, they kept a man who opened his eyes again no matter how many times he died.",街には昔から噂があった。研究所の地下に、何度殺されても再び目を開ける男が閉じ込められている、と。
+Text/d1p1_023/text,"석 달 전부터, 도시에는 소문이 돌았다. 연구소 지하에, 몇 번을 죽여도 다시 눈을 뜨는 남자가 갇혀 있다고.","For three months, a rumour had gone around the city. That in the institute's basement, they kept a man who opened his eyes again no matter how many times he was killed.",この三か月、街には噂が流れていた。研究所の地下に、何度殺されても再び目を開ける男が閉じ込められている、と。
 Text/d1p1_024/text,나는 그 소문을 한 번도 믿은 적이 없었다. 공고를 보기 전까지는.,I had never once believed it. Not until I saw the notice.,私はその噂を一度も信じたことがなかった。募集を見るまでは。
 Text/d1p1_213/text,"공고에는 사진이 딱 한 장 붙어 있었다. 초점이 나간, 누군가의 손.",The notice carried a single photograph. Out of focus: someone's hand.,募集には写真が一枚だけ添えられていた。ピントの外れた、誰かの手。
 Text/d1p1_214/text,"엄지 아래, 손바닥을 비스듬히 가로지르는 오래된 흉터.","Below the thumb, an old scar running slantwise across the palm.",親指の下、手のひらを斜めに横切る古い傷痕。
@@ -169,7 +169,7 @@ Text/d1p2_090/text,"경비원이 다가오자, 사람들은 말없이 길을 텄
 Text/d1p2_091/text,"그날 아침 내내, 나는 누군가에게 보여지고 있었다.","All that morning, I was being watched by someone.",その朝ずっと、私は誰かに見られていた。
 Text/d1p2_092/text,"그리고 그것이, 앞으로 매일이 될 거라는 걸 나는 아직 몰랐다.",And I didn't yet know that this would be every day from now on.,そしてそれが、これから毎日のことになるのを、私はまだ知らなかった。
 Text/d1o008/text,"애쉬포드 생명과학연구소. 지하 2층 관찰 병동의 출입 권한은, 오늘부터 나 하나뿐이다.","The Ashford Institute of Life Sciences. As of today, I am the only one cleared for the B2 observation ward.",アッシュフォード生命科学研究所。地下二階の観察病棟に入れるのは、今日から私ひとりだけだ。
-Text/d1p3_001/text,회전문을 밀고 들어서자 빗소리가 뚝 끊겼다. 로비는 소리를 삼키도록 지어진 것 같았다.,"The moment I pushed through the revolving door, the rain cut out. The lobby seemed built to swallow sound.",回転ドアを押して入ると、雨音がふっと途切れた。このロビーは、音を飲み込むように造られているらしい。
+Text/d1p3_001/text,회전문을 밀고 들어서자 바깥의 소음이 뚝 끊겼다. 로비는 소리를 삼키도록 지어진 것 같았다.,"The moment I pushed through the revolving door, the noise outside cut out. The lobby seemed built to swallow sound.",回転ドアを押して入ると、外の喧騒がふっと途切れた。このロビーは、音を飲み込むように造られているらしい。
 Text/d1p3_002/text,"천장까지 이어진 유리벽, 하얀 바닥, 하얀 기둥. 어디에도 그림자가 고일 구석이 없었다.","Glass walls up to the ceiling, white floors, white pillars. Not a single corner where a shadow could gather.",天井まで続くガラスの壁、白い床、白い柱。影が溜まる隅など、どこにもなかった。
 Text/d1p3_003/text,"출근하는 직원들이 보안 게이트를 지날 때마다, 짧고 맑은 전자음이 울렸다.","Each time an employee passed through the security gates, a short, clear chime rang out.",出勤する職員がセキュリティゲートを通るたび、短く澄んだ電子音が鳴った。
 Text/d1p3_101/text,"로비 한쪽 벽면의 대형 화면에서 아침 뉴스가 흘러나오고 있었다. 소리는 꺼져 있고, 자막만 지나갔다.","On one wall of the lobby, a huge screen was playing the morning news. The sound was off; only subtitles scrolled past.",ロビーの壁の一面で、大型スクリーンが朝のニュースを流していた。音は消され、字幕だけが流れていく。
@@ -191,7 +191,7 @@ Text/d1p3_011/text,"기록한다는 뜻입니다. 이 건물에서 일어나는 
 Text/d1p3_012/text,"그 대답이 위로인지 경고인지, 나는 판단하지 못했다.",I couldn't tell whether the answer was meant as reassurance or a warning.,その答えが慰めなのか警告なのか、私には判断がつかなかった。
 Text/d1p3_013/text,"등 뒤에서 구두 소리가 다가왔다. 서두르지도, 망설이지도 않는 걸음이었다.",Footsteps approached behind me. A stride that neither hurried nor hesitated.,背後から革靴の音が近づいてきた。急ぎもせず、ためらいもしない足取りだった。
 Text/d1p3_014/text,"회색 머리를 빗어 넘긴 남자였다. 그가 다가오자, 주위의 직원들이 조금씩 걸음을 비켰다.","A man with grey hair combed straight back. As he came closer, the staff around us stepped quietly out of his way.",灰色の髪を撫でつけた男だった。彼が近づくと、周りの職員たちが少しずつ道を空けた。
-Text/d1p3_015/text,그레이브스 소장. 채용 면접에서 화면 너머로 한 번 본 얼굴이었다. 실물은 화면보다 더 차가웠다.,"Director Graves. I had seen his face once, on a screen, at my interview. In person he was colder than the screen.",グレイヴス所長。採用面接のとき、画面越しに一度だけ見た顔だった。実物は画面よりも冷たかった。
+Text/d1p3_015/text,그레이브스 소장. 연구소 홈페이지의 사진으로만 본 얼굴이었다. 실물은 사진보다 더 차가웠다.,Director Graves. I had only ever seen his face in a photo on the institute's website. In person he was colder than the photo.,グレイヴス所長。研究所のウェブサイトの写真でしか見たことのない顔だった。実物は写真よりも冷たかった。
 Text/d1p3_016/text,그는 인사도 없이 단말기 화면을 내려다보았다. 공란으로 남은 칸이 하나 있었다.,He looked down at the terminal without a greeting. One field was still blank.,彼は挨拶もなく端末の画面を見下ろした。空欄がひとつ残っていた。
 Text/d1o009/text,이름은.,Name.,名前は。
 Text/d1p3_017/text,{mc_name} 연구원. 등록되었습니다. B2 출입 권한을 부여합니다.,Researcher {mc_name}. Registration complete. Granting B2 access.,{mc_name}研究員。登録が完了しました。B2への入室権限を付与します。
@@ -255,8 +255,8 @@ Text/d1p3_052/text,"도착 전에, 표본 7호에 관한 기본 정보를 전달
 Text/d1p3_053/text,"체온은 평균 34.8도. 맥박은 분당 40회 전후. 지난 석 달간, 수면 기록은 없습니다.",Average body temperature: 34.8 degrees. Pulse: around forty per minute. No sleep has been recorded in the past three months.,平均体温、34.8度。脈拍、毎分四十回前後。この三か月間、睡眠の記録はありません。
 Text/d1p3_054/text,“한 번도 자지 않았다고요?”,“It hasn't slept even once?”,「一度も眠っていない、ということですか？」
 Text/d1p3_055/text,"눈을 감은 적은 있습니다. 다만 뇌파는, 한 번도 수면 상태로 내려가지 않았습니다.",It has closed its eyes. But its brainwaves have never once dropped into a sleep state.,目を閉じたことはあります。ただ、脳波が睡眠状態に下がったことは、一度もありません。
-Text/d1p3_056/text,"그리고 오늘 오전 6시 12분부터, 표본은 같은 자세로 관찰실 문 쪽을 향해 앉아 있습니다.","And since 6:12 this morning, the specimen has been sitting in the same position, facing the observation room door.",それから本日午前6時12分より、標本は同じ姿勢のまま、観察室の扉のほうを向いて座っています。
-Text/d1p3_057/text,“6시 12분이면… 제가 집을 나선 시간이네요.”,“6:12… That's when I left home.”,「6時12分って……私が家を出た時間です」
+Text/d1p3_056/text,"그리고 오늘 오전 6시 정각부터, 표본은 같은 자세로 관찰실 문 쪽을 향해 앉아 있습니다.","And since six o'clock sharp this morning, the specimen has been sitting in the same position, facing the observation room door.",それから本日午前6時ちょうどより、標本は同じ姿勢のまま、観察室の扉のほうを向いて座っています。
+Text/d1p3_057/text,“6시 정각이면… 제가 눈을 뜬 시간이네요.”,“Six sharp… That's when I woke up.”,「6時ちょうどって……私が目を覚ました時間です」
 Text/d1p3_058/text,"확인했습니다. 연관성은, 현재 데이터로는 판단할 수 없습니다.","Noted. With current data, a correlation cannot be determined.",確認しました。関連性は、現在のデータでは判断できません。
 Text/d1p3_059/text,우연이다. 우연이어야 했다. 나는 출입 카드를 쥔 손에 조금 더 힘을 주었다.,A coincidence. It had to be. I gripped the card in my hand a little harder.,偶然だ。偶然でなければならなかった。私は入館カードを握る手に、少しだけ力を込めた。
 Text/d1o014/text,"엘리베이터가 지하 2층에 멈추자 공기가 차가워졌다. 벽을 따라 늘어선 수조 속에서, 이름 모를 것들이 나를 보고 있었다.","The air turned cold as the lift stopped at B2. In the tanks along the walls, nameless things watched me.",エレベーターが地下二階で止まると、空気が冷たくなった。壁に並ぶ水槽の中から、名も知らぬものたちが私を見ていた。
@@ -295,10 +295,10 @@ Text/d1p4_013/text,“…누가 알려 줬죠?”,“…Who told you?”,「…�
 Text/d1p4_014/text,아무도요. 엘리베이터가 B2 앞에서 한 번 멈칫하는 소리를 들었습니다. 그건 출입 권한이 새로 등록된 카드일 때만 나는 소리입니다.,No one. I heard the lift hesitate once before B2. It only makes that sound for a card whose access was newly registered.,誰からも。エレベーターがB2の手前で一度ためらう音が聞こえました。あれは、権限を新しく登録したカードのときにしか鳴らない音です。
 Text/d1p4_015/text,"그리고 발소리가, 전임자분과 달랐습니다. 더 가볍고, 문 앞에서 한 번 멈추셨지요.",And your footsteps were different from your predecessor's. Lighter. And you stopped once in front of the door.,それに、足音が前任の方とは違いました。もっと軽くて、扉の前で一度立ち止まられましたね。
 Text/d1p4_016/text,"문 앞에서 멈춘 건, 그 노래가 들렸기 때문이었다. 나는 그 말을 삼켰다.",I had stopped at the door because I'd heard that song. I swallowed the words.,扉の前で立ち止まったのは、あの歌が聞こえたからだった。私はその言葉を飲み込んだ。
-Text/d1p4_017/text,비 냄새가 납니다. 트램을 타고 오셨군요. 창가 자리에.,You smell of rain. You came by tram. In a window seat.,雨の匂いがします。トラムでいらっしゃったんですね。窓際の席に。
+Text/d1p4_017/text,안개 냄새가 납니다. 트램을 타고 오셨군요. 창가 자리에.,You smell of fog. You came by tram. In a window seat.,霧の匂いがします。トラムでいらっしゃったんですね。窓際の席に。
 Text/d1p4_018/text,“그것도 소리로 알았어요?”,“Did you hear that too?”,「それも音でわかったんですか？」
-Text/d1p4_019/text,"오른쪽 어깨만 젖어 있습니다. 창문 틈으로 빗물이 들어오는 건, 7번 노선의 낡은 차량뿐이니까요.",Only your right shoulder is wet. The only cars that leak rain through the window seals are the old ones on Line 7.,右肩だけが濡れています。窓の隙間から雨が入り込むのは、七番線の古い車両だけですから。
-Text/d1p4_020/text,나는 무심코 어깨를 내려다보았다. 젖어 있었다. 오른쪽만.,"Without thinking, I looked down at my shoulder. It was wet. Only the right one.",思わず肩を見下ろした。濡れていた。右側だけ。
+Text/d1p4_019/text,"오른쪽 어깨만 축축합니다. 창문 틈으로 안개가 스며드는 건, 3번 노선의 낡은 차량뿐이니까요.",Only your right shoulder is damp. The only cars that let the fog in through the window seals are the old ones on Line 3.,右肩だけが湿っています。窓の隙間から霧が染み込むのは、三番線の古い車両だけですから。
+Text/d1p4_020/text,나는 무심코 어깨를 내려다보았다. 축축했다. 오른쪽만.,"Without thinking, I looked down at my shoulder. It was damp. Only the right one.",思わず肩を見下ろした。湿っていた。右側だけ。
 Text/d1p4_021/text,"석 달 동안 이 방을 나간 적 없는 사람이, 바깥의 트램 노선을 알고 있었다.",A man who hadn't left this room in three months knew the tram lines outside.,三か月この部屋を出たことのない人が、外のトラムの路線を知っていた。
 Text/d1p4_115/text,"콘솔에 그의 기록 화면을 띄웠다. 입소 날짜, 석 달 전. 나이, 미상. 출신, 미상.",I brought up his file on the console. Date of admission: three months ago. Age: unknown. Origin: unknown.,コンソールに彼の記録画面を出した。入所日、三か月前。年齢、不明。出身、不明。
 Text/d1p4_116/text,[i]이름: 없음. (본인이 밝히기를 거부함.)[/i],[i]Name: none. (Subject declined to give one.)[/i],[i]氏名：なし。（本人が明かすことを拒否。）[/i]
@@ -384,11 +384,11 @@ Text/d1o023/text,"오늘의 질문은 세 개입니다, 아가씨. 저는, 무�
 Text/d1p5_001/text,유리벽 오른쪽 아래에 손바닥만 한 인터폰 패널이 붙어 있었다. 버튼을 누르고 있는 동안만 내 목소리가 저쪽으로 넘어간다.,A palm-sized intercom panel was fixed to the lower right of the glass. Only while I held the button down would my voice reach the other side.,ガラスの右下に、手のひらほどのインターホンパネルが取りつけられていた。ボタンを押している間だけ、私の声が向こうへ届く。
 Text/d1p5_002/text,질문 세션을 시작합니다. 모든 대화는 기록됩니다.,Beginning question session. All conversation will be recorded.,質問セッションを開始します。すべての会話は記録されます。
 Text/d1p5_101/text,"안내합니다. 표본과의 대화는 인터폰으로만 가능합니다. 표본이 유리벽에 접촉할 경우, 경고음이 울립니다.","Notice. Conversation with the specimen is possible only through the intercom. If the specimen touches the glass, an alarm will sound.",ご案内します。標本との会話はインターホンでのみ可能です。標本がガラスの壁に接触した場合、警告音が鳴ります。
-Text/d1p5_102/text,"경고음. 그 말을 듣고서야 알았다. 그는 오늘 한 번도 유리에 손을 대지 않았다. 바로 앞에 서 있을 때조차, 손가락 한 마디만큼의 거리를 정확히 남겨 두고.","An alarm. Only on hearing that did I realise: he hadn't touched the glass once today. Even standing right in front of it, he always left exactly a finger's width of space.",警告音。それを聞いて初めて気づいた。彼は今日、一度もガラスに触れていない。すぐ目の前に立っている時でさえ、指一本分の距離をきっちり残して。
-Text/d1p5_103/text,"마치 그 거리가 규칙이 아니라, 약속이라도 되는 것처럼.",As if that distance weren't a rule but a promise.,まるでその距離が規則ではなく、約束ででもあるかのように。
+Text/d1p5_102/text,"경고음. 그 말을 듣고서야 이상하다는 걸 알았다. 아까 첫 관찰 때 그가 유리에 손바닥을 댔을 때, 경고음은 울리지 않았다.","An alarm. Only on hearing that did something strike me as wrong. This morning, when he laid his palm on the glass, no alarm had sounded.",警告音。それを聞いて初めて、おかしいと気づいた。今朝の観察で彼がガラスに手のひらを当てたとき、警告音は鳴らなかった。
+Text/d1p5_103/text,"그 뒤로 그는, 바로 앞에 서 있을 때조차 손가락 한 마디만큼의 거리를 정확히 남겨 두었다. 마치 그 거리가 규칙이 아니라, 약속이라도 되는 것처럼.","Since then, even standing right in front of it, he had left exactly a finger's width between himself and the glass. As if that distance weren't a rule but a promise.",それ以来彼は、すぐ目の前に立っている時でさえ、指一本分の距離をきっちり残していた。まるでその距離が規則ではなく、約束ででもあるかのように。
 Text/d1p5_104/text,"버튼을 누르자 패널에 초록 불이 들어왔다. 내 숨소리가 저쪽 스피커로 넘어가는 게, 유리 너머 그의 얼굴에서 먼저 보였다.","When I pressed the button, a green light came on in the panel. I saw it on his face before I heard it: my breathing reaching the speaker on his side.",ボタンを押すと、パネルに緑の灯りがついた。私の息遣いが向こうのスピーカーに届いたのが、ガラス越しの彼の顔に先に表れた。
 Text/d1p5_105/text,그는 눈을 아주 조금 감았다. 좋아하는 음악의 첫 음을 들은 사람처럼.,"He closed his eyes, just slightly. Like someone hearing the first note of a song he loved.",彼はほんの少し目を閉じた。好きな音楽の最初の一音を聞いた人のように。
-Text/d1p5_003/text,"세 개. 소장이 정한 숫자가 아니라, 그가 정한 숫자였다. 그런데 이상하게도, 그 숫자를 어기고 싶다는 생각은 들지 않았다.","Three. Not a number the director had set, but one he had. And strangely, it didn't occur to me to break it.",三つ。所長が決めた数ではなく、彼が決めた数だった。なのに不思議と、それを破ろうという気にはならなかった。
+Text/d1p5_003/text,"세 개. 소장이 정한 숫자였다. 그런데 그의 입에서 나오자, 마치 그가 나와 맺은 약속처럼 들렸다.","Three. The number the director had set. But from his mouth, it sounded like a promise he had made with me.",三つ。所長が決めた数だった。なのに彼の口から出ると、まるで彼が私と交わした約束のように聞こえた。
 Text/d1p5_004/text,"버튼 위에 엄지를 올린 채, 나는 무엇부터 물어야 할지 골랐다.","With my thumb resting on the button, I chose what to ask first.",ボタンに親指を乗せたまま、私は何から聞くべきかを選んだ。
 Choice/d1c007/text,"“거기, 춥지 않아요?”",“Isn't it cold in there?”,「そこ、寒くありませんか？」
 Text/d1o024/text,춥습니다. 하지만 아가씨가 보고 계시니 괜찮습니다.,"It is. But you're watching, my lady, so it's all right.",寒いです。でも、お嬢様が見ていてくださるので平気です。
@@ -402,7 +402,7 @@ Text/d1p5_107/text,"괜찮습니다, 아가씨. 저를 위해 무언가를 부�
 Choice/d1c008/text,“여기 온 지 얼마나 됐어요?”,“How long have you been here?”,「ここに来てどれくらいですか？」
 Text/d1o026/text,"석 달 하고 나흘입니다. 아가씨가 오시기 전까지는, 세지 않았습니다.","Three months and four days. Until you came, my lady, I wasn't counting.",三か月と四日です。お嬢様がいらっしゃるまでは、数えていませんでした。
 Text/d1o027/text,…그럼 오늘부터 세기 시작했다는 말인가. 이상한 대답이다.,…So he started counting today? A strange answer.,……では今日から数えはじめたということ？ 奇妙な答えだ。
-Text/d1p5_009/text,"석 달 하고 나흘. 쇼가 이 도시를 떠난 것도, 정확히 석 달 전이었다.","Three months and four days. The show had left this city exactly three months ago, too.",三か月と四日。一座がこの街を去ったのも、ちょうど三か月前だった。
+Text/d1p5_009/text,"석 달 하고 나흘. 쇼가 이 도시에 온 것도, 꼭 그 무렵이었다.","Three months and four days. The show had come to this city at just about that time, too.",三か月と四日。一座がこの街に来たのも、ちょうどその頃だった。
 Text/d1p5_010/text,"정확히는, 오늘 아침 여덟 시 사십 분부터 셌습니다. 아가씨의 발소리가 엘리베이터에서 내린 순간부터.","To be precise, I've been counting since eight forty this morning. From the moment your footsteps left the lift.",正確には、今朝の八時四十分から数えています。お嬢様の足音がエレベーターを降りた瞬間から。
 Text/d1p5_011/text,지금까지 세 시간 십이 분입니다.,Three hours and twelve minutes so far.,今のところ、三時間十二分です。
 Text/d1p5_012/text,손목 단말기를 내려다봤다. 11시 52분. 틀린 데가 없었다.,I glanced at my wrist terminal. 11:52. He wasn't wrong.,手首の端末に目を落とした。十一時五十二分。どこも間違っていなかった。
@@ -434,10 +434,18 @@ Text/d1p5_028/text,안도했다. 설명이 되는 대답이었다. 그다음 말
 Text/d1p5_029/text,사진은 일 초쯤 보였습니다. 충분했습니다.,I saw the photograph for about a second. It was enough.,写真が見えたのは一秒ほどです。十分でした。
 Text/d1p5_112/text,정정합니다. 서류가 유리 앞에 노출된 시간은 1.4초입니다.,Correction. The file was exposed in front of the glass for 1.4 seconds.,訂正します。書類がガラスの前に露出していた時間は一・四秒です。
 Text/d1p5_113/text,"그렇다면, 1.4초였습니다. 저는 거짓말을 하지 않으니까, 고쳐 주셔서 감사합니다.","Then it was 1.4 seconds. I don't lie, so thank you for correcting me.",では、一・四秒でした。僕は嘘をつきませんから、訂正してくださってありがとうございます。
+Choice/d1p5_c301/text,"“그 노래, 어디서 들었어요?”",“That song. Where did you hear it?”,「あの歌、どこで聞いたんですか？」
+Text/d1p5_301/text,비 오는 강가에서요.,"By a river, in the rain.",雨の降る川辺で。
+Text/d1p5_302/text,"대답은 짧았다. 그런데 그 짧은 말에, 오늘 아침 꿈의 물소리가 겹쳐 들렸다.",A short answer. Yet over it I heard the water from this morning's dream.,短い答えだった。なのにその短い言葉に、今朝の夢の水音が重なって聞こえた。
+Text/d1p5_303/text,"제가 처음으로 배운 노래입니다. 어떤 아이가, 울지 말라고 불러 주었습니다. 아주 서툴게.","It's the first song I ever learned. A child sang it to me, so I'd stop crying. Very clumsily.",僕が初めて覚えた歌です。ある子が、泣かないでと歌ってくれました。とても下手に。
+Text/d1p5_304/text,"그 아이는 여섯 번째 음 다음을 몰랐습니다. 그래서 저도, 거기까지만 압니다.","That child never knew what came after the sixth note. So I only know it that far, too.",その子は、六つ目の音の次を知りませんでした。だから僕も、そこまでしか知りません。
+Text/d1p5_305/text,"여섯 번째 음 다음에서 막히는 노래. 그건, 내가 흥얼거리는 방식 그대로였다.",A song that stalls after the sixth note. That was exactly how I hummed it.,六つ目の音の次で止まる歌。それは、私の口ずさみ方そのものだった。
+Text/d1p5_306/text,"“그 아이가 누군데요?” 하마터면 물을 뻔했다. 질문은, 아껴야 했다.",“Who was that child?” I almost asked. I had to save my questions.,「その子って、誰ですか」と危うく聞きそうになった。質問は、取っておかなければならなかった。
 Choice/d1c010/text,“쇼의 열병을 알아요?”,“Do you know about the Show Fever?”,「一座の熱病を知っていますか？」
 Text/d1o030/text,네.,Yes.,はい。
 Text/d1p5_030/text,"대답이 너무 빨라서, 내가 무엇을 물었는지 잠깐 잊었다.",He answered so quickly that for a moment I forgot what I had asked.,答えがあまりに速くて、自分が何を聞いたのか一瞬忘れた。
 Text/d1o031/text,그 병을 낫게 하는 방법도 압니다.,I also know how to cure it.,あの病を治す方法も、知っています。
+Text/d1p5_310/text,"“어떻게요?” 물으려다 입을 다물었다. 그것도 또 하나의 질문이었다. 남은 질문은, 아껴 써야 했다.","“How?” I almost asked, then shut my mouth. That would be another question. I had to spend the rest carefully.",「どうやって？」と聞きかけて、口をつぐんだ。それもまた一つの質問だった。残りの質問は、大事に使わなければならない。
 Text/d1o032/text,"심장이 크게 뛰었다. 다음 질문을 하려는 순간, 손목 단말기가 정오를 알렸다. 오늘 몫의 질문은, 여기까지다.","My heart leapt. Just as I opened my mouth to ask more, my wrist terminal chimed noon. That was all the questions I had for today.",心臓が大きく跳ねた。次の質問をしようとした瞬間、手首の端末が正午を告げた。今日の分の質問は、ここまでだ。
 Text/d1p5_031/text,정오입니다. 오전 질문 세션을 종료합니다.,It is noon. Ending the morning question session.,正午です。午前の質問セッションを終了します。
 Text/d1p5_032/text,버튼을 다시 눌렀다. 아무 소리도 넘어가지 않았다. 패널의 불빛이 꺼져 있었다.,I pressed the button again. Nothing went through. The panel's light had gone dark.,もう一度ボタンを押した。何も届かない。パネルの明かりは消えていた。
@@ -518,7 +526,7 @@ Text/d1p5_082/text,"엘리베이터 문이 닫힐 때까지, 그는 유리 앞�
 Text/d1p5_127/text,"문이 닫힌 뒤에도, 나는 한동안 엘리베이터 안에서 버튼을 누르지 못했다. 유리 앞에 서 있던 그 모습이, 닫힌 문 위에 그대로 남아 있는 것 같아서.","Even after the doors closed, I couldn't bring myself to press a button for a while. The way he'd stood at the glass seemed to linger on the closed doors.",扉が閉まった後も、しばらくエレベーターの中でボタンを押せなかった。ガラスの前に立っていたあの姿が、閉じた扉の上にそのまま残っている気がして。
 Text/d1p5_133/text,참고 정보입니다. 오늘 표본이 발화한 단어는 214개입니다.,For reference. The specimen spoke 214 words today.,参考情報です。本日、標本が発話した単語は二百十四語です。
 Text/d1p5_134/text,“…그게 왜요?”,“…What about it?”,「……それが何？」
-Text/d1p5_135/text,"지난 석 달 동안의 합계는, 0개였습니다.",The total for the previous three months was zero.,過去三か月の合計は、ゼロ語でした。
+Text/d1p5_135/text,"석 달 동안의 합계는, 열한 개였습니다. 전부 입소하던 밤, 접수대 앞에서 한 말입니다.","The total for the previous three months was eleven. All of them spoken at the reception desk, the night he arrived.",過去三か月の合計は、十一語でした。すべて、入所した夜に受付の前で発せられたものです。
 Text/d1p5_136/text,"엘리베이터가 덜컹 움직이기 시작했다. 나는 그제야, 내가 숨을 참고 있었다는 걸 알았다.",The lift lurched into motion. Only then did I realise I'd been holding my breath.,エレベーターががたんと動き出した。その時になってようやく、自分が息を止めていたことに気づいた。
 Text/d1p6_101/text,"3층 복도는 지하와 다른 건물 같았다. 사람들의 목소리, 프린터 소리, 누군가 데운 커피 냄새. 그런데 내가 지나가자, 그 소리들이 한 박자씩 늦게 멈췄다.","The third-floor corridor felt like a different building from the basement. Voices, printers, the smell of someone's reheated coffee. But as I passed, each sound stopped a beat late.",三階の廊下は、地下とは別の建物のようだった。人の声、プリンターの音、誰かが温め直したコーヒーの匂い。けれど私が通り過ぎると、その音がひとつずつ、一拍遅れて止んだ。
 Text/d1p6_102/text,"B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 눈들이, 내 등에 닿았다가 떨어졌다.","The B2 badge was more conspicuous than I'd expected. Eyes watched me through gaps in doorways, touched my back, and fell away.",B2の入館証は思ったより目立った。扉の隙間から私を見る目が、背中に触れては離れていった。
@@ -561,7 +569,7 @@ Text/d1p6_022/text,"그는 움직이지 않았다. 한 시간 오십 분 동안,
 Text/d1p6_108/text,"12시 40분쯤, 청소 로봇 한 대가 격리실 앞을 지나갔다. 그는 고개조차 돌리지 않았다.","Around 12:40, a cleaning robot passed in front of the cell. He didn't even turn his head.",十二時四十分ごろ、清掃ロボットが一台、隔離室の前を通り過ぎた。彼は顔も向けなかった。
 Text/d1p6_108b/text,"13시 15분, 다른 층의 기술자가 수조 하나를 점검하고 돌아갔다. 그때도 마찬가지였다.","At 13:15, a technician from another floor checked one of the tanks and left. The same again.",十三時十五分、別の階の技術者が水槽をひとつ点検して戻っていった。その時も同じだった。
 Text/d1p6_109/text,"그가 보고 있는 건 그 방의 어떤 것도 아니었다. 아직 열리지 않은 문, 아직 오지 않은 사람이었다.",What he was watching wasn't anything in that room. It was a door that hadn't opened yet. Someone who hadn't come yet.,彼が見ているのは、その部屋のどんなものでもなかった。まだ開かない扉、まだ来ない人だった。
-Text/d1p6_023/text,"13시 31분, 음성 입력이 감지되었습니다. 들으시겠습니까.","At 13:31, voice input was detected. Would you like to hear it?",十三時三十一分、音声入力が検知されました。お聞きになりますか。
+Text/d1p6_023/text,"13시 36분, 음성 입력이 감지되었습니다. 들으시겠습니까.","At 13:36, voice input was detected. Would you like to hear it?",十三時三十六分、音声入力が検知されました。お聞きになりますか。
 Text/d1p6_024/text,“…틀어 줘.”,“…Play it.”,「……流して」
 Text/d1p6_025/text,"스피커에서 낮고 고른 목소리가 새어 나왔다. 아주 작게, 끊기지 않고.","A low, even voice seeped from the speaker. Very quietly, without a break.",スピーカーから低く平らな声が漏れてきた。とても小さく、途切れることなく。
 Text/d1p6_026/text,…오천사백이십일. 오천사백이십이. 오천사백이십삼.,…Five thousand four hundred and twenty-one. Five thousand four hundred and twenty-two. Five thousand four hundred and twenty-three.,……五千四百二十一。五千四百二十二。五千四百二十三。
@@ -612,7 +620,7 @@ Text/d1p6_063/text,소장이 문 앞에서 멈췄다. 한참 뒤에야 대답이
 Text/d1p6_064/text,그는 두 번째 규칙을 어겼네. 표본에게 자기 이름을 말했지.,He broke the second rule. He told the specimen his name.,彼は二つ目の規則を破った。標本に自分の名前を言ったのだ。
 Text/d1p6_065/text,“그래서… 어떻게 됐는데요?”,“And… what happened?”,「それで……どうなったんですか？」
 Text/d1p6_066/text,"아무 일도. 표본은 그 이름을 한 번도 부르지 않았네. 사흘 동안, 단 한 번도.","Nothing. The specimen never once called him by it. Not once, in three days.",何も。標本はその名前を一度も呼ばなかった。三日のあいだ、ただの一度も。
-Text/d1p6_067/text,"그리고 나흘째 아침, 그는 사직서를 냈지. 이유는 쓰지 않았어.","And on the morning of the fourth day, he handed in his resignation. He didn't give a reason.",そして四日目の朝、彼は辞表を出した。理由は書いていなかった。
+Text/d1p6_067/text,"그리고 사흘째 아침, 그는 사직서를 냈지. 이유는 쓰지 않았어.","And on the morning of the third day, he handed in his resignation. He didn't give a reason.",そして三日目の朝、彼は辞表を出した。理由は書いていなかった。
 Text/d1p6_068/text,아무 일도 없었다. 그게 사람을 사흘 만에 무너뜨렸다. 나는 그 말을 이해할 수 있을 것 같았다. 그래서 더 무서웠다.,Nothing had happened. And that had broken a man in three days. I thought I could understand it. That was what frightened me.,何も起きなかった。それが、人を三日で壊した。その意味が分かる気がした。だからこそ、怖かった。
 Text/d1p6_069/text,"자네 이름은, 지키게.",Keep your name to yourself.,君の名前は、守りたまえ。
 Choice/d1p6_c05/text,"아무것도 묻지 않고, 고개를 숙인다","Ask nothing, and bow your head",何も聞かず、頭を下げる
@@ -686,7 +694,7 @@ Text/d1p7_036/text,"오래된 친구예요. 아주, 아주 오래된.","An old f
 Text/d1p7_037/text,시계를 보았다. 바늘들은 조용히 앞으로만 걷고 있었다.,I looked at the watches. Every hand walked quietly forward.,時計を見た。針たちは静かに、前へだけ進んでいた。
 Text/d1p7_038/text,"거짓말이 아니다. 이 남자는, 정말로 그를 안다.",It wasn't a lie. This man truly knew him.,嘘じゃない。この男は、本当に彼を知っている。
 Text/d1p7_039/text,그 애는 잘 먹던가요? 늘 입이 짧아서. 누가 보고 있어야 겨우 먹는다니까요.,Did he eat? He's always been a picky one. He'll barely touch a thing unless someone's watching.,あの子はちゃんと食べましたか？ 昔から少食でしてね。誰かが見ていないと、ろくに食べないんです。
-Text/d1p7_040/text,"오늘 아침, 내가 볼 때까지 숟가락을 들지 않던 손이 떠올랐다.","I remembered his hand this morning, not lifting the spoon until I looked.",今朝、私が見るまでスプーンを持ち上げなかった手を思い出した。
+Text/d1p7_040/text,"오늘 아침, 내가 볼 때까지 식판에 손대지 않던 하얀 손이 떠올랐다.","I remembered his pale hand this morning, not touching the tray until I looked.",今朝、私が見るまで食事のトレイに手をつけなかった白い手を思い出した。
 Text/d1p7_041/text,"그 애가 무슨 말을 하든, 너무 믿진 마세요. 정직한 것과 위험하지 않은 건, 전혀 다른 이야기니까.","Whatever he tells you, don't trust him too much. Being honest and being harmless are entirely different things.",あの子が何を言っても、あまり信じすぎないように。正直であることと危険でないことは、まったく別の話ですから。
 Text/d1p7_086/text,"“위험하다는 건, 무슨 뜻이에요?”","“What do you mean, dangerous?”",「危険って、どういう意味ですか」
 Text/d1p7_087/text,"연구원 양. 이 세상의 모든 것에는 값이 있어요. 약에도, 시간에도, 사랑에도.","Miss Researcher. Everything in this world has a price. Medicine, time, love.",研究員のお嬢さん。この世のすべてには値段があるんですよ。薬にも、時間にも、愛にも。
@@ -712,7 +720,7 @@ Text/d1p7_052/text,"[i]기적의 비약쇼 — 무엇이든, 낫게 해 드립�
 Text/d1p7_053/text,"포스터 속 단장의 얼굴만은, 이상할 만큼 젖지 않고 선명했다.",Only the director's face on the poster was strangely dry and sharp.,ポスターの座長の顔だけが、妙に濡れずにくっきりとしていた。
 Text/d1p7_095/text,"석 달 전 그 밤이 떠올랐다. 보랏빛 천막 아래, 단장이 모자 속에서 유리병을 끝도 없이 꺼내던 무대.","I remembered that night three months ago. Under the violet tent, the director on stage pulling bottle after bottle from his hat without end.",三か月前のあの夜を思い出した。紫の天幕の下、座長が帽子から果てしなくガラス瓶を取り出していた舞台。
 Text/d1p7_096/text,"나는 맨 뒷줄에서 우산도 없이 서 있었다. 그때 단장이, 객석 맨 뒤를 향해 정확히 한 번 웃어 보였다.","I stood in the back row with no umbrella. Then the showman smiled, exactly once, toward the very back of the crowd.",私は最後列に傘もささず立っていた。そのとき座長が、客席のいちばん後ろへ向けて、きっかり一度だけ微笑んだ。
-Text/d1p7_097/text,"그때는 나에게 한 거라고 생각하지 않았다. 지금은, 그렇다는 걸 안다.",Back then I didn't think it was meant for me. Now I know it was.,あのときは、私に向けたものだとは思わなかった。今は、そうだったと分かる。
+Text/d1p7_097/text,"그 밤, 그가 입 모양으로 부른 내 이름. 착각이라고 믿으려 했다. 이제는, 그럴 수 없었다.","That night, my name on his lips without a sound. I had tried to believe I imagined it. Now I couldn't.",あの夜、彼が口の形だけで呼んだ私の名前。気のせいだと思い込もうとしていた。今は、もうできなかった。
 Text/d1p7_054/text,손목 단말기에 알림이 하나 떠 있었다. 발신자 B2-07. [i]퇴근 확인. 조심히 들어가십시오.[/i],A notification was waiting on my wrist terminal. Sender: B2-07. [i]Departure confirmed. Get home safely.[/i],手首の端末に通知がひとつ来ていた。送信者B2-07。[i]退勤を確認。お気をつけてお帰りください。[/i]
 Text/d1p7_055/text,이웃 메이 아주머니의 메시지도 있었다. [i]저녁은 먹었어요? 국 끓였어요. 이따 가져갈게.[/i],"There was a message from Mrs May next door, too. [i]Have you eaten? I made soup. I'll bring some by.[/i]",隣のメイおばさんからのメッセージもあった。[i]夕飯は食べた？スープを作ったの。あとで持っていくね。[/i]
 Text/d1p7_056/text,"유리창에 비친 내 얼굴 너머로, 문득 다른 얼굴이 겹쳐 보였다. 깜박이지 않는 호박색 눈.","Beyond my own reflection in the window, another face seemed to overlap it for a moment. Amber eyes that never blinked.",窓に映る自分の顔の向こうに、ふと別の顔が重なって見えた。瞬きをしない琥珀色の目。
@@ -766,7 +774,7 @@ Text/d1p8_009/text,"참고로, 표본 7호는 22시 51분부터 같은 자세로
 Text/d1p8_010/text,스물두 시 오십일 분. 내가 태블릿이 없다는 걸 알아챈 바로 그 시각이었다.,22:51. The exact minute I had noticed the tablet was missing.,二十二時五十一分。私がタブレットがないと気づいた、ちょうどその時刻だった。
 Text/d1p8_011/text,“…우연이겠죠.”,"“…It's a coincidence, surely.”",「……偶然でしょう」
 Text/d1p8_012/text,판단은 연구원의 권한입니다. 저는 기록할 뿐입니다.,Judgement is the researcher's prerogative. I only record.,判断は研究員の権限です。私は記録するだけです。
-Text/d1p8_013/text,"불 꺼진 로비를 지났다. 낮에 그 남자가 서 있던 자리에는, 젖은 발자국 하나 남아 있지 않았다.","I crossed the darkened lobby. Where that man had stood this afternoon, there wasn't a single wet footprint.",明かりの消えたロビーを抜けた。昼にあの男が立っていた場所には、濡れた足跡ひとつ残っていなかった。
+Text/d1p8_013/text,"불 꺼진 로비를 지났다. 저녁에 그 남자가 서 있던 자리에는, 젖은 발자국 하나 남아 있지 않았다.","I crossed the darkened lobby. Where that man had stood this evening, there wasn't a single wet footprint.",明かりの消えたロビーを抜けた。夕方にあの男が立っていた場所には、濡れた足跡ひとつ残っていなかった。
 Text/d1p8_014/text,"엘리베이터가 내려가는 동안, 층수 표시가 B1에서 B2로 바뀌기까지 유난히 길게 느껴졌다.","On the way down, the floor display seemed to take an unusually long time to change from B1 to B2.",エレベーターが下りる間、階数表示がB1からB2に変わるまで、やけに長く感じた。
 Text/d1p8_015/text,"문이 열리자, 붉은 빛이 쏟아져 들어왔다.","When the doors opened, red light poured in.",扉が開くと、赤い光がなだれ込んできた。
 Text/d1o052/text,비상등만 붉게 켜진 지하. 유리벽 너머의 침대는 비어 있는 것처럼 보였다.,"The basement, lit only by red emergency lights. The bed behind the glass looked empty.",非常灯だけが赤く灯る地下。ガラスの向こうのベッドは空っぽに見えた。
@@ -779,7 +787,7 @@ Text/d1p8_068/text,"덧붙여, 연구원이 퇴근한 18시 2분부터 22시 51�
 Text/d1p8_069/text,“…무슨 행동?”,“…What action?”,「……どんな行動？」
 Text/d1p8_070/text,필기입니다. 카메라 각도상 내용은 판독할 수 없었습니다.,Writing. The content could not be read from the camera's angle.,筆記です。カメラの角度上、内容は判読できませんでした。
 Text/d1o053/text,"내 태블릿은 급식구 옆에 놓여 있었다. 그리고 그 옆에, 낯선 공책이 한 권 있었다. 이 건물에서 종이를 보는 건 처음이었다.",My tablet lay beside the feeding hatch. And next to it was a notebook I didn't recognise. The first paper I had seen anywhere in this building.,私のタブレットは給食口の横に置いてあった。そしてその隣に、見知らぬノートが一冊あった。この建物で紙を見るのは初めてだった。
-Text/d1p8_018/text,"급식구는 안쪽에서만 열린다. 바깥쪽 선반에 무언가를 내놓을 수 있는 건, 유리 안쪽의 그뿐이다.","The feeding hatch opens only from the inside. The only one who could set something out on this side was him, behind the glass.",給食口は内側からしか開かない。外側の棚に何かを出せるのは、ガラスの内側にいる彼だけだ。
+Text/d1p8_018/text,"급식구의 안쪽 덮개는 유리 안에서만 열린다. 이쪽 선반에 무언가를 내놓을 수 있는 건, 유리 안쪽의 그뿐이다.",The hatch's inner cover opens only from behind the glass. The only one who could set something out on this side was him.,給食口の内側の蓋は、ガラスの内側からしか開かない。こちらの棚に何かを出せるのは、ガラスの内側にいる彼だけだ。
 Text/d1p8_019/text,"낡은 천 표지. 모서리가 닳아 둥글어져 있었다. 몇 번이고, 몇 년이고 손에 쥐었던 것처럼.","A worn cloth cover, its corners rubbed round. As if it had been held again and again, for years.",古びた布の表紙。角がすり減って丸くなっていた。何度も、何年も手に握られてきたかのように。
 Text/d1p8_020/text,옆에는 짧게 닳은 연필이 한 자루. 끝에는 이로 문 자국이 나 있었다.,"Beside it, a pencil worn down short. Its end was marked with teeth.",隣には、短くすり減った鉛筆が一本。端には歯で噛んだ跡があった。
 Choice/d1p8_c01/text,공책을 펼친다,Open the notebook,ノートを開く
@@ -809,8 +817,8 @@ Text/d1p8_033/text,"[i]석 달 전. 쇼가 이 도시에 왔다. 이 연구소�
 Text/d1p8_034/text,"[i]그래서, 나를 이곳에 두었다.[/i]",[i]So I put myself here.[/i],[i]だから、僕は自分をここに置いた。[/i]
 Text/d1p8_035/text,한 줄 아래에는 숫자들이 빼곡했다. 하루에 하나씩 그은 선. 나는 그 선을 세지 않았다. 세고 싶지 않았다.,"Below that line the page was crowded with tally marks, one stroke a day. I didn't count them. I didn't want to.",その一行の下には、数がびっしりと並んでいた。一日にひとつずつ引いた線。私は数えなかった。数えたくなかった。
 Text/d1n015/text,마지막 장은 오늘 날짜였다.,The last page was dated today.,最後のページは今日の日付だった。
-Text/d1n016/text,[i]오늘 그녀가 왔다. 나를 “표본”이라고 불렀다. 그래도 좋았다.[/i],[i]She came today. She called me “specimen.” I didn't mind.[/i],[i]今日、彼女が来た。僕を「標本」と呼んだ。それでもよかった。[/i]
-Text/d1p8_036/text,[i]아침으로 탄 토스트 반쪽과 식은 커피를 억지로 넘겼다. 오른쪽 어깨만 비에 젖어 있었다. 머리를 한 번 다시 묶었다.[/i],[i]For breakfast she forced down half a slice of burnt toast and cold coffee. Only her right shoulder was wet with rain. She retied her hair once.[/i],[i]朝食に焦げたトーストを半分と、冷めたコーヒーを無理に流し込んだ。右肩だけが雨に濡れていた。髪を一度結び直した。[/i]
+Text/d1n016/text,[i]오늘 그녀가 왔다. 나를 ‘당신’이라고 불렀다. 그것만으로 좋았다.[/i],[i]She came today. She called me “you.” That alone was enough.[/i],[i]今日、彼女が来た。僕を「あなた」と呼んだ。それだけでよかった。[/i]
+Text/d1p8_036/text,[i]아침으로 탄 토스트 반쪽과 식은 커피를 억지로 넘겼다. 오른쪽 어깨만 안개에 젖어 있었다. 머리를 한 번 다시 묶었다.[/i],[i]For breakfast she forced down half a slice of burnt toast and cold coffee. Only her right shoulder was damp with fog. She retied her hair once.[/i],[i]朝食に焦げたトーストを半分と、冷めたコーヒーを無理に流し込んだ。右肩だけが霧に濡れていた。髪を一度結び直した。[/i]
 Text/d1p8_037/text,"[i]내가 말할 때마다, 펜을 쥔 손에 힘을 주었다. 무서웠던 것 같다. 그래도 도망치지 않았다. 그때처럼.[/i]","[i]Every time I spoke, she gripped her pen tighter. I think she was afraid. Still, she didn't run. Just like back then.[/i]",[i]僕が話すたびに、ペンを握る手に力を込めていた。怖かったのだと思う。それでも逃げなかった。あの時のように。[/i]
 Text/d1n017/text,[i]오늘도 그녀는 내 이름을 묻지 않았다. 내일은 물어 주기를.[/i],"[i]She didn't ask my name today, either. I hope she asks tomorrow.[/i]",[i]今日も彼女は僕の名前を聞かなかった。明日は聞いてくれますように。[/i]
 Text/d1o054/text,"읽으셨군요, 아가씨.","You've read it, my lady.",読まれたんですね、お嬢様。

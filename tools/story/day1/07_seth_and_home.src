@@ -153,9 +153,9 @@ char_seth (serious): 오래된 친구예요. 아주, 아주 오래된. #id:d1p7_
 char_seth (smile): 그 애는 잘 먹던가요? 늘 입이 짧아서. 누가 보고 있어야 겨우 먹는다니까요. #id:d1p7_039
 @en Did he eat? He's always been a picky one. He'll barely touch a thing unless someone's watching.
 @ja あの子はちゃんと食べましたか？ 昔から少食でしてね。誰かが見ていないと、ろくに食べないんです。
-오늘 아침, 내가 볼 때까지 숟가락을 들지 않던 손이 떠올랐다. #id:d1p7_040
-@en I remembered his hand this morning, not lifting the spoon until I looked.
-@ja 今朝、私が見るまでスプーンを持ち上げなかった手を思い出した。
+오늘 아침, 내가 볼 때까지 식판에 손대지 않던 하얀 손이 떠올랐다. #id:d1p7_040
+@en I remembered his pale hand this morning, not touching the tray until I looked.
+@ja 今朝、私が見るまで食事のトレイに手をつけなかった白い手を思い出した。
 char_seth (sly): 그 애가 무슨 말을 하든, 너무 믿진 마세요. 정직한 것과 위험하지 않은 건, 전혀 다른 이야기니까. #id:d1p7_041
 @en Whatever he tells you, don't trust him too much. Being honest and being harmless are entirely different things.
 @ja あの子が何を言っても、あまり信じすぎないように。正直であることと危険でないことは、まったく別の話ですから。
@@ -236,9 +236,9 @@ leave --All-- [animation="fade out" length="0.5"]
 나는 맨 뒷줄에서 우산도 없이 서 있었다. 그때 단장이, 객석 맨 뒤를 향해 정확히 한 번 웃어 보였다. #id:d1p7_096
 @en I stood in the back row with no umbrella. Then the showman smiled, exactly once, toward the very back of the crowd.
 @ja 私は最後列に傘もささず立っていた。そのとき座長が、客席のいちばん後ろへ向けて、きっかり一度だけ微笑んだ。
-그때는 나에게 한 거라고 생각하지 않았다. 지금은, 그렇다는 걸 안다. #id:d1p7_097
-@en Back then I didn't think it was meant for me. Now I know it was.
-@ja あのときは、私に向けたものだとは思わなかった。今は、そうだったと分かる。
+그 밤, 그가 입 모양으로 부른 내 이름. 착각이라고 믿으려 했다. 이제는, 그럴 수 없었다. #id:d1p7_097
+@en That night, my name on his lips without a sound. I had tried to believe I imagined it. Now I couldn't.
+@ja あの夜、彼が口の形だけで呼んだ私の名前。気のせいだと思い込もうとしていた。今は、もうできなかった。
 손목 단말기에 알림이 하나 떠 있었다. 발신자 B2-07. [i]퇴근 확인. 조심히 들어가십시오.[/i] #id:d1p7_054
 @en A notification was waiting on my wrist terminal. Sender: B2-07. [i]Departure confirmed. Get home safely.[/i]
 @ja 手首の端末に通知がひとつ来ていた。送信者B2-07。[i]退勤を確認。お気をつけてお帰りください。[/i]

@@ -2,9 +2,9 @@
 애쉬포드 생명과학연구소. 지하 2층 관찰 병동의 출입 권한은, 오늘부터 나 하나뿐이다. #id:d1o008
 @en The Ashford Institute of Life Sciences. As of today, I am the only one cleared for the B2 observation ward.
 @ja アッシュフォード生命科学研究所。地下二階の観察病棟に入れるのは、今日から私ひとりだけだ。
-회전문을 밀고 들어서자 빗소리가 뚝 끊겼다. 로비는 소리를 삼키도록 지어진 것 같았다. #id:d1p3_001
-@en The moment I pushed through the revolving door, the rain cut out. The lobby seemed built to swallow sound.
-@ja 回転ドアを押して入ると、雨音がふっと途切れた。このロビーは、音を飲み込むように造られているらしい。
+회전문을 밀고 들어서자 바깥의 소음이 뚝 끊겼다. 로비는 소리를 삼키도록 지어진 것 같았다. #id:d1p3_001
+@en The moment I pushed through the revolving door, the noise outside cut out. The lobby seemed built to swallow sound.
+@ja 回転ドアを押して入ると、外の喧騒がふっと途切れた。このロビーは、音を飲み込むように造られているらしい。
 천장까지 이어진 유리벽, 하얀 바닥, 하얀 기둥. 어디에도 그림자가 고일 구석이 없었다. #id:d1p3_002
 @en Glass walls up to the ceiling, white floors, white pillars. Not a single corner where a shadow could gather.
 @ja 天井まで続くガラスの壁、白い床、白い柱。影が溜まる隅など、どこにもなかった。
@@ -69,9 +69,9 @@ join char_graves (blank) center [animation="fade in up" length="0.6"]
 회색 머리를 빗어 넘긴 남자였다. 그가 다가오자, 주위의 직원들이 조금씩 걸음을 비켰다. #id:d1p3_014
 @en A man with grey hair combed straight back. As he came closer, the staff around us stepped quietly out of his way.
 @ja 灰色の髪を撫でつけた男だった。彼が近づくと、周りの職員たちが少しずつ道を空けた。
-그레이브스 소장. 채용 면접에서 화면 너머로 한 번 본 얼굴이었다. 실물은 화면보다 더 차가웠다. #id:d1p3_015
-@en Director Graves. I had seen his face once, on a screen, at my interview. In person he was colder than the screen.
-@ja グレイヴス所長。採用面接のとき、画面越しに一度だけ見た顔だった。実物は画面よりも冷たかった。
+그레이브스 소장. 연구소 홈페이지의 사진으로만 본 얼굴이었다. 실물은 사진보다 더 차가웠다. #id:d1p3_015
+@en Director Graves. I had only ever seen his face in a photo on the institute's website. In person he was colder than the photo.
+@ja グレイヴス所長。研究所のウェブサイトの写真でしか見たことのない顔だった。実物は写真よりも冷たかった。
 그는 인사도 없이 단말기 화면을 내려다보았다. 공란으로 남은 칸이 하나 있었다. #id:d1p3_016
 @en He looked down at the terminal without a greeting. One field was still blank.
 @ja 彼は挨拶もなく端末の画面を見下ろした。空欄がひとつ残っていた。
@@ -265,12 +265,12 @@ char_warden: 체온은 평균 34.8도. 맥박은 분당 40회 전후. 지난 석
 char_warden: 눈을 감은 적은 있습니다. 다만 뇌파는, 한 번도 수면 상태로 내려가지 않았습니다. #id:d1p3_055
 @en It has closed its eyes. But its brainwaves have never once dropped into a sleep state.
 @ja 目を閉じたことはあります。ただ、脳波が睡眠状態に下がったことは、一度もありません。
-char_warden: 그리고 오늘 오전 6시 12분부터, 표본은 같은 자세로 관찰실 문 쪽을 향해 앉아 있습니다. #id:d1p3_056
-@en And since 6:12 this morning, the specimen has been sitting in the same position, facing the observation room door.
-@ja それから本日午前6時12分より、標本は同じ姿勢のまま、観察室の扉のほうを向いて座っています。
-“6시 12분이면… 제가 집을 나선 시간이네요.” #id:d1p3_057
-@en “6:12… That's when I left home.”
-@ja 「6時12分って……私が家を出た時間です」
+char_warden: 그리고 오늘 오전 6시 정각부터, 표본은 같은 자세로 관찰실 문 쪽을 향해 앉아 있습니다. #id:d1p3_056
+@en And since six o'clock sharp this morning, the specimen has been sitting in the same position, facing the observation room door.
+@ja それから本日午前6時ちょうどより、標本は同じ姿勢のまま、観察室の扉のほうを向いて座っています。
+“6시 정각이면… 제가 눈을 뜬 시간이네요.” #id:d1p3_057
+@en “Six sharp… That's when I woke up.”
+@ja 「6時ちょうどって……私が目を覚ました時間です」
 char_warden: 확인했습니다. 연관성은, 현재 데이터로는 판단할 수 없습니다. #id:d1p3_058
 @en Noted. With current data, a correlation cannot be determined.
 @ja 確認しました。関連性は、現在のデータでは判断できません。

@@ -35,9 +35,9 @@ char_warden: 참고로, 표본 7호는 22시 51분부터 같은 자세로 관찰
 char_warden: 판단은 연구원의 권한입니다. 저는 기록할 뿐입니다. #id:d1p8_012
 @en Judgement is the researcher's prerogative. I only record.
 @ja 判断は研究員の権限です。私は記録するだけです。
-불 꺼진 로비를 지났다. 낮에 그 남자가 서 있던 자리에는, 젖은 발자국 하나 남아 있지 않았다. #id:d1p8_013
-@en I crossed the darkened lobby. Where that man had stood this afternoon, there wasn't a single wet footprint.
-@ja 明かりの消えたロビーを抜けた。昼にあの男が立っていた場所には、濡れた足跡ひとつ残っていなかった。
+불 꺼진 로비를 지났다. 저녁에 그 남자가 서 있던 자리에는, 젖은 발자국 하나 남아 있지 않았다. #id:d1p8_013
+@en I crossed the darkened lobby. Where that man had stood this evening, there wasn't a single wet footprint.
+@ja 明かりの消えたロビーを抜けた。夕方にあの男が立っていた場所には、濡れた足跡ひとつ残っていなかった。
 엘리베이터가 내려가는 동안, 층수 표시가 B1에서 B2로 바뀌기까지 유난히 길게 느껴졌다. #id:d1p8_014
 @en On the way down, the floor display seemed to take an unusually long time to change from B1 to B2.
 @ja エレベーターが下りる間、階数表示がB1からB2に変わるまで、やけに長く感じた。
@@ -75,9 +75,9 @@ char_warden: 필기입니다. 카메라 각도상 내용은 판독할 수 없었
 내 태블릿은 급식구 옆에 놓여 있었다. 그리고 그 옆에, 낯선 공책이 한 권 있었다. 이 건물에서 종이를 보는 건 처음이었다. #id:d1o053
 @en My tablet lay beside the feeding hatch. And next to it was a notebook I didn't recognise. The first paper I had seen anywhere in this building.
 @ja 私のタブレットは給食口の横に置いてあった。そしてその隣に、見知らぬノートが一冊あった。この建物で紙を見るのは初めてだった。
-급식구는 안쪽에서만 열린다. 바깥쪽 선반에 무언가를 내놓을 수 있는 건, 유리 안쪽의 그뿐이다. #id:d1p8_018
-@en The feeding hatch opens only from the inside. The only one who could set something out on this side was him, behind the glass.
-@ja 給食口は内側からしか開かない。外側の棚に何かを出せるのは、ガラスの内側にいる彼だけだ。
+급식구의 안쪽 덮개는 유리 안에서만 열린다. 이쪽 선반에 무언가를 내놓을 수 있는 건, 유리 안쪽의 그뿐이다. #id:d1p8_018
+@en The hatch's inner cover opens only from behind the glass. The only one who could set something out on this side was him.
+@ja 給食口の内側の蓋は、ガラスの内側からしか開かない。こちらの棚に何かを出せるのは、ガラスの内側にいる彼だけだ。
 낡은 천 표지. 모서리가 닳아 둥글어져 있었다. 몇 번이고, 몇 년이고 손에 쥐었던 것처럼. #id:d1p8_019
 @en A worn cloth cover, its corners rubbed round. As if it had been held again and again, for years.
 @ja 古びた布の表紙。角がすり減って丸くなっていた。何度も、何年も手に握られてきたかのように。
@@ -175,12 +175,12 @@ do Stage.nvl_page()
 마지막 장은 오늘 날짜였다. #id:d1n015
 @en The last page was dated today.
 @ja 最後のページは今日の日付だった。
-[i]오늘 그녀가 왔다. 나를 “표본”이라고 불렀다. 그래도 좋았다.[/i] #id:d1n016
-@en [i]She came today. She called me “specimen.” I didn't mind.[/i]
-@ja [i]今日、彼女が来た。僕を「標本」と呼んだ。それでもよかった。[/i]
-[i]아침으로 탄 토스트 반쪽과 식은 커피를 억지로 넘겼다. 오른쪽 어깨만 비에 젖어 있었다. 머리를 한 번 다시 묶었다.[/i] #id:d1p8_036
-@en [i]For breakfast she forced down half a slice of burnt toast and cold coffee. Only her right shoulder was wet with rain. She retied her hair once.[/i]
-@ja [i]朝食に焦げたトーストを半分と、冷めたコーヒーを無理に流し込んだ。右肩だけが雨に濡れていた。髪を一度結び直した。[/i]
+[i]오늘 그녀가 왔다. 나를 ‘당신’이라고 불렀다. 그것만으로 좋았다.[/i] #id:d1n016
+@en [i]She came today. She called me “you.” That alone was enough.[/i]
+@ja [i]今日、彼女が来た。僕を「あなた」と呼んだ。それだけでよかった。[/i]
+[i]아침으로 탄 토스트 반쪽과 식은 커피를 억지로 넘겼다. 오른쪽 어깨만 안개에 젖어 있었다. 머리를 한 번 다시 묶었다.[/i] #id:d1p8_036
+@en [i]For breakfast she forced down half a slice of burnt toast and cold coffee. Only her right shoulder was damp with fog. She retied her hair once.[/i]
+@ja [i]朝食に焦げたトーストを半分と、冷めたコーヒーを無理に流し込んだ。右肩だけが霧に濡れていた。髪を一度結び直した。[/i]
 [i]내가 말할 때마다, 펜을 쥔 손에 힘을 주었다. 무서웠던 것 같다. 그래도 도망치지 않았다. 그때처럼.[/i] #id:d1p8_037
 @en [i]Every time I spoke, she gripped her pen tighter. I think she was afraid. Still, she didn't run. Just like back then.[/i]
 @ja [i]僕が話すたびに、ペンを握る手に力を込めていた。怖かったのだと思う。それでも逃げなかった。あの時のように。[/i]

@@ -56,18 +56,18 @@ char_rete (smile): 그리고 발소리가, 전임자분과 달랐습니다. 더 
 문 앞에서 멈춘 건, 그 노래가 들렸기 때문이었다. 나는 그 말을 삼켰다. #id:d1p4_016
 @en I had stopped at the door because I'd heard that song. I swallowed the words.
 @ja 扉の前で立ち止まったのは、あの歌が聞こえたからだった。私はその言葉を飲み込んだ。
-char_rete (smile): 비 냄새가 납니다. 트램을 타고 오셨군요. 창가 자리에. #id:d1p4_017
-@en You smell of rain. You came by tram. In a window seat.
-@ja 雨の匂いがします。トラムでいらっしゃったんですね。窓際の席に。
+char_rete (smile): 안개 냄새가 납니다. 트램을 타고 오셨군요. 창가 자리에. #id:d1p4_017
+@en You smell of fog. You came by tram. In a window seat.
+@ja 霧の匂いがします。トラムでいらっしゃったんですね。窓際の席に。
 “그것도 소리로 알았어요?” #id:d1p4_018
 @en “Did you hear that too?”
 @ja 「それも音でわかったんですか？」
-char_rete (smile): 오른쪽 어깨만 젖어 있습니다. 창문 틈으로 빗물이 들어오는 건, 7번 노선의 낡은 차량뿐이니까요. #id:d1p4_019
-@en Only your right shoulder is wet. The only cars that leak rain through the window seals are the old ones on Line 7.
-@ja 右肩だけが濡れています。窓の隙間から雨が入り込むのは、七番線の古い車両だけですから。
-나는 무심코 어깨를 내려다보았다. 젖어 있었다. 오른쪽만. #id:d1p4_020
-@en Without thinking, I looked down at my shoulder. It was wet. Only the right one.
-@ja 思わず肩を見下ろした。濡れていた。右側だけ。
+char_rete (smile): 오른쪽 어깨만 축축합니다. 창문 틈으로 안개가 스며드는 건, 3번 노선의 낡은 차량뿐이니까요. #id:d1p4_019
+@en Only your right shoulder is damp. The only cars that let the fog in through the window seals are the old ones on Line 3.
+@ja 右肩だけが湿っています。窓の隙間から霧が染み込むのは、三番線の古い車両だけですから。
+나는 무심코 어깨를 내려다보았다. 축축했다. 오른쪽만. #id:d1p4_020
+@en Without thinking, I looked down at my shoulder. It was damp. Only the right one.
+@ja 思わず肩を見下ろした。湿っていた。右側だけ。
 석 달 동안 이 방을 나간 적 없는 사람이, 바깥의 트램 노선을 알고 있었다. #id:d1p4_021
 @en A man who hadn't left this room in three months knew the tram lines outside.
 @ja 三か月この部屋を出たことのない人が、外のトラムの路線を知っていた。

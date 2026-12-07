@@ -11,7 +11,7 @@ const TEAL := Color(0.33, 0.92, 0.74)
 const IVORY := Color(0.92, 0.95, 0.97)
 const INK := IVORY  ## text colour (name kept for the layer's ghost)
 const RED := Color(0.96, 0.27, 0.32)
-const LETTERS := ["A", "B", "C", "D"]
+const LETTERS := ["A", "B", "C", "D", "E", "F", "G", "H"]
 
 ## Position in the stack (sets the letter in the code).
 var index := 0
