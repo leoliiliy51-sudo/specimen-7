@@ -29,7 +29,8 @@ func _ready() -> void:
 			_fail("timeline ended before the specimen spoke"))
 	get_tree().create_timer(TIMEOUT).timeout.connect(func() -> void: _fail("timed out"))
 	SaveService.delete_slot(SLOT)
-	Dialogic.start("day1")
+	# start where Specimen No. 7 speaks (Day 1 is long now)
+	Dialogic.start("day1", "questions")
 
 
 func _on_question_shown(info: Dictionary) -> void:
