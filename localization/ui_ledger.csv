@@ -14,7 +14,7 @@ ui/ledger/no,아니요,No,いいえ
 ui/ledger/hint,← → 페이지   ·   Enter 선택   ·   Del 지우기   ·   Esc 닫기,← → turn pages   ·   Enter select   ·   Del erase   ·   Esc close,← → ページ　·　Enter 決定　·　Del 削除　·　Esc 閉じる
 ui/ledger/chapter/day1,첫째 날,Day One,一日目
 ui/ledger/wonderland,지하 관찰실,Basement Ward,地下観察室
-ui/ledger/reality,애슈퍼드 연구소,Ashford Institute,アシュフォード研究所
+ui/ledger/reality,애쉬포드 연구소,Ashford Institute,アシュフォード研究所
 ui/ledger/log_title,관찰 기록,Observation Log,観察記録
 ui/ledger/log_empty,아직 적힌 기록이 없습니다.,Nothing has been logged yet.,まだ何も記されていません。
 ui/ledger/log_chose,선택,Chose,選択
