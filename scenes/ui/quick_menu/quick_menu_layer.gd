@@ -1,11 +1,11 @@
 @tool
 extends DialogicLayoutLayer
 ## In-game quick menu: a slim row (Auto · Skip · Log · Save · Load · Settings)
-## resting on the textbox band's gold hairline, right-aligned.
+## resting on the textbox panel's teal hairline, right-aligned.
 ##
 ## - follows the textbox: rises/fades in with it, folds away while choices
 ##   are on screen or the textbox hides
-## - Auto/Skip show an active state (gold label, underline, pulsing pip);
+## - Auto/Skip show an active state (bright label, underline, pulsing pip);
 ##   Auto also draws the auto-advance countdown as a ring round its icon
 ## - buttons never take keyboard focus, so Space/Enter keep advancing text
 
@@ -72,6 +72,11 @@ func _build() -> void:
 	_bar.anchor_top = 1.0
 	_bar.anchor_bottom = 1.0
 	root.add_child(_bar)
+	# faint dark glass strip so the labels stay legible over bright lab backgrounds
+	_bar.draw.connect(func() -> void:
+		var r := Rect2(Vector2(-18, -4), _bar.size + Vector2(30, 8))
+		_bar.draw_rect(r, Color(0.02, 0.03, 0.04, 0.55))
+		_bar.draw_line(r.position, Vector2(r.end.x, r.position.y), Color(0.62, 0.86, 0.93, 0.25), 1.0))
 	for it in ITEMS:
 		var b := QuickButton.new()
 		b.id = it[0]
@@ -200,7 +205,7 @@ class QuickButton extends Button:
 
 	func relabel() -> void:
 		var en := UIx.code() == "en"
-		UIx.set_font(_label, UIx.spaced(UIx.display_font(), 2) if en else UIx.body_font(), 24 if en else 22)
+		UIx.set_font(_label, UIx.spaced(UIx.mono_font(), 1) if en else UIx.body_font(), 21 if en else 22)
 		_label.text = tr(key).to_upper() if en else tr(key)
 		_label.reset_size()
 		size = Vector2(30 + _label.size.x + 4, 38)
@@ -246,10 +251,13 @@ class QuickButton extends Button:
 				draw_colored_polygon(PackedVector2Array([c + Vector2(-4, -3), c + Vector2(4, -3), c + Vector2(0, -8)]), col)
 				draw_polyline(PackedVector2Array([c + Vector2(-8, 3), c + Vector2(-8, 8), c + Vector2(8, 8), c + Vector2(8, 3)]), col, 1.4, true)
 			"settings":
-				UIx.flask_icon(self, c + Vector2(0, -1), 9.0, col, 1.5)
+				draw_arc(c, 6.0, 0, TAU, 20, col, 1.5, true)
+				for k in 8:
+					var dv := Vector2(0, -1).rotated(TAU * k / 8.0)
+					draw_line(c + dv * 7.5, c + dv * 10.0, col, 1.8, true)
 		if active:
 			var y := size.y - 3.0
-			draw_line(Vector2(30, y), Vector2(size.x - 4, y), Color(UIx.GOLD, 0.8), 1.4, true)
+			draw_line(Vector2(30, y), Vector2(size.x - 4, y), Color(UIx.FORMALIN, 0.85), 1.4, true)
 			var pulse := 0.5 + 0.5 * sin(_t * 5.0)
 			draw_circle(Vector2(size.x + 2, 6), 2.5, Color(UIx.CRIMSON, 0.4 + 0.6 * pulse))
 		if separator:

@@ -1,8 +1,9 @@
 extends Control
-## Title-screen laboratory overlay: a faint graph-paper grid over the right
-## half, measuring scales along the edges, a microscope reticle that frames
-## the observation glass, and a catalogue tag. Everything is drawn, so it
-## stays crisp at any resolution.
+## Title-screen observation-feed overlay: the right side of the title reads as
+## the B2 ward's camera feed — faint grid and scanlines, tick scales, a
+## targeting reticle over the containment glass, "CAM-07 ● REC" with a running
+## 2XXX timestamp, and a SUBJECT-07 vitals readout with a slow ECG trace.
+## Everything is drawn, so it stays crisp at any resolution.
 ##   reveal  0..1  draws the instruments in (intro)
 ##   focus   0..1  the reticle closes in on its centre (new game)
 
@@ -37,19 +38,21 @@ func _draw() -> void:
 	if reveal <= 0.001:
 		return
 	var a := reveal
-	# graph paper on the right two-thirds, fading toward the logo side
+	# feed area: faint grid fading toward the logo side, and scanlines
 	var steps := 5
 	for i in steps:
 		var x0 := 700.0 + i * 244.0
-		UI.grid(self, Rect2(Vector2(x0, 60), Vector2(244, 960)), 24.0, Color(UI.FORMALIN, 0.018 * (i + 1) * a))
-	# measuring scales: along the top and down the right edge
-	UI.scale_bar(self, Vector2(760, 44), 1080.0 * a, Color(UI.GOLD, 0.35 * a), 1)
-	_vertical_scale(Vector2(1876, 120), 840.0 * a, Color(UI.GOLD, 0.3 * a))
+		UI.grid(self, Rect2(Vector2(x0, 60), Vector2(244, 960)), 24.0, Color(UI.GOLD, 0.012 * (i + 1) * a))
+	UI.scanlines(self, Rect2(Vector2(820, 40), Vector2(1080, 1000)), Color(UI.GOLD, 0.025 * a), 4.0)
+	# tick scales: along the top and down the right edge
+	UI.scale_bar(self, Vector2(760, 44), 1080.0 * a, Color(UI.GOLD, 0.3 * a), 1)
+	_vertical_scale(Vector2(1876, 120), 840.0 * a, Color(UI.GOLD, 0.26 * a))
 	_scale_numbers(a)
-	# microscope reticle over the specimen glass
+	# targeting reticle over the containment glass
 	_reticle(a)
-	# catalogue tag pinned under the reticle
-	_tag(Vector2(reticle_center.x + 70, reticle_center.y + reticle_radius + 46), a)
+	# camera-feed overlay and the vitals readout
+	_feed_header(Vector2(1240, 108), a)
+	_vitals(Vector2(1120, 812), a)
 
 
 func _vertical_scale(at: Vector2, length: float, col: Color) -> void:
@@ -62,13 +65,13 @@ func _vertical_scale(at: Vector2, length: float, col: Color) -> void:
 
 
 func _scale_numbers(a: float) -> void:
-	var f := UI.figures_font(2)
+	var f := UI.mono_font()
 	for i in 10:
 		var x := 760.0 + i * 120.0
 		if x - 760.0 > 1080.0 * a:
 			break
 		draw_string(f, Vector2(x + 3, 72), "%d" % i, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(UI.GOLD, 0.35 * a))
-	draw_string(f, Vector2(1650, 72), "mm × 10", HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(UI.GOLD, 0.3 * a))
+	draw_string(UI.mono_font(), Vector2(1700, 72), "SEC B2-07", HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(UI.GOLD, 0.3 * a))
 
 
 func _reticle(a: float) -> void:
@@ -95,28 +98,70 @@ func _reticle(a: float) -> void:
 	# corner brackets of the slide mount
 	var box := Rect2(c - Vector2(r, r) * 1.12, Vector2(r, r) * 2.24)
 	UI.corner_brackets(self, box, 34.0, Color(UI.GOLD, 0.45 * a + 0.4 * focus), 1.6)
-	# magnification note on the ring
-	var f := UI.figures_font(3)
-	draw_string(f, c + Vector2(r * 0.72, -r * 0.78), "×40", HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(UI.GOLD, 0.55 * a))
+	# zoom / lock readout on the ring
+	var f := UI.mono_font()
+	draw_string(f, c + Vector2(r * 0.72, -r * 0.78), "ZOOM ×4.0", HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(UI.GOLD, 0.55 * a))
+	draw_string(f, c + Vector2(-r * 1.08, r * 0.92), "TRACKING · SUBJECT-07", HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(UI.FORMALIN, 0.5 * a + 0.3 * focus))
 
 
-func _tag(at: Vector2, a: float) -> void:
-	var size := Vector2(330, 74)
-	var rect := Rect2(at, size)
-	var paper := Color(UI.PAPER, 0.88 * a)
-	# string to a hole on the left, as if tied to the jar
-	draw_line(at + Vector2(16, size.y / 2.0), at + Vector2(-60, -40), Color(UI.PAPER_DARK, 0.5 * a), 1.2, true)
-	draw_set_transform(at + size / 2.0, -0.035, Vector2.ONE)
-	var local := Rect2(-size / 2.0, size)
-	draw_rect(local, paper)
-	draw_rect(local.grow(-5.0), Color(UI.INK, 0.55 * a), false, 1.0)
-	draw_circle(local.position + Vector2(16, size.y / 2.0), 4.5, Color(UI.MIDNIGHT, a))
-	var f := UI.spaced(UI.display_font(), 3)
-	f.opentype_features = UI.lining_figures()
-	draw_string(f, local.position + Vector2(34, 30), "SPECIMEN  No. 7", HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(UI.INK, 0.9 * a))
-	draw_line(local.position + Vector2(34, 40), local.position + Vector2(size.x - 16, 40), Color(UI.INK, 0.35 * a), 1.0)
-	draw_string(f, local.position + Vector2(34, 60), "ACC. 1891-07  ·  Homo ?", HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color(UI.INK, 0.75 * a))
-	draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
+func _feed_header(at: Vector2, a: float) -> void:
+	var f := UI.mono_font()
+	var blink := 1.0 if fmod(_time, 1.2) < 0.8 else 0.25
+	draw_circle(at + Vector2(6, -6), 5.0, Color(UI.CRIMSON, 0.85 * a * blink))
+	draw_string(f, at + Vector2(20, 0), "REC", HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(UI.CRIMSON, 0.85 * a))
+	draw_string(f, at + Vector2(78, 0), "CAM-07  ·  B2 OBSERVATION WARD", HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(UI.GOLD, 0.7 * a))
+	# running timestamp; the year itself is never shown
+	var secs := 40 * 60 + 12 + int(_time)
+	var stamp := "2XXX.10.03  23:%02d:%02d" % [(secs / 60) % 60, secs % 60]
+	draw_string(f, at + Vector2(20, 26), stamp, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(UI.GOLD, 0.55 * a))
+
+
+func _vitals(at: Vector2, a: float) -> void:
+	var size := Vector2(520, 118)
+	var r := Rect2(at, size)
+	draw_rect(r, Color(UI.PLUM, 0.55 * a))
+	UI.corner_brackets(self, r, 12.0, Color(UI.GOLD, 0.6 * a), 1.4)
+	var f := UI.mono_font()
+	draw_string(f, at + Vector2(16, 26), "SUBJECT-07", HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(UI.IVORY, 0.85 * a))
+	draw_string(f, at + Vector2(150, 26), "STATUS: CONTAINED", HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(UI.FORMALIN, 0.75 * a))
+	draw_string(f, at + Vector2(16, 104), "HR 041  ·  TEMP 34.8  ·  RESP 06", HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(UI.GOLD, 0.55 * a))
+	# slow ECG trace scrolling left; a bright head and a fading tail
+	var x0 := at.x + 16.0
+	var w := size.x - 32.0
+	var base_y := at.y + 64.0
+	var pts := PackedVector2Array()
+	var n := 160
+	for i in n:
+		var t := float(i) / float(n - 1)
+		var phase := fmod(t * 2.4 + _time * 0.35, 1.0)
+		pts.append(Vector2(x0 + t * w, base_y + _ecg(phase) * 22.0))
+	for i in n - 1:
+		var k := float(i) / float(n - 1)
+		draw_line(pts[i], pts[i + 1], Color(UI.FORMALIN, (0.12 + 0.6 * k) * a), 1.4, true)
+	draw_circle(pts[n - 1], 2.5, Color(UI.FORMALIN, 0.9 * a))
+
+
+## One heartbeat over phase 0..1 (negative is up): flat, P bump, QRS spike, T bump.
+func _ecg(p: float) -> float:
+	if p < 0.30:
+		return 0.0
+	if p < 0.38:
+		return -0.15 * sin((p - 0.30) / 0.08 * PI)
+	if p < 0.42:
+		return 0.0
+	if p < 0.44:
+		return 0.25 * (p - 0.42) / 0.02
+	if p < 0.47:
+		return lerpf(0.25, -1.0, (p - 0.44) / 0.03)
+	if p < 0.50:
+		return lerpf(-1.0, 0.35, (p - 0.47) / 0.03)
+	if p < 0.52:
+		return lerpf(0.35, 0.0, (p - 0.50) / 0.02)
+	if p < 0.64:
+		return 0.0
+	if p < 0.76:
+		return -0.25 * sin((p - 0.64) / 0.12 * PI)
+	return 0.0
 
 
 ## Close the reticle on its centre (new-game transition).

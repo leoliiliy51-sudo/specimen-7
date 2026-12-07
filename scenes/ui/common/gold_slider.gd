@@ -1,5 +1,5 @@
 extends Control
-## Brass instrument slider: a ruler scale with an index needle riding a slot.
+## Terminal slider: a thin track over a tick scale with a cyan index hairline.
 ## Mouse drag / click, wheel, and ←/→ when focused. The knob eases toward
 ## the value so keyboard steps glide instead of jumping.
 
@@ -104,25 +104,20 @@ func _draw() -> void:
 	var x0 := t.position.x
 	var x1 := t.position.x + t.size.x
 	var xk := lerpf(x0, x1, clampf(_shown, 0.0, 1.0))
-	var brass := UI.GOLD.lerp(UI.GOLD_BRIGHT, _hover * 0.6)
 	# ruler graduations below the slot: every 2 %, longer every 10 %
 	for i in 51:
 		var x := lerpf(x0, x1, i / 50.0)
 		var h := 9.0 if i % 25 == 0 else (6.0 if i % 5 == 0 else 3.0)
 		draw_line(Vector2(x, y + 6), Vector2(x, y + 6 + h), Color(UI.GOLD, 0.32 if i % 5 == 0 else 0.18), 1.0)
-	# slot (recessed groove) and the measured part filled with formalin
-	draw_rect(Rect2(Vector2(x0, y - 3), Vector2(x1 - x0, 6)), Color(0, 0, 0, 0.55))
-	draw_rect(Rect2(Vector2(x0, y - 3), Vector2(x1 - x0, 6)), Color(UI.GOLD, 0.35), false, 1.0)
+	# thin track, the measured part lit in teal
+	draw_line(Vector2(x0, y), Vector2(x1, y), Color(UI.GOLD, 0.28), 1.0)
 	if xk > x0 + 1.0:
-		draw_rect(Rect2(Vector2(x0 + 1, y - 2), Vector2(xk - x0 - 1, 4)), Color(UI.FORMALIN, 0.55 + 0.25 * _hover))
+		draw_rect(Rect2(Vector2(x0, y - 1.5), Vector2(xk - x0, 3)), Color(UI.FORMALIN, 0.7 + 0.2 * _hover))
 	# end stops
 	for x in [x0, x1]:
-		draw_line(Vector2(x, y - 8), Vector2(x, y + 4), Color(UI.GOLD, 0.6), 1.4)
-	# index needle: brass block with a hairline pointer
+		draw_line(Vector2(x, y - 7), Vector2(x, y + 4), Color(UI.GOLD, 0.5), 1.0)
+	# index: a cyan hairline with a small square head
 	if _hover > 0.0:
-		draw_rect(Rect2(Vector2(xk - 12, y - 16), Vector2(24, 32)), Color(UI.GOLD, 0.08 * _hover))
-	var block := Rect2(Vector2(xk - 6, y - 13), Vector2(12, 18))
-	draw_rect(block, UI.MIDNIGHT)
-	draw_rect(block, brass, false, 1.6)
-	draw_line(Vector2(xk, y - 17), Vector2(xk, y + 15), UI.CRIMSON.lerp(Color(1, 0.5, 0.45), _hover * 0.4), 1.6)
-	draw_circle(Vector2(xk, y - 7), 1.8, brass)
+		draw_rect(Rect2(Vector2(xk - 12, y - 16), Vector2(24, 32)), Color(UI.FORMALIN, 0.07 * _hover))
+	draw_line(Vector2(xk, y - 14), Vector2(xk, y + 14), UI.GOLD_BRIGHT, 1.4)
+	draw_rect(Rect2(Vector2(xk - 5, y - 18), Vector2(10, 7)), UI.FORMALIN.lerp(UI.GOLD_BRIGHT, _hover * 0.4))

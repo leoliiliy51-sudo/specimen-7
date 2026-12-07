@@ -1,6 +1,6 @@
 extends Control
-## "관찰 기록" — the backlog, drawn as the researcher's bound laboratory notebook
-## (bookcloth cover, sewn spine, graph-ruled page).
+## "관찰 기록" — the backlog, drawn as the observation terminal's transcript
+## console (dark glass, hairline frame, numbered mono lines, scanlines).
 ## Opened through Menus: Menus.open(&"backlog") (also wheel-up in game).
 ##
 ## Entries come from LogBook (Dialogic simple history, tagged with ids), shown
@@ -19,14 +19,16 @@ const TEXT_W := 900.0
 const ROW_PAD := 14.0
 const MARGIN_X := 34.0 + NAME_W + 12.0   ## red margin line, relative to VIEW
 
-const CLOTH := Color(0.07, 0.13, 0.11)          ## bottle-green bookcloth
-const PAPER_COL := Color(0.93, 0.91, 0.83)
-const INK := Color(0.17, 0.12, 0.10)
-const INK_SOFT := Color(0.42, 0.35, 0.30)
-const RED_INK := Color(0.62, 0.11, 0.16)
-const GILT := Color(0.78, 0.66, 0.43)
-const IVORY := Color(0.96, 0.93, 0.88)
-const GRID := Color(0.30, 0.48, 0.50)            ## graph-paper ruling
+const UI := preload("res://scenes/ui/common/amour_ui.gd")
+const CLOTH := Color(0.024, 0.036, 0.046, 0.97)  ## console housing
+const PAPER_COL := Color(0.034, 0.052, 0.064)    ## transcript pane
+const INK := Color(0.91, 0.95, 0.97)             ## transcript text
+const INK_SOFT := Color(0.52, 0.62, 0.68)
+const RED_INK := Color(0.33, 0.92, 0.74)         ## selected choices (teal)
+const GILT := Color(0.62, 0.86, 0.93)            ## readout cyan-white
+const IVORY := Color(0.91, 0.95, 0.97)
+const GRID := Color(0.62, 0.86, 0.93)
+const ALARM := Color(0.96, 0.27, 0.32)
 
 var _backdrop_mat: ShaderMaterial
 var _stage: Control
@@ -69,13 +71,12 @@ func open_menu(_args: Dictionary) -> void:
 	_apply_scroll()
 	_ready_to_scroll = true
 	_stage.modulate.a = 0.0
-	_stage.position = Vector2(0, 70)
-	_stage.rotation = deg_to_rad(-1.2)
+	_stage.position = Vector2(0, 24)
+	_stage.rotation = 0.0
 	var t := create_tween().set_parallel(true)
 	t.tween_method(_set_backdrop, 0.0, 1.0, 0.32)
 	t.tween_property(_stage, "modulate:a", 1.0, 0.22)
-	t.tween_property(_stage, "position", Vector2.ZERO, 0.5).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
-	t.tween_property(_stage, "rotation", 0.0, 0.55).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	t.tween_property(_stage, "position", Vector2.ZERO, 0.45).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 	t.tween_property(self, "_scroll", target, 0.7).set_delay(0.1).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 	await t.finished
 	_busy = false
@@ -162,23 +163,23 @@ func _apply_fonts() -> void:
 	var code: String = Locale.code
 	_style(_title, Locale.title_font, 56 if code != "en" else 60, INK)
 	_title.text = tr("ui/ledger/log_title")
-	_style(_subtitle, Locale.display_font, 19, Color(INK_SOFT, 0.9))
-	_subtitle.text = "FIELD  NOTES   ·   SPECIMEN  No. 7"
-	_style(_clock, Locale.body_font, 30 if code != "en" else 32, RED_INK)
+	_style(_subtitle, UI.mono_font(), 18, Color(INK_SOFT, 0.95))
+	_subtitle.text = "OBSERVATION TRANSCRIPT  ·  SUBJECT-07"
+	_style(_clock, Locale.body_font, 28 if code != "en" else 30, GILT)
 	_clock.text = _date_line()
 	_style(_status, Locale.body_font, 22 if code != "en" else 25, INK_SOFT)
 	_status.text = tr("ui/ledger/wonderland") if GameState.is_wonderland else tr("ui/ledger/reality")
 	_style(_empty, Locale.body_font, 30, Color(INK_SOFT, 0.8))
 	_empty.text = tr("ui/ledger/log_empty")
-	_style(_end_mark, Locale.display_font, 20, Color(INK_SOFT, 0.0))
-	_end_mark.text = "—   ·   —"
+	_style(_end_mark, UI.mono_font(), 18, Color(INK_SOFT, 0.0))
+	_end_mark.text = "— END OF TRANSCRIPT —"
 	_style(_hint, Locale.body_font, 20 if code != "en" else 22, Color(IVORY, 0.7))
 	_hint.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.85))
 	_hint.add_theme_constant_override(&"shadow_offset_y", 2)
 	_hint.text = tr("ui/ledger/log_hint")
 
 
-## Date of the day being observed: "1891년 10월 3일 · 토요일" from ui/day/<n>,
+## Date of the day being observed: "2XXX년 10월 3일 · 토요일" from ui/day/<n>,
 ## where n comes from the running timeline name (day1, day2 …).
 func _date_day() -> int:
 	var n := 1
@@ -213,15 +214,18 @@ func _populate() -> void:
 	var text_size := 29 if code == "en" else 27
 	var name_size := 25 if code == "en" else 23
 	var last_speaker := "<none>"
+	var line_no := 0
 	for e in entries:
+		line_no += 1
 		var row := LogRow.new()
+		row.line_no = line_no
 		var kind := str(e.get("event_type", ""))
 		row.kind = kind
 		row.suit = int(e.get("suit", -1))
 		var speaker := LogBook.speaker_name(e) if kind == "Text" else ""
 		var body := LogBook.keep_hangul_words(LogBook.entry_text(e))
 		if kind == "Choice":
-			row.setup(tr("ui/ledger/log_chose"), RED_INK.darkened(0.1), body, RED_INK, name_size - 4, text_size, true)
+			row.setup(tr("ui/ledger/log_chose"), RED_INK, body, RED_INK, name_size - 4, text_size, true)
 		elif speaker != "":
 			var col := _ink_tone(LogBook.speaker_color(e))
 			# Repeat lines from the same speaker get a lighter name.
@@ -234,7 +238,7 @@ func _populate() -> void:
 
 
 static func _ink_tone(c: Color) -> Color:
-	return Color.from_hsv(c.h, clampf(c.s * 1.15 + 0.1, 0.0, 1.0), minf(c.v, 0.52))
+	return Color.from_hsv(c.h, clampf(c.s * 0.8, 0.0, 1.0), maxf(c.v, 0.8))
 
 
 # --- scrolling ------------------------------------------------------------------
@@ -376,10 +380,11 @@ func _set_backdrop(v: float) -> void:
 
 # --- pieces -----------------------------------------------------------------------
 
-## One logged line: name column + text (choices get a red-ink tick on the margin).
+## One logged line: line number, name column + text (choices are marked ▶ in teal).
 class LogRow extends Control:
 	var kind := "Text"
 	var suit := -1
+	var line_no := 0
 	var _name: Label
 	var _text: RichTextLabel
 	var _is_choice := false
@@ -429,20 +434,18 @@ class LogRow extends Control:
 
 	func _draw() -> void:
 		var y := size.y - 1
-		var x := 34.0
-		while x < size.x:
-			draw_line(Vector2(x, y), Vector2(x + 5, y), Color(INK, 0.16), 1.0)
-			x += 11.0
+		draw_line(Vector2(34, y), Vector2(size.x, y), Color(GILT, 0.07), 1.0)
+		var mono := UI.mono_font()
+		draw_string(mono, Vector2(2, ROW_PAD + 20), "%04d" % line_no, HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color(GILT, 0.3))
 		if _is_choice:
-			# a red-ink tick box sitting on the margin line
+			# a teal selection marker on the margin line and a faint row wash
+			draw_rect(Rect2(Vector2(34, 2), Vector2(size.x - 34, size.y - 4)), Color(RED_INK, 0.05))
 			var c := Vector2(MARGIN_X, ROW_PAD + 20)
-			var box := Rect2(c - Vector2(11, 11), Vector2(22, 22))
-			draw_rect(box.grow(4), PAPER_COL)
-			draw_rect(box, Color(RED_INK, 0.85), false, 1.6)
-			draw_polyline(PackedVector2Array([c + Vector2(-7, 0), c + Vector2(-2, 6), c + Vector2(10, -10)]), RED_INK, 2.6, true)
+			draw_rect(Rect2(c - Vector2(9, 9), Vector2(18, 18)), PAPER_COL)
+			draw_colored_polygon(PackedVector2Array([c + Vector2(-5, -7), c + Vector2(7, 0), c + Vector2(-5, 7)]), RED_INK)
 
 
-## Paper-coloured fades so rows melt into the header rule and page bottom.
+## Pane-coloured fades so rows melt into the header rule and pane bottom.
 class EdgeFade extends Control:
 	func _draw() -> void:
 		var w := size.x - 46.0
@@ -455,55 +458,48 @@ class EdgeFade extends Control:
 			PackedColorArray([Color(PAPER_COL, 0), Color(PAPER_COL, 0), PAPER_COL, PAPER_COL]))
 
 
-## Notebook body: cloth cover, sewn spine, graph paper, header rules, margin line,
-## scrollbar and the row-hover wash.
+## Console body: housing with brackets, transcript pane with a faint grid,
+## header rule with ticks, margin line, scrollbar, REC line and scanlines.
 class NotebookArt extends Control:
 	var owner_log: Control
 	var hover_y := -1.0:
 		set(v): hover_y = v; queue_redraw()
+	var _time := 0.0
+
+	func _process(delta: float) -> void:
+		_time += delta
+		queue_redraw()
 
 	func _draw() -> void:
-		# shadow + cover
-		for i in 6:
-			draw_rect(Rect2(COVER.position + Vector2(16, 22), COVER.size).grow(i * 6.0), Color(0, 0, 0, 0.07))
-		var sb := StyleBoxFlat.new()
-		sb.bg_color = CLOTH
-		sb.set_corner_radius_all(4)
-		sb.border_color = CLOTH.darkened(0.5)
-		sb.set_border_width_all(3)
-		draw_style_box(sb, COVER)
-		var x := COVER.position.x + 10
-		while x < COVER.end.x - 10:
-			draw_line(Vector2(x, COVER.position.y + 8), Vector2(x, COVER.end.y - 8), Color(1, 1, 1, 0.02), 1.0)
-			x += 6.0
-		# page stack edge + paper
-		for i in 4:
-			draw_rect(Rect2(PAPER.position + Vector2(4 + i * 2.5, 4 + i * 2.5), PAPER.size), PAPER_COL.darkened(0.08 + i * 0.03))
+		for i in 5:
+			draw_rect(COVER.grow(4.0 + i * 6.0), Color(0.33, 0.92, 0.74, 0.016 * (5 - i)))
+		draw_rect(COVER, CLOTH)
+		draw_rect(COVER, Color(GILT, 0.25), false, 1.0)
+		UI.corner_brackets(self, COVER.grow(6.0), 34.0, Color(GILT, 0.85), 2.0)
 		draw_rect(PAPER, PAPER_COL)
-		var shade := PAPER_COL.darkened(0.12)
-		draw_polygon(PackedVector2Array([PAPER.position, PAPER.position + Vector2(70, 0), Vector2(PAPER.position.x + 70, PAPER.end.y), Vector2(PAPER.position.x, PAPER.end.y)]),
-			PackedColorArray([shade, Color(PAPER_COL, 0), Color(PAPER_COL, 0), shade]))
-		# graph ruling (fine 0.5 cm grid, bold every 5)
-		var g0 := PAPER.position + Vector2(56, 14)
-		var gx := g0.x
-		var gi := 0
-		while gx < PAPER.end.x - 12:
-			draw_line(Vector2(gx, g0.y), Vector2(gx, PAPER.end.y - 12), Color(GRID, 0.16 if gi % 5 == 0 else 0.07), 1.0)
-			gx += 22.0
-			gi += 1
-		var gy := g0.y
-		gi = 0
-		while gy < PAPER.end.y - 12:
-			draw_line(Vector2(g0.x, gy), Vector2(PAPER.end.x - 12, gy), Color(GRID, 0.16 if gi % 5 == 0 else 0.07), 1.0)
-			gy += 22.0
-			gi += 1
-		# header rules
+		draw_rect(PAPER, Color(GILT, 0.14), false, 1.0)
+		UI.grid(self, PAPER.grow(-10.0), 24.0, Color(GRID, 0.02))
+		# left rail: vertical scale with ticks
+		var rail_x := (COVER.position.x + PAPER.position.x) * 0.5
+		draw_line(Vector2(rail_x, PAPER.position.y + 20), Vector2(rail_x, PAPER.end.y - 20), Color(GILT, 0.25), 1.0)
+		var ty := PAPER.position.y + 20.0
+		var ti := 0
+		while ty < PAPER.end.y - 20:
+			draw_line(Vector2(rail_x, ty), Vector2(rail_x + (12.0 if ti % 5 == 0 else 5.0), ty), Color(GILT, 0.25), 1.0)
+			ty += 12.0
+			ti += 1
+		# header rule with ticks
 		var hy := VIEW.position.y - 12
-		draw_line(Vector2(PAPER.position.x + 60, hy), Vector2(PAPER.end.x - 30, hy), Color(RED_INK, 0.75), 2.0)
-		draw_line(Vector2(PAPER.position.x + 60, hy + 5), Vector2(PAPER.end.x - 30, hy + 5), Color(RED_INK, 0.45), 1.0)
+		draw_line(Vector2(PAPER.position.x + 30, hy), Vector2(PAPER.end.x - 30, hy), Color(GILT, 0.5), 1.0)
+		var tx := PAPER.position.x + 30.0
+		ti = 0
+		while tx < PAPER.end.x - 30:
+			draw_line(Vector2(tx, hy), Vector2(tx, hy + (6.0 if ti % 5 == 0 else 3.0)), Color(GILT, 0.25), 1.0)
+			tx += 12.0
+			ti += 1
 		# margin line between names and text
 		var mx := VIEW.position.x + MARGIN_X
-		draw_line(Vector2(mx, hy + 8), Vector2(mx, PAPER.end.y - 6), Color(RED_INK, 0.28), 1.5)
+		draw_line(Vector2(mx, hy + 8), Vector2(mx, PAPER.end.y - 6), Color(GILT, 0.16), 1.0)
 		# hover wash on the row under the mouse
 		if hover_y >= 0.0 and owner_log:
 			var list: Control = owner_log._list
@@ -511,41 +507,25 @@ class NotebookArt extends Control:
 				var r := Rect2(VIEW.position + row.position + list.position, row.size)
 				if r.position.y <= hover_y and r.end.y > hover_y:
 					var clip := r.intersection(VIEW)
-					draw_rect(clip.grow_individual(-24, 0, -36, 0), Color(0.62, 0.72, 0.44, 0.12))
+					draw_rect(clip.grow_individual(-24, 0, -36, 0), Color(GILT, 0.06))
+					draw_rect(Rect2(clip.position.x + 24, clip.position.y, 2, clip.size.y), Color(GILT, 0.6))
 					break
 		# scrollbar
 		if owner_log:
 			var tr: Rect2 = owner_log._track_rect()
 			var sr: Vector2 = owner_log.scroll_ratio()
 			if sr.y < 1.0:
-				draw_rect(Rect2(tr.position.x + 4, tr.position.y, 2, tr.size.y), Color(INK, 0.15))
-				var th := Rect2(tr.position.x, tr.position.y + sr.x * tr.size.y, tr.size.x, sr.y * tr.size.y)
-				var tsb := StyleBoxFlat.new()
-				tsb.bg_color = Color(GILT, 0.85)
-				tsb.set_corner_radius_all(5)
-				draw_style_box(tsb, th)
-		# sewn spine: dark leather strip with stitch marks and a brass corner
-		var spine := Rect2(COVER.position.x, COVER.position.y, PAPER.position.x - COVER.position.x - 6, COVER.size.y)
-		draw_rect(spine.grow_individual(0, -2, 0, -2), CLOTH.darkened(0.45))
-		draw_line(Vector2(spine.end.x, COVER.position.y + 10), Vector2(spine.end.x, COVER.end.y - 10), Color(0, 0, 0, 0.5), 3.0)
-		var y := PAPER.position.y + 30
-		while y < PAPER.end.y - 20:
-			draw_line(Vector2(PAPER.position.x + 10, y), Vector2(PAPER.position.x + 10, y + 14), Color(INK, 0.35), 1.4)
-			draw_circle(Vector2(PAPER.position.x + 10, y), 1.6, Color(INK, 0.4))
-			y += 38.0
-		for i in 3:
-			var by := COVER.position.y + 140 + i * (COVER.size.y - 280) / 2.0
-			draw_line(Vector2(spine.position.x + 14, by), Vector2(spine.end.x - 14, by), Color(GILT, 0.55), 2.0)
-		# brass corner protectors on the cover
-		for cc in [Vector2(COVER.end.x, COVER.position.y), COVER.end]:
-			var sx := -1.0
-			var sy := 1.0 if cc.y == COVER.position.y else -1.0
-			draw_colored_polygon(PackedVector2Array([cc, cc + Vector2(36 * sx, 0), cc + Vector2(0, 36 * sy)]), Color(GILT, 0.75))
-		# paper label on the cover (accession number of the volume)
-		var tag := Rect2(COVER.end.x - 214, COVER.position.y - 8, 154, 44)
-		draw_rect(tag, PAPER_COL.darkened(0.06))
-		draw_rect(tag.grow(-3), Color(INK, 0.5), false, 1.0)
-		if Locale.display_font:
-			var s := "VOL. %s" % ["I", "II", "III", "IV", "V", "VI", "VII"][clampi(int(owner_log._date_day()) - 1, 0, 6)] if owner_log else "VOL. I"
-			var w := Locale.display_font.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 22).x
-			draw_string(Locale.display_font, Vector2(tag.get_center().x - w * 0.5, tag.end.y - 13), s, HORIZONTAL_ALIGNMENT_LEFT, -1, 22, INK)
+				draw_rect(Rect2(tr.position.x + 4, tr.position.y, 1, tr.size.y), Color(GILT, 0.2))
+				var th := Rect2(tr.position.x + 2, tr.position.y + sr.x * tr.size.y, tr.size.x - 4, sr.y * tr.size.y)
+				draw_rect(th, Color(GILT, 0.75))
+		# status line above the console: REC dot, feed id, live clock
+		var mono := UI.mono_font()
+		var y := COVER.position.y - 10.0
+		var blink := 1.0 if fmod(_time, 1.2) < 0.75 else 0.25
+		draw_circle(Vector2(COVER.position.x + 8, y - 6), 5.0, Color(ALARM, blink))
+		draw_string(mono, Vector2(COVER.position.x + 22, y), "REC  ·  TRANSCRIPT  ·  B2 OBSERVATION WARD  ·  CAM-07", HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(GILT, 0.55))
+		var sec := int(_time) + 40 * 60 + 11 * 3600
+		var ts := "2XXX.10.03  %02d:%02d:%02d" % [sec / 3600 % 24, sec / 60 % 60, sec % 60]
+		var tw := mono.get_string_size(ts, HORIZONTAL_ALIGNMENT_LEFT, -1, 16).x
+		draw_string(mono, Vector2(COVER.end.x - tw, y), ts, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(GILT, 0.55))
+		UI.scanlines(self, COVER, Color(0, 0, 0, 0.12), 3.0)

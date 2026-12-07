@@ -1,24 +1,24 @@
 extends RefCounted
-## Shared palette, fonts and drawing helpers for The Specimen's Diary menus
-## (title, settings, register, plates, quick menu). The look is a Victorian
-## natural-history laboratory: lamp-lit brass, slate benches, formalin green,
-## catalogue-card paper and red registrar's ink. (Constant names are kept from
-## the framework so every screen picks the palette up.) Preload it as a const:
+## Shared palette, fonts and drawing helpers for The Specimen's Diary menus.
+## The look is a near-future (2XXX) containment laboratory seen through its
+## observation terminals: near-black glass, cold white-cyan readouts, a teal
+## specimen-tank glow, monospaced codes and one alarm red. (Constant names are
+## kept from the framework so every screen picks the palette up.)
 ##   const UI := preload("res://scenes/ui/common/amour_ui.gd")
 
-const GOLD := Color(0.78, 0.66, 0.43)          ## lamp-lit brass
-const GOLD_BRIGHT := Color(0.96, 0.87, 0.66)
-const GOLD_DIM := Color(0.78, 0.66, 0.43, 0.45)
-const IVORY := Color(0.93, 0.91, 0.85)
-const IVORY_DIM := Color(0.74, 0.74, 0.70)
-const MUTED := Color(0.52, 0.58, 0.56)         ## pewter
-const MIDNIGHT := Color(0.028, 0.038, 0.040)   ## unlit laboratory
-const PLUM := Color(0.072, 0.092, 0.094)       ## slate bench
-const CRIMSON := Color(0.70, 0.17, 0.15)       ## registrar's red ink
-const FORMALIN := Color(0.62, 0.72, 0.44)      ## specimen-jar green
-const PAPER := Color(0.90, 0.87, 0.78)         ## catalogue card
-const PAPER_DARK := Color(0.80, 0.76, 0.66)
-const INK := Color(0.13, 0.12, 0.11)           ## iron-gall ink
+const GOLD := Color(0.62, 0.86, 0.93)          ## primary readout: cold cyan-white
+const GOLD_BRIGHT := Color(0.90, 0.98, 1.00)
+const GOLD_DIM := Color(0.62, 0.86, 0.93, 0.45)
+const IVORY := Color(0.91, 0.95, 0.97)
+const IVORY_DIM := Color(0.70, 0.76, 0.80)
+const MUTED := Color(0.42, 0.52, 0.58)         ## inactive readout
+const MIDNIGHT := Color(0.018, 0.026, 0.034)   ## powered-down glass
+const PLUM := Color(0.040, 0.058, 0.072)       ## terminal panel
+const CRIMSON := Color(0.96, 0.27, 0.32)       ## alarm red
+const FORMALIN := Color(0.33, 0.92, 0.74)      ## specimen-tank teal
+const PAPER := Color(0.90, 0.88, 0.82)         ## the rare paper thing (his notebook)
+const PAPER_DARK := Color(0.80, 0.77, 0.69)
+const INK := Color(0.10, 0.11, 0.12)
 
 const LANGS := [["ko", "한국어", "KOREAN"], ["en", "English", "ENGLISH"], ["ja", "日本語", "JAPANESE"]]
 
@@ -42,6 +42,12 @@ static func display_font() -> Font:
 	return l.display_font if l else ThemeDB.fallback_font
 
 
+## Monospaced terminal face (codes, timestamps, vitals readouts).
+static func mono_font() -> Font:
+	var l := locale()
+	return l.mono_font if l and l.mono_font else ThemeDB.fallback_font
+
+
 static func code() -> String:
 	var l := locale()
 	return l.code if l else "en"
@@ -61,7 +67,7 @@ static func spaced(font: Font, spacing: int) -> FontVariation:
 	return fv
 
 
-## OpenType features for lining (cap-height) numerals in Cormorant.
+## OpenType features for lining (cap-height) numerals.
 static func lining_figures() -> Dictionary:
 	var ts := TextServerManager.get_primary_interface()
 	return {ts.name_to_tag("lnum"): 1, ts.name_to_tag("pnum"): 1}
@@ -235,3 +241,33 @@ static func bell_icon(ci: CanvasItem, c: Vector2, s: float, color: Color) -> voi
 	ci.draw_colored_polygon(pts, color)
 	ci.draw_line(c + Vector2(-s * 0.8, s * 0.3), c + Vector2(s * 0.8, s * 0.3), color, 2.0, true)
 	ci.draw_circle(c + Vector2(0, -s * 0.48), s * 0.12, color)
+
+
+## Horizontal scanlines over `r` (CRT / camera-feed texture).
+static func scanlines(ci: CanvasItem, r: Rect2, color: Color, step := 4.0) -> void:
+	var y := r.position.y
+	while y < r.end.y:
+		ci.draw_line(Vector2(r.position.x, y), Vector2(r.end.x, y), color, 1.0)
+		y += step
+
+
+## Observation eye: almond outline with an iris ring and pupil.
+static func eye_icon(ci: CanvasItem, c: Vector2, s: float, color: Color, width := 1.6) -> void:
+	var top := PackedVector2Array()
+	var bot := PackedVector2Array()
+	for i in 21:
+		var t := i / 20.0
+		var x := lerpf(-s, s, t)
+		var y := sin(t * PI) * s * 0.55
+		top.append(c + Vector2(x, -y))
+		bot.append(c + Vector2(x, y))
+	ci.draw_polyline(top, color, width, true)
+	ci.draw_polyline(bot, color, width, true)
+	ci.draw_arc(c, s * 0.38, 0.0, TAU, 28, color, width, true)
+	ci.draw_circle(c, s * 0.15, color)
+
+
+## A small blinking-style "REC" / status dot with a label, drawn left-aligned at `at`.
+static func status_tag(ci: CanvasItem, at: Vector2, text: String, color: Color, size := 16) -> void:
+	ci.draw_circle(at + Vector2(5, -size * 0.32), 4.0, color)
+	ci.draw_string(mono_font(), at + Vector2(16, 0), text, HORIZONTAL_ALIGNMENT_LEFT, -1, size, color)

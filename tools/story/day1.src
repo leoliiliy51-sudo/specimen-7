@@ -19,9 +19,9 @@ do Stage.nvl(true)
 @en In the dark, a pencil scrapes across paper. Very slowly, as if it must not get a single letter wrong.
 @ja 暗闇の中で、鉛筆が紙を引っかく音がする。とてもゆっくりと、一文字も間違えまいとするように。
 do ScreenFX.glitch(0.7, 0.6)
-[i]1891년 10월 3일. 맑음.[/i] #id:d1n003
-@en [i]October 3rd, 1891. Clear.[/i]
-@ja [i]1891年10月3日。晴れ。[/i]
+[i]2XXX년 10월 3일. 맑음.[/i] #id:d1n003
+@en [i]October 3rd, 2XXX. Clear.[/i]
+@ja [i]2XXX年10月3日。晴れ。[/i]
 [i]오늘, 그녀가 온다.[/i] #id:d1n004
 @en [i]Today, she comes.[/i]
 @ja [i]今日、彼女が来る。[/i]
@@ -30,24 +30,24 @@ do Stage.nvl_page()
 석 달 전, 안개 낀 항구 도시 애쉬포드에 떠돌이 공연단이 왔다. #id:d1n005
 @en Three months ago, a travelling troupe came to the fog-bound harbour town of Ashford.
 @ja 三か月前、霧の港町アッシュフォードに、流れの一座がやって来た。
-유리병이 가득한 마차, 보랏빛 천막, 무엇이든 낫게 한다는 “기적의 비약”. 사람들은 앞다투어 약을 샀다. #id:d1n006
-@en A wagon full of glass bottles, a violet tent, and a “Miracle Elixir” said to cure anything. People fought to buy it.
-@ja ガラス瓶だらけの馬車、紫色の天幕、何でも治すという「奇跡の霊薬」。人々は先を争って薬を買った。
+유리병이 가득한 낡은 트레일러, 보랏빛 천막, 무엇이든 낫게 한다는 “기적의 비약”. 처방전도 인증 마크도 없는 약을, 사람들은 앞다투어 샀다. #id:d1n006
+@en A battered trailer full of glass bottles, a violet tent, and a “Miracle Elixir” said to cure anything. No prescription, no certification mark, and still people fought to buy it.
+@ja ガラス瓶だらけの古いトレーラー、紫色の天幕、何でも治すという「奇跡の霊薬」。処方箋も認証マークもない薬を、人々は先を争って買った。
 쇼가 떠나고 일주일 뒤, 아이들이 하나둘 열병으로 쓰러지기 시작했다. #id:d1n007
 @en A week after the show left, the children began to fall to a fever, one after another.
 @ja 一座が去って一週間後、子どもたちがひとり、またひとりと熱病に倒れはじめた。
-의사들은 병에 이름조차 붙이지 못했다. 사람들은 그것을 “쇼의 열병”이라고 불렀다. #id:d1n008
-@en The doctors could not even give it a name. People called it “the Show Fever.”
-@ja 医者たちは病に名前すらつけられなかった。人々はそれを「一座の熱病」と呼んだ。
+어떤 검사기도 병의 원인을 찾지 못했다. 사람들은 그것을 “쇼의 열병”이라고 불렀다. #id:d1n008
+@en No scanner could find a cause. People called it “the Show Fever.”
+@ja どの検査機も病の原因を見つけられなかった。人々はそれを「一座の熱病」と呼んだ。
 그리고 그 열병은, 내 동생도 데려가려 하고 있다. #id:d1n009
 @en And that fever is trying to take my little brother, too.
 @ja そしてその熱病は、私の弟まで連れていこうとしている。
 do Stage.nvl(false)
 do Stage.day_card(1)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
-아침. 하숙집 이층의 좁은 방. #id:d1o001
-@en Morning. A narrow room on the second floor of the boarding house.
-@ja 朝。下宿屋の二階の狭い部屋。
+아침. 연구소 사택 7층의 좁은 원룸. #id:d1o001
+@en Morning. A cramped studio on the seventh floor of the institute's staff housing.
+@ja 朝。研究所の社宅、七階の狭いワンルーム。
 char_timmy: 누나, 오늘 첫 출근이지? 콜록… 머리, 삐뚤어졌어. #id:d1o002
 @en Sis, it's your first day, right? *cough* …Your hair's crooked.
 @ja 姉さん、今日から初出勤でしょ？ ごほっ……髪、曲がってるよ。
@@ -75,9 +75,9 @@ char_timmy: 연구소에 괴물이 있다며? 죽지 않는 남자. 무섭지 �
 @en A man who doesn't die. If I can watch him up close, I might find a way to bring this child's fever down.
 @ja 死なない男。そばで彼を観察できれば、この子の熱を下げる方法が見つかるかもしれない。
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
-애쉬포드 박물학 연구소. 여자 연구원은 나 하나뿐이다. 그래도 상관없다. #id:d1o008
-@en The Ashford Institute of Natural History. I am the only woman researcher here. I don't care.
-@ja アッシュフォード博物学研究所。女性の研究員は私ひとりだけ。それでも構わない。
+애쉬포드 생명과학연구소. 지하 2층 관찰 병동의 출입 권한은, 오늘부터 나 하나뿐이다. #id:d1o008
+@en The Ashford Institute of Life Sciences. As of today, I am the only one cleared for the B2 observation ward.
+@ja アッシュフォード生命科学研究所。地下二階の観察病棟に入れるのは、今日から私ひとりだけだ。
 join char_graves (blank) center [animation="fade in up" length="0.6"]
 char_graves: 이름은. #id:d1o009
 @en Name.
@@ -104,9 +104,9 @@ char_graves (displeased): 규칙은 세 가지. 표본에게 자네 이름을 �
 	@ja よろしい。その言葉を、三日後にも言えることを願うよ。
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
-돌계단을 내려가자 공기가 차가워졌다. 벽을 따라 늘어선 유리병 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
-@en The air grew colder as I went down the stone stairs. In the jars along the walls, nameless things watched me.
-@ja 石段を下りると空気が冷たくなった。壁に並ぶガラス瓶の中から、名も知らぬものたちが私を見ていた。
+엘리베이터가 지하 2층에 멈추자 공기가 차가워졌다. 벽을 따라 늘어선 수조 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
+@en The air turned cold as the lift stopped at B2. In the tanks along the walls, nameless things watched me.
+@ja エレベーターが地下二階で止まると、空気が冷たくなった。壁に並ぶ水槽の中から、名も知らぬものたちが私を見ていた。
 그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓고. #id:d1o015
 @en And in the middle of the room, behind a thick wall of glass, sat a man, his hands folded neatly on his knees.
 @ja そして部屋の真ん中、分厚いガラスの壁の向こうに、男が座っていた。両手を膝の上にきちんと揃えて。
@@ -134,9 +134,9 @@ char_rete: 좋은 아침입니다, 아가씨. #id:d1o016
 	char_rete (blush): …끝까지 봐 주시는군요, 아가씨. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
 	@en …You're watching until the end, my lady. The others just pushed the tray in and left.
 	@ja ……最後まで見ていてくださるんですね、お嬢様。他の研究員は、トレーを入れたら行ってしまいました。
-첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 맥박과 호흡과 체온을 적는다. #id:d1o021
-@en The first observation. As the director ordered, I spend an hour watching him through the glass, noting his pulse, his breathing, his temperature.
-@ja 最初の観察。所長の指示どおり、一時間、ガラス越しに彼を見つめ、脈と呼吸と体温を書き留める。
+첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 모니터에 뜨는 맥박과 호흡과 체온을 기록한다. #id:d1o021
+@en The first observation. As the director ordered, I spend an hour watching him through the glass, logging the pulse, breathing and temperature on the monitor.
+@ja 最初の観察。所長の指示どおり、一時間、ガラス越しに彼を見つめ、モニターに映る脈と呼吸と体温を記録する。
 그는 한 시간 내내 거의 움직이지 않았다. 눈을 깜박이는 것조차 잊은 것처럼, 한 번도 내 얼굴에서 눈을 떼지 않았다. #id:d1o022
 @en For the whole hour he barely moved. As if he had forgotten even to blink, not once did he look away from my face.
 @ja 一時間のあいだ、彼はほとんど動かなかった。瞬きさえ忘れたように、一度も私の顔から目を離さなかった。
@@ -195,9 +195,9 @@ if {asked} >= 3:
 	char_rete (sad): 그 병을 낫게 하는 방법도 압니다. #id:d1o031
 	@en I also know how to cure it.
 	@ja あの病を治す方法も、知っています。
-	심장이 크게 뛰었다. 다음 질문을 하려는 순간, 회중시계가 정오를 알렸다. 오늘 몫의 질문은, 여기까지다. #id:d1o032
-	@en My heart leapt. Just as I opened my mouth to ask more, my pocket watch struck noon. That was all the questions I had for today.
-	@ja 心臓が大きく跳ねた。次の質問をしようとした瞬間、懐中時計が正午を告げた。今日の分の質問は、ここまでだ。
+	심장이 크게 뛰었다. 다음 질문을 하려는 순간, 손목 단말기가 정오를 알렸다. 오늘 몫의 질문은, 여기까지다. #id:d1o032
+	@en My heart leapt. Just as I opened my mouth to ask more, my wrist terminal chimed noon. That was all the questions I had for today.
+	@ja 心臓が大きく跳ねた。次の質問をしようとした瞬間、手首の端末が正午を告げた。今日の分の質問は、ここまでだ。
 	set {asked} = 3
 	jump questions
 label after_questions
@@ -209,9 +209,9 @@ char_rete (smile): 내일도 오시겠지요, 아가씨. #id:d1o033
 @ja 質問ではなかった。彼は、もう知っているかのように言った。
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_study.webp" fade="1.2" wait="true"]
-연구실로 돌아와 첫 관찰 일지를 펼쳤다. 오늘 무엇을 적을까. #id:d1o035
-@en Back in my study, I opened my first observation journal. What should I write today?
-@ja 研究室に戻り、最初の観察日誌を開いた。今日は何を書こう。
+연구실로 돌아와 단말기에 첫 관찰 일지를 열었다. 오늘 무엇을 적을까. #id:d1o035
+@en Back in my office, I opened my first observation log on the terminal. What should I write today?
+@ja 研究室に戻り、端末で最初の観察日誌を開いた。今日は何を書こう。
 - “표본 7호. 맥박 분당 41회. 체온 낮음. 한 시간 동안 거의 움직이지 않음.” #id:d1c011
 @en “Specimen No. 7. Pulse 41 per minute. Temperature low. Barely moved in an hour.”
 @ja 「標本七号。脈拍毎分四十一。体温低め。一時間ほぼ動かず」
@@ -277,26 +277,26 @@ leave --All-- [animation="fade out" length="0.5"]
 char_timmy: 누나… 그 사람한테, 물어봤어? #id:d1o049
 @en Sis… did you ask him?
 @ja 姉さん……あの人に、聞いた？
-“내일 물어볼게.” 대답하고 가방을 열었을 때, 관찰 일지가 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
-@en “I'll ask tomorrow,” I said, and when I opened my bag I found my journal was gone. I had left it in the observation room.
-@ja 「明日聞くわ」と答えて鞄を開けたとき、観察日誌がないことに気づいた。観察室に置いてきたのだ。
+“내일 물어볼게.” 대답하고 가방을 열었을 때, 관찰용 태블릿이 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
+@en “I'll ask tomorrow,” I said, and when I opened my bag I found my observation tablet was gone. I had left it in the observation room.
+@ja 「明日聞くわ」と答えて鞄を開けたとき、観察用のタブレットがないことに気づいた。観察室に置いてきたのだ。
 밤에는 관찰실에 들어가지 말 것. 소장의 목소리가 떠올랐다. #id:d1o051
 @en Never enter the observation room at night. The director's voice came back to me.
 @ja 夜は観察室に入らないこと。所長の声がよみがえった。
 [background arg="res://assets/bg/bg_lab_night.webp" fade="1.6" wait="true"]
-가스등이 하나만 켜진 지하. 유리벽 너머의 침대는 비어 있는 것처럼 보였다. #id:d1o052
-@en The basement, lit by a single gas lamp. The bed behind the glass looked empty.
-@ja ガス灯がひとつだけ灯る地下。ガラスの向こうのベッドは空っぽに見えた。
-내 일지는 급식구 옆에 놓여 있었다. 그리고 그 옆에, 낯선 공책이 한 권 더 있었다. #id:d1o053
-@en My journal lay beside the feeding hatch. And next to it was another notebook I didn't recognise.
-@ja 私の日誌は給食口の横に置いてあった。そしてその隣に、見知らぬノートがもう一冊あった。
+비상등만 붉게 켜진 지하. 유리벽 너머의 침대는 비어 있는 것처럼 보였다. #id:d1o052
+@en The basement, lit only by red emergency lights. The bed behind the glass looked empty.
+@ja 非常灯だけが赤く灯る地下。ガラスの向こうのベッドは空っぽに見えた。
+내 태블릿은 급식구 옆에 놓여 있었다. 그리고 그 옆에, 낯선 공책이 한 권 있었다. 이 건물에서 종이를 보는 건 처음이었다. #id:d1o053
+@en My tablet lay beside the feeding hatch. And next to it was a notebook I didn't recognise. The first paper I had seen anywhere in this building.
+@ja 私のタブレットは給食口の横に置いてあった。そしてその隣に、見知らぬノートが一冊あった。この建物で紙を見るのは初めてだった。
 do Stage.nvl(true)
 연필로 꾹꾹 눌러 쓴 글씨. 첫 장의 날짜는, 12년 전이었다. #id:d1n010
 @en Letters pressed hard into the page in pencil. The first date was twelve years ago.
 @ja 鉛筆で強く押しつけた文字。最初のページの日付は、十二年前だった。
-[i]1879년 9월. 비. 쇼가 머문 작은 마을에서, 우산 없이 서 있던 여자아이를 보았다.[/i] #id:d1n011
-@en [i]September 1879. Rain. In the little town where the show stayed, I saw a girl standing without an umbrella.[/i]
-@ja [i]1879年9月。雨。一座が泊まった小さな村で、傘もささずに立っている女の子を見た。[/i]
+[i]2XXX년 9월. 비. 쇼가 머문 작은 마을에서, 우산 없이 서 있던 여자아이를 보았다.[/i] #id:d1n011
+@en [i]September 2XXX. Rain. In the little town where the show stayed, I saw a girl standing without an umbrella.[/i]
+@ja [i]2XXX年9月。雨。一座が泊まった小さな村で、傘もささずに立っている女の子を見た。[/i]
 do GameState.unlock_keepsake("rete_1")
 [i]그 아이는 피투성이인 나를 보고도 도망치지 않았다. 사탕을 하나 주었다.[/i] #id:d1n012
 @en [i]She saw me covered in blood and did not run. She gave me a sweet.[/i]

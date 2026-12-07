@@ -1,18 +1,18 @@
 @tool
 extends DialogicLayoutLayer
-## Choices as a column of specimen tags pinned over the scene.
+## Choices as a column of entries on the observation terminal.
 ##
 ## Motion:
 ## - question: the scene dims and the camera eases into a slight close-up on
-##   the characters; tags slide in from the left one after another
-## - hover/focus: the tag slides out a little and its checkbox gets a red tick
-## - choose: the chosen tag is ticked and drifts off as the camera eases back
+##   the characters; entries slide in from the left one after another
+## - hover/focus: the entry slides out a little, a ▶ cursor appears and a scan sweeps across
+## - choose: the chosen entry flashes LOGGED and slides off as the camera eases back
 
 const ChoiceCard := preload("res://scenes/ui/choices/amour_choice_button.gd")
 const MAX_CHOICES := 4
 ## Vertical centre of the tag column (clear of the textbox at the bottom).
 const COLUMN_Y := 420.0
-const GAP := 22.0
+const GAP := 18.0
 const ZOOM := 1.07
 const ZOOM_PIVOT := Vector2(960, 430)
 ## Space kept between the outer cards and the screen edges.
@@ -37,7 +37,7 @@ func _ready() -> void:
 
 	_dim = ColorRect.new()
 	_dim.set_anchors_preset(Control.PRESET_FULL_RECT)
-	_dim.color = Color(0.01, 0.025, 0.022, 0.0)
+	_dim.color = Color(0.0, 0.012, 0.018, 0.0)
 	_dim.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_root.add_child(_dim)
 
@@ -62,7 +62,7 @@ func _apply_fonts() -> void:
 	if locale == null:
 		return
 	for card in _cards:
-		card.apply_fonts(locale.body_font, 32 if locale.code != "en" else 36, locale.display_font)
+		card.apply_fonts(locale.body_font, 32 if locale.code != "en" else 36, locale.mono_font if locale.get("mono_font") else locale.display_font)
 
 
 func _visible_cards() -> Array:
@@ -86,11 +86,11 @@ func _on_question_shown(_info: Dictionary) -> void:
 		card.base_scale = card_scale
 		card.scale = Vector2.ONE * card_scale
 		card.base_position = Vector2(center_x - card.size.x * card_scale / 2.0, top + i * (h + GAP))
-		card.base_rotation = deg_to_rad([-0.6, 0.4, -0.3, 0.7][i % 4])
+		card.base_rotation = 0.0
 		card.intro_lock = true
 		card.hover = 0.0
 		card.position = card.base_position + Vector2(-260, 0)
-		card.rotation = card.base_rotation - 0.05
+		card.rotation = 0.0
 		card.modulate.a = 0.0
 	if _intro_tween:
 		_intro_tween.kill()
@@ -120,7 +120,7 @@ func _on_choice_selected(info: Dictionary) -> void:
 	_zoom_scene(false)
 	var fx := get_node_or_null(^"/root/ScreenFX")
 	if fx:
-		fx.flash(Color(0.9, 0.95, 0.85), 0.18, 0.3)
+		fx.flash(Color(0.75, 0.95, 1.0), 0.14, 0.25)
 
 
 func _spawn_ghost(card: Button) -> void:
@@ -138,8 +138,7 @@ func _spawn_ghost(card: Button) -> void:
 	_root.add_child(ghost)
 	var t := create_tween().set_parallel(true)
 	ghost.position.x += 22.0
-	t.tween_property(ghost, "position:x", ghost.position.x + 140.0, 0.6).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN).set_delay(0.25)
-	t.tween_property(ghost, "rotation", 0.04, 0.6).set_delay(0.25)
+	t.tween_property(ghost, "position:x", ghost.position.x + 160.0, 0.5).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_IN).set_delay(0.3)
 	t.tween_property(ghost, "modulate:a", 0.0, 0.4).set_delay(0.45)
 	t.chain().tween_callback(ghost.queue_free)
 
@@ -166,7 +165,7 @@ func _zoom_scene(zoom_in: bool) -> void:
 		_zoom_tween.tween_property(c, "scale", to, 0.9 if zoom_in else 0.6).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 
 
-## The chosen tag: ticked, held for a beat, then slid away after Dialogic hides the buttons.
+## The chosen entry: marked LOGGED, held for a beat, then slid away after Dialogic hides the buttons.
 class CardGhost extends Control:
 	var index := 0
 	var text := ""
@@ -180,7 +179,7 @@ class CardGhost extends Control:
 	func _draw() -> void:
 		ChoiceCard.draw_tag(self, Rect2(Vector2.ZERO, size), index, 1.0, false, code_font, true)
 		if font:
-			var w := size.x - 280
+			var w := size.x - 310
 			var lines := font.get_multiline_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, w, font_size)
 			var y := (size.y - lines.y) / 2.0 + font.get_ascent(font_size) + 2.0
-			draw_multiline_string(font, Vector2(210, y), text, HORIZONTAL_ALIGNMENT_LEFT, w, font_size, -1, ChoiceCard.INK)
+			draw_multiline_string(font, Vector2(250, y), text, HORIZONTAL_ALIGNMENT_LEFT, w, font_size, -1, ChoiceCard.IVORY)

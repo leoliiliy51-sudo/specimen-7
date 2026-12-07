@@ -43,7 +43,7 @@ var _effects_debounce := -1.0
 
 func _init() -> void:
 	panel_size = Vector2(1300, 820)
-	kicker_text = "CONDITIONS"
+	kicker_text = "SYSTEM CONFIG"
 	title_key = "ui/menu/fd_title"
 	sub_key = "ui/menu/fd_sub"
 
@@ -323,10 +323,11 @@ func _set_marker_y(y: float) -> void:
 
 func _draw_marker() -> void:
 	var cy := 30.0
-	# a small magnifying lens over a ruled line, resting beside the tab
-	UI.lens_icon(_marker, Vector2(12, cy), 12.0, UI.GOLD, 1.6)
-	_marker.draw_line(Vector2(22, cy + 22), Vector2(240, cy + 22), Color(UI.GOLD, 0.45), 1.0, true)
-	_marker.draw_rect(Rect2(Vector2(0, 2), Vector2(260, 56)), Color(UI.GOLD, 0.05))
+	# a selection bar with a ▶ caret, like the highlighted row of a terminal list
+	_marker.draw_rect(Rect2(Vector2(0, 2), Vector2(260, 56)), Color(UI.FORMALIN, 0.07))
+	_marker.draw_rect(Rect2(Vector2(0, 2), Vector2(4, 56)), Color(UI.FORMALIN, 0.9))
+	_marker.draw_colored_polygon(PackedVector2Array([Vector2(12, cy - 7), Vector2(22, cy), Vector2(12, cy + 7)]), UI.FORMALIN)
+	_marker.draw_line(Vector2(22, cy + 22), Vector2(240, cy + 22), Color(UI.GOLD, 0.35), 1.0, true)
 
 
 func _on_slider(v: float, key: StringName) -> void:
@@ -409,10 +410,10 @@ func _draw_lang_card(card: Button) -> void:
 	var active: bool = card.get_meta(&"code") == UI.code()
 	var hot := card.is_hovered() or card.has_focus()
 	var r := Rect2(Vector2(4, 4), card.size - Vector2(8, 8))
-	var fill := Color(UI.GOLD, 0.16) if active else Color(0.015, 0.025, 0.025, 0.5 if not hot else 0.7)
+	var fill := Color(UI.FORMALIN, 0.12) if active else Color(0.015, 0.025, 0.03, 0.5 if not hot else 0.7)
 	UI.frame(card, r, Color(UI.GOLD, 1.0 if active else (0.7 if hot else 0.35)), 16.0, fill)
 	if active:
-		UI.corner_brackets(card, r.grow(-10.0), 14.0, UI.GOLD_BRIGHT, 2.0)
+		card.draw_rect(Rect2(r.position, Vector2(4, r.size.y)), UI.FORMALIN)
 	(card.get_child(0) as Label).add_theme_color_override(&"font_color", UI.IVORY if active or hot else UI.IVORY_DIM)
 
 

@@ -31,7 +31,7 @@ func _ready() -> void:
 	_main = UI.label("", UI.body_font(), 40, UI.IVORY)
 	_main.position = Vector2(0, 6)
 	add_child(_main)
-	_sub = UI.label(kicker, UI.spaced(UI.display_font(), 5), 17, UI.GOLD_DIM, false)
+	_sub = UI.label(kicker, UI.spaced(UI.mono_font(), 3), 17, UI.GOLD_DIM, false)
 	add_child(_sub)
 	mouse_entered.connect(func() -> void:
 		if not disabled:
@@ -48,7 +48,7 @@ func relabel() -> void:
 	UI.set_font(_main, UI.title_font() if UI.code() != "en" else UI.body_font(), title_size)
 	_main.text = UI.keep(tr(key))
 	_main.reset_size()
-	_sub.add_theme_font_override(&"font", UI.spaced(UI.display_font(), 5))
+	_sub.add_theme_font_override(&"font", UI.spaced(UI.mono_font(), 3))
 	_sub.reset_size()
 	# the Latin kicker would only echo the label in English
 	_sub.visible = UI.code() != "en"
@@ -106,10 +106,10 @@ func _draw() -> void:
 	var y := h - 6.0
 	var w := (right - _main.position.x) * _hl
 	draw_line(Vector2(_main.position.x, y), Vector2(_main.position.x + w, y), Color(UI.GOLD, 0.85 * _hl), 1.5, true)
-	# millimetre ticks along the line, and a red ink tick at its end
+	# readout ticks along the line, and a lit teal status block at its end
 	var x := _main.position.x
 	while x <= _main.position.x + w:
 		draw_line(Vector2(x, y), Vector2(x, y - 4.0), Color(UI.GOLD, 0.5 * _hl), 1.0, true)
 		x += 10.0
 	var e := Vector2(_main.position.x + w + 10.0, y - 6.0)
-	draw_polyline(PackedVector2Array([e + Vector2(-5, 0), e + Vector2(-1, 5), e + Vector2(7, -8)]), Color(UI.CRIMSON, _hl), 2.2, true)
+	draw_rect(Rect2(e + Vector2(-3, -2), Vector2(8, 8)), Color(UI.FORMALIN, 0.9 * _hl))

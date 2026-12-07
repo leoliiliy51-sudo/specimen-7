@@ -14,10 +14,12 @@ extends DialogicLayoutLayer
 const PANEL_HEIGHT := 250.0
 const PANEL_MARGIN := 150.0
 const TEXT_LEFT := 250.0
-const INK := Color(0.05, 0.055, 0.08, 0.88)
-const AMBER := Color(0.84, 0.6, 0.25)
-const IVORY := Color(0.95, 0.92, 0.86)
-const NARRATION := Color(0.82, 0.8, 0.76)
+const INK := Color(0.022, 0.034, 0.042, 0.86)   ## terminal glass
+const AMBER := Color(0.62, 0.86, 0.93)          ## cold readout cyan (name kept)
+const TEAL := Color(0.33, 0.92, 0.74)
+const ALARM := Color(0.96, 0.27, 0.32)
+const IVORY := Color(0.92, 0.95, 0.97)
+const NARRATION := Color(0.80, 0.85, 0.88)
 const NVL_LEFT := 210.0
 const NVL_TOP := 120.0
 
@@ -86,10 +88,13 @@ func _build() -> void:
 	_nvl_root.visible = false
 	root.add_child(_nvl_root)
 	var dim := ColorRect.new()
-	dim.color = Color(0.0, 0.0, 0.01, 0.8)
+	dim.color = Color(0.0, 0.008, 0.012, 0.82)
 	dim.set_anchors_preset(Control.PRESET_FULL_RECT)
 	dim.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_nvl_root.add_child(dim)
+	var feed := FeedOverlay.new()
+	feed.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_nvl_root.add_child(feed)
 	_nvl_box = VBoxContainer.new()
 	_nvl_box.position = Vector2(NVL_LEFT, NVL_TOP)
 	_nvl_box.size = Vector2(1920 - NVL_LEFT * 2, 880)
@@ -132,7 +137,7 @@ func _build() -> void:
 	_name_label = DialogicNode_NameLabel.new()
 	_name_label.name_label_root = _tab
 	_name_label.use_character_color = false
-	_name_label.position = Vector2(46, 4)
+	_name_label.position = Vector2(30, 6)
 	_name_label.add_theme_color_override(&"font_color", IVORY)
 	_name_label.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.6))
 	_name_label.add_theme_constant_override(&"shadow_offset_y", 2)
@@ -158,13 +163,13 @@ func _build() -> void:
 	_place_text_adv()
 
 	_next = NextTag.new()
-	_next.position = Vector2(1920 - PANEL_MARGIN - 120, PANEL_HEIGHT - 66)
-	_next.size = Vector2(96, 40)
+	_next.position = Vector2(1920 - PANEL_MARGIN - 130, PANEL_HEIGHT - 66)
+	_next.size = Vector2(110, 40)
 	_band.add_child(_next)
 
 	_badge = ModeBadge.new()
 	_badge.position = Vector2(36, 30)
-	_badge.size = Vector2(96, 96)
+	_badge.size = Vector2(160, 96)
 	root.add_child(_badge)
 
 
@@ -290,36 +295,110 @@ func _band_rest_y() -> float:
 	return _band.get_parent_area_size().y - PANEL_HEIGHT - 40 if _band.get_parent() else 1080.0 - PANEL_HEIGHT - 40
 
 
-## Dark panel with torn-paper (deckled) top and bottom edges and an amber rule.
+## Faint camera-feed texture behind NVL narration: scanlines, corner brackets,
+## a REC dot and a running timestamp.
+class FeedOverlay extends Control:
+	var _t := 0.0
+
+	func _init() -> void:
+		mouse_filter = Control.MOUSE_FILTER_IGNORE
+
+	func _process(delta: float) -> void:
+		_t += delta
+		if is_visible_in_tree():
+			queue_redraw()
+
+	func _draw() -> void:
+		var y := 0.0
+		while y < size.y:
+			draw_line(Vector2(0, y), Vector2(size.x, y), Color(AMBER, 0.022), 1.0)
+			y += 4.0
+		var r := Rect2(Vector2(60, 60), size - Vector2(120, 120))
+		var L := 46.0
+		var c := Color(AMBER, 0.32)
+		for corner in [[r.position, Vector2(1, 1)], [Vector2(r.end.x, r.position.y), Vector2(-1, 1)], [Vector2(r.position.x, r.end.y), Vector2(1, -1)], [r.end, Vector2(-1, -1)]]:
+			var p: Vector2 = corner[0]
+			var d: Vector2 = corner[1]
+			draw_line(p, p + Vector2(L * d.x, 0), c, 1.5)
+			draw_line(p, p + Vector2(0, L * d.y), c, 1.5)
+		var f := _font()
+		var blink := fmod(_t, 1.2) < 0.75
+		var by := r.end.y - 18
+		if blink:
+			draw_circle(Vector2(r.position.x + 22, by - 6), 5, Color(ALARM, 0.8))
+		draw_string(f, Vector2(r.position.x + 36, by), "REC   CAM-07   B2 OBSERVATION WARD", HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(AMBER, 0.45))
+		var secs := int(_t) % 60
+		draw_string(f, Vector2(r.end.x - 270, by), "2XXX.10.03  23:4%d:%02d" % [int(_t / 60.0) % 10, secs], HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(AMBER, 0.45))
+
+	func _font() -> Font:
+		var loc := get_node_or_null(^"/root/Locale")
+		return loc.mono_font if loc and loc.get("mono_font") else ThemeDB.fallback_font
+
+
+## Dark glass monitor panel: teal top hairline with a soft glow, corner
+## brackets, faint scanlines, a mono status strip and a live vitals trace.
 class DeckledPanel extends Panel:
-	var _top := PackedFloat32Array()
-	var _bottom := PackedFloat32Array()
+	var _t := 0.0
 
 	func _init() -> void:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 		add_theme_stylebox_override(&"panel", StyleBoxEmpty.new())
-		var rng := RandomNumberGenerator.new()
-		rng.seed = 7
-		for i in 81:
-			_top.append(rng.randf_range(0.0, 7.0))
-			_bottom.append(rng.randf_range(0.0, 7.0))
+
+	func _process(delta: float) -> void:
+		_t += delta
+		if is_visible_in_tree():
+			queue_redraw()
+
+	func _font() -> Font:
+		var loc := get_node_or_null(^"/root/Locale")
+		return loc.mono_font if loc and loc.get("mono_font") else ThemeDB.fallback_font
 
 	func _draw() -> void:
-		var pts := PackedVector2Array()
-		var n := _top.size() - 1
-		for i in n + 1:
-			pts.append(Vector2(size.x * i / n, _top[i]))
-		for i in range(n, -1, -1):
-			pts.append(Vector2(size.x * i / n, size.y - _bottom[i]))
-		draw_colored_polygon(pts, INK)
-		draw_line(Vector2(36, 20), Vector2(size.x - 36, 20), Color(AMBER, 0.45), 1.5)
-		# faint index-card ruling
-		for k in 3:
-			var y := 92.0 + k * 52.0
-			draw_line(Vector2(80, y), Vector2(size.x - 80, y), Color(1, 1, 1, 0.035), 1.0)
+		var r := Rect2(Vector2.ZERO, size)
+		# glass body, a touch lighter at the top edge
+		draw_rect(r, INK)
+		for i in 10:
+			draw_line(Vector2(0, i), Vector2(size.x, i), Color(TEAL, 0.05 * (1.0 - i / 10.0)), 1.0)
+		var y := 6.0
+		while y < size.y:
+			draw_line(Vector2(0, y), Vector2(size.x, y), Color(AMBER, 0.018), 1.0)
+			y += 4.0
+		# hairlines
+		draw_line(Vector2(0, 0), Vector2(size.x, 0), Color(TEAL, 0.65), 1.0)
+		draw_line(Vector2(0, size.y), Vector2(size.x, size.y), Color(AMBER, 0.18), 1.0)
+		# corner brackets
+		var L := 22.0
+		var c := Color(AMBER, 0.75)
+		for corner in [[Vector2(-6, -6), Vector2(1, 1)], [Vector2(size.x + 6, -6), Vector2(-1, 1)], [Vector2(-6, size.y + 6), Vector2(1, -1)], [Vector2(size.x + 6, size.y + 6), Vector2(-1, -1)]]:
+			var p: Vector2 = corner[0]
+			var d: Vector2 = corner[1]
+			draw_line(p, p + Vector2(L * d.x, 0), c, 2.0)
+			draw_line(p, p + Vector2(0, L * d.y), c, 2.0)
+		# status strip (top right) and a small vitals trace
+		var f := _font()
+		var by := size.y - 14.0
+		draw_string(f, Vector2(40, by), "SUBJECT-07  ·  B2 WARD  ·  CAM-07", HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color(AMBER, 0.38))
+		var trace := PackedVector2Array()
+		var tx := 400.0
+		for i in 41:
+			var u := i / 40.0
+			var ph := fmod(u * 2.0 + _t * 0.6, 1.0)
+			var v := 0.0
+			if ph > 0.42 and ph < 0.46:
+				v = -14.0
+			elif ph > 0.46 and ph < 0.5:
+				v = 9.0
+			elif ph > 0.5 and ph < 0.53:
+				v = -4.0
+			trace.append(Vector2(tx + u * 110.0, by - 5 + v * 0.7))
+		draw_polyline(trace, Color(TEAL, 0.6), 1.2, true)
+		# left tick scale
+		for k in 9:
+			var ky := 40.0 + k * ((size.y - 70.0) / 8.0)
+			draw_line(Vector2(14, ky), Vector2(14 + (10 if k % 4 == 0 else 5), ky), Color(AMBER, 0.28), 1.0)
 
 
-## Slanted name tab that slides in over the panel's top edge.
+## Square name tab: dark glass with a bar in the speaker colour, sliding in.
 class NameTab extends Control:
 	var _color := AMBER
 	var _shown := 0.0:
@@ -331,56 +410,52 @@ class NameTab extends Control:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 	func show_tab(c: Color) -> void:
-		_color = c.lerp(Color(0.1, 0.08, 0.1), 0.35)
+		_color = c.lerp(AMBER, 0.15)
 		modulate.a = 1.0
 		_shown = 0.0
-		create_tween().tween_property(self, "_shown", 1.0, 0.38).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
+		create_tween().tween_property(self, "_shown", 1.0, 0.32).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 		for ch in get_children():
 			ch.modulate.a = 0.0
-			create_tween().tween_property(ch, "modulate:a", 1.0, 0.3).set_delay(0.1)
+			create_tween().tween_property(ch, "modulate:a", 1.0, 0.25).set_delay(0.08)
 
 	func hide_tab() -> void:
 		create_tween().tween_property(self, "modulate:a", 0.0, 0.18)
 
 	func _draw() -> void:
-		var w := size.x * _shown
-		var h := size.y
-		var poly := PackedVector2Array([Vector2(18, 0), Vector2(18 + w, 0), Vector2(w, h), Vector2(0, h)])
-		draw_colored_polygon(poly, Color(_color, 0.95))
-		poly.append(poly[0])
-		draw_polyline(poly, Color(1, 1, 1, 0.25), 1.5, true)
-		draw_line(Vector2(26, h - 8), Vector2(w - 6, h - 8), Color(0, 0, 0, 0.25), 2.0)
+		var w := (size.x - 20.0) * _shown
+		var h := size.y - 8.0
+		draw_rect(Rect2(Vector2(0, 4), Vector2(w, h)), Color(0.03, 0.05, 0.06, 0.94))
+		draw_rect(Rect2(Vector2(0, 4), Vector2(w, h)), Color(_color, 0.55), false, 1.0)
+		draw_rect(Rect2(Vector2(0, 4), Vector2(8, h)), Color(_color, 0.95))
+		draw_line(Vector2(20, h + 1), Vector2(w - 10, h + 1), Color(_color, 0.35), 1.0)
 
 
-## Small rotated "NEXT" tag that blinks while the game waits for input.
+## Blinking "▶ NEXT" caret while the game waits for input.
 class NextTag extends Control:
 	var _waiting := false
 	var _t := 0.0
 
 	func _init() -> void:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
-		rotation = deg_to_rad(-8)
 
 	func set_waiting(on: bool) -> void:
 		_waiting = on
 
 	func _process(delta: float) -> void:
 		_t += delta
-		modulate.a = move_toward(modulate.a, (0.65 + 0.35 * sin(_t * 4.0)) if _waiting else 0.0, delta * 6.0)
+		modulate.a = move_toward(modulate.a, (1.0 if fmod(_t, 1.0) < 0.6 else 0.25) if _waiting else 0.0, delta * 8.0)
 		queue_redraw()
 
 	func _draw() -> void:
-		var r := Rect2(Vector2.ZERO, size)
-		draw_rect(r, Color(AMBER, 0.9), false, 2.0)
-		draw_rect(r.grow(-4), Color(AMBER, 0.15))
-		var f := ThemeDB.fallback_font
 		var loc := get_node_or_null(^"/root/Locale")
-		if loc and loc.display_font:
-			f = loc.display_font
-		draw_string(f, Vector2(14, 29), "NEXT", HORIZONTAL_ALIGNMENT_LEFT, -1, 22, IVORY)
+		var f: Font = loc.mono_font if loc and loc.get("mono_font") else ThemeDB.fallback_font
+		var cy := size.y / 2.0
+		draw_colored_polygon(PackedVector2Array([Vector2(8, cy - 8), Vector2(20, cy), Vector2(8, cy + 8)]), TEAL)
+		draw_string(f, Vector2(30, cy + 7), "NEXT", HORIZONTAL_ALIGNMENT_LEFT, -1, 20, IVORY)
+		draw_rect(Rect2(Vector2(80, cy + 4), Vector2(10, 3)), Color(TEAL, 0.9))
 
 
-## Round pocket-watch badge in the corner while AUTO or SKIP is on.
+## Terminal badge in the corner while AUTO or SKIP is on.
 class ModeBadge extends Control:
 	var _mode := ""
 	var _a := 0.0
@@ -398,16 +473,16 @@ class ModeBadge extends Control:
 	func _draw() -> void:
 		if _a <= 0.0:
 			return
-		var c := size / 2.0
-		draw_circle(c, 44, Color(0.04, 0.04, 0.06, 0.8 * _a))
-		draw_arc(c, 44, 0, TAU, 48, Color(AMBER, _a), 2.5, true)
-		draw_arc(c, 36, 0, TAU, 48, Color(AMBER, 0.4 * _a), 1.0, true)
-		var ang := Time.get_ticks_msec() / 1000.0 * (6.0 if _mode == "SKIP" else 1.5)
-		draw_line(c, c + Vector2(0, -26).rotated(ang), Color(IVORY, _a), 2.5, true)
-		draw_circle(c, 3, Color(AMBER, _a))
-		var f := ThemeDB.fallback_font
 		var loc := get_node_or_null(^"/root/Locale")
-		if loc and loc.display_font:
-			f = loc.display_font
-		var w := f.get_string_size(_mode, HORIZONTAL_ALIGNMENT_LEFT, -1, 18).x
-		draw_string(f, Vector2(c.x - w / 2, c.y + 30), _mode, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(IVORY, _a))
+		var f: Font = loc.mono_font if loc and loc.get("mono_font") else ThemeDB.fallback_font
+		var r := Rect2(Vector2(0, 20), Vector2(150, 52))
+		draw_rect(r, Color(0.02, 0.035, 0.045, 0.85 * _a))
+		draw_rect(r, Color(AMBER, 0.6 * _a), false, 1.0)
+		draw_rect(Rect2(r.position, Vector2(5, r.size.y)), Color(TEAL, _a))
+		var t := Time.get_ticks_msec() / 1000.0
+		var speed := 3.0 if _mode == "SKIP" else 0.8
+		draw_string(f, r.position + Vector2(20, 26), _mode, HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(IVORY, _a))
+		draw_string(f, r.position + Vector2(78, 26), ">>" if _mode == "SKIP" else ">", HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(TEAL, _a * (0.5 + 0.5 * sin(t * 6.0))))
+		var bar := Rect2(r.position + Vector2(20, 36), Vector2(116, 3))
+		draw_rect(bar, Color(AMBER, 0.15 * _a))
+		draw_rect(Rect2(bar.position, Vector2(bar.size.x * fmod(t * speed, 1.0), 3)), Color(TEAL, 0.85 * _a))

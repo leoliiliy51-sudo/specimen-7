@@ -1,17 +1,18 @@
 extends Control
-## Confirmation slip: a punched catalogue card in the register's style (예 / 아니요).
+## Confirmation dialog: a bracketed terminal prompt over the archive (예 / 아니요).
 ## Usage: var slip := PaperSlip.new(); add_child(slip); slip.ask(msg, yes, no)
 ##        var yes: bool = await slip.answered
 
 signal answered(yes: bool)
 
 const SIZE := Vector2(620, 300)
-const PAPER := Color(0.92, 0.90, 0.82)
-const INK := Color(0.13, 0.12, 0.11)
-const INK_SOFT := Color(0.34, 0.34, 0.30)
-const RED_INK := Color(0.66, 0.15, 0.13)
-const GILT := Color(0.78, 0.66, 0.43)
-const RULE := Color(0.30, 0.44, 0.36, 0.22)
+const UI := preload("res://scenes/ui/common/amour_ui.gd")
+const PANEL := Color(0.030, 0.048, 0.060, 0.98)
+const INK := Color(0.91, 0.95, 0.97)          ## message text
+const INK_SOFT := Color(0.50, 0.60, 0.66)
+const RED_INK := Color(0.33, 0.92, 0.74)      ## the selected answer (teal)
+const LINE := Color(0.62, 0.86, 0.93)
+const ALARM := Color(0.96, 0.27, 0.32)
 
 var choice := 1:          ## 0 = yes, 1 = no (default to the safe answer)
 	set(v): choice = v; queue_redraw()
@@ -140,31 +141,24 @@ func _gui_input(event: InputEvent) -> void:
 
 
 func _draw() -> void:
-	draw_rect(Rect2(Vector2.ZERO, size), Color(0.01, 0.02, 0.02, 0.42))
+	draw_rect(Rect2(Vector2.ZERO, size), Color(0.0, 0.01, 0.015, 0.55))
 	var r := _slip_rect()
-	for i in 5:
-		draw_rect(Rect2(r.position + Vector2(8, 12), r.size).grow(float(i) * 4.0), Color(0, 0, 0, 0.07))
-	draw_rect(r, PAPER)
-	# catalogue-card rules: red header line, faint green margin rule
-	draw_line(Vector2(r.position.x + 22, r.position.y + 30), Vector2(r.end.x - 22, r.position.y + 30), Color(RED_INK, 0.75), 2.0)
-	draw_line(Vector2(r.position.x + 22, r.position.y + 35), Vector2(r.end.x - 22, r.position.y + 35), Color(RED_INK, 0.4), 1.0)
-	draw_line(Vector2(r.position.x + 44, r.position.y + 40), Vector2(r.position.x + 44, r.end.y - 14), RULE, 1.0)
-	draw_rect(r.grow(-6), Color(INK, 0.35), false, 1.0)
-	# filing-drawer punch hole at the bottom centre
-	draw_circle(Vector2(r.get_center().x, r.end.y - 18), 9.0, Color(0.01, 0.02, 0.02, 0.85))
-	draw_arc(Vector2(r.get_center().x, r.end.y - 18), 9.0, 0, TAU, 24, Color(INK, 0.4), 1.0, true)
+	for i in 4:
+		draw_rect(r.grow(4.0 + i * 6.0), Color(RED_INK, 0.02 * (4 - i)))
+	draw_rect(r, PANEL)
+	draw_rect(r, Color(LINE, 0.45), false, 1.0)
+	UI.corner_brackets(self, r.grow(6.0), 26.0, LINE, 2.0)
+	UI.scanlines(self, r, Color(0, 0, 0, 0.18), 3.0)
+	# header strip: a prompt code
+	var mono := UI.mono_font()
+	draw_rect(Rect2(r.position, Vector2(r.size.x, 26)), Color(LINE, 0.08))
+	draw_circle(r.position + Vector2(16, 13), 4.0, ALARM)
+	draw_string(mono, r.position + Vector2(28, 19), "CONFIRM  ·  ARCHIVE", HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color(LINE, 0.7))
 	# answer divider
 	var sep_y := r.position.y + r.size.y * 0.62
-	var x := r.position.x + 26
-	while x < r.end.x - 26:
-		draw_line(Vector2(x, sep_y), Vector2(x + 8, sep_y), Color(INK, 0.3), 1.5)
-		x += 16
-	# the chosen answer: underlined and ticked in red ink
+	draw_line(Vector2(r.position.x + 26, sep_y), Vector2(r.end.x - 26, sep_y), Color(LINE, 0.2), 1.0)
+	# the chosen answer: bracketed in teal
 	var orr := _opt_rect(choice)
-	draw_line(Vector2(orr.position.x + 40, orr.end.y - 6), Vector2(orr.end.x - 40, orr.end.y - 6), RED_INK, 2.0)
-	_tick(Vector2(orr.position.x + 24, orr.get_center().y + 2), RED_INK)
-
-
-func _tick(c: Vector2, col: Color) -> void:
-	draw_rect(Rect2(c - Vector2(9, 9), Vector2(18, 18)), Color(INK, 0.55), false, 1.2)
-	draw_polyline(PackedVector2Array([c + Vector2(-6, 0), c + Vector2(-1, 6), c + Vector2(9, -9)]), col, 2.5, true)
+	draw_rect(orr.grow_individual(-24, -6, -24, -6), Color(RED_INK, 0.08))
+	UI.corner_brackets(self, orr.grow_individual(-24, -6, -24, -6), 10.0, RED_INK, 1.6)
+	draw_string(mono, Vector2(orr.position.x + 30, orr.get_center().y + 7), "▶", HORIZONTAL_ALIGNMENT_LEFT, -1, 20, RED_INK)

@@ -14,6 +14,8 @@ const NANUM_XB := "res://assets/fonts/NanumMyeongjo-ExtraBold.ttf"
 const SHIPPORI := "res://assets/fonts/ShipporiMincho-Regular.ttf"
 const SHIPPORI_B := "res://assets/fonts/ShipporiMincho-Bold.ttf"
 const CORMORANT := "res://assets/fonts/CormorantGaramond-Variable.ttf"
+const DMSANS := "res://assets/fonts/DMSans-Variable.ttf"
+const MONO := "res://assets/fonts/AnonymousPro-Regular.ttf"
 
 const BODY_CHAIN := {
 	"ko": [NANUM, SHIPPORI, CORMORANT],
@@ -36,12 +38,15 @@ var italic_font: Font
 ## Heavier body text for [b] (and slanted for [b][i]).
 var bold_font: Font
 var bold_italic_font: Font
-## Latin display face for numerals and ornaments (clock, card corners).
+## Latin display face for headings, numerals and labels (clean near-future sans).
 var display_font: Font
+## Monospaced face for terminal readouts (codes, timestamps, vitals).
+var mono_font: Font
 
 
 func _ready() -> void:
-	display_font = _make([CORMORANT, NANUM], 600)
+	display_font = _make([DMSANS, NANUM], 500)
+	mono_font = _make([MONO, NANUM], 400)
 	set_locale(TranslationServer.get_locale().substr(0, 2))
 
 
@@ -95,7 +100,7 @@ func _make(paths: Array, weight: int) -> FontVariation:
 	for p in paths.slice(1):
 		fallbacks.append(load(p))
 	fv.fallbacks = fallbacks
-	if String(paths[0]).contains("Cormorant"):
+	if String(paths[0]).contains("Cormorant") or String(paths[0]).contains("DMSans"):
 		var ts := TextServerManager.get_primary_interface()
 		fv.variation_opentype = {ts.name_to_tag("wght"): weight}
 	return fv

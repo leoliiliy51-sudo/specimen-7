@@ -1,6 +1,6 @@
 # The Specimen's Diary · 표본 7호의 관찰 일지
 
-A Victorian gothic yandere visual novel (Godot 4.7 + Dialogic 2), built on the framework of
+A near-future (2XXX) containment-lab yandere visual novel (Godot 4.7 + Dialogic 2), built on the framework of
 *Hotel Amour's Midnight Wonderland*.
 
 - Story sources: `tools/story/ep*.src` (Korean + `@en` / `@ja`), built with `python3 tools/story/build.py .`

@@ -1,9 +1,9 @@
 extends Control
-## "관찰 기록부" — the institute's observation register used as the save/load menu.
+## "관찰 기록부" — the observation-record archive terminal used as the save/load menu.
 ## Opened through Menus: Menus.open(&"save") / Menus.open(&"load").
 ##
-## Spreads I–IV hold the 24 manual entries (6 per spread, 3 per page), spread A
-## holds the auto and quick records. Mouse, wheel and keyboard all work:
+## Volumes 01–04 hold the 24 manual records (6 per volume, 3 per pane), volume
+## AUTO holds the auto and quick records. Mouse, wheel and keyboard all work:
 ##   ← → ↑ ↓  move between entries (past the edge turns the page)
 ##   Q / E, PageUp / PageDown, wheel   turn pages      1–5  jump to a tab
 ##   Enter / Space  record (save) or open (load)      Delete  erase
@@ -16,15 +16,16 @@ const SlotCard := preload("res://scenes/ui/menus/ledger_slot_card.gd")
 const InkStamp := preload("res://scenes/ui/menus/ink_stamp.gd")
 const PaperSlip := preload("res://scenes/ui/menus/paper_slip.gd")
 const BACKDROP_SHADER := preload("res://scenes/ui/menus/menu_backdrop.gdshader")
+const UI := preload("res://scenes/ui/common/amour_ui.gd")
 
 const SPREADS := 5
 const PER_SPREAD := 6
 const AUTO_SPREAD := 4
-const INK := Color(0.13, 0.12, 0.11)
-const INK_SOFT := Color(0.34, 0.34, 0.30)
-const RED_INK := Color(0.66, 0.15, 0.13)
-const IVORY := Color(0.93, 0.91, 0.85)
-const GILT := Color(0.78, 0.66, 0.43)
+const INK := Color(0.91, 0.95, 0.97)          ## readout text
+const INK_SOFT := Color(0.50, 0.60, 0.66)
+const RED_INK := Color(0.33, 0.92, 0.74)      ## active (teal)
+const IVORY := Color(0.91, 0.95, 0.97)
+const GILT := Color(0.62, 0.86, 0.93)
 
 var mode := "load"
 
@@ -172,7 +173,7 @@ func _build() -> void:
 	_veil = ColorRect.new()
 	_veil.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_veil.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_veil.color = Color(0.015, 0.025, 0.025, 0.0)
+	_veil.color = Color(0.0, 0.008, 0.012, 0.0)
 	add_child(_veil)
 
 
@@ -199,9 +200,9 @@ func _apply_fonts() -> void:
 	_art.display_font = display
 	_art.cover_title = tr("ui/ledger/title")
 	_style(_header.title, title, 54 if code != "en" else 58, INK)
-	_style(_header.subtitle, display, 19, Color(INK_SOFT, 0.9))
-	_header.subtitle.text = "ASHFORD  INSTITUTE   ·   OBSERVATION  REGISTER"
-	_style(_header.spread, display, 26, Color(INK, 0.7))
+	_style(_header.subtitle, UI.mono_font(), 18, Color(INK_SOFT, 0.95))
+	_header.subtitle.text = "ASHFORD INSTITUTE OF LIFE SCIENCES  ·  OBSERVATION RECORDS"
+	_style(_header.spread, UI.mono_font(), 22, Color(INK, 0.7))
 	for k in ["mode_save", "mode_load"]:
 		_style(_header[k], title, 29 if code != "en" else 33, INK_SOFT)
 	_style(_header.auto_note, body, 22 if code != "en" else 25, Color(INK_SOFT, 0.85))
@@ -260,11 +261,11 @@ func _fill_spread(keep_develop := true) -> void:
 	_art.spread = _spread
 	var labels := PackedStringArray()
 	if _spread == AUTO_SPREAD:
-		labels = PackedStringArray(["A · 1", "A · 2"])
+		labels = PackedStringArray(["A-1", "A-2"])
 	else:
-		labels = PackedStringArray(["%d" % (_spread * 2 + 1), "%d" % (_spread * 2 + 2)])
+		labels = PackedStringArray(["%02d" % (_spread * 2 + 1), "%02d" % (_spread * 2 + 2)])
 	_art.page_labels = labels
-	_header.spread.text = (["I", "II", "III", "IV", "A"][_spread]) + "  /  " + ("IV" if _spread < AUTO_SPREAD else "A")
+	_header.spread.text = "VOL " + (["01", "02", "03", "04", "AUTO"][_spread]) + " / 04"
 	_header.auto_note.visible = _spread == AUTO_SPREAD
 	for i in PER_SPREAD:
 		var card = _cards[i]
@@ -290,7 +291,7 @@ func _card_texts(slot: String, info: Dictionary) -> Dictionary:
 	match slot:
 		SaveService.AUTO: out.room = "AUTO"
 		SaveService.QUICK: out.room = "QUICK"
-		_: out.room = "No. %s" % slot.trim_prefix("slot_")
+		_: out.room = "REC_%s" % slot.trim_prefix("slot_")
 	if info.is_empty():
 		var writable := slot != SaveService.AUTO and slot != SaveService.QUICK
 		out.vacant = Locale.keep_words(tr("ui/ledger/vacant_hint") if mode == "save" and writable and _can_save else tr("ui/ledger/vacant"))
@@ -298,7 +299,7 @@ func _card_texts(slot: String, info: Dictionary) -> Dictionary:
 	var state: Dictionary = info.get("state", {})
 	var in_wonderland: bool = state.get("is_wonderland", false)
 	if in_wonderland or int(info.get("minute", 0)) > 0:
-		out.clock = "%s A.M." % str(info.get("clock", "00:00"))
+		out.clock = "%s" % str(info.get("clock", "00:00"))
 	else:
 		out.clock = tr("ui/ledger/before_midnight")
 		out.clock_small = true
@@ -323,9 +324,9 @@ static func _strip_bbcode(s: String) -> String:
 	return re.sub(s, "", true)
 
 
-## Character colours are tuned for the dark textbox; deepen them for paper.
+## Character colours are tuned for the dark textbox; keep them bright on the dark terminal.
 static func _ink_tone(c: Color) -> Color:
-	return Color.from_hsv(c.h, clampf(c.s * 1.15 + 0.1, 0.0, 1.0), minf(c.v, 0.52))
+	return Color.from_hsv(c.h, clampf(c.s * 0.8, 0.0, 1.0), maxf(c.v, 0.78))
 
 
 static func _format_date(unix: int) -> String:
@@ -477,7 +478,7 @@ func _do_save(i: int) -> void:
 	_stamp.text = tr("ui/ledger/stamp")
 	_stamp.subtext = card.index_room()
 	_stamp.visible = true
-	_stamp.slam(card.position + SlotCard.THUMB.end - Vector2(34, 36))
+	_stamp.slam(card.position + SlotCard.THUMB.get_center())
 	await get_tree().create_timer(0.2).timeout
 	_impact(card)
 

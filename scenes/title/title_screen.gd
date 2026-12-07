@@ -1,14 +1,16 @@
 extends Control
-## Title screen: the basement observation room of the Ashford Institute, 1891.
+## Title screen: the B2 observation ward of the Ashford Institute of Life
+## Sciences, 2XXX, seen through its camera feed.
 ##
 ## Motion (staged intro, ~3.6 s; any click/key fast-forwards it):
 ##   fade from black while the background settles (slow Ken Burns pull-back)
 ##   → the measuring scales and microscope reticle draw themselves in
 ##   → the institute kicker tightens its letter-spacing into place
-##   → title lines wipe in left→right with a glowing edge, a brass rule draws out
-##   → menu entries slide in one by one; a lens cursor follows focus
-## Idle: formalin haze drifts, motes rise in the lamp light, the oil lamp
-## flickers, a light sweep crosses the logo every few seconds, mouse parallax.
+##   → title lines wipe in left→right with a cold edge, a hairline rule draws out
+##   → menu entries slide in one by one; a reticle cursor follows focus
+## Idle: cold haze drifts over the floor, motes drift in the tank light, the
+## overhead fluorescent flickers now and then, a light sweep crosses the logo
+## every few seconds, mouse parallax.
 ## First day: the reticle closes in on the specimen, a cold flash, fade to
 ## black, then day1 starts.
 
@@ -29,8 +31,8 @@ const VERSION := "v0.3 · vertical slice"
 
 const STAGE := Vector2(1920, 1080)
 const LOGO_X := 150.0
-## The oil lamp's pool of light, and the haze over the specimen glass (stage px).
-const LAMP := Vector2(1060, 150)
+## The overhead fluorescent's pool of light, and the glow of the containment glass (stage px).
+const LAMP := Vector2(1100, 40)
 const GLASS := Vector2(1380, 470)
 
 ## Per-locale logo sizes: [line1, line2, tagline]
@@ -115,8 +117,8 @@ func _build() -> void:
 	bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_bg_layer.add_child(bg)
-	_glows.append(_add_glow(_bg_layer, LAMP, 520.0, Color(1.0, 0.76, 0.42, 0.42)))
-	_glows.append(_add_glow(_bg_layer, GLASS, 720.0, Color(0.55, 0.75, 0.5, 0.22)))
+	_glows.append(_add_glow(_bg_layer, LAMP, 620.0, Color(0.72, 0.9, 1.0, 0.3)))
+	_glows.append(_add_glow(_bg_layer, GLASS, 760.0, Color(0.3, 0.9, 0.72, 0.22)))
 
 	_fog = ColorRect.new()
 	_fog.size = STAGE + Vector2(80, 0)
@@ -140,14 +142,14 @@ func _build() -> void:
 
 	# legibility: darken the left (logo + menu) and the bottom edge
 	var left := TextureRect.new()
-	left.texture = UI.linear_texture(PackedColorArray([Color(0.015, 0.022, 0.024, 0.86), Color(0.015, 0.022, 0.024, 0.55), Color(0.015, 0.022, 0.024, 0.0)]), PackedFloat32Array([0.0, 0.42, 1.0]))
+	left.texture = UI.linear_texture(PackedColorArray([Color(0.012, 0.018, 0.026, 0.86), Color(0.012, 0.018, 0.026, 0.55), Color(0.012, 0.018, 0.026, 0.0)]), PackedFloat32Array([0.0, 0.42, 1.0]))
 	left.size = Vector2(1250, STAGE.y)
 	left.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	left.stretch_mode = TextureRect.STRETCH_SCALE
 	left.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_stage.add_child(left)
 	var bottom := TextureRect.new()
-	bottom.texture = UI.linear_texture(PackedColorArray([Color(0.015, 0.022, 0.024, 0.0), Color(0.015, 0.022, 0.024, 0.7)]), PackedFloat32Array([0.0, 1.0]), false)
+	bottom.texture = UI.linear_texture(PackedColorArray([Color(0.012, 0.018, 0.026, 0.0), Color(0.012, 0.018, 0.026, 0.7)]), PackedFloat32Array([0.0, 1.0]), false)
 	bottom.position = Vector2(0, STAGE.y - 260)
 	bottom.size = Vector2(STAGE.x, 260)
 	bottom.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
@@ -178,8 +180,7 @@ func _build() -> void:
 	_build_menu()
 	_build_lang_bar()
 
-	var footer_font := UI.spaced(UI.display_font(), 3)
-	footer_font.opentype_features = UI.lining_figures()
+	var footer_font := UI.spaced(UI.mono_font(), 1)
 	_footer = UI.label(VERSION, footer_font, 18, Color(UI.MUTED, 0.75), false)
 	_footer.position = Vector2(STAGE.x - 700, STAGE.y - 46)
 	_stage.add_child(_footer)
@@ -201,7 +202,7 @@ func _build() -> void:
 	_dust.scale_amount_max = 0.3
 	var ramp := Gradient.new()
 	ramp.offsets = PackedFloat32Array([0.0, 0.2, 0.75, 1.0])
-	ramp.colors = PackedColorArray([Color(1.0, 0.84, 0.55, 0.0), Color(1.0, 0.84, 0.55, 0.75), Color(0.7, 0.85, 0.6, 0.45), Color(0.7, 0.85, 0.6, 0.0)])
+	ramp.colors = PackedColorArray([Color(0.8, 0.95, 1.0, 0.0), Color(0.8, 0.95, 1.0, 0.6), Color(0.4, 0.92, 0.76, 0.4), Color(0.4, 0.92, 0.76, 0.0)])
 	_dust.color_ramp = ramp
 	var add := CanvasItemMaterial.new()
 	add.blend_mode = CanvasItemMaterial.BLEND_MODE_ADD
@@ -242,7 +243,7 @@ func _build_logo() -> void:
 
 	_kicker_font = UI.spaced(UI.display_font(), 14)
 	_kicker_font.opentype_features = UI.lining_figures()
-	_kicker = UI.label("ASHFORD INSTITUTE OF NATURAL HISTORY  ·  1891", _kicker_font, 20, UI.GOLD, false)
+	_kicker = UI.label("ASHFORD INSTITUTE OF LIFE SCIENCES  ·  2XXX", _kicker_font, 20, UI.GOLD, false)
 	_logo.add_child(_kicker)
 
 	_line1 = UI.label("", UI.title_font(), 58, UI.IVORY)
@@ -286,8 +287,8 @@ func _build_menu() -> void:
 		["ui/menu/continue", "CONTINUE", _continue_latest],
 		["ui/menu/load", "JOURNALS", _open_menu.bind(&"load")],
 		["ui/menu/settings", "STUDY", _open_menu.bind(&"settings")],
-		["ui/menu/gallery", "PLATES", _open_menu.bind(&"gallery")],
-		["ui/menu/keepsakes", "COLLECTION", _open_menu.bind(&"keepsakes")],
+		["ui/menu/gallery", "FOOTAGE", _open_menu.bind(&"gallery")],
+		["ui/menu/keepsakes", "EVIDENCE", _open_menu.bind(&"keepsakes")],
 		["ui/menu/quit", "LEAVE", _quit],
 	]
 	for e in entries:
@@ -314,15 +315,16 @@ func _build_menu() -> void:
 
 
 func _draw_cursor() -> void:
-	# a small magnifying lens; the handle tips as it moves
+	# a small targeting reticle with a caret; it turns a little as it moves
 	var c := _cursor.size / 2.0
 	var ang: float = _cursor.get_meta(&"angle")
-	var lc := c + Vector2(-2, -2)
-	_cursor.draw_circle(lc, 9.0, Color(UI.FORMALIN, 0.12))
-	_cursor.draw_arc(lc, 10.0, 0, TAU, 32, Color(UI.GOLD, 0.9), 1.8, true)
-	var d := Vector2(1, 1).normalized().rotated(ang)
-	_cursor.draw_line(lc + d * 10.0, lc + d * 17.0, UI.GOLD_BRIGHT, 3.0, true)
-	_cursor.draw_arc(lc, 6.0, -2.6, -1.6, 8, Color(UI.IVORY, 0.55), 1.2, true)
+	var col := Color(UI.GOLD, 0.9)
+	var r := 10.0
+	for i in 4:
+		var a0 := ang + PI / 4.0 + i * PI / 2.0
+		_cursor.draw_arc(c, r, a0 - 0.45, a0 + 0.45, 8, col, 1.6, true)
+	_cursor.draw_circle(c, 2.2, UI.FORMALIN)
+	_cursor.draw_colored_polygon(PackedVector2Array([c + Vector2(16, -5), c + Vector2(22, 0), c + Vector2(16, 5)]), Color(UI.GOLD_BRIGHT, 0.9))
 
 
 func _build_lang_bar() -> void:
@@ -538,8 +540,9 @@ func _process(delta: float) -> void:
 	_lab.position = _parallax * 8.0
 	_dust.position = STAGE / 2.0 + Vector2(0, 120) + _parallax * 34.0
 	# breathing light sources
-	# the oil lamp flickers; the glass glows slowly
-	_glows[0].modulate.a = 0.36 + 0.06 * sin(_time * 7.3) * sin(_time * 2.1) + 0.05 * sin(_time * 1.3)
+	# the fluorescent tube steadies, with a rare stutter; the glass glows slowly
+	var stutter := 0.0 if fmod(_time, 9.0) > 0.35 else (0.2 if fmod(_time * 30.0, 2.0) < 1.0 else 0.0)
+	_glows[0].modulate.a = 0.3 - stutter + 0.02 * sin(_time * 1.3)
 	_glows[1].modulate.a = 0.18 + 0.05 * sin(_time * 0.6 + 1.0)
 	_glows[1].scale = Vector2.ONE * (1.0 + 0.03 * sin(_time * 0.6))
 	if _emblem and _intro_done and not _busy:
@@ -616,7 +619,7 @@ func _start_new_game() -> void:
 	await _lab.focus_in(1.15).finished
 	# the reticle locks on the specimen
 	if has_node(^"/root/ScreenFX"):
-		ScreenFX.flash(Color(0.82, 0.92, 0.8), 0.4, 0.9)
+		ScreenFX.flash(Color(0.82, 0.95, 1.0), 0.4, 0.9)
 	var out := create_tween().set_parallel(true)
 	out.tween_property(_logo, "modulate:a", 0.0, 0.9).set_trans(Tween.TRANS_SINE)
 	out.tween_property(_lab, "modulate:a", 0.0, 1.0).set_delay(0.2)

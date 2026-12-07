@@ -1,6 +1,6 @@
 extends Control
-## Laboratory toggle: a brass knife switch on a slate plate — the lever
-## swings from OFF to ON and a red ink tick appears. Click, Space/Enter when focused.
+## Terminal toggle: an OFF | ON switch whose block slides over and lights teal.
+## Click, Space/Enter when focused.
 
 signal toggled(on: bool)
 
@@ -57,29 +57,20 @@ func _gui_input(event: InputEvent) -> void:
 
 func _draw() -> void:
 	var e := ease(_t, -2.2)
-	var h := 28.0
-	var w := 84.0
+	var h := 30.0
+	var w := 96.0
 	var r := Rect2(Vector2(4, (size.y - h) / 2.0), Vector2(w, h))
-	var cy := r.get_center().y
-	var brass := UI.GOLD.lerp(UI.GOLD_BRIGHT, _hover * 0.6)
-	# base plate with rivets
-	draw_rect(r, Color(0, 0, 0, 0.45))
-	draw_rect(r, Color(brass, 0.45 + 0.35 * e), false, 1.2)
-	draw_circle(r.position + Vector2(6, 6), 1.6, Color(brass, 0.6))
-	draw_circle(Vector2(r.end.x - 6, r.end.y - 6), 1.6, Color(brass, 0.6))
-	# contact: a formalin lamp that lights when on
-	var lamp := Vector2(r.end.x - 16, cy)
-	draw_circle(lamp, 6.0, Color(UI.FORMALIN, 0.12 + 0.7 * e))
-	draw_arc(lamp, 6.0, 0.0, TAU, 20, Color(brass, 0.7), 1.2, true)
-	if e > 0.0:
-		draw_circle(lamp, 12.0, Color(UI.FORMALIN, 0.12 * e))
-	# lever pivots at the left and swings up toward the contact
-	var pivot := Vector2(r.position.x + 14, cy)
-	var ang := lerpf(-0.95, 0.0, e)
-	var tip := pivot + Vector2(cos(ang), sin(ang)) * (w - 38.0)
+	var line := UI.GOLD.lerp(UI.GOLD_BRIGHT, _hover * 0.6)
+	draw_rect(r, Color(0.015, 0.025, 0.032, 0.85))
+	draw_rect(r, Color(line, 0.35 + 0.35 * e), false, 1.0)
+	# sliding block: left = OFF, right = ON (teal)
+	var half := Rect2(r.position + Vector2(3, 3), Vector2(w / 2.0 - 3, h - 6))
+	half.position.x += (w / 2.0 - 3) * e
+	draw_rect(half, Color(UI.MUTED, 0.35).lerp(Color(UI.FORMALIN, 0.85), e))
+	var f := UI.mono_font()
+	var off_col := Color(UI.IVORY, 0.85 * (1.0 - e) + 0.25 * e)
+	var on_col := Color(UI.IVORY if e > 0.5 else UI.MUTED, 0.9 if e > 0.5 else 0.5)
+	draw_string(f, Vector2(r.position.x + 10, r.get_center().y + 6), "OFF", HORIZONTAL_ALIGNMENT_LEFT, -1, 16, off_col if e < 0.5 else Color(UI.MUTED, 0.5))
+	draw_string(f, Vector2(r.position.x + w / 2.0 + 14, r.get_center().y + 6), "ON", HORIZONTAL_ALIGNMENT_LEFT, -1, 16, on_col if e > 0.5 else Color(UI.MUTED, 0.5))
 	if _hover > 0.0:
-		draw_line(pivot, tip, Color(UI.GOLD, 0.15 * _hover), 7.0, true)
-	draw_line(pivot, tip, brass, 2.6, true)
-	draw_circle(tip, 3.2, brass)
-	draw_circle(pivot, 4.5, UI.MIDNIGHT)
-	draw_arc(pivot, 4.5, 0.0, TAU, 20, brass, 1.5, true)
+		draw_rect(r.grow(3), Color(UI.FORMALIN, 0.25 * _hover), false, 1.0)

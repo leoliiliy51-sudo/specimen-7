@@ -15,19 +15,19 @@ do Stage.nvl(true)
 사각, 사각. #id:d1n001
 어둠 속에서 연필이 종이를 긁는 소리가 난다. 아주 천천히, 한 글자도 틀리지 않으려는 것처럼. #id:d1n002
 do ScreenFX.glitch(0.7, 0.6)
-[i]1891년 10월 3일. 맑음.[/i] #id:d1n003
+[i]2XXX년 10월 3일. 맑음.[/i] #id:d1n003
 [i]오늘, 그녀가 온다.[/i] #id:d1n004
 do Stage.nvl_page()
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.6" wait="true"]
 석 달 전, 안개 낀 항구 도시 애쉬포드에 떠돌이 공연단이 왔다. #id:d1n005
-유리병이 가득한 마차, 보랏빛 천막, 무엇이든 낫게 한다는 “기적의 비약”. 사람들은 앞다투어 약을 샀다. #id:d1n006
+유리병이 가득한 낡은 트레일러, 보랏빛 천막, 무엇이든 낫게 한다는 “기적의 비약”. 처방전도 인증 마크도 없는 약을, 사람들은 앞다투어 샀다. #id:d1n006
 쇼가 떠나고 일주일 뒤, 아이들이 하나둘 열병으로 쓰러지기 시작했다. #id:d1n007
-의사들은 병에 이름조차 붙이지 못했다. 사람들은 그것을 “쇼의 열병”이라고 불렀다. #id:d1n008
+어떤 검사기도 병의 원인을 찾지 못했다. 사람들은 그것을 “쇼의 열병”이라고 불렀다. #id:d1n008
 그리고 그 열병은, 내 동생도 데려가려 하고 있다. #id:d1n009
 do Stage.nvl(false)
 do Stage.day_card(1)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
-아침. 하숙집 이층의 좁은 방. #id:d1o001
+아침. 연구소 사택 7층의 좁은 원룸. #id:d1o001
 char_timmy: 누나, 오늘 첫 출근이지? 콜록… 머리, 삐뚤어졌어. #id:d1o002
 열 살짜리가 열에 들뜬 얼굴로 내 머리핀을 고쳐 준다. 손끝이 뜨겁다. #id:d1o003
 char_timmy: 연구소에 괴물이 있다며? 죽지 않는 남자. 무섭지 않아? #id:d1o004
@@ -39,7 +39,7 @@ char_timmy: 연구소에 괴물이 있다며? 죽지 않는 남자. 무섭지 �
 	char_timmy: …나 때문에 무리하지 마. 약속. #id:d1o006
 죽지 않는 남자. 그를 곁에서 지켜볼 수 있다면, 이 아이의 열을 내릴 방법을 찾을 수 있을지도 모른다. #id:d1o007
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
-애쉬포드 박물학 연구소. 여자 연구원은 나 하나뿐이다. 그래도 상관없다. #id:d1o008
+애쉬포드 생명과학연구소. 지하 2층 관찰 병동의 출입 권한은, 오늘부터 나 하나뿐이다. #id:d1o008
 join char_graves (blank) center [animation="fade in up" length="0.6"]
 char_graves: 이름은. #id:d1o009
 do ScreenFX.ask_name()
@@ -52,7 +52,7 @@ char_graves (displeased): 규칙은 세 가지. 표본에게 자네 이름을 �
 	char_graves: 좋아. 그 말을, 사흘 뒤에도 할 수 있기를 바라네. #id:d1o013
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
-돌계단을 내려가자 공기가 차가워졌다. 벽을 따라 늘어선 유리병 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
+엘리베이터가 지하 2층에 멈추자 공기가 차가워졌다. 벽을 따라 늘어선 수조 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
 그리고 방 한가운데, 두꺼운 유리벽 너머에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓고. #id:d1o015
 join char_rete (smile) center [animation="fade in" length="0.9"]
 char_rete: 좋은 아침입니다, 아가씨. #id:d1o016
@@ -64,7 +64,7 @@ char_rete: 좋은 아침입니다, 아가씨. #id:d1o016
 - 식판을 넣고, 그가 다 먹을 때까지 지켜본다 #id:d1c006
 	set {affection_rete} += 2
 	char_rete (blush): …끝까지 봐 주시는군요, 아가씨. 다른 연구원들은 식판만 넣고 가 버렸습니다. #id:d1o020
-첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 맥박과 호흡과 체온을 적는다. #id:d1o021
+첫 관찰. 소장의 지시대로, 한 시간 동안 유리벽 너머의 그를 지켜보며 모니터에 뜨는 맥박과 호흡과 체온을 기록한다. #id:d1o021
 그는 한 시간 내내 거의 움직이지 않았다. 눈을 깜박이는 것조차 잊은 것처럼, 한 번도 내 얼굴에서 눈을 떼지 않았다. #id:d1o022
 char_rete (smile): 오늘의 질문은 세 개입니다, 아가씨. 저는, 무엇이든 사실대로 대답합니다. #id:d1o023
 label questions
@@ -95,7 +95,7 @@ if {asked} >= 3:
 	set {truth} += 1
 	char_rete (blank): 네. #id:d1o030
 	char_rete (sad): 그 병을 낫게 하는 방법도 압니다. #id:d1o031
-	심장이 크게 뛰었다. 다음 질문을 하려는 순간, 회중시계가 정오를 알렸다. 오늘 몫의 질문은, 여기까지다. #id:d1o032
+	심장이 크게 뛰었다. 다음 질문을 하려는 순간, 손목 단말기가 정오를 알렸다. 오늘 몫의 질문은, 여기까지다. #id:d1o032
 	set {asked} = 3
 	jump questions
 label after_questions
@@ -103,7 +103,7 @@ char_rete (smile): 내일도 오시겠지요, 아가씨. #id:d1o033
 질문이 아니었다. 그는 이미 알고 있다는 듯이 말했다. #id:d1o034
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_study.webp" fade="1.2" wait="true"]
-연구실로 돌아와 첫 관찰 일지를 펼쳤다. 오늘 무엇을 적을까. #id:d1o035
+연구실로 돌아와 단말기에 첫 관찰 일지를 열었다. 오늘 무엇을 적을까. #id:d1o035
 - “표본 7호. 맥박 분당 41회. 체온 낮음. 한 시간 동안 거의 움직이지 않음.” #id:d1c011
 	set {research} += 2
 	숫자만 적었다. 연구원은 그래야 한다. #id:d1o036
@@ -133,14 +133,14 @@ leave --All-- [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
 그날 밤, 티미의 열은 내리지 않았다. #id:d1o048
 char_timmy: 누나… 그 사람한테, 물어봤어? #id:d1o049
-“내일 물어볼게.” 대답하고 가방을 열었을 때, 관찰 일지가 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
+“내일 물어볼게.” 대답하고 가방을 열었을 때, 관찰용 태블릿이 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
 밤에는 관찰실에 들어가지 말 것. 소장의 목소리가 떠올랐다. #id:d1o051
 [background arg="res://assets/bg/bg_lab_night.webp" fade="1.6" wait="true"]
-가스등이 하나만 켜진 지하. 유리벽 너머의 침대는 비어 있는 것처럼 보였다. #id:d1o052
-내 일지는 급식구 옆에 놓여 있었다. 그리고 그 옆에, 낯선 공책이 한 권 더 있었다. #id:d1o053
+비상등만 붉게 켜진 지하. 유리벽 너머의 침대는 비어 있는 것처럼 보였다. #id:d1o052
+내 태블릿은 급식구 옆에 놓여 있었다. 그리고 그 옆에, 낯선 공책이 한 권 있었다. 이 건물에서 종이를 보는 건 처음이었다. #id:d1o053
 do Stage.nvl(true)
 연필로 꾹꾹 눌러 쓴 글씨. 첫 장의 날짜는, 12년 전이었다. #id:d1n010
-[i]1879년 9월. 비. 쇼가 머문 작은 마을에서, 우산 없이 서 있던 여자아이를 보았다.[/i] #id:d1n011
+[i]2XXX년 9월. 비. 쇼가 머문 작은 마을에서, 우산 없이 서 있던 여자아이를 보았다.[/i] #id:d1n011
 do GameState.unlock_keepsake("rete_1")
 [i]그 아이는 피투성이인 나를 보고도 도망치지 않았다. 사탕을 하나 주었다.[/i] #id:d1n012
 기억에 없는 일이다. 그런데 그 마을의 이름은, 내가 태어난 마을이었다. #id:d1n013

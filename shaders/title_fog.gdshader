@@ -1,10 +1,10 @@
 shader_type canvas_item;
-// Low drifting formalin haze over the title background: two scrolling layers of
+// Low drifting cold haze over the title background: two scrolling layers of
 // seamless noise, weighted toward the bottom of the screen.
 
 uniform sampler2D noise : repeat_enable, filter_linear;
-uniform vec4 fog_color : source_color = vec4(0.55, 0.68, 0.56, 1.0);
-uniform float density = 0.32;
+uniform vec4 fog_color : source_color = vec4(0.5, 0.66, 0.72, 1.0);
+uniform float density = 0.24;
 uniform vec2 speed_a = vec2(0.012, 0.002);
 uniform vec2 speed_b = vec2(-0.007, 0.001);
 uniform float horizon = 0.48;

@@ -1,6 +1,6 @@
 class_name NameEntry
 extends Control
-## The heroine's name, written on the staff register on her first night.
+## The heroine's name, typed into the institute's staff registration terminal.
 ## Created by ScreenFX.ask_name(); `run()` resolves to the confirmed name.
 ##
 ## Empty input falls back to the localized default (ui/name_default).
@@ -9,9 +9,9 @@ extends Control
 signal confirmed(name: String)
 
 const MAX_LEN := 12
-const GOLD := Color(1.0, 0.86, 0.55)
-const IVORY := Color(0.96, 0.93, 0.88)
-const INK_BG := Color(0.03, 0.02, 0.06, 0.82)
+const GOLD := Color(0.62, 0.86, 0.93)
+const IVORY := Color(0.92, 0.95, 0.97)
+const INK_BG := Color(0.005, 0.015, 0.02, 0.86)
 
 var _edit: LineEdit
 var _done := false
@@ -39,7 +39,10 @@ func _ready() -> void:
 	box.add_theme_constant_override(&"separation", 26)
 	add_child(box)
 
-	var prompt := _label(tr("ui/name_prompt"), 38, GOLD, font)
+	var mono: Font = locale.mono_font if locale and locale.get("mono_font") else font
+	var header := _label("STAFF REGISTRATION  //  ASHFORD INSTITUTE OF LIFE SCIENCES", 18, Color(GOLD, 0.55), mono)
+	box.add_child(header)
+	var prompt := _label(tr("ui/name_prompt"), 38, IVORY, font)
 	box.add_child(prompt)
 
 	_edit = LineEdit.new()
@@ -49,19 +52,20 @@ func _ready() -> void:
 	_edit.text = tr("ui/name_default")
 	_edit.custom_minimum_size = Vector2(760, 84)
 	_edit.add_theme_font_size_override(&"font_size", 44)
-	# the field is a line on a catalogue card in the researchers' register
-	_edit.add_theme_color_override(&"font_color", Color(0.13, 0.12, 0.11))
-	_edit.add_theme_color_override(&"font_placeholder_color", Color(0.13, 0.12, 0.11, 0.35))
-	_edit.add_theme_color_override(&"caret_color", Color(0.70, 0.17, 0.15))
-	_edit.add_theme_color_override(&"selection_color", Color(0.70, 0.17, 0.15, 0.25))
-	_edit.add_theme_color_override(&"font_selected_color", Color(0.13, 0.12, 0.11))
+	# a terminal input field on the staff registration screen
+	_edit.add_theme_color_override(&"font_color", Color(0.92, 0.95, 0.97))
+	_edit.add_theme_color_override(&"font_placeholder_color", Color(0.62, 0.86, 0.93, 0.35))
+	_edit.add_theme_color_override(&"caret_color", Color(0.33, 0.92, 0.74))
+	_edit.add_theme_constant_override(&"caret_width", 3)
+	_edit.add_theme_color_override(&"selection_color", Color(0.33, 0.92, 0.74, 0.28))
+	_edit.add_theme_color_override(&"font_selected_color", Color(1, 1, 1))
 	if font:
 		_edit.add_theme_font_override(&"font", font)
 	var sb := StyleBoxFlat.new()
-	sb.bg_color = Color(0.90, 0.87, 0.78, 0.97)
-	sb.border_color = Color(0.70, 0.17, 0.15, 0.8)
-	sb.set_border_width_all(0)
-	sb.border_width_bottom = 2
+	sb.bg_color = Color(0.02, 0.035, 0.045, 0.92)
+	sb.border_color = Color(0.62, 0.86, 0.93, 0.55)
+	sb.set_border_width_all(1)
+	sb.border_width_left = 5
 	sb.content_margin_left = 18
 	sb.content_margin_right = 18
 	_edit.add_theme_stylebox_override(&"normal", sb)

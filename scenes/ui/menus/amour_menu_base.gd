@@ -1,6 +1,6 @@
 extends Control
 ## Shared shell for the full-screen menus (settings, plates, collection):
-## blurred backdrop, slate laboratory panel with brass instrument frame, header (kicker / title / subtitle),
+## blurred backdrop, dark terminal glass panel with teal hairlines and corner brackets, header (kicker / title / subtitle),
 ## footer with close hint and buttons, open/close motion, live relabel on
 ## language change. Follows the Menus contract (see autoload/menus.gd).
 ##
@@ -89,7 +89,7 @@ func _build_base() -> void:
 	_panel.draw.connect(_draw_panel)
 	_stage.add_child(_panel)
 
-	_kicker = UI.label(kicker_text, UI.spaced(UI.display_font(), 7), 20, UI.GOLD, false)
+	_kicker = UI.label(kicker_text, UI.spaced(UI.mono_font(), 4), 20, UI.GOLD, false)
 	_kicker.position = Vector2(64, 40)
 	_panel.add_child(_kicker)
 	_title = UI.label("", UI.title_font(), 50, UI.IVORY)
@@ -136,12 +136,15 @@ func add_footer_button(key: String, cb: Callable, primary := false) -> Button:
 	b.draw.connect(func() -> void:
 		var hot := b.is_hovered() or b.has_focus()
 		var r := Rect2(Vector2(2, 6), b.size - Vector2(4, 12))
+		b.draw_rect(r, Color(0.02, 0.035, 0.045, 0.7))
 		if hot:
-			b.draw_rect(r, Color(UI.GOLD, 0.12))
-		b.draw_rect(r, Color(UI.GOLD, 0.9 if hot else (0.55 if primary else 0.3)), false, 1.2)
-		# brass rivets at the ends of the plate
-		for x in [r.position.x + 8.0, r.end.x - 8.0]:
-			b.draw_circle(Vector2(x, r.get_center().y), 2.0, Color(UI.GOLD, 0.8 if hot else 0.4)))
+			b.draw_rect(r, Color(UI.FORMALIN, 0.1))
+		b.draw_rect(r, Color(UI.GOLD, 0.85 if hot else (0.5 if primary else 0.25)), false, 1.0)
+		# terminal key: a status bar on the left edge, a caret when focused
+		b.draw_rect(Rect2(r.position, Vector2(4, r.size.y)), Color(UI.FORMALIN if hot or primary else UI.GOLD, 0.9 if hot else 0.5))
+		if hot:
+			var cy := r.get_center().y
+			b.draw_colored_polygon(PackedVector2Array([Vector2(r.position.x + 14, cy - 6), Vector2(r.position.x + 23, cy), Vector2(r.position.x + 14, cy + 6)]), UI.FORMALIN))
 	b.mouse_entered.connect(b.queue_redraw)
 	b.mouse_exited.connect(b.queue_redraw)
 	b.focus_entered.connect(b.queue_redraw)
@@ -246,21 +249,30 @@ func _play_open() -> void:
 
 func _draw_panel() -> void:
 	var r := Rect2(Vector2.ZERO, panel_size)
-	var top := Color(0.085, 0.105, 0.105, 0.97)
-	var bot := Color(0.03, 0.04, 0.042, 0.98)
+	var top := Color(0.035, 0.055, 0.066, 0.95)
+	var bot := Color(0.014, 0.022, 0.028, 0.97)
 	_panel.draw_polygon(PackedVector2Array([r.position, Vector2(r.end.x, 0), r.end, Vector2(0, r.end.y)]),
 		PackedColorArray([top, top, bot, bot]))
-	# faint graph-paper grid inside, like a dissection board
-	UI.grid(_panel, r.grow(-14.0), 24.0, Color(UI.FORMALIN, 0.035))
-	UI.frame(_panel, r, Color(UI.GOLD, 0.9), 22.0)
+	# scanlines and a faint measurement grid
+	UI.scanlines(_panel, r.grow(-2.0), Color(UI.GOLD, 0.018))
+	UI.grid(_panel, r.grow(-14.0), 32.0, Color(UI.GOLD, 0.025))
+	# teal top edge with a soft glow
+	for i in 8:
+		_panel.draw_line(Vector2(0, i), Vector2(r.end.x, i), Color(UI.FORMALIN, 0.06 * (1.0 - i / 8.0)), 1.0)
+	_panel.draw_line(Vector2.ZERO, Vector2(r.end.x * _rule_t, 0), Color(UI.FORMALIN, 0.75), 1.0)
+	UI.frame(_panel, r, Color(UI.GOLD, 0.85), 22.0)
 	# header and footer rules
-	UI.rule(_panel, Vector2(panel_size.x / 2.0, 150), (panel_size.x - 120) / 2.0, Color(UI.GOLD, 0.7), _rule_t)
+	UI.rule(_panel, Vector2(panel_size.x / 2.0, 150), (panel_size.x - 120) / 2.0, Color(UI.GOLD, 0.55), _rule_t)
 	var fy := panel_size.y - 100
-	_panel.draw_line(Vector2(60, fy), Vector2(60 + (panel_size.x - 120) * _rule_t, fy), Color(UI.GOLD, 0.25), 1.0, true)
-	# a flask emblem in a ring of graduation marks, top-right
+	_panel.draw_line(Vector2(60, fy), Vector2(60 + (panel_size.x - 120) * _rule_t, fy), Color(UI.GOLD, 0.22), 1.0, true)
+	# observation-eye emblem inside a reticle ring, top-right
 	var c := Vector2(panel_size.x - 110, 92)
-	_panel.draw_arc(c, 40.0, -PI / 2.0, -PI / 2.0 + TAU * _rule_t, 48, Color(UI.GOLD, 0.35), 1.2, true)
-	for i in 24:
-		var d := Vector2(0, -1).rotated(TAU * i / 24.0)
-		_panel.draw_line(c + d * (33.0 if i % 6 == 0 else 36.0), c + d * 40.0, Color(UI.GOLD, 0.35 * _rule_t), 1.0, true)
-	UI.flask_icon(_panel, c + Vector2(0, -3), 20.0, Color(UI.GOLD, 0.7 * _rule_t), 1.6, _rule_t)
+	_panel.draw_arc(c, 40.0, -PI / 2.0, -PI / 2.0 + TAU * _rule_t, 48, Color(UI.GOLD, 0.3), 1.0, true)
+	for i in 4:
+		var d := Vector2(0, -1).rotated(TAU * i / 4.0)
+		_panel.draw_line(c + d * 34.0, c + d * 46.0, Color(UI.GOLD, 0.5 * _rule_t), 1.2, true)
+	UI.eye_icon(_panel, c, 22.0, Color(UI.GOLD, 0.75 * _rule_t), 1.5)
+	# status text along the top edge, left of the emblem
+	var st := "ASHFORD INSTITUTE OF LIFE SCIENCES  //  B2 OBSERVATION WARD"
+	var sw := UI.mono_font().get_string_size(st, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x
+	_panel.draw_string(UI.mono_font(), Vector2(panel_size.x - 180 - sw, 30), st, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(UI.GOLD, 0.32 * _rule_t))
