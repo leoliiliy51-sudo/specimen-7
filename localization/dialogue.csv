@@ -881,3 +881,25 @@ Text/d1p8_202/text,"[i]입 안에서 레몬 사탕이 녹고 있었다. 시고, 
 Text/d1p8_203/text,[i]소년이 무언가 말했다. 이름 같았다. 그 이름을 듣기 직전에—[/i],[i]The boy said something. It sounded like a name. Just before I heard it—[/i],[i]少年が何かを言った。名前のようだった。それを聞き取る寸前に——[/i]
 Text/d1p8_089/text,"눈을 떴을 때, 창밖은 아직 어두웠다. 왼손 바닥의 흉터가, 누군가 방금 쥐었다 놓은 것처럼 따뜻했다.","When I opened my eyes, it was still dark outside. The scar on my left palm was warm, as if someone had only just let go of it.",目を開けると、窓の外はまだ暗かった。左の手のひらの傷が、誰かがたった今握って離したように温かかった。
 Text/d1p8_204/text,"십이 년 만에 처음으로, 그 사흘 가운데 단 일 초가 내게 돌아와 있었다.","For the first time in twelve years, one single second of those three days had come back to me.",十二年ぶりに初めて、あの三日間のうちのたった一秒が、私のもとへ戻っていた。
+Text/d1p8_300/text,"다시 잠들 수는 없을 것 같았다. 책상 스탠드를 켜고, 서랍 맨 안쪽에서 공책 한 권을 꺼냈다.",I didn't think I'd sleep again. I switched on the desk lamp and took a notebook from the very back of the drawer.,もう眠れそうになかった。机のスタンドを点けて、引き出しのいちばん奥から一冊のノートを取り出した。
+Text/d1p8_301/text,"연구소에 올리는 관찰 기록과는 다른 공책. 누구에게도 보여 주지 않을, 나만의 일지였다.","Not the observation records I filed with the institute. A different notebook. My own journal, the one no one would ever see.",研究所に上げる観察記録とは別のノート。誰にも見せるつもりのない、私だけの日誌だった。
+Text/d1p8_302/text,"첫 장에 날짜를 적고, 펜을 쥔 채 잠시 생각했다. 표본 7호에 대하여—",I wrote the date and held the pen a while. On Specimen No. 7—,最初のページに日付を書き、ペンを握ったまましばらく考えた。標本七号について——
+Choice/d1p8_c50/text,"거짓말을 하지 못한다고 했다. 그 말조차, 거짓이 아니었다.",He says he cannot lie. Even that was not a lie.,嘘がつけないと言った。その言葉さえ、嘘ではなかった。
+Choice/d1p8_c51/text,그는 나를 알고 있다. 나는 그를 모른다.,He knows me. I do not know him.,彼は私を知っている。私は彼を知らない。
+Choice/d1p8_c52/text,친절하다. 이상할 만큼.,He is kind. Strangely so.,優しい。おかしいくらいに。
+Text/d1p8_303/text,"오늘, 가장 오래 남은 것—",What stayed with me longest today—,今日、いちばん長く残ったもの——
+Choice/d1p8_c53/text,유리 너머의 손. 내 것과 같은 자리에 있던 흉터.,The hand behind the glass. The scar in the same place as mine.,ガラスの向こうの手。私と同じ場所にあった傷跡。
+Choice/d1p8_c54/text,레몬 사탕의 신맛.,The sourness of a lemon drop.,レモンキャンディの酸っぱさ。
+Choice/d1p8_c55/text,세스의 회중시계. 바늘 하나가 뒤로 걸었다.,Seth’s pocket watch. One of its hands walked backwards.,セスの懐中時計。針がひとつ、後ろへ歩いた。
+Choice/d1p8_c56/text,(적지 않는다),(Leave it unwritten),（書かない）
+Text/d1p8_304/text,"그리고, 꿈—",And the dream—,それから、夢——
+Choice/d1p8_c57/text,"꿈이 한 걸음 더 나아갔다. 피투성이 작은 손이, 내 손을 놓지 않았다.",The dream went one step further. A small bloodied hand would not let go of mine.,夢が一歩先へ進んだ。血まみれの小さな手が、私の手を離さなかった。
+Choice/d1p8_c58/text,"소년이 이름을 말하려 했다. 조금만 더 있었다면, 들을 수 있었다.","The boy tried to say a name. A little longer, and I would have heard it.",少年が名前を言おうとした。もう少しだけいられたら、聞こえたはずだった。
+Choice/d1p8_c59/text,(꿈 이야기는 적지 않는다),(Leave the dream out),（夢のことは書かない）
+Text/d1p8_305/text,"마지막으로, 내일의 나에게—","Last, to myself tomorrow—",最後に、明日の私へ——
+Choice/d1p8_c60/text,그의 이름을 물어볼 것.,Ask him his name.,彼の名前を訊くこと。
+Choice/d1p8_c61/text,너무 가까이 가지 말 것.,Do not get too close.,近づきすぎないこと。
+Choice/d1p8_c62/text,그 노래의 마지막 음을 기억해 낼 것.,Remember the last note of that song.,あの歌の最後の音を思い出すこと。
+Choice/d1p8_c63/text,(아무것도 적지 않는다),(Write nothing),（何も書かない）
+Text/d1p8_306/text,"펜을 내려놓았을 때, 창밖이 희미하게 밝아 오고 있었다.","By the time I put the pen down, the sky outside the window was beginning to pale.",ペンを置いたとき、窓の外がうっすらと白み始めていた。
+Text/d1p8_307/text,"공책을 서랍에 넣고 잠갔다. 열쇠는 하나뿐이었다. 적어도, 나는 그렇게 믿고 있었다.","I put the notebook in the drawer and locked it. There was only one key. At least, that was what I believed.",ノートを引き出しにしまい、鍵をかけた。鍵はひとつきりだった。少なくとも、私はそう信じていた。

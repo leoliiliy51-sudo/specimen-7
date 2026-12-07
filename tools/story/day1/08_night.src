@@ -363,6 +363,89 @@ char_warden: 표본 7호는, 여전히 같은 자리에 서 있습니다. #id:d1
 십이 년 만에 처음으로, 그 사흘 가운데 단 일 초가 내게 돌아와 있었다. #id:d1p8_204
 @en For the first time in twelve years, one single second of those three days had come back to me.
 @ja 十二年ぶりに初めて、あの三日間のうちのたった一秒が、私のもとへ戻っていた。
+label journal_night
+다시 잠들 수는 없을 것 같았다. 책상 스탠드를 켜고, 서랍 맨 안쪽에서 공책 한 권을 꺼냈다. #id:d1p8_300
+@en I didn't think I'd sleep again. I switched on the desk lamp and took a notebook from the very back of the drawer.
+@ja もう眠れそうになかった。机のスタンドを点けて、引き出しのいちばん奥から一冊のノートを取り出した。
+연구소에 올리는 관찰 기록과는 다른 공책. 누구에게도 보여 주지 않을, 나만의 일지였다. #id:d1p8_301
+@en Not the observation records I filed with the institute. A different notebook. My own journal, the one no one would ever see.
+@ja 研究所に上げる観察記録とは別のノート。誰にも見せるつもりのない、私だけの日誌だった。
+do Journal.open(1)
+첫 장에 날짜를 적고, 펜을 쥔 채 잠시 생각했다. 표본 7호에 대하여— #id:d1p8_302
+@en I wrote the date and held the pen a while. On Specimen No. 7—
+@ja 最初のページに日付を書き、ペンを握ったまましばらく考えた。標本七号について——
+- 거짓말을 하지 못한다고 했다. 그 말조차, 거짓이 아니었다. #id:d1p8_c50
+@en He says he cannot lie. Even that was not a lie.
+@ja 嘘がつけないと言った。その言葉さえ、嘘ではなかった。
+	do Journal.write("rete", "d1p8_c50")
+- 그는 나를 알고 있다. 나는 그를 모른다. #id:d1p8_c51
+@en He knows me. I do not know him.
+@ja 彼は私を知っている。私は彼を知らない。
+	do Journal.write("rete", "d1p8_c51")
+- 친절하다. 이상할 만큼. #id:d1p8_c52
+@en He is kind. Strangely so.
+@ja 優しい。おかしいくらいに。
+	do Journal.write("rete", "d1p8_c52")
+오늘, 가장 오래 남은 것— #id:d1p8_303
+@en What stayed with me longest today—
+@ja 今日、いちばん長く残ったもの——
+- 유리 너머의 손. 내 것과 같은 자리에 있던 흉터. #id:d1p8_c53
+@en The hand behind the glass. The scar in the same place as mine.
+@ja ガラスの向こうの手。私と同じ場所にあった傷跡。
+	do Journal.write("kept", "d1p8_c53")
+- 레몬 사탕의 신맛. #id:d1p8_c54
+@en The sourness of a lemon drop.
+@ja レモンキャンディの酸っぱさ。
+	do Journal.write("kept", "d1p8_c54")
+- 세스의 회중시계. 바늘 하나가 뒤로 걸었다. #id:d1p8_c55
+@en Seth’s pocket watch. One of its hands walked backwards.
+@ja セスの懐中時計。針がひとつ、後ろへ歩いた。
+	do Journal.write("kept", "d1p8_c55")
+- (적지 않는다) #id:d1p8_c56
+@en (Leave it unwritten)
+@ja （書かない）
+	do Journal.write("kept", "x")
+그리고, 꿈— #id:d1p8_304
+@en And the dream—
+@ja それから、夢——
+- 꿈이 한 걸음 더 나아갔다. 피투성이 작은 손이, 내 손을 놓지 않았다. #id:d1p8_c57
+@en The dream went one step further. A small bloodied hand would not let go of mine.
+@ja 夢が一歩先へ進んだ。血まみれの小さな手が、私の手を離さなかった。
+	do Journal.write("dream", "d1p8_c57")
+- 소년이 이름을 말하려 했다. 조금만 더 있었다면, 들을 수 있었다. #id:d1p8_c58
+@en The boy tried to say a name. A little longer, and I would have heard it.
+@ja 少年が名前を言おうとした。もう少しだけいられたら、聞こえたはずだった。
+	do Journal.write("dream", "d1p8_c58")
+- (꿈 이야기는 적지 않는다) #id:d1p8_c59
+@en (Leave the dream out)
+@ja （夢のことは書かない）
+	do Journal.write("dream", "x")
+마지막으로, 내일의 나에게— #id:d1p8_305
+@en Last, to myself tomorrow—
+@ja 最後に、明日の私へ——
+- 그의 이름을 물어볼 것. #id:d1p8_c60
+@en Ask him his name.
+@ja 彼の名前を訊くこと。
+	do Journal.write("note", "d1p8_c60")
+- 너무 가까이 가지 말 것. #id:d1p8_c61
+@en Do not get too close.
+@ja 近づきすぎないこと。
+	do Journal.write("note", "d1p8_c61")
+- 그 노래의 마지막 음을 기억해 낼 것. #id:d1p8_c62
+@en Remember the last note of that song.
+@ja あの歌の最後の音を思い出すこと。
+	do Journal.write("note", "d1p8_c62")
+- (아무것도 적지 않는다) #id:d1p8_c63
+@en (Write nothing)
+@ja （何も書かない）
+	do Journal.write("note", "x")
+do Journal.close()
+펜을 내려놓았을 때, 창밖이 희미하게 밝아 오고 있었다. #id:d1p8_306
+@en By the time I put the pen down, the sky outside the window was beginning to pale.
+@ja ペンを置いたとき、窓の外がうっすらと白み始めていた。
+공책을 서랍에 넣고 잠갔다. 열쇠는 하나뿐이었다. 적어도, 나는 그렇게 믿고 있었다. #id:d1p8_307
+@en I put the notebook in the drawer and locked it. There was only one key. At least, that was what I believed.
+@ja ノートを引き出しにしまい、鍵をかけた。鍵はひとつきりだった。少なくとも、私はそう信じていた。
 [background arg="" fade="1.0" wait="true"]
 do Stage.end_card(1)
 [end_timeline]

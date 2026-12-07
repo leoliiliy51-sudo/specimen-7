@@ -35,6 +35,7 @@ ContentPack="*res://autoload/content_pack.gd"
 Sound="*res://autoload/sound.gd"
 Stage="*res://autoload/stage.gd"
 Pronouns="*res://autoload/pronouns.gd"
+Journal="*res://autoload/journal.gd"
 
 [dialogic]
 
@@ -67,6 +68,12 @@ variables={
 "gold": "ffdb8c",
 "steel": "99a6cc",
 "violet": "a37ae0"
+},
+"journal": {
+"d1_dream": "",
+"d1_kept": "",
+"d1_note": "",
+"d1_rete": ""
 },
 "mc_gender": 0,
 "mc_name": "엘리노어",

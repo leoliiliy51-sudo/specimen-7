@@ -223,3 +223,8 @@ word for the MC directly; use the tokens from autoload/pronouns.gd:
   `(과)와`, `(으)로`, bare `(이)` before 라고 etc. — fixed at display time.
 English verb agreement needs no change (she/he/it are all singular). Avoid
 other gendered words for the MC (woman, ma'am, 여자 연구원…).
+
+## REVISION 4 — the private journal
+- End of Day 1 (Part 8, after the dream): the MC writes her own journal at the desk in 707. Separate from the institute's observation records. The player picks each line; refusing leaves a scribbled-out line.
+- Stored in Dialogic vars journal.d1_rete / d1_kept / d1_dream / d1_note = chosen choice id, or "x" if left unwritten. Rereadable from the quick menu (일지).
+- Hook: the drawer has "only one key — at least, I believed so". Later Rete turns out to have been reading the journal and can quote it back (cannot lie, so he admits it if asked). A scribbled-out line is something he asks about: "왜 적지 않으셨어요?"

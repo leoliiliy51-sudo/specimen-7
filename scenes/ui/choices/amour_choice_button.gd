@@ -67,13 +67,32 @@ func _ready() -> void:
 func set_choice_text(new_text: String) -> void:
 	var locale := get_node_or_null(^"/root/Locale")
 	super(locale.keep_words(new_text) if locale else new_text)
+	_fit_text()
+
+
+var _base_font_size := 32
 
 
 func apply_fonts(font: Font, font_size: int, code_font: Font = null) -> void:
 	_label.add_theme_font_override(&"font", font)
-	_label.add_theme_font_size_override(&"font_size", font_size)
+	_base_font_size = font_size
 	_code_font = code_font if code_font else font
+	_fit_text()
 	queue_redraw()
+
+
+## Long entries step the font down until they fit the tag (two lines at most).
+func _fit_text() -> void:
+	var font: Font = _label.get_theme_font(&"font")
+	var w := TAG_SIZE.x - 250.0 - 60.0
+	var room := TAG_SIZE.y - 22.0
+	var fs := _base_font_size
+	while fs > 22:
+		var h := font.get_multiline_string_size(_label.text, HORIZONTAL_ALIGNMENT_LEFT, w, fs).y
+		if h <= room:
+			break
+		fs -= 2
+	_label.add_theme_font_size_override(&"font_size", fs)
 
 
 func _set_hover(on: bool) -> void:

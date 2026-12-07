@@ -25,6 +25,7 @@ const MENUS := {
 	&"backlog": ["res://scenes/ui/menus/cleaning_log.tscn", {}],
 	&"gallery": ["res://scenes/ui/menus/gallery.tscn", {}],
 	&"keepsakes": ["res://scenes/ui/menus/keepsakes.tscn", {}],
+	&"journal": ["res://scenes/ui/menus/journal_view.tscn", {}],
 }
 
 var _layer: CanvasLayer

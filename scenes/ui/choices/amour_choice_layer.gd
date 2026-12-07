@@ -40,6 +40,7 @@ func _ready() -> void:
 	_dim.color = Color(0.0, 0.012, 0.018, 0.0)
 	_dim.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_root.add_child(_dim)
+	_root.add_to_group(&"journal_host")
 
 	for i in MAX_CHOICES:
 		var card: Button = ChoiceCard.new()
@@ -78,9 +79,15 @@ func _on_question_shown(_info: Dictionary) -> void:
 	# monitors: stretch aspect "expand").
 	var view_w := _root.size.x if _root.size.x > 0.0 else 1920.0
 	var center_x := view_w / 2.0 + 40.0
+	var journal := get_node_or_null(^"/root/Journal")
+	var writing: bool = journal != null and journal.active
+	if writing:   # the journal page sits on the left: keep the entries to its right
+		center_x = 870.0 + (view_w - 870.0) / 2.0
 	# fit the column between the top HUD and the dialogue box (about 90..790 px)
 	var h0: float = shown[0].size.y
 	var card_scale := minf(1.0 if n <= 3 else 0.92, (700.0 - GAP * (n - 1)) / (h0 * n))
+	if writing:
+		card_scale = minf(card_scale, (view_w - 870.0 - 70.0) / shown[0].size.x)
 	var h: float = h0 * card_scale
 	var top := COLUMN_Y - (h * n + GAP * (n - 1)) / 2.0
 	for i in n:

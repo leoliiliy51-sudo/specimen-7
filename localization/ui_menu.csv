@@ -64,3 +64,12 @@ ui/keep/rete_2/t,첫째 날 · 마지막 장,Day 1 · The Last Page,一日目・
 ui/keep/rete_2/d,연필 자국이 아직 선명한 한 줄. 오늘도 {mc_she}(은)는 내 이름을 묻지 않았다. 내일은 물어 주기를.,"One line, the pencil still sharp on the page. {mc_She} didn't ask my name today, either. I hope {mc_she} asks tomorrow.",鉛筆の跡がまだくっきりと残る一行。今日も{mc_she}は僕の名前を聞かなかった。明日は聞いてくれますように。
 ui/keep/seth_1/t,첫째 날 · 거꾸로 간 초침,Day 1 · The Hand That Ticked Back,一日目・逆に進んだ秒針
 ui/keep/seth_1/d,"저는 거짓말을 못 해요, 라고 그가 웃던 순간. 회중시계의 바늘이 한 칸 뒤로 물러났다.","The moment he smiled and said he couldn't lie, his watch hand ticked one step back.",嘘はつけないんです、と彼が笑ったその瞬間。懐中時計の針がひとつ後ろへ戻った。
+ui/menu/qm_journal,일지,Journal,日誌
+ui/journal/title,관찰 일지,Observation Journal,観察日誌
+ui/journal/sub,아무에게도 보여 주지 않을 공책,A notebook I show to no one,誰にも見せないノート
+ui/journal/empty,아직 아무것도 적지 않았다.,Nothing written yet.,まだ何も書いていない。
+ui/journal/page,관찰 일지 — %d일차,Journal — Day %d,観察日誌 — %d日目
+ui/journal/f/rete,표본 7호에 대하여,On Specimen No. 7,標本七号について
+ui/journal/f/kept,오늘 가장 오래 남은 것,What stayed with me longest today,今日いちばん残ったもの
+ui/journal/f/dream,꿈,The dream,夢
+ui/journal/f/note,내일의 나에게,To myself tomorrow,明日の私へ

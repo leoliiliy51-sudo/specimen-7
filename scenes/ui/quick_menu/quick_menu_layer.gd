@@ -1,6 +1,6 @@
 @tool
 extends DialogicLayoutLayer
-## In-game quick menu: a slim row (Auto · Skip · Log · Save · Load · Settings)
+## In-game quick menu: a slim row (Auto · Skip · Log · Journal · Save · Load · Settings)
 ## resting on the textbox panel's teal hairline, right-aligned.
 ##
 ## - follows the textbox: rises/fades in with it, folds away while choices
@@ -14,6 +14,7 @@ const ITEMS := [
 	["auto", "ui/menu/qm_auto"],
 	["skip", "ui/menu/qm_skip"],
 	["log", "ui/menu/qm_log"],
+	["journal", "ui/menu/qm_journal"],
 	["save", "ui/menu/qm_save"],
 	["load", "ui/menu/qm_load"],
 	["settings", "ui/menu/qm_settings"],
@@ -146,6 +147,8 @@ func _on_pressed(id: String) -> void:
 				d.Inputs.auto_advance.enabled_until_user_input = false
 		"log":
 			_open(&"backlog")
+		"journal":
+			_open(&"journal")
 		"save":
 			_open(&"save")
 		"load":
@@ -242,6 +245,11 @@ class QuickButton extends Button:
 			"log":
 				for dy in [-5.0, 0.0, 5.0]:
 					draw_line(c + Vector2(-7, dy), c + Vector2(7 if dy < 5.0 else 3, dy), col, 1.6, true)
+			"journal":
+				draw_rect(Rect2(c + Vector2(-7, -8), Vector2(14, 16)), col, false, 1.4)
+				draw_line(c + Vector2(-4, -8), c + Vector2(-4, 8), col, 1.4, true)
+				for dy in [-3.0, 1.0]:
+					draw_line(c + Vector2(-1, dy), c + Vector2(4, dy), col, 1.2, true)
 			"save":
 				draw_line(c + Vector2(0, -8), c + Vector2(0, 3), col, 1.6, true)
 				draw_colored_polygon(PackedVector2Array([c + Vector2(-4, 0), c + Vector2(4, 0), c + Vector2(0, 5)]), col)
