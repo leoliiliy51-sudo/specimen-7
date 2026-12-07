@@ -254,6 +254,7 @@ func _on_about_to_show_text(info: Dictionary) -> void:
 			_nvl_box.modulate.a = 0.0
 			create_tween().tween_property(_nvl_box, "modulate:a", 1.0, 0.6).set_trans(Tween.TRANS_SINE)
 	_text.add_theme_color_override(&"default_color", IVORY if character else NARRATION)
+	_fit_adv_text(str(info.get("text", "")))
 	if id == _speaker_id:
 		return
 	_speaker_id = id
@@ -513,3 +514,25 @@ func _estimate_height(t: String) -> float:
 	var sz := font.get_multiline_string_size(plain, HORIZONTAL_ALIGNMENT_LEFT, 1920.0 - NVL_LEFT * 2.0, fs)
 	var lines := maxf(1.0, round(sz.y / font.get_height(fs)))
 	return sz.y + (lines - 1.0) * 14.0
+
+
+## In the dialogue box, a line too long for two rows is set a little smaller
+## (down to 80 %) instead of running out of the panel.
+func _fit_adv_text(t: String) -> void:
+	var locale := get_node_or_null(^"/root/Locale")
+	if locale == null:
+		return
+	var base: int = locale.body_size()
+	var size := base
+	if not _nvl:
+		var plain := RegEx.create_from_string("\\[[^\\]]*\\]").sub(t, "", true)
+		var font: Font = locale.body_font
+		var width := _text.size.x - 8.0
+		while size > int(base * 0.8):
+			var sz := font.get_multiline_string_size(plain, HORIZONTAL_ALIGNMENT_LEFT, width, size)
+			var lines: float = round(sz.y / font.get_height(size))
+			if sz.y + (lines - 1.0) * 12.0 <= _text.size.y:
+				break
+			size -= 1
+	for item in [&"normal_font_size", &"italics_font_size", &"bold_font_size", &"bold_italics_font_size"]:
+		_text.add_theme_font_size_override(item, size)

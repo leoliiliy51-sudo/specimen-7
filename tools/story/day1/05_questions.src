@@ -216,6 +216,8 @@ label after_questions
 char_warden: 질문 세션 종료. 다음 일정은 오후 두 시, 생체 측정입니다. #id:d1p5_034
 @en Question session closed. Next on the schedule: biometric check at two p.m.
 @ja 質問セッション終了。次の予定は午後二時、生体測定です。
+leave char_rete [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
 점심은 연구소 매점의 샌드위치로 때웠다. 엘리베이터를 기다리는 동안, 나는 그 대답들을 머릿속에서 몇 번이고 되감았다. #id:d1p5_035
 @en Lunch was a sandwich from the institute kiosk. While I waited for the lift, I rewound his answers in my head again and again.
 @ja 昼食は研究所の売店のサンドイッチで済ませた。エレベーターを待つ間、私は彼の答えを頭の中で何度も巻き戻した。
