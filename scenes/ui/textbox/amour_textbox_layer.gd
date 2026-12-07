@@ -22,6 +22,8 @@ const IVORY := Color(0.92, 0.95, 0.97)
 const NARRATION := Color(0.80, 0.85, 0.88)
 const NVL_LEFT := 210.0
 const NVL_TOP := 120.0
+## Height the narration page may fill before it turns by itself (stays clear of the quick menu).
+const NVL_BUDGET := 600.0
 
 var _band: Control
 var _panel: Panel
@@ -245,6 +247,10 @@ func _on_about_to_show_text(info: Dictionary) -> void:
 			_nvl_history.append_text(("\n" if _nvl_lines > 0 else "") + prev)
 			_nvl_lines += 1
 		_text.text = ""
+		# turn the page by itself when the next line would run into the quick menu
+		if _nvl_lines > 0 and _nvl_history.get_content_height() + 26.0 + _estimate_height(str(info.get("text", ""))) > NVL_BUDGET:
+			_nvl_history.text = ""
+			_nvl_lines = 0
 	_text.add_theme_color_override(&"default_color", IVORY if character else NARRATION)
 	if id == _speaker_id:
 		return
@@ -486,3 +492,15 @@ class ModeBadge extends Control:
 		var bar := Rect2(r.position + Vector2(20, 36), Vector2(116, 3))
 		draw_rect(bar, Color(AMBER, 0.15 * _a))
 		draw_rect(Rect2(bar.position, Vector2(bar.size.x * fmod(t * speed, 1.0), 3)), Color(TEAL, 0.85 * _a))
+
+
+## Rough height of `t` when wrapped into the narration column (bbcode tags stripped).
+func _estimate_height(t: String) -> float:
+	var plain := RegEx.create_from_string("\\[[^\\]]*\\]").sub(t, "", true)
+	var font: Font = _text.get_theme_font(&"normal_font")
+	var fs: int = _text.get_theme_font_size(&"normal_font_size")
+	if font == null:
+		return 120.0
+	var sz := font.get_multiline_string_size(plain, HORIZONTAL_ALIGNMENT_LEFT, 1920.0 - NVL_LEFT * 2.0, fs)
+	var lines := maxf(1.0, round(sz.y / font.get_height(fs)))
+	return sz.y + (lines - 1.0) * 14.0

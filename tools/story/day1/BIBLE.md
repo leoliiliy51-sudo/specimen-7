@@ -1,0 +1,140 @@
+# Day 1 — story bible & outline (for writers)
+
+Target: **one hour of reading on the main path** (≈ 13,000–15,000 English words,
+≈ 1,300 text lines). Each part below targets **1,600–1,900 English words on the
+path a player actually reads** (≈ 140–170 `#id` lines incl. branches). Korean is
+the source text; every `#id` line is followed by `@en` and `@ja`.
+
+## Setting
+- Year **2XXX** (always written with the X's). Near-future port city **Ashford**,
+  foggy, wet. Tech is grounded and only a little ahead of today: wrist
+  terminals, tablets, keycards, scanners, cameras everywhere, self-driving trams.
+- **Ashford Institute of Life Sciences** (애쉬포드 생명과학연구소). Basement 2 =
+  **B2 Observation Ward**: a white corridor of specimen tanks and one glass cell,
+  **CELL 07**, behind a thick glass wall with a **feeding hatch** (급식구) and an
+  intercom. Red emergency lights at night. Cameras record everything.
+- **WARDEN** (`char_warden`): the ward's management AI. Calm, polite, literal,
+  slightly uncanny. Speaks in short system phrasing (“확인했습니다.”, “기록합니다.”).
+  It is NOT a villain on Day 1; it is a quiet witness that notices odd data.
+- The **Miracle Elixir Show** (기적의 비약쇼): a travelling show that came three
+  months ago with a battered trailer and a violet tent. After it left, children
+  fell ill with the **Show Fever** (쇼의 열병): high fever, no cause any scanner
+  can find.
+
+## Characters (voice rules)
+- **MC** — researcher, default name `{mc_name}` (엘리노어). Newly assigned, the only
+  person cleared for B2 from today. Practical, quietly stubborn, loves her brother,
+  scientist's habit of noting things. She has **no memory of a certain summer
+  twelve years ago in her home village** (she doesn't dwell on it; only small
+  hints: a smell of rain, a tune, a scar on her palm she can't explain).
+  Narration is first person, past tense, Korean literary register (…했다).
+- **Specimen No. 7** (`char_rete`; his name *Rete* is NOT revealed on Day 1 —
+  the speaker shows “표본 7호”). Pale, long messy white hair, a stitched scar,
+  amber eyes. **Cannot lie. Cannot die.** Has loved the MC since she was a child
+  twelve years ago; **sold himself to the institute to be near her** (only hinted).
+  Speech: soft, formal 존댓말 (…습니다/…세요), calls her **“아가씨”** (en “my lady”,
+  ja “お嬢様”). Never says anything false; dodges with silence or
+  “그건 지금 말씀드릴 수 없습니다.” Watches her constantly, remembers every detail
+  of her, unsettlingly calm. Tender and eerie in the same breath. Expressions:
+  smile, blank, sad, blush, surprised, eerie.
+- **Seth** (`char_seth`): director of the Miracle Elixir Show, a **deal-making
+  demon** in human disguise (Day 1: only hints — the horns read as a hat/ornament
+  to her, his teeth look too sharp, no one else seems to notice him). White long
+  hair, blue tailcoat with gold trim, heart brooch, many **antique pocket
+  watches** on his waistcoat. Hides elixir bottles in his inner coat pocket.
+  Theatrical, warm, charming, a salesman. **Tell: when he lies, one of his
+  pocket-watch hands ticks one step backward** (narrate the tiny “틱—” sound).
+  Calls the MC **“연구원 양”** (en “Miss Researcher”, ja “研究員のお嬢さん”).
+  Day 1 secret not to reveal: the elixir is made from No. 7's blood; No. 7's
+  immortality is a contract with Seth. Expressions: smile, sly, grin, blank, serious.
+- **Director Graves** (`char_graves`): cold, clipped, hierarchical, sees No. 7 as
+  property and data. Expressions: blank, displeased.
+- **Timmy** (`char_timmy`, no portrait): MC's little brother, ten, has the Show
+  Fever. Brave, chatty, loves stars and the show's music box tune. Saw the show.
+
+## Rules of the cell (Graves states them in part 3)
+1. Never open the glass. Food and objects only through the feeding hatch.
+2. Do not tell the specimen your name.
+3. Do not believe what the specimen says. (Irony: he cannot lie.)
+(Add a 4th small protocol if useful: all sessions are recorded by WARDEN.)
+
+## Tone
+Gothic-romance yandere, slow-burn dread. **Observation, not violence**: no
+cutting, no experiments on his body on Day 1. Creepiness comes from attention,
+memory, stillness, knowing too much. Keep choices meaningful but Day 1 is
+mostly linear; branches rejoin quickly.
+
+## Variables (already declared; use `set {x} += 1`)
+affection_rete, affection_seth, research, seth_trust, sibling, suspicion,
+truth, q.hurt/q.how_long/q.alive/q.fever, asked, seth_dinner. You may add
+new ones only by `set` at their first use (e.g. `set {care_touch} = 1`).
+
+## Syntax (see existing parts)
+- Narration: `text #id:X` then `@en …` `@ja …`. Speaker: `char_rete (smile): text #id:X`.
+- Choices: `- text #id:X` + @en/@ja, then indented body lines (tab). Conditional:
+  `- text | [if {q.hurt} == 0] [else="hide"] #id:X`.
+- `join char_rete center` / `leave char_rete`, `[background arg="res://assets/bg/bg_….webp" fade="1.2" wait="true"]`
+  (ALWAYS `wait="true"` on a fading background before text),
+  `do Stage.nvl(true)` / `do Stage.nvl_page()` / `do Stage.nvl(false)` for full-screen narration,
+  `do ScreenFX.…` effects as already used, `label x` / `jump x`.
+- Curly quotes “ ” ‘ ’ only (no straight "). `{mc_name}` must appear the same number
+  of times in ko/en/ja. Italics `[i]…[/i]` must match across languages.
+- Backgrounds available: bg_lobby, bg_lodging, bg_lab_day, bg_lab_night, bg_study (+ "" for black).
+- **IDs**: keep existing ids (d1n…, d1o…, d1c…) for lines you keep; new lines use
+  `d1p<part>_<nnn>` and choices `d1p<part>_c<nn>` (e.g. d1p3_014, d1p3_c02).
+  Labels must be prefixed by the part, e.g. `label p5_questions` — except the
+  existing `questions` / `after_questions` labels, which stay.
+- Japanese: natural modern Japanese; Rete = 丁寧語 with お嬢様; Seth playful.
+  English: natural, literary, not stiff.
+
+## Outline (beats to hit; expand freely within them)
+1. **Prologue** (01_prologue) — NVL cold open in the dark: pencil scratching, his
+   diary voice (“오늘, 그녀가 온다”), then exposition over the lobby: the show's
+   arrival three months ago (sights, the music-box tune, the elixir queue, Seth
+   on stage seen from afar), the fever spreading, Ashford's mood, the
+   institute's announcement of a “living specimen that does not die” and the
+   recruitment that the MC answered for Timmy's sake. End with the DAY card.
+2. **Morning** (02_morning) — staff studio, 7F. Wake routine, rain, Timmy's fever
+   (temperature on her wrist terminal), medicine that doesn't work, Timmy's chatter
+   about the show (the music box tune, “the man with the clocks”), Timmy asks about
+   the monster; existing choice (monster vs specimen). Small hint of her missing
+   summer (the tune feels familiar). Leaving him with the neighbour/day nurse;
+   commute on the self-driving tram through the fog, posters of the show peeling.
+3. **Institute** (03_institute) — lobby security, keycard and staff registration
+   (the existing name-entry line stays where it is), first exchange with WARDEN,
+   Graves' office: contract terms, the predecessor who quit after three days (why?
+   Graves won't say), the three rules + recording protocol, existing choice.
+   Elevator down to B2, the tanks, WARDEN's corridor briefing.
+4. **First meeting** (04_first_meeting) — the glass, first sight of him (already
+   awake, standing as if he'd been waiting at exactly the spot she would stop),
+   “좋은 아침입니다, 아가씨.” The hour of observation (vitals, stillness, he never
+   blinks away). **Care time 1: feeding** through the hatch with a choice of how
+   (push the tray and step back / watch him eat / say something) — expand into
+   small moments (he eats only after she looks, he says what she ate for
+   breakfast…). WARDEN notes his heart rate rises only when she speaks.
+5. **Questions** (05_questions) — keep the question loop mechanic (3 of N) but
+   add 1–2 new questions and richer answers + follow-ups; he answers truthfully,
+   sometimes chillingly. Then **care time 2**: protocol asks her to take his
+   pulse by hand through the hatch (first touch, his cold fingers, he holds still
+   like a held breath) or to pass him a hairbrush/blanket — offer a choice. He
+   asks one thing in return (not her name).
+6. **Study** (06_study) — office, writing the observation log on the terminal
+   (existing journal choice + more entries), reviewing WARDEN's camera logs:
+   while she was out of the room he stood facing the door the entire time;
+   Graves' brief check-in (displeased or approving depending on `research`);
+   she looks up the predecessor's files — redacted.
+7. **Seth & home** (07_seth_and_home) — leaving through the lobby: Seth, the
+   showman, appears where he shouldn't be (no visitor pass, no one reacts).
+   Existing pocket-watch tell; he knows Timmy's name; offers a free sample /
+   a “deal” hinted, existing dinner choice, more banter and his tell on one more
+   line. Tram home, Timmy evening scene: fever worse, he hums the tune, says a
+   “white-haired man” waved to him in a dream (ambiguous: Seth or No. 7?). She
+   realises she left her tablet in B2.
+8. **Night** (08_night) — returning at night, WARDEN lets her in (“이 시간의 출입은
+   기록됩니다”), red lights, the tablet beside the hatch and the unfamiliar paper
+   notebook. NVL: read more diary pages spanning twelve years (the village, rain,
+   a girl who didn't run from a bloody boy, the institute, counting days, today),
+   keep the existing pages. He's awake. Final exchange, existing final choice,
+   end card. Optional stinger after the end card is NOT needed.
+
+Keep every existing line unless it conflicts; you may rephrase lightly.

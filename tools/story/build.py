@@ -9,9 +9,25 @@ SPEAKER_RE = re.compile(r"^(?P<who>char_\w+)\s*(\([^)]*\))?\s*:\s*(?P<text>.*)$"
 CHOICE_RE = re.compile(r"^-\s*(?P<text>(?:\\\||[^|])*?)\s*(\|.*)?$")
 rows = {}
 errors = []
-for src in sorted(SRC.glob("*.src")):
+def _sources():
+    """(timeline stem, display name, lines). A folder tools/story/<stem>/ of
+    *.src parts is concatenated in name order into one timeline <stem>."""
+    found = []
+    for p in sorted(SRC.glob("*.src")):
+        found.append((p.stem, p.name, p.read_text(encoding="utf-8").splitlines()))
+    for d in sorted(x for x in SRC.iterdir() if x.is_dir() and any(x.glob("*.src"))):
+        lines = []
+        for part in sorted(d.glob("*.src")):
+            lines += part.read_text(encoding="utf-8").splitlines()
+        found.append((d.name, d.name + "/", lines))
+    return sorted(found)
+
+class _Src:
+    def __init__(self, stem, name): self.stem = stem; self.name = name
+
+for _stem, _name, lines in _sources():
+    src = _Src(_stem, _name)
     out = []
-    lines = src.read_text(encoding="utf-8").splitlines()
     i = 0
     while i < len(lines):
         raw = lines[i]; st = raw.strip()
@@ -53,6 +69,7 @@ CHARACTERS = [
     ["Character/seth/name", "세스", "Seth", "セス"],
     ["Character/graves/name", "그레이브스 소장", "Director Graves", "グレイヴス所長"],
     ["Character/timmy/name", "티미", "Timmy", "ティミー"],
+    ["Character/warden/name", "WARDEN", "WARDEN", "WARDEN"],
 ]
 with csv_path.open("w", encoding="utf-8", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
@@ -65,13 +82,8 @@ print(f"{len(rows)} lines")
 
 # --- endings list for the Keepsakes menu (ui/ending/<file:label> in ui_menu.csv + endings_list.gd)
 import re as _re
-_order = sorted(p.stem for p in (REPO / "tools/story").glob("*.src"))
 _endings = []
-for stem in _order:
-    p = REPO / "tools/story" / (stem + ".src")
-    if not p.exists():
-        continue
-    L = p.read_text(encoding="utf-8").split("\n")
+for stem, _n, L in _sources():
     title = None
     for i, l in enumerate(L):
         s = l.strip()

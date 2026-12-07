@@ -1,0 +1,356 @@
+[background arg="" fade="1.0" wait="true"]
+막차 트램을 기다리는 데만 삼십 분이 걸렸다. 연구소 앞 정류장에 내렸을 때, 빗발은 더 굵어져 있었다. #id:d1p8_001
+@en Waiting for the last tram alone took thirty minutes. When I got off at the stop in front of the institute, the rain had grown heavier.
+@ja 終電のトラムを待つだけで三十分かかった。研究所前の停留所で降りたとき、雨脚はさらに強くなっていた。
+정문은 닫혀 있었다. 건물 옆쪽의 직원 통용문만이, 작은 초록 불빛을 깜박이고 있었다. #id:d1p8_002
+@en The main gate was shut. Only the staff door at the side of the building blinked with a small green light.
+@ja 正門は閉まっていた。建物の脇にある職員通用口だけが、小さな緑の光を点滅させていた。
+사원증을 갖다 대자, 머리 위의 스피커에서 낮은 전자음이 울렸다. #id:d1p8_003
+@en When I held up my keycard, a low electronic tone sounded from the speaker overhead.
+@ja 社員証をかざすと、頭上のスピーカーから低い電子音が鳴った。
+char_warden: {mc_name} 연구원. 업무 시간 외 출입입니다. #id:d1p8_004
+@en Researcher {mc_name}. This is an after-hours entry.
+@ja {mc_name}研究員。業務時間外の入館です。
+char_warden: 이 시간의 출입은 기록됩니다. 방문 목적을 말씀해 주십시오. #id:d1p8_005
+@en Entries at this hour are recorded. Please state the purpose of your visit.
+@ja この時間の入館は記録されます。訪問の目的をお話しください。
+“관찰실에 태블릿을 두고 왔어요. 가지러 왔을 뿐이에요.” #id:d1p8_006
+@en “I left my tablet in the observation room. I've only come to fetch it.”
+@ja 「観察室にタブレットを置いてきたんです。取りに来ただけです」
+char_warden: 확인했습니다. 지하 2층까지의 출입을 일시 허가합니다. #id:d1p8_007
+@en Confirmed. Temporary access to B2 granted.
+@ja 確認しました。地下二階までの入館を一時的に許可します。
+철컥, 하고 잠금이 풀렸다. 문이 열리기 직전, 시스템이 한 마디를 덧붙였다. #id:d1p8_008
+@en The lock released with a clunk. Just before the door opened, the system added one more thing.
+@ja ガチャリ、とロックが外れた。扉が開く直前、システムがひと言付け加えた。
+char_warden: 참고로, 표본 7호는 22시 51분부터 같은 자세로 관찰실 유리벽 앞에 서 있습니다. #id:d1p8_009
+@en For your information, Specimen No. 7 has been standing at the glass wall of the observation room in the same posture since 22:51.
+@ja 参考までに、標本七号は二十二時五十一分から、同じ姿勢で観察室のガラス壁の前に立っています。
+스물두 시 오십일 분. 내가 태블릿이 없다는 걸 알아챈 바로 그 시각이었다. #id:d1p8_010
+@en 22:51. The exact minute I had noticed the tablet was missing.
+@ja 二十二時五十一分。私がタブレットがないと気づいた、ちょうどその時刻だった。
+“…우연이겠죠.” #id:d1p8_011
+@en “…It's a coincidence, surely.”
+@ja 「……偶然でしょう」
+char_warden: 판단은 연구원의 권한입니다. 저는 기록할 뿐입니다. #id:d1p8_012
+@en Judgement is the researcher's prerogative. I only record.
+@ja 判断は研究員の権限です。私は記録するだけです。
+불 꺼진 로비를 지났다. 낮에 그 남자가 서 있던 자리에는, 젖은 발자국 하나 남아 있지 않았다. #id:d1p8_013
+@en I crossed the darkened lobby. Where that man had stood this afternoon, there wasn't a single wet footprint.
+@ja 明かりの消えたロビーを抜けた。昼にあの男が立っていた場所には、濡れた足跡ひとつ残っていなかった。
+엘리베이터가 내려가는 동안, 층수 표시가 B1에서 B2로 바뀌기까지 유난히 길게 느껴졌다. #id:d1p8_014
+@en On the way down, the floor display seemed to take an unusually long time to change from B1 to B2.
+@ja エレベーターが下りる間、階数表示がB1からB2に変わるまで、やけに長く感じた。
+문이 열리자, 붉은 빛이 쏟아져 들어왔다. #id:d1p8_015
+@en When the doors opened, red light poured in.
+@ja 扉が開くと、赤い光がなだれ込んできた。
+[background arg="res://assets/bg/bg_lab_night.webp" fade="1.6" wait="true"]
+비상등만 붉게 켜진 지하. 유리벽 너머의 침대는 비어 있는 것처럼 보였다. #id:d1o052
+@en The basement, lit only by red emergency lights. The bed behind the glass looked empty.
+@ja 非常灯だけが赤く灯る地下。ガラスの向こうのベッドは空っぽに見えた。
+낮에는 하얗던 복도가, 지금은 혈관 속처럼 붉었다. 양옆의 수조 안에서 무언가가 천천히 몸을 뒤척였다. #id:d1p8_016
+@en The corridor that had been white by day was now red as the inside of a vein. In the tanks on either side, something turned slowly over.
+@ja 昼間は白かった廊下が、今は血管の中のように赤かった。両脇の水槽の中で、何かがゆっくりと身じろぎした。
+WARDEN의 말대로라면, 그는 유리벽 앞에 서 있어야 했다. 하지만 유리 너머에는 어둠뿐이었다. #id:d1p8_017
+@en If WARDEN was right, he should be standing at the glass. But there was nothing beyond it except darkness.
+@ja WARDENの言うとおりなら、彼はガラスの前に立っているはずだった。けれどガラスの向こうには、暗闇しかなかった。
+“WARDEN. 그는 평소에도 이렇게 밤새 서 있어?” #id:d1p8_065
+@en “WARDEN. Does he usually stand like this all night?”
+@ja 「WARDEN。彼はいつもこうやって一晩中立っているの？」
+char_warden: 아닙니다. 지난 석 달 나흘 동안, 표본 7호의 야간 활동량은 0에 가까웠습니다. #id:d1p8_066
+@en No. Over the past three months and four days, Specimen No. 7's nighttime activity has been close to zero.
+@ja いいえ。過去三か月と四日間、標本七号の夜間活動量はゼロに近い値でした。
+char_warden: 오늘 이전까지는. #id:d1p8_067
+@en Until today.
+@ja 今日までは。
+char_warden: 덧붙여, 연구원이 퇴근한 18시 2분부터 22시 51분까지 표본 7호는 침대 위에서 한 가지 행동만 반복했습니다. #id:d1p8_068
+@en In addition, from 18:02, when you left, until 22:51, Specimen No. 7 repeated a single action on his bed.
+@ja 補足します。研究員が退勤した十八時二分から二十二時五十一分まで、標本七号はベッドの上でひとつの行動だけを繰り返していました。
+“…무슨 행동?” #id:d1p8_069
+@en “…What action?”
+@ja 「……どんな行動？」
+char_warden: 필기입니다. 카메라 각도상 내용은 판독할 수 없었습니다. #id:d1p8_070
+@en Writing. The content could not be read from the camera's angle.
+@ja 筆記です。カメラの角度上、内容は判読できませんでした。
+내 태블릿은 급식구 옆에 놓여 있었다. 그리고 그 옆에, 낯선 공책이 한 권 있었다. 이 건물에서 종이를 보는 건 처음이었다. #id:d1o053
+@en My tablet lay beside the feeding hatch. And next to it was a notebook I didn't recognise. The first paper I had seen anywhere in this building.
+@ja 私のタブレットは給食口の横に置いてあった。そしてその隣に、見知らぬノートが一冊あった。この建物で紙を見るのは初めてだった。
+급식구는 안쪽에서만 열린다. 바깥쪽 선반에 무언가를 내놓을 수 있는 건, 유리 안쪽의 그뿐이다. #id:d1p8_018
+@en The feeding hatch opens only from the inside. The only one who could set something out on this side was him, behind the glass.
+@ja 給食口は内側からしか開かない。外側の棚に何かを出せるのは、ガラスの内側にいる彼だけだ。
+낡은 천 표지. 모서리가 닳아 둥글어져 있었다. 몇 번이고, 몇 년이고 손에 쥐었던 것처럼. #id:d1p8_019
+@en A worn cloth cover, its corners rubbed round. As if it had been held again and again, for years.
+@ja 古びた布の表紙。角がすり減って丸くなっていた。何度も、何年も手に握られてきたかのように。
+옆에는 짧게 닳은 연필이 한 자루. 끝에는 이로 문 자국이 나 있었다. #id:d1p8_020
+@en Beside it, a pencil worn down short. Its end was marked with teeth.
+@ja 隣には、短くすり減った鉛筆が一本。端には歯で噛んだ跡があった。
+- 공책을 펼친다 #id:d1p8_c01
+@en Open the notebook
+@ja ノートを開く
+	set {truth} += 1
+	손가락이, 내 의지보다 먼저 표지를 넘기고 있었다. #id:d1p8_021
+	@en My fingers had turned the cover before I had decided to.
+	@ja 指が、私の意思より先に表紙をめくっていた。
+- 태블릿만 집어 들고, 공책은 보지 않는다 #id:d1p8_c02
+@en Pick up only the tablet and leave the notebook alone
+@ja タブレットだけ手に取って、ノートは見ない
+	set {suspicion} += 1
+	태블릿을 집어 드는 순간, 손등에 스친 공책이 바닥으로 떨어졌다. #id:d1p8_022
+	@en The moment I picked up the tablet, the notebook brushed my hand and fell to the floor.
+	@ja タブレットを持ち上げた瞬間、手の甲に触れたノートが床に落ちた。
+	펼쳐진 채로. 마치, 읽어 달라는 듯이. #id:d1p8_023
+	@en It landed open. As if asking to be read.
+	@ja 開いたまま。まるで、読んでほしいと言うかのように。
+do Stage.nvl(true)
+연필로 꾹꾹 눌러 쓴 글씨. 첫 장의 날짜는, 12년 전이었다. #id:d1n010
+@en Letters pressed hard into the page in pencil. The first date was twelve years ago.
+@ja 鉛筆で強く押しつけた文字。最初のページの日付は、十二年前だった。
+[i]2XXX년 9월. 비. 쇼가 머문 작은 마을에서, 우산 없이 서 있던 여자아이를 보았다.[/i] #id:d1n011
+@en [i]September 2XXX. Rain. In the little town where the show stayed, I saw a girl standing without an umbrella.[/i]
+@ja [i]2XXX年9月。雨。一座が泊まった小さな村で、傘もささずに立っている女の子を見た。[/i]
+do GameState.unlock_keepsake("rete_1")
+[i]그 아이는 피투성이인 나를 보고도 도망치지 않았다. 사탕을 하나 주었다.[/i] #id:d1n012
+@en [i]She saw me covered in blood and did not run. She gave me a sweet.[/i]
+@ja [i]その子は血まみれの僕を見ても逃げなかった。飴をひとつくれた。[/i]
+[i]레몬 맛. 신 걸 먹은 건 처음이었다. 그 아이는 내가 얼굴을 찡그리자 웃었다.[/i] #id:d1p8_024
+@en [i]Lemon. It was the first sour thing I had ever eaten. When I made a face, she laughed.[/i]
+@ja [i]レモン味。酸っぱいものを食べたのは初めてだった。僕が顔をしかめると、その子は笑った。[/i]
+기억에 없는 일이다. 그런데 그 마을의 이름은, 내가 태어난 마을이었다. #id:d1n013
+@en I have no memory of it. But the name of that town was the town where I was born.
+@ja 覚えのない出来事だ。けれどその村の名前は、私の生まれた村だった。
+do Stage.nvl_page()
+[i]9월 12일. 비. 그 아이가 또 왔다. 천막 뒤, 내가 묶여 있는 곳까지.[/i] #id:d1p8_025
+@en [i]September 12th. Rain. She came again. Behind the tent, all the way to where I was tied.[/i]
+@ja [i]9月12日。雨。あの子がまた来た。天幕の裏、僕が繋がれている場所まで。[/i]
+[i]내 상처를 막으려고, 작은 손으로 꽉 눌렀다. 깨진 병 조각에 그 아이의 손바닥이 베였다.[/i] #id:d1p8_026
+@en [i]She pressed my wound with her small hands to stop the bleeding. A shard of broken bottle cut her palm.[/i]
+@ja [i]僕の傷を塞ごうと、小さな手でぎゅっと押さえた。割れた瓶のかけらで、その子の手のひらが切れた。[/i]
+[i]그 아이의 피와 내 피가 섞였다. 그 아이는 울지 않았다. 나는 울었다.[/i] #id:d1p8_027
+@en [i]Her blood and mine mixed together. She didn't cry. I did.[/i]
+@ja [i]あの子の血と僕の血が混ざった。あの子は泣かなかった。僕が泣いた。[/i]
+do Stage.nvl_page()
+왼손 바닥의 흉터가, 욱신, 하고 뛰었다. #id:d1p8_028
+@en The scar on my left palm gave a sudden throb.
+@ja 左の手のひらの傷痕が、ずきん、と脈打った。
+[i]9월 14일. 쇼가 떠나는 날. 그 아이는 오지 않았다. 그 아이는 나를 잊게 될 거라고, 단장이 웃으며 말했다.[/i] #id:d1p8_029
+@en [i]September 14th. The day the show left. She didn't come. She would forget me, the director said, smiling.[/i]
+@ja [i]9月14日。一座が発つ日。あの子は来なかった。あの子は僕を忘れるだろうと、座長が笑って言った。[/i]
+[i]괜찮다. 그 아이가 잊어도, 내가 기억하면 된다. 전부. 하나도 빠짐없이.[/i] #id:d1p8_030
+@en [i]It's all right. Even if she forgets, I'll remember. All of it. Every last thing.[/i]
+@ja [i]大丈夫。あの子が忘れても、僕が覚えていればいい。全部。ひとつ残らず。[/i]
+do Stage.nvl_page()
+[i]7년 전 봄. 그녀가 머리를 짧게 잘랐다. 미용실 바닥에서 한 가닥을 주웠다. 아직 가지고 있다.[/i] #id:d1p8_071
+@en [i]Seven years ago, spring. She cut her hair short. I picked up a single strand from the salon floor. I still have it.[/i]
+@ja [i]七年前の春。彼女が髪を短く切った。美容院の床から一本拾った。今も持っている。[/i]
+[i]5년 전 여름. 그녀가 동생에게 별자리를 가르쳐 주었다. 나도 옥상에서 같이 배웠다. 오리온은 겨울 별자리다.[/i] #id:d1p8_072
+@en [i]Five years ago, summer. She taught her brother the constellations. I learned along with them, from the rooftop. Orion is a winter constellation.[/i]
+@ja [i]五年前の夏。彼女が弟に星座を教えていた。僕も屋上で一緒に覚えた。オリオンは冬の星座だ。[/i]
+[i]그녀는 “연구원이 되고 싶어. 아무도 못 고치는 병을 고치는.” 이라고 말했다. 나는 그 말을 백 번 적었다.[/i] #id:d1p8_073
+@en [i]She said, “I want to be a researcher. One who cures what no one else can.” I wrote it down a hundred times.[/i]
+@ja [i]彼女は「研究員になりたい。誰にも治せない病気を治せる」と言った。僕はその言葉を百回書いた。[/i]
+숨을 쉬는 걸 잊고 있었다. 동생에게 별자리를 가르쳐 준 밤. 그건, 분명히 내가 기억하는 밤이었다. #id:d1p8_074
+@en I had forgotten to breathe. The night I taught my brother the constellations. That one, I definitely remembered.
+@ja 息をするのを忘れていた。弟に星座を教えた夜。それは確かに、私が覚えている夜だった。
+do Stage.nvl_page()
+페이지를 넘길 때마다, 내가 있었다. 학교에 가는 나. 이사하는 나. 연구소 문 앞에 선 나. #id:d1n014
+@en Every page I turned, there I was. Me going to school. Me moving house. Me standing at the institute's door.
+@ja ページをめくるたびに、私がいた。学校へ行く私。引っ越す私。研究所の扉の前に立つ私。
+[i]4년 전 3월. 그녀가 대학에 들어갔다. 강의실 창밖의 나무에서, 하루 종일 보았다.[/i] #id:d1p8_031
+@en [i]Four years ago, March. She started university. I watched all day from a tree outside the lecture hall.[/i]
+@ja [i]四年前の三月。彼女が大学に入った。講義室の窓の外の木から、一日中見ていた。[/i]
+[i]2년 전 11월. 그녀가 동생의 손을 잡고 이 도시로 이사 왔다. 우산을 씌워 주고 싶었다. 멀리서, 비를 같이 맞았다.[/i] #id:d1p8_032
+@en [i]Two years ago, November. She moved to this city, holding her brother's hand. I wanted to hold an umbrella over her. From far away, I stood in the rain with her.[/i]
+@ja [i]二年前の十一月。彼女が弟の手を引いて、この街に越してきた。傘をさしかけてあげたかった。遠くから、一緒に雨に打たれた。[/i]
+do Stage.nvl_page()
+[i]석 달 전. 쇼가 이 도시에 왔다. 이 연구소가 살아 있는 표본을 갖게 된다면, 그 담당자는 그녀가 될 것이다.[/i] #id:d1p8_033
+@en [i]Three months ago. The show came to this city. If this institute were to have a living specimen, she would be the one put in charge of it.[/i]
+@ja [i]三か月前。一座がこの街に来た。この研究所が生きた標本を手に入れれば、その担当は彼女になるだろう。[/i]
+[i]그래서, 나를 이곳에 두었다.[/i] #id:d1p8_034
+@en [i]So I put myself here.[/i]
+@ja [i]だから、僕は自分をここに置いた。[/i]
+한 줄 아래에는 숫자들이 빼곡했다. 하루에 하나씩 그은 선. 나는 그 선을 세지 않았다. 세고 싶지 않았다. #id:d1p8_035
+@en Below that line the page was crowded with tally marks, one stroke a day. I didn't count them. I didn't want to.
+@ja その一行の下には、数がびっしりと並んでいた。一日にひとつずつ引いた線。私は数えなかった。数えたくなかった。
+do Stage.nvl_page()
+마지막 장은 오늘 날짜였다. #id:d1n015
+@en The last page was dated today.
+@ja 最後のページは今日の日付だった。
+[i]오늘 그녀가 왔다. 나를 “표본”이라고 불렀다. 그래도 좋았다.[/i] #id:d1n016
+@en [i]She came today. She called me “specimen.” I didn't mind.[/i]
+@ja [i]今日、彼女が来た。僕を「標本」と呼んだ。それでもよかった。[/i]
+[i]아침으로 탄 토스트 반쪽과 식은 커피를 억지로 넘겼다. 오른쪽 소매에 동생의 약 냄새. 머리를 한 번 다시 묶었다.[/i] #id:d1p8_036
+@en [i]For breakfast she forced down half a slice of burnt toast and cold coffee. Her right sleeve smelled of her brother's medicine. She retied her hair once.[/i]
+@ja [i]朝食に焦げたトーストを半分と、冷めたコーヒーを無理に流し込んだ。右の袖に弟の薬の匂い。髪を一度結び直した。[/i]
+[i]내가 말할 때마다, 펜을 쥔 손에 힘을 주었다. 무서웠던 것 같다. 그래도 도망치지 않았다. 그때처럼.[/i] #id:d1p8_037
+@en [i]Every time I spoke, she gripped her pen tighter. I think she was afraid. Still, she didn't run. Just like back then.[/i]
+@ja [i]僕が話すたびに、ペンを握る手に力を込めていた。怖かったのだと思う。それでも逃げなかった。あの時のように。[/i]
+[i]오늘도 그녀는 내 이름을 묻지 않았다. 내일은 물어 주기를.[/i] #id:d1n017
+@en [i]She didn't ask my name today, either. I hope she asks tomorrow.[/i]
+@ja [i]今日も彼女は僕の名前を聞かなかった。明日は聞いてくれますように。[/i]
+do GameState.unlock_keepsake("rete_2")
+do Stage.nvl(false)
+do ScreenFX.glitch(0.6, 0.5)
+join char_rete (eerie) center [animation="fade in" length="1.4"]
+char_rete (eerie): 읽으셨군요, 아가씨. #id:d1o054
+@en You've read it, my lady.
+@ja 読まれたんですね、お嬢様。
+유리벽 바로 너머, 어둠 속에 그가 서 있었다. 언제부터였는지 알 수 없었다. #id:d1o055
+@en He was standing right behind the glass, in the dark. I couldn't tell how long he had been there.
+@ja ガラスのすぐ向こう、暗闇の中に彼が立っていた。いつからいたのか、わからなかった。
+비상등의 붉은빛이 그의 흰 머리카락을 물들이고 있었다. 호박색 눈만이, 어둠 속에서 젖은 듯 빛났다. #id:d1p8_038
+@en The red emergency light stained his white hair. Only his amber eyes shone in the dark, as if wet.
+@ja 非常灯の赤い光が、彼の白い髪を染めていた。琥珀色の目だけが、闇の中で濡れたように光っていた。
+공책을 쥔 손이 떨렸다. 놓으려 했지만, 손가락이 말을 듣지 않았다. #id:d1p8_039
+@en The hand holding the notebook was shaking. I tried to let go, but my fingers wouldn't obey.
+@ja ノートを握る手が震えていた。離そうとしたのに、指が言うことを聞かなかった。
+“…이건, 뭐예요?” #id:d1p8_040
+@en “…What is this?”
+@ja 「……これは、何なの？」
+char_rete (smile): 제 관찰 일지입니다. 아가씨께서 저를 기록하시듯, 저도 아가씨를 기록합니다. #id:d1p8_041
+@en My observation journal. Just as you record me, my lady, I record you.
+@ja 僕の観察日誌です。お嬢様が僕を記録なさるように、僕もお嬢様を記録しています。
+char_rete (smile): 다만 저는, 조금 더 일찍 시작했을 뿐입니다. #id:d1p8_042
+@en I simply started a little earlier.
+@ja ただ僕は、少しだけ早く始めただけです。
+“일부러 내놓은 거죠. 내가 태블릿을 두고 갈 걸 알고.” #id:d1p8_043
+@en “You put it out on purpose. You knew I'd leave the tablet behind.”
+@ja 「わざと出しておいたのね。私がタブレットを置いていくって知ってて」
+char_rete (blank): 두고 가신 걸 보고, 치우지 않았을 뿐입니다. #id:d1p8_044
+@en I saw that you had left it, and I simply didn't put it away.
+@ja 置いていかれたのを見て、片付けなかっただけです。
+char_rete (blank): 그리고 제 일지를, 그 옆에 두었습니다. 아가씨가 돌아오실 테니까. #id:d1p8_045
+@en And I set my journal beside it. Because you would come back.
+@ja そして僕の日誌を、その隣に置きました。お嬢様は戻っていらっしゃるはずでしたから。
+거짓말을 못 하는 입이, 너무도 담담하게 말했다. 그래서 더 소름이 끼쳤다. #id:d1p8_046
+@en The mouth that could not lie said it so calmly. That was what made my skin crawl.
+@ja 嘘のつけない口が、あまりにも淡々と言った。だからこそ、ぞっとした。
+천장의 스피커에서, 낮은 전자음이 끼어들었다. #id:d1p8_047
+@en A low electronic tone cut in from the ceiling speaker.
+@ja 天井のスピーカーから、低い電子音が割り込んだ。
+char_warden: 알림. 표본 7호의 심박수가 분당 41회에서 118회로 상승했습니다. #id:d1p8_048
+@en Notice. Specimen No. 7's heart rate has risen from 41 to 118 beats per minute.
+@ja 通知。標本七号の心拍数が毎分四十一回から百十八回に上昇しました。
+char_warden: 원인 불명. 계속 기록합니다. #id:d1p8_049
+@en Cause unknown. Continuing to record.
+@ja 原因不明。記録を続けます。
+char_rete (blush): …기계는 눈치가 없군요. #id:d1p8_050
+@en …Machines have no tact.
+@ja ……機械は気が利きませんね。
+그가 처음으로, 내 시선을 피했다. 유리에 닿은 손끝이, 아주 조금 오므라들었다. #id:d1p8_051
+@en For the first time, he looked away from me. His fingertips against the glass curled in, just slightly.
+@ja 彼が初めて、私から目を逸らした。ガラスに触れた指先が、ほんの少しだけ丸まった。
+“…왜 나예요? 그날, 마을에는 다른 아이들도 있었을 텐데.” #id:d1p8_083
+@en “…Why me? There must have been other children in the village that day.”
+@ja 「……どうして私なの？ あの日、村にはほかの子どもたちもいたはずなのに」
+char_rete (blank): 다른 아이들은 돌을 던졌습니다. #id:d1p8_084
+@en The other children threw stones.
+@ja ほかの子どもたちは、石を投げました。
+char_rete (smile): 아가씨만, 사탕을 주셨습니다. 그걸로 충분했습니다. 지금도, 앞으로도. #id:d1p8_085
+@en Only you gave me a sweet. That was enough. It still is, and it always will be.
+@ja お嬢様だけが、飴をくださいました。それで十分でした。今も、これからも。
+“내 손바닥의 흉터… 그 일지에 적힌 게, 정말이에요?” #id:d1p8_052
+@en “The scar on my palm… is what's written in there true?”
+@ja 「私の手のひらの傷……その日誌に書いてあることは、本当なの？」
+char_rete (sad): 저는 거짓을 적을 수 없습니다. 말할 수도 없습니다. 아가씨도, 오늘 보셨잖아요. #id:d1p8_053
+@en I cannot write a falsehood. Nor speak one. You saw that for yourself today, my lady.
+@ja 僕は偽りを書けません。口にすることもできません。お嬢様も、今日ご覧になったでしょう。
+char_rete (sad): 그 상처는, 저 때문에 생긴 것입니다. 죄송합니다. 열두 해 동안, 그 말을 하고 싶었습니다. #id:d1p8_054
+@en That wound was my fault. I'm sorry. For twelve years, I have wanted to say that.
+@ja その傷は、僕のせいでできたものです。申し訳ありません。十二年間、それを言いたかった。
+그의 목소리가 아주 조금 갈라졌다. 흉터가 다시 욱신거렸다. 기억은 없는데, 몸이 먼저 무언가를 알아보고 있었다. #id:d1p8_055
+@en His voice cracked, just a little. The scar throbbed again. I had no memory of it, yet my body seemed to recognise something before I did.
+@ja 彼の声がほんの少しかすれた。傷痕がまたずきんとした。記憶はないのに、体のほうが先に何かに気づいていた。
+- 흉터가 있는 손바닥을, 유리에 가만히 갖다 댄다 #id:d1p8_c03
+@en Quietly press my scarred palm against the glass
+@ja 傷のある手のひらを、そっとガラスに当てる
+	set {affection_rete} += 2
+	차가운 유리. 그 너머에서, 그의 손바닥이 천천히 내 손과 겹쳐졌다. 정확히, 흉터가 있는 자리에. #id:d1p8_075
+	@en Cold glass. On the other side, his palm slowly came to rest against mine. Exactly over the scar.
+	@ja 冷たいガラス。その向こうで、彼の手のひらがゆっくりと私の手に重なった。ぴったり、傷痕のある場所に。
+	char_rete (blush): …따뜻하네요. 유리 너머인데도. #id:d1p8_076
+	@en …It's warm. Even through the glass.
+	@ja ……温かいですね。ガラス越しなのに。
+	char_warden: 표본 7호의 심박수, 분당 131회. #id:d1p8_077
+	@en Specimen No. 7's heart rate: 131 beats per minute.
+	@ja 標本七号の心拍数、毎分百三十一回。
+	그는 대답 대신, 눈을 감았다. 오늘 하루 동안 처음 보는, 그의 감긴 눈이었다. #id:d1p8_078
+	@en Instead of answering, he closed his eyes. The first time all day I had seen them closed.
+	@ja 彼は答える代わりに、目を閉じた。今日一日で初めて見る、彼の閉じた目だった。
+- 한 걸음 물러선다 #id:d1p8_c04
+@en Take a step back
+@ja 一歩下がる
+	set {suspicion} += 1
+	내 발이 뒤로 물러나는 만큼, 그의 손이 유리를 따라 미끄러졌다. 닿지 않는 거리를 확인하듯이. #id:d1p8_079
+	@en As far as my foot drew back, his hand slid along the glass after me. As if measuring the distance he couldn't reach.
+	@ja 私の足が後ろへ下がった分だけ、彼の手がガラスを伝って滑った。届かない距離を確かめるように。
+	char_rete (sad): 괜찮습니다. 열두 해를 기다렸습니다. 한 걸음쯤은, 얼마든지 기다릴 수 있습니다. #id:d1p8_080
+	@en It's all right. I've waited twelve years. One step, I can wait for as long as it takes.
+	@ja 構いません。十二年待ちました。一歩くらい、いくらでも待てます。
+char_rete (smile): 오늘 질문은 끝났지만… 하나쯤은, 대답해 드리겠습니다. #id:d1o056
+@en Your questions for today are over, but… I'll answer one more.
+@ja 今日の質問はもう終わりましたが……ひとつくらいは、お答えしましょう。
+- “…당신, 나를 알아요?” #id:d1c015
+@en “…Do you know me?”
+@ja 「……あなた、私を知っているの？」
+	set {truth} += 1
+	char_rete (smile): 네. 아가씨보다, 더 오래. #id:d1o057
+	@en Yes. For longer than you have, my lady.
+	@ja はい。お嬢様よりも、ずっと長く。
+	char_rete (smile): 아가씨가 잃어버린 여름도, 저는 전부 가지고 있습니다. 언젠가 돌려 드리고 싶습니다. #id:d1p8_056
+	@en The summer you lost, I have all of it. Someday I'd like to give it back to you.
+	@ja お嬢様が失くした夏も、僕は全部持っています。いつか、お返ししたいのです。
+	char_rete (blush): 그러니… 내일도 와 주세요. 그리고, 이번에는 제 이름을. #id:d1p8_057
+	@en So… please come tomorrow as well. And this time, my name.
+	@ja ですから……明日も来てください。そして、今度こそ僕の名前を。
+	이름을, 물어 달라는 말이었다. 나는 대답하지 못한 채, 공책을 급식구 선반에 내려놓았다. #id:d1p8_058
+	@en He was asking me to ask his name. I couldn't answer. I set the notebook down on the hatch shelf.
+	@ja 名前を、聞いてほしいという意味だった。私は答えられないまま、ノートを給食口の棚に置いた。
+	엘리베이터 문이 닫히는 마지막 순간까지, 그는 유리 앞에서 고개를 숙이고 있었다. 배웅하는 집사처럼. #id:d1p8_082
+	@en Until the very last moment the lift doors closed, he stood at the glass with his head bowed. Like a butler seeing someone off.
+	@ja エレベーターの扉が閉まる最後の瞬間まで、彼はガラスの前で頭を下げていた。見送る執事のように。
+- 대답을 듣지 않고, 뒤돌아 비상계단을 뛰어오른다 #id:d1c016
+@en Don't wait for an answer. Turn and run up the emergency stairs
+@ja 答えを聞かずに、振り返って非常階段を駆け上がる
+	set {suspicion} += 1
+	공책을 선반에 내던지고 돌아섰다. 비상계단의 철문을 밀어젖히자, 등 뒤에서 그의 목소리가 따라왔다. #id:d1p8_059
+	@en I flung the notebook onto the shelf and turned. As I shoved open the steel door to the emergency stairs, his voice followed me.
+	@ja ノートを棚に投げ出して踵を返した。非常階段の鉄扉を押し開けると、背後から彼の声が追ってきた。
+	char_rete (sad): 내일 뵙겠습니다, 아가씨. 여덟 시 사십 분에 오시겠지요. 오늘처럼. #id:d1o058
+	@en I'll see you tomorrow, my lady. You'll come at eight forty. Like today.
+	@ja 明日お会いしましょう、お嬢様。八時四十分にいらっしゃるでしょう。今日のように。
+	오늘 아침 내가 관찰실 문을 연 시각. 그는 그것조차 세고 있었다. #id:d1p8_060
+	@en The time I had opened the observation-room door this morning. He had been counting even that.
+	@ja 今朝、私が観察室の扉を開けた時刻。彼はそれさえも数えていた。
+	비상계단은 끝없이 이어지는 것 같았다. 발소리가 콘크리트 벽에 부딪혀, 두 사람의 발소리처럼 들렸다. #id:d1p8_081
+	@en The emergency stairs seemed to go on forever. My footsteps echoed off the concrete walls until they sounded like two people's.
+	@ja 非常階段は果てしなく続いているようだった。足音がコンクリートの壁に反響して、ふたり分の足音のように聞こえた。
+leave --All-- [animation="fade out" length="1.0"]
+[background arg="" fade="1.0" wait="true"]
+통용문을 나서자, 스피커가 마지막으로 낮게 울렸다. #id:d1p8_061
+@en As I stepped out of the staff door, the speaker sounded low one last time.
+@ja 通用口を出ると、スピーカーが最後に低く鳴った。
+char_warden: 퇴실을 기록했습니다. 안녕히 가십시오, {mc_name} 연구원. #id:d1p8_062
+@en Exit recorded. Good night, Researcher {mc_name}.
+@ja 退館を記録しました。お気をつけて、{mc_name}研究員。
+char_warden: 표본 7호는, 여전히 같은 자리에 서 있습니다. #id:d1p8_063
+@en Specimen No. 7 is still standing in the same place.
+@ja 標本七号は、まだ同じ場所に立っています。
+빗속에서 왼손을 펼쳐 보았다. 오래된 흉터 위로 빗물이 고였다. 레몬 사탕의 신맛이, 혀끝에 맴도는 것 같았다. #id:d1p8_064
+@en In the rain I opened my left hand. Rainwater pooled over the old scar. I almost thought I could taste the sourness of a lemon sweet.
+@ja 雨の中で左手を開いてみた。古い傷痕の上に雨水がたまった。レモン飴の酸っぱさが、舌先に残っているような気がした。
+[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+집에 돌아왔을 때는 새벽 한 시가 넘어 있었다. 티미는 메모를 손에 쥔 채 잠들어 있었다. #id:d1p8_086
+@en By the time I got home it was past one in the morning. Timmy was asleep with my note clutched in his hand.
+@ja 家に帰り着いたときには、夜中の一時を過ぎていた。ティミーはメモを握ったまま眠っていた。
+습관처럼 손목 단말기로 체온을 확인했다. 그리고, 숫자를 두 번 다시 읽었다. #id:d1p8_087
+@en Out of habit I checked his temperature on my wrist terminal. Then I read the number twice.
+@ja 習慣で手首の端末から体温を確かめた。そして、数字を二度読み返した。
+38.1도. 석 달 만에 처음으로, 열이 내려 있었다. #id:d1p8_088
+@en 38.1 degrees. For the first time in three months, the fever had come down.
+@ja 三十八・一度。三か月ぶりに初めて、熱が下がっていた。
+기쁨보다 먼저, 이상하게 오싹한 무언가가 등줄기를 타고 내려왔다. 누군가 값을 치렀다는 느낌. 그게 누구인지, 나는 아직 몰랐다. #id:d1p8_089
+@en Before any joy, something strangely cold slid down my spine. The feeling that someone had paid a price. Who, I didn't know yet.
+@ja 喜びより先に、妙にぞっとする何かが背筋を伝い降りた。誰かが代価を払ったという感覚。それが誰なのか、私はまだ知らなかった。
+[background arg="" fade="1.0" wait="true"]
+do Stage.end_card(1)
+[end_timeline]

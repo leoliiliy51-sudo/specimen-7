@@ -41,7 +41,8 @@ directories/dch_directory={
 "char_graves": "res://dialogic/characters/char_graves.dch",
 "char_rete": "res://dialogic/characters/char_rete.dch",
 "char_seth": "res://dialogic/characters/char_seth.dch",
-"char_timmy": "res://dialogic/characters/char_timmy.dch"
+"char_timmy": "res://dialogic/characters/char_timmy.dch",
+"char_warden": "res://dialogic/characters/char_warden.dch"
 }
 directories/dtl_directory={
 "day1": "res://dialogic/timelines/day1.dtl"
@@ -50,8 +51,11 @@ variables={
 "affection_rete": 0,
 "affection_seth": 0,
 "asked": 0,
+"asked_predecessor": 0,
 "audio_amb": "",
 "audio_bgm": "",
+"care_blanket": 0,
+"care_touch": 0,
 "current_minute": 0,
 "debug_ending": 0,
 "debug_route": 0,
@@ -69,14 +73,18 @@ variables={
 "alive": 0,
 "fever": 0,
 "how_long": 0,
-"hurt": 0
+"hurt": 0,
+"sleep": 0,
+"stare": 0
 },
 "reality_anchor": 0,
+"reported_cure": 0,
 "research": 0,
 "seth_dinner": 0,
 "seth_trust": 0,
 "sibling": 0,
 "suspicion": 0,
+"told_fever": 0,
 "truth": 0,
 "watch_late": 0
 }
