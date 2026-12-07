@@ -98,7 +98,7 @@ translation/enabled=true
 translation/original_locale="ko"
 translation/locales=["ko", "en", "ja"]
 translation/id_counter=4096
-text/letter_speed=0.025
+text/letter_speed=0.045
 text/autopauses={
 "!": 0.2,
 ".": 0.2,

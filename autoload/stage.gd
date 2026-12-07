@@ -9,7 +9,7 @@ extends Node
 ##   do Stage.end_card(1)    "DAY 1 — END" card (awaited)
 
 signal nvl_changed(on: bool)
-signal nvl_page_turned
+signal nvl_page_turned(fast: bool)
 
 var nvl_on := false
 var _layer: CanvasLayer
@@ -32,7 +32,10 @@ func nvl(on := true) -> void:
 
 
 func nvl_page() -> void:
-	nvl_page_turned.emit()
+	nvl_page_turned.emit(_fast())
+	# hold the timeline until the old page has faded out, so the next line
+	# starts on a clean page instead of being wiped mid-reveal
+	await get_tree().create_timer(0.05 if _fast() else 1.05).timeout
 
 
 ## Title card for a new day. Waits until it has faded out again.

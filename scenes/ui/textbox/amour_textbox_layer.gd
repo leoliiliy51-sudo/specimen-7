@@ -251,6 +251,8 @@ func _on_about_to_show_text(info: Dictionary) -> void:
 		if _nvl_lines > 0 and _nvl_history.get_content_height() + 26.0 + _estimate_height(str(info.get("text", ""))) > NVL_BUDGET:
 			_nvl_history.text = ""
 			_nvl_lines = 0
+			_nvl_box.modulate.a = 0.0
+			create_tween().tween_property(_nvl_box, "modulate:a", 1.0, 0.6).set_trans(Tween.TRANS_SINE)
 	_text.add_theme_color_override(&"default_color", IVORY if character else NARRATION)
 	if id == _speaker_id:
 		return
@@ -276,25 +278,32 @@ func _set_nvl(on: bool) -> void:
 	if on:
 		_place_text_nvl()
 		_nvl_root.visible = true
-		t.tween_property(_nvl_root, "modulate:a", 1.0, 0.5)
-		t.tween_property(_band, "modulate:a", 0.0, 0.3)
+		t.tween_property(_nvl_root, "modulate:a", 1.0, 1.0).set_trans(Tween.TRANS_SINE)
+		t.tween_property(_band, "modulate:a", 0.0, 0.5)
 	else:
 		_place_text_adv()
-		t.tween_property(_nvl_root, "modulate:a", 0.0, 0.4)
-		t.tween_property(_band, "modulate:a", 1.0, 0.35)
+		t.tween_property(_nvl_root, "modulate:a", 0.0, 0.9).set_trans(Tween.TRANS_SINE)
+		t.tween_property(_band, "modulate:a", 1.0, 0.6).set_delay(0.3)
 		t.chain().tween_callback(func() -> void: _nvl_root.visible = _nvl)
 
 
-func _turn_page() -> void:
+func _turn_page(fast := false) -> void:
 	if not _nvl:
 		return
 	var t := create_tween()
-	t.tween_property(_nvl_box, "modulate:a", 0.0, 0.25)
+	if fast:
+		_nvl_history.text = ""
+		_nvl_lines = 0
+		_text.text = ""
+		return
+	# a slow page turn: the old page fades out, a short pause, then the new one
+	t.tween_property(_nvl_box, "modulate:a", 0.0, 0.8).set_trans(Tween.TRANS_SINE)
 	t.tween_callback(func() -> void:
 		_nvl_history.text = ""
 		_nvl_lines = 0
 		_text.text = "")
-	t.tween_property(_nvl_box, "modulate:a", 1.0, 0.2)
+	t.tween_interval(0.25)
+	t.tween_property(_nvl_box, "modulate:a", 1.0, 0.5).set_trans(Tween.TRANS_SINE)
 
 
 func _band_rest_y() -> float:

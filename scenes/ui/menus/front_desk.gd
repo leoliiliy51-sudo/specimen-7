@@ -21,7 +21,7 @@ const LABEL_W := 380.0
 const CONTROL_X := 400.0
 const VALUE_X := 750.0
 const ROW_H := 92.0
-const BASE_LETTER_DELAY := 0.025
+const BASE_LETTER_DELAY := 0.045
 
 var _tab_buttons: Array[Button] = []
 var _pages := {}
