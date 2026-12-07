@@ -79,7 +79,7 @@ func entry_text(e: Dictionary) -> String:
 				translated = sections[idx]
 			var d := _dialogic()
 			if d:
-				translated = d.VAR.parse_variables(translated)
+				translated = d.VAR.parse_variables(Pronouns.parse(translated))
 			text = translated
 	return clean(text)
 
@@ -111,7 +111,7 @@ func current_line() -> Dictionary:
 	for i in range(mini(idx, events.size() - 1), -1, -1):
 		var ev = events[i]
 		if ev is DialogicTextEvent and not ev.text.is_empty():
-			var info := {"tr_key": "", "speaker_id": "", "text": clean(d.VAR.parse_variables(ev.get_property_translated("text")))}
+			var info := {"tr_key": "", "speaker_id": "", "text": clean(d.VAR.parse_variables(Pronouns.parse(ev.get_property_translated("text"))))}
 			if not ev._translation_id.is_empty():
 				info.tr_key = ev.get_property_translation_key("text")
 			if ev.character:
@@ -161,7 +161,7 @@ func _tag_last_entry() -> void:
 			for c: Dictionary in all:
 				if not c.get("visible", true):
 					continue
-				if d.VAR.parse_variables(str(c.get("text", ""))) == str(e.get("text", "")):
+				if d.VAR.parse_variables(Pronouns.parse(str(c.get("text", "")))) == str(e.get("text", "")):
 					e["suit"] = shown % 4
 					var ev_idx := int(c.get("event_index", -1))
 					if ev_idx >= 0 and ev_idx < events.size():
