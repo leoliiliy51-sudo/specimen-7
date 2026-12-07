@@ -240,21 +240,21 @@ char_rete (blank): 아가씨는 아침을 거의 못 드셨군요. #id:d1p4_050
 char_rete (blank): 식은 커피 향이 납니다. 설탕도 우유도 없이. 그리고 탄 빵 냄새가 조금. 반쪽쯤. #id:d1p4_052
 @en You smell of cold coffee. No sugar, no milk. And a little burnt bread. About half a slice.
 @ja 冷めたコーヒーの香りがします。砂糖もミルクもなしで。それから、焦げたパンの匂いが少し。半分ほど。
-char_rete (sad): 동생분이 지켜보는 앞이라, 남기지 못하고 억지로 넘기신 거지요. #id:d1p4_053
-@en Your brother was watching, so you couldn't leave it, and you forced it down.
-@ja 弟さんが見ていたから残せずに、無理に飲み込まれたのでしょう。
-등줄기가 서늘해졌다. 동생 이야기를, 나는 한 번도 꺼낸 적이 없었다. #id:d1p4_054
-@en A chill ran down my spine. I had never once mentioned my brother.
-@ja 背筋が冷たくなった。弟の話など、私は一度もしていなかった。
-“동생이 있다는 건, 어떻게 알았어요?” #id:d1p4_055
-@en “How did you know I have a brother?”
-@ja 「弟がいるって、どうしてわかったんですか？」
-char_rete (smile): 소매 끝에 해열 패치의 포장지가 붙어 있습니다. 어린이용입니다. 별 무늬가 그려진. #id:d1p4_056
-@en There's a fever patch wrapper stuck to the end of your sleeve. A children's one. With stars printed on it.
-@ja 袖口に解熱パッチの包装が貼りついています。子ども用です。星の模様が描かれた。
-소매를 들어 보았다. 정말로, 작은 은박 조각이 붙어 있었다. 오늘 아침, 티미의 이마에 붙여 준 패치의. #id:d1p4_057
-@en I lifted my sleeve. Sure enough, a small scrap of foil was stuck there. From the patch I'd put on Timmy's forehead this morning.
-@ja 袖を持ち上げてみた。本当に、小さな銀紙の切れ端がついていた。今朝ティミーの額に貼ってやったパッチの。
+char_rete (sad): 혼자 드셨겠지요. 탄 토스트 반쪽. 나머지는 버리셨지요. #id:d1p4_053
+@en You ate alone, I imagine. Half a slice of burnt toast. The rest you threw away.
+@ja おひとりで召し上がったのでしょう。焦げたトーストを半分。残りは捨てられましたね。
+등줄기가 서늘해졌다. 그건 오늘 아침, 아무도 없는 내 부엌에서만 일어난 일이었다. #id:d1p4_054
+@en A chill ran down my spine. That had happened only this morning, in my kitchen, with no one else there.
+@ja 背筋が冷たくなった。それは今朝、誰もいない私の台所でだけ起きたことだった。
+“…버린 건, 어떻게 알았어요?” #id:d1p4_055
+@en “…How did you know I threw it away?”
+@ja 「……捨てたって、どうしてわかったんですか？」
+char_rete (smile): 손목 안쪽에 커피 얼룩이 있습니다. 쓰레기통 뚜껑을 닫을 때 묻는 자리입니다. 버리는 사람만 그곳에 묻히지요. #id:d1p4_056
+@en There's a coffee stain on the inside of your wrist. It's where it catches when you close a bin lid. Only people throwing something away get it there.
+@ja 手首の内側にコーヒーの染みがあります。ごみ箱の蓋を閉めるときにつく場所です。捨てる人だけが、そこを汚すのです。
+소매를 걷어 보았다. 정말로, 손목 안쪽에 작은 갈색 얼룩이 있었다. 남은 토스트를 버리며, 식은 커피를 흘린 자리. #id:d1p4_057
+@en I pushed back my sleeve. Sure enough, there was a small brown stain on the inside of my wrist. Where I'd spilled the cold coffee, throwing out the rest of the toast.
+@ja 袖をまくってみた。本当に、手首の内側に小さな茶色の染みがあった。残りのトーストを捨てるとき、冷めたコーヒーをこぼした跡。
 그는 처음부터 아무것도 숨기지 않았다. 보이는 것을, 보이는 대로 말했을 뿐이다. #id:d1p4_058
 @en He hadn't hidden anything from the start. He had only said what he saw, exactly as he saw it.
 @ja 彼は最初から何も隠していなかった。見えるものを、見えるままに言っただけだ。
@@ -291,9 +291,9 @@ char_warden: 전임자의 담당 기간 사흘간, 섭취량은 0퍼센트였습
 허밍이었다. 입술을 거의 움직이지 않은 채, 그가 무언가를 흥얼거리고 있었다. #id:d1p4_109
 @en Humming. Barely moving his lips, he was humming something.
 @ja ハミングだった。唇をほとんど動かさずに、彼が何かを口ずさんでいた。
-문 앞에서 들었던 그 선율이었다. 티미가 쇼에서 배워 온, 오르골 같은 노래. #id:d1p4_110
-@en It was the melody I had heard at the door. The music-box song Timmy had brought home from the show.
-@ja 扉の前で聞いた、あの旋律だった。ティミーがショーで覚えてきた、オルゴールのような歌。
+문 앞에서 들었던 그 선율이었다. 밤마다 항구에서 들려오던, 오르골 같은 노래. #id:d1p4_110
+@en It was the melody I had heard at the door. The music-box song that drifted in from the harbour every night.
+@ja 扉の前で聞いた、あの旋律だった。毎晩港から聞こえていた、オルゴールのような歌。
 “그 노래… 어디서 들었어요?” #id:d1p4_111
 @en “That song… where did you hear it?”
 @ja 「その歌……どこで聞いたんですか？」

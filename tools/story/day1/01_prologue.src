@@ -80,41 +80,41 @@ do Stage.nvl_page()
 나는 쇼에 가지 않았다. 시립 검사소의 야간 근무가 이어지던 때였다. #id:d1p1_010
 @en I never went to the show. Those were the weeks of night shifts at the municipal testing lab.
 @ja 私はショーには行かなかった。市立検査所の夜勤が続いていた頃だった。
-대신 동생 티미가 옆집 아이들과 함께 다녀왔다. 아이는 돌아와서 한참 동안 그 사람 이야기만 했다. #id:d1p1_011
-@en My little brother Timmy went instead, with the neighbours' children. When he came back, he talked about nothing but that man for days.
-@ja 代わりに弟のティミーが、隣の子どもたちと一緒に出かけた。帰ってきてからしばらく、あの人の話ばかりしていた。
+대신 밤마다 창문을 조금 열어 두었다. 노래가 끝나는 곳을 들으려고. 하지만 오르골은 늘 여섯 번째 음에서 처음으로 돌아갔다. #id:d1p1_201
+@en Instead, every night I left the window open a crack, trying to hear where the song ended. But the music box always went back to the start after the sixth note.
+@ja 代わりに毎晩、窓を少しだけ開けておいた。歌の終わりを聞こうとして。けれどオルゴールはいつも、六つ目の音で最初に戻った。
 do Stage.nvl_page()
-무대 위의 단장. 파란 연미복에, 조끼에는 회중시계를 몇 개나 매달고 있었다고 했다. #id:d1p1_012
-@en The director on the stage. A blue tailcoat, and on his waistcoat, more pocket watches than Timmy could count.
-@ja 舞台の上の座長。青い燕尾服に、チョッキには懐中時計をいくつもぶら下げていたという。
-마이크도 없는데 맨 뒷줄까지 목소리가 들렸다고. 그 사람은 웃으며 이렇게 말했다고 한다. #id:d1p1_013
-@en He had no microphone, yet his voice reached the very back row. Timmy said he smiled and told them this:
-@ja マイクもないのに、いちばん後ろの列まで声が届いたそうだ。その人は笑って、こう言ったという。
+공연 마지막 날 밤, 야간 근무를 마치고 돌아오던 나는, 정신을 차려 보니 부두 공터에 서 있었다. #id:d1p1_202
+@en On the show's last night, walking home from my night shift, I came to and found myself standing on the pier lot.
+@ja 公演最後の夜、夜勤を終えて帰る途中だった私は、気がつくと埠頭の空き地に立っていた。
+그쪽으로 가겠다고 마음먹은 기억은 없었다. 발이 먼저 그 노래를 따라간 것처럼. #id:d1p1_203
+@en I didn't remember deciding to go there. As if my feet had followed the song before I could.
+@ja そちらへ行こうと決めた覚えはなかった。足のほうが先に、あの歌を追いかけたように。
+무대 위의 단장. 파란 연미복에, 조끼에는 셀 수 없이 많은 회중시계가 매달려 있었다. #id:d1p1_204
+@en The showman on stage. A blue tailcoat, and more pocket watches than I could count hanging from his waistcoat.
+@ja 舞台の上の座長。青い燕尾服に、チョッキには数えきれないほどの懐中時計がぶら下がっていた。
+마이크도 없는데, 그 목소리는 맨 뒷줄까지 닿았다. 그 사람은 웃으며 이렇게 말했다. #id:d1p1_205
+@en He had no microphone, yet his voice carried to the very back row. Smiling, he said:
+@ja マイクもないのに、その声はいちばん後ろの列まで届いた。その人は笑って、こう言った。
 [i]“무엇이든 낫게 해 드립니다. 대가는, 아주 조금이면 됩니다.”[/i] #id:d1p1_014
 @en [i]“I can cure anything at all. And the price is only the smallest thing.”[/i]
 @ja [i]「何でも治してさしあげます。お代は、ほんの少しで結構」[/i]
-그 사람은 비약을 팔기 전에, 꼭 사람들의 이름을 물었다고 한다. 아이들의 이름까지 하나하나. #id:d1p1_037
-@en Before he sold any elixir, he always asked people's names, Timmy said. Even the children's, one by one.
-@ja あの人は霊薬を売る前に、必ず人々の名前を尋ねたという。子どもたちの名前まで、ひとりずつ。
 do Stage.nvl_page()
-그날 밤 집에 돌아온 티미의 손에는, 손가락만 한 호박색 유리병이 쥐여 있었다. #id:d1p1_054
-@en That night, when Timmy came home, he was clutching an amber glass bottle no bigger than a finger.
-@ja その夜帰ってきたティミーの手には、指ほどの琥珀色のガラス瓶が握られていた。
-“아이들은 공짜래.” 아이는 자랑스럽게 말했다. 병 속의 액체는, 불을 꺼도 희미하게 빛났다. #id:d1p1_055
-@en “It's free for kids,” he said proudly. The liquid inside glowed faintly, even with the lights off.
-@ja 「子どもはタダなんだって」弟は得意げに言った。瓶の中の液体は、明かりを消してもかすかに光っていた。
-나는 그 병을 빼앗아 싱크대에 버렸다. 출처 없는 약은 먹는 게 아니라고, 검사소 사람답게 잔소리를 하면서. #id:d1p1_056
-@en I took it from him and poured it down the sink. Medicine of no known origin is not for drinking, I lectured, like the lab worker I was.
-@ja 私はその瓶を取り上げて、流しに捨てた。出所のわからない薬は飲むものじゃないと、検査所の人間らしく小言を言いながら。
-티미는 입을 삐죽였지만 울지는 않았다. 그리고 아주 작게 말했다. #id:d1p1_057
-@en Timmy pouted, but he didn't cry. Then he said, very quietly:
-@ja ティミーは口をとがらせたけれど、泣きはしなかった。そしてとても小さな声で言った。
-“…벌써 조금 마셨는데.” #id:d1p1_058
-@en “…I already drank a little.”
-@ja 「……もう、ちょっと飲んじゃった」
-싱크대 배수구에서, 그 빛은 한참이 지나도록 꺼지지 않았다. #id:d1p1_059
-@en Down in the sink drain, the glow did not go out for a long, long time.
-@ja 流しの排水口で、その光はいつまでも消えなかった。
+그 사람은 비약을 팔기 전에, 꼭 사람들의 이름을 물었다. 맨 앞줄의 아이들부터 하나하나. #id:d1p1_206
+@en Before selling a single elixir, he asked people their names. One by one, starting with the children in the front row.
+@ja その人は霊薬を売る前に、必ず人々の名前を尋ねた。最前列の子どもたちから、ひとりずつ。
+그러다 그가 고개를 들었다. 수백 명의 머리 너머, 맨 뒤의 어둠 속에 서 있던 나를 향해. #id:d1p1_207
+@en Then he raised his head. Past hundreds of heads, toward me, standing in the dark at the very back.
+@ja やがて彼は顔を上げた。何百もの頭の向こう、いちばん後ろの暗がりに立つ私のほうへ。
+그는 웃었다. 오래 기다린 손님을 알아본 것처럼. 그리고 입 모양만으로, 무언가를 말했다. #id:d1p1_208
+@en He smiled, like a host recognising a guest he had long been waiting for. And with his lips alone, he said something.
+@ja 彼は笑った。長く待っていた客に気づいたように。そして唇の形だけで、何かを言った。
+내 이름이었다. 나는 그 사람에게 이름을 말한 적이 없다. #id:d1p1_209
+@en It was my name. I had never told him my name.
+@ja 私の名前だった。あの人に名前を告げたことなど、一度もない。
+정신을 차렸을 때, 나는 집 앞 계단에 앉아 있었다. 다만 왼손의 오래된 흉터가, 열이 난 것처럼 뜨거웠다. #id:d1p1_210
+@en When I came back to myself, I was sitting on the steps outside my flat. Only the old scar on my left hand burned, as if with fever.
+@ja 我に返ると、私はアパートの前の階段に座っていた。ただ左手の古い傷痕だけが、熱を持ったように熱かった。
 do Stage.nvl_page()
 그리고 어느 아침, 천막은 사라져 있었다. 트레일러도, 오르골 소리도. #id:d1p1_015
 @en And one morning, the tent was gone. The trailer, too, and the music box.
@@ -161,12 +161,12 @@ do Stage.nvl_page()
 보고서에 적었지만, 아무도 다시 묻지 않았다. 병원 침대가 모자란 도시에서, 썩지 않는 피는 누구의 관심사도 아니었다. #id:d1p1_043
 @en I put it in my report, but no one ever asked about it. In a city short of hospital beds, blood that would not rot was nobody's concern.
 @ja 報告書に書いたが、誰も聞き返してこなかった。病院のベッドが足りない街で、腐らない血など誰の関心事でもなかった。
-티미도 한 번 입원했다가, 사흘 만에 집으로 돌려보내졌다. 더 위급한 아이들이 있다고 했다. 할 수 있는 건 다 했다고. #id:d1p1_044
-@en Timmy was admitted once, and sent home three days later. There were children in worse condition, they said. They had done all they could.
-@ja ティミーも一度入院したが、三日で家に帰された。もっと危ない子たちがいるのだと。できることはすべてした、と。
-부모님이 떠난 뒤로, 그 아이에게는 나밖에 없다. 그리고 나에게도, 그 아이밖에 없다. #id:d1p1_045
-@en Since our parents passed, that boy has no one but me. And I have no one but him.
-@ja 両親が亡くなってから、あの子には私しかいない。そして私にも、あの子しかいない。
+그 무렵부터, 나는 같은 꿈을 꾸기 시작했다. #id:d1p1_211
+@en Around then, I began having the same dream.
+@ja その頃から、私は同じ夢を見るようになった。
+비가 오는 강가. 물에 잠긴 돌. 그리고 어디선가, 내 이름을 부르는 소년의 목소리. #id:d1p1_212
+@en A riverbank in the rain. Stones under the water. And from somewhere, a boy's voice calling my name.
+@ja 雨の降る川辺。水に沈んだ石。そしてどこからか、私の名前を呼ぶ少年の声。
 do Stage.nvl_page()
 그 무렵, 애쉬포드 생명과학연구소가 공고를 하나 냈다. #id:d1p1_021
 @en Around that time, the Ashford Institute of Life Sciences posted a notice.
@@ -181,12 +181,15 @@ do Stage.nvl_page()
 나는 그 소문을 한 번도 믿은 적이 없었다. 공고를 보기 전까지는. #id:d1p1_024
 @en I had never once believed it. Not until I saw the notice.
 @ja 私はその噂を一度も信じたことがなかった。募集を見るまでは。
-약을 듣지 않게 만드는 열병. 죽음이 듣지 않는 남자. #id:d1p1_025
-@en A fever that medicine will not touch. A man that death will not touch.
-@ja 薬が効かない熱病。死が効かない男。
-둘 사이에 무언가 이어진 것이 있다면, 그 실마리는 그 남자에게 있을지도 모른다. #id:d1p1_026
-@en If anything connected the two, the thread might lead back to him.
-@ja もし二つのあいだに何かつながりがあるのなら、その糸口はあの男にあるのかもしれない。
+공고에는 사진이 딱 한 장 붙어 있었다. 초점이 나간, 누군가의 손. #id:d1p1_213
+@en The notice carried a single photograph. Out of focus: someone's hand.
+@ja 募集には写真が一枚だけ添えられていた。ピントの外れた、誰かの手。
+엄지 아래, 손바닥을 비스듬히 가로지르는 오래된 흉터. #id:d1p1_214
+@en Below the thumb, an old scar running slantwise across the palm.
+@ja 親指の下、手のひらを斜めに横切る古い傷痕。
+나는 왼손을 펴서 화면 옆에 나란히 댔다. 각도도, 길이도, 끝이 살짝 갈라진 모양까지 똑같았다. #id:d1p1_215
+@en I opened my left hand and held it beside the screen. The angle, the length, even the slight fork at the end—identical.
+@ja 私は左手を開き、画面の横に並べた。角度も、長さも、端がわずかに分かれた形まで、同じだった。
 지원서를 보낸 건 새벽 세 시였다. 합격 통보는 삼 분 뒤에 왔다. #id:d1p1_027
 @en I sent the application at three in the morning. The acceptance came three minutes later.
 @ja 応募書類を送ったのは午前三時だった。合格の通知は三分後に届いた。
@@ -206,32 +209,28 @@ do Stage.nvl_page()
 그 여름의 일은, 이상하게도 하나도 기억나지 않는다. 고향 강가의 비 냄새 말고는. #id:d1p1_048
 @en Strangely, I remember nothing at all from that summer. Nothing but the smell of rain by the river back home.
 @ja あの夏のことは、不思議なほど何ひとつ覚えていない。故郷の川辺の、雨の匂いのほかには。
+그 여름에 무슨 일이 있었는지. 그 남자는, 알고 있을지도 모른다. #id:d1p1_216
+@en What happened that summer. That man might know.
+@ja あの夏に何があったのか。あの男なら、知っているかもしれない。
 do Stage.nvl_page()
-하지만 그 주에, 티미의 열이 처음으로 사십 도를 넘었다. #id:d1p1_030
-@en But that was the week Timmy's temperature went past forty for the first time.
-@ja けれどその週、ティミーの熱が初めて四十度を超えた。
-그리고 그 열병은, 내 동생도 데려가려 하고 있다. #id:d1n009
-@en And that fever is trying to take my little brother, too.
-@ja そしてその熱病は、私の弟まで連れていこうとしている。
-do Stage.nvl_page()
-사흘 전, 우리는 연구소 사택으로 짐을 옮겼다. 7층 끝 방, 707호. #id:d1p1_049
-@en Three days ago, we moved our things into the institute's staff housing. Seventh floor, end of the hall. Room 707.
-@ja 三日前、私たちは研究所の社宅に荷物を移した。七階の突き当たり、七〇七号室。
-문을 열었을 때, 방은 이미 준비되어 있었다. 침대 두 개, 작은 책상, 창가의 가습기. #id:d1p1_050
-@en When I opened the door, the room was already made up. Two beds, a small desk, a humidifier by the window.
-@ja ドアを開けたとき、部屋はもう整えられていた。ベッドがふたつ、小さな机、窓辺の加湿器。
-선반에는 티미가 먹는 해열 패치가, 정확히 한 달 치 쌓여 있었다. 나는 그 이름을 서류 어디에도 적은 적이 없다. #id:d1p1_051
-@en On the shelf sat exactly one month's supply of the fever patches Timmy uses. I had never written their name on any form.
-@ja 棚にはティミーが使う解熱パッチが、ちょうど一か月分積まれていた。その名前を、私はどの書類にも書いたことがない。
+사흘 전, 나는 연구소 사택으로 짐을 옮겼다. 7층 끝 방, 707호. #id:d1p1_217
+@en Three days ago, I moved my things into the institute's staff housing. The end room on the seventh floor, 707.
+@ja 三日前、私は研究所の社宅に荷物を移した。七階の突き当たり、七〇七号室。
+문을 열었을 때, 방은 이미 준비되어 있었다. 침대 하나, 작은 책상, 창가에 놓인 작은 화분. #id:d1p1_218
+@en When I opened the door, the room was already prepared. One bed, a small desk, a little potted plant on the sill.
+@ja ドアを開けると、部屋はすでに整えられていた。ベッドがひとつ、小さな机、窓辺の小さな鉢植え。
+책상 서랍에는 내가 쓰는 브랜드의 연필이 새것으로 한 다스 들어 있었다. 나는 그 이름을 서류 어디에도 적은 적이 없다. #id:d1p1_219
+@en In the desk drawer was a dozen new pencils of the brand I use. I had never written that name on any form.
+@ja 机の引き出しには、私が使っている銘柄の鉛筆が新品で一ダース入っていた。その名前を書類のどこにも書いたことはない。
 커튼은 옅은 회청색이었다. 내가 제일 좋아하는 색. 그것도, 누구에게 말한 적이 없었다. #id:d1p1_052
 @en The curtains were a pale blue-grey. My favourite colour. That, too, I had never told anyone.
 @ja カーテンは淡い青灰色だった。私のいちばん好きな色。それも、誰にも話したことはなかった。
 연구소의 복지가 좋은 거라고, 나는 생각하기로 했다. 그렇게 생각하지 않으면, 그 방에서 잠들 수 없을 것 같았다. #id:d1p1_053
 @en Good staff benefits, I decided. If I didn't decide that, I didn't think I could sleep in that room.
 @ja 研究所の福利厚生がいいのだと、私は思うことにした。そう思わなければ、あの部屋で眠れそうになかった。
-그러니 나는 간다. 죽지 않는 남자를 보러. #id:d1p1_031
-@en So I am going. To see the man who does not die.
-@ja だから私は行く。死なない男に会いに。
+그러니 나는 간다. 죽지 않는 남자를 보러. 내가 잃어버린 사흘을 찾으러. #id:d1p1_220
+@en So I go. To see the man who does not die. To find the three days I lost.
+@ja だから私は行く。死なない男に会いに。私が失くした三日間を探しに。
 do Stage.nvl_page()
 [background arg="" fade="1.0" wait="true"]
 사각, 사각. #id:d1p1_060
@@ -240,9 +239,9 @@ do Stage.nvl_page()
 [i]여섯 시. 그녀가 일어났을 것이다. 알람이 두 번 울리기 전에.[/i] #id:d1p1_061
 @en [i]Six o'clock. She will be awake now. Before the alarm can sound twice.[/i]
 @ja [i]六時。彼女は起きたはずだ。アラームが二度鳴る前に。[/i]
-[i]그녀의 동생은 열이 조금 더 올랐을 것이다. 그녀는 효과가 없는 걸 알면서도 패치를 붙일 것이다.[/i] #id:d1p1_062
-@en [i]Her brother's fever will have risen a little more. She will put a patch on him, knowing it does nothing.[/i]
-@ja [i]弟の熱は、また少し上がっただろう。効かないとわかっていても、彼女はパッチを貼るだろう。[/i]
+[i]그녀는 오늘도 그 꿈을 꾸었을 것이다. 비와, 강과, 이름을 부르는 목소리.[/i] #id:d1p1_221
+@en [i]She will have had the dream again today. The rain, the river, a voice calling her name.[/i]
+@ja [i]彼女は今日もあの夢を見ただろう。雨と、川と、名前を呼ぶ声。[/i]
 [i]그녀는 머리를 묶고, 그 핀을 꽂을 것이다.[/i] #id:d1p1_063
 @en [i]She will tie up her hair and put in that pin.[/i]
 @ja [i]彼女は髪を束ねて、あのピンを挿すだろう。[/i]

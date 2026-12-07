@@ -23,7 +23,7 @@ the source text; every `#id` line is followed by `@en` and `@ja`.
 
 ## Characters (voice rules)
 - **MC** — researcher, default name `{mc_name}` (엘리노어). Newly assigned, the only
-  person cleared for B2 from today. Practical, quietly stubborn, loves her brother,
+  person cleared for B2 from today. Practical, quietly stubborn, lives alone,
   scientist's habit of noting things. She has **no memory of a certain summer
   twelve years ago in her home village** (she doesn't dwell on it; only small
   hints: a smell of rain, a tune, a scar on her palm she can't explain).
@@ -49,8 +49,6 @@ the source text; every `#id` line is followed by `@en` and `@ja`.
   immortality is a contract with Seth. Expressions: smile, sly, grin, blank, serious.
 - **Director Graves** (`char_graves`): cold, clipped, hierarchical, sees No. 7 as
   property and data. Expressions: blank, displeased.
-- **Timmy** (`char_timmy`, no portrait): MC's little brother, ten, has the Show
-  Fever. Brave, chatty, loves stars and the show's music box tune. Saw the show.
 
 ## Rules of the cell (Graves states them in part 3)
 1. Never open the glass. Food and objects only through the feeding hatch.
@@ -138,3 +136,53 @@ new ones only by `set` at their first use (e.g. `set {care_touch} = 1`).
    end card. Optional stinger after the end card is NOT needed.
 
 Keep every existing line unless it conflicts; you may rephrase lightly.
+
+
+## REVISION 2 — Timmy removed (authoritative; overrides anything above)
+The MC has **no brother**. Timmy, `char_timmy`, the fever patches, the porridge,
+the star drawing and every Timmy line are gone. She **lives alone** in Room 707
+of the staff housing (still eerily prepared for her: the blue-grey curtains, her
+favourite colour; nothing she ever wrote down).
+
+**Her motive is to recover her lost memory.** One summer when she was about ten
+she vanished for three days and was found by the river in the rain, her left palm
+cut, remembering nothing. Since then: the scar under her left thumb, an old silver
+teardrop hairpin she doesn't know the origin of, a recurring dream of rain and a
+river and a boy's voice, and a six-note tune she knows without knowing why.
+- Three months ago the show came; from her window she heard its music box play
+  **that** tune. Not long after, the institute posted a recruitment notice for a
+  B2 specimen keeper. The notice's single blurred photo showed **the specimen's
+  hand with the same scar under the left thumb**. She applied at 3 a.m.; accepted
+  three minutes later, no interview.
+- She keeps her motive secret from Graves (officially she applied for research
+  and pay). Graves' contract offer: survive three days → permanent post and full
+  access to the specimen's records.
+- The Show Fever stays as the city's background horror (children ill, news counts,
+  grieving parents at the gate, her old night-shift job testing samples that don't
+  decay). She cares as a scientist and a person, but it is not her personal stake.
+- Mrs May (메이 아주머니, Room 708, retired nurse) stays as a kindly neighbour who
+  worries she lives alone and doesn't eat.
+- Breakfast: she forced down half a slice of burnt toast and cold black coffee
+  (alone — eats so as not to faint at work). He can tell: “탄 토스트 반쪽. 나머지는 버리셨지요.”
+- Part 4 deduction that used Timmy's fever-patch wrapper: replace with another
+  detail (e.g. she hummed the six-note tune in the lift; wet right shoulder from the tram).
+- Part 5 his one question: **“오늘 아침, 무슨 꿈을 꾸셨습니까?”** She tells the rain/river/
+  boy dream (`set {told_dream} = 1`) → he answers, unable to lie: “그건 꿈이 아닙니다.”
+  Or she refuses → refusing is also an answer. (Replaces the Timmy-fever question;
+  rename the variable told_fever → told_dream everywhere, incl. project.godot.)
+- Part 6: instead of Timmy's message, at dusk she searches the archive for her home
+  village and the date of her missing summer: the record exists, but those three
+  days are marked “기록 손상”. 
+- Part 7: Seth knows **her name and her village**, not Timmy's. His hinted deal:
+  “잃어버린 사흘을 돌려드릴 수도 있지요. 값은… 아주 작은 것.” Keep his tells. Then the tram
+  home, an evening alone (Mrs May at the door with soup; the tune she can't finish;
+  the hairpin), and the realisation that the tablet was left in B2.
+- Part 8 diary: remove “taught Timmy the constellations” and “moved here with Timmy”
+  (→ she counted stars alone on a rooftop five years ago; moved here alone two years
+  ago). Ending: instead of Timmy's fever dropping, back home she falls asleep and for
+  the first time the dream goes one second further — a boy's bloodied hand holding
+  hers, and a lemon sweet's taste — then she wakes, palm scar warm.
+- Prologue: she did NOT take a child to the show. She heard the tune nightly from her
+  window; on the last night she walked to the pier without deciding to; the showman
+  on stage looked straight at her across the crowd and smiled as if they'd met.
+  (Leave “asked everyone's names” but he asks hers.)

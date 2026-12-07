@@ -2,7 +2,7 @@ set {q.stare} = 0
 set {q.sleep} = 0
 set {care_touch} = 0
 set {care_blanket} = 0
-set {told_fever} = 0
+set {told_dream} = 0
 유리벽 오른쪽 아래에 손바닥만 한 인터폰 패널이 붙어 있었다. 버튼을 누르고 있는 동안만 내 목소리가 저쪽으로 넘어간다. #id:d1p5_001
 @en A palm-sized intercom panel was fixed to the lower right of the glass. Only while I held the button down would my voice reach the other side.
 @ja ガラスの右下に、手のひらほどのインターホンパネルが取りつけられていた。ボタンを押している間だけ、私の声が向こうへ届く。
@@ -378,29 +378,29 @@ char_rete (smile): 걱정하지 마세요. 이름은 묻지 않겠습니다. 그
 마치 내 생각을 유리 너머에서 읽은 것 같은 말이었다. #id:d1p5_067
 @en It was as if he had read my thoughts through the glass.
 @ja まるで私の考えを、ガラス越しに読んだかのような言葉だった。
-char_rete (blank): 오늘 아침, 동생분의 열은 몇 도였습니까. #id:d1p5_068
-@en This morning, how high was your brother's fever?
-@ja 今朝、弟さんの熱は何度でしたか。
-숨이 멎었다. 나는 동생 이야기를 한 적이 없다. 누구에게도, 이 건물 안에서는. #id:d1p5_069
-@en My breath stopped. I had never mentioned my brother. Not to anyone, not inside this building.
-@ja 息が止まった。弟の話などしたことはない。誰にも、この建物の中では。
-“…어떻게 알아요?” #id:d1p5_070
-@en “…How do you know?”
-@ja 「……どうして知っているんですか？」
-char_rete (blank): 아가씨의 손목 단말기가 오늘 아침부터 세 번, 체온 알림을 울렸습니다. 세 번 모두, 아가씨의 체온은 아니었습니다. #id:d1p5_071
-@en Your wrist terminal has sounded a temperature alert three times since this morning, my lady. None of the three was your own temperature.
-@ja お嬢様の手首の端末が、今朝から三回、体温の通知を鳴らしました。三回とも、お嬢様の体温ではありませんでした。
-char_rete (sad): 그리고 알림이 울릴 때마다, 아가씨는 입술을 깨무셨습니다. 아이를 걱정하는 사람의 얼굴이었습니다. #id:d1p5_072
-@en And each time it sounded, you bit your lip. It was the face of someone worried about a child.
-@ja そして通知が鳴るたびに、お嬢様は唇を噛んでいらっしゃいました。子どもを心配する人の顔でした。
+char_rete (blank): 오늘 아침, 무슨 꿈을 꾸셨습니까. #id:d1p5_068
+@en This morning, what did you dream?
+@ja 今朝、どんな夢をご覧になりましたか。
+숨이 멎었다. 꿈 이야기는 한 적이 없다. 누구에게도, 이 건물 안에서는. #id:d1p5_069
+@en My breath stopped. I had never spoken of the dream. Not to anyone, not inside this building.
+@ja 息が止まった。夢の話などしたことはない。誰にも、この建物の中では。
+“…왜 하필, 꿈이에요?” #id:d1p5_070
+@en “…Why a dream, of all things?”
+@ja 「……どうして、よりによって夢なんですか？」
+char_rete (blank): 아가씨의 눈 밑이 젖은 채로 말랐습니다. 울다 깬 사람의 자국입니다. 그리고 오늘, 왼손을 세 번 쥐었다 펴셨습니다. #id:d1p5_071
+@en The skin under your eyes dried while it was still wet. The mark of someone who woke up crying. And today you clenched and opened your left hand three times.
+@ja お嬢様の目の下が、濡れたまま乾いています。泣きながら目覚めた人の跡です。それに今日、左手を三度、握っては開かれました。
+char_rete (sad): 꿈에서 누군가의 손을 놓친 사람이, 그렇게 합니다. #id:d1p5_072
+@en People who let go of someone's hand in a dream do that.
+@ja 夢の中で誰かの手を離してしまった人が、そうするのです。
 틀린 데가 하나도 없었다. 그래서 더 무서웠다. #id:d1p5_073
 @en There wasn't a single thing wrong with it. That was what made it frightening.
 @ja ひとつも間違っていなかった。だからこそ、怖かった。
-- “…높았어요. 아주.” 사실대로 말한다 #id:d1p5_c05
-@en “…High. Very high.” Tell him the truth
-@ja 「……高かったです。とても」本当のことを言う
-	set {told_fever} = 1
-	set {sibling} += 1
+- “…비가 오고, 강이 있었어요. 그리고 남자아이 목소리가.” 사실대로 말한다 #id:d1p5_c05
+@en “…It was raining, and there was a river. And a boy's voice.” Tell him the truth
+@ja 「……雨が降っていて、川があって。それから、男の子の声が」本当のことを言う
+	set {told_dream} = 1
+	set {affection_rete} += 1
 	set {truth} += 1
 	char_rete (sad): …그렇군요. #id:d1p5_074
 	@en …I see.
@@ -408,12 +408,12 @@ char_rete (sad): 그리고 알림이 울릴 때마다, 아가씨는 입술을 �
 	그는 오래 침묵했다. 그 침묵이, 이 건물에서 들은 어떤 위로보다도 진짜 같았다. #id:d1p5_075
 	@en He was silent for a long time. That silence felt more real than any comfort I'd heard in this building.
 	@ja 彼は長く黙っていた。その沈黙は、この建物で聞いたどんな慰めよりも本物に思えた。
-	char_rete (blank): 서두르셔야 합니다, 아가씨. 그 열은, 기다려 주지 않습니다. #id:d1p5_076
-	@en You must hurry, my lady. That fever does not wait.
-	@ja お急ぎください、お嬢様。あの熱は、待ってはくれません。
-	무엇을 서두르라는 건지, 그는 말하지 않았다. 나도 묻지 않았다. 오늘의 질문은 이미 다 써 버렸으니까. #id:d1p5_077
-	@en He didn't say what I should hurry toward. I didn't ask. I had already used up today's questions.
-	@ja 何を急げというのか、彼は言わなかった。私も聞かなかった。今日の質問は、もう使い切ってしまったのだから。
+	char_rete (blank): 아가씨. 그건 꿈이 아닙니다. #id:d1p5_076
+	@en My lady. That is not a dream.
+	@ja お嬢様。それは夢ではありません。
+	그는 거짓말을 할 수 없다고 했다. 그렇다면 무엇이냐고, 나는 묻지 못했다. 오늘의 질문은 이미 다 써 버렸으니까. #id:d1p5_077
+	@en He had said he couldn't lie. Then what was it, I couldn't ask. I had already used up today's questions.
+	@ja 彼は嘘をつけないと言った。ならば何なのかと、私は聞けなかった。今日の質問は、もう使い切ってしまったのだから。
 - “그건 대답할 수 없어요.” 선을 긋는다 #id:d1p5_c06
 @en “I can't answer that.” Draw the line
 @ja 「それには答えられません」一線を引く

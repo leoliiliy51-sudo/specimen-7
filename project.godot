@@ -41,7 +41,6 @@ directories/dch_directory={
 "char_graves": "res://dialogic/characters/char_graves.dch",
 "char_rete": "res://dialogic/characters/char_rete.dch",
 "char_seth": "res://dialogic/characters/char_seth.dch",
-"char_timmy": "res://dialogic/characters/char_timmy.dch",
 "char_warden": "res://dialogic/characters/char_warden.dch"
 }
 directories/dtl_directory={
@@ -82,9 +81,8 @@ variables={
 "research": 0,
 "seth_dinner": 0,
 "seth_trust": 0,
-"sibling": 0,
 "suspicion": 0,
-"told_fever": 0,
+"told_dream": 0,
 "truth": 0,
 "watch_late": 0
 }

@@ -103,27 +103,30 @@ char_graves: 따라오게. #id:d1p3_019
 그리고 맨 아래, 내가 이 자리에 앉은 단 하나의 이유가 적혀 있었다. #id:d1p3_024
 @en And at the very bottom was the one reason I was sitting in that chair at all.
 @ja そして一番下に、私がこの椅子に座っている、たったひとつの理由が書かれていた。
-[i]연구원의 가족 1인은 연구소 부속 병원의 우선 치료 대상이 된다.[/i] #id:d1p3_025
-@en [i]One family member of the researcher shall receive priority treatment at the Institute's affiliated hospital.[/i]
-@ja [i]研究員の家族一名は、研究所付属病院の優先治療対象とする。[/i]
-char_graves: 동생 일은 들었네. 쇼의 열병이라지. #id:d1p3_026
-@en I heard about your brother. The Show Fever, I'm told.
-@ja 弟さんのことは聞いた。ショーの熱病だそうだな。
-char_graves: 우리 병원도 원인은 모르네. 다만, 줄을 서지 않아도 되지. 지금 이 도시에서 그건 꽤 큰 값이야. #id:d1p3_027
-@en Our hospital doesn't know the cause either. But you won't have to wait in line. In this city, right now, that is worth a great deal.
-@ja うちの病院でも原因はわからん。ただ、順番を待たずに済む。今のこの街では、それはかなりの値打ちだ。
-char_graves (blank): 동생은 몇 살인가. #id:d1p3_126
-@en How old is your brother?
-@ja 弟さんはいくつだ。
-“열 살이에요. 별을 좋아하고, 말이 많고… 아파도 아프다는 말을 잘 안 해요.” #id:d1p3_127
-@en “Ten. He loves stars, he talks a lot… and even when he's sick, he hardly ever says it hurts.”
-@ja 「十歳です。星が好きで、おしゃべりで……具合が悪くても、痛いってあまり言わない子なんです」
-char_graves (blank): 그렇군. 자네가 사흘을 넘기면, 다음 주에 입원 수속을 밟아 주지. #id:d1p3_128
-@en I see. If you last past three days, I'll start his admission next week.
-@ja そうか。君が三日を越えたら、来週には入院の手続きを進めてやろう。
-조건이었다. 친절처럼 들리는, 아주 정확한 조건. #id:d1p3_129
-@en It was a condition. A very precise condition, dressed up to sound like kindness.
-@ja 条件だった。親切のように聞こえる、ひどく正確な条件。
+[i]근무 3일을 넘긴 연구원은 정규직으로 전환되며, 표본 7호에 관한 모든 기록의 열람 권한을 부여받는다.[/i] #id:d1p3_025
+@en [i]A researcher who completes three days of service shall be made permanent and granted access to every record concerning Specimen No. 7.[/i]
+@ja [i]勤務三日を超えた研究員は正規職に転換され、標本七号に関するすべての記録の閲覧権限を付与される。[/i]
+char_graves: 지원 동기란에는 ‘연구와 보수’라고 적었더군. #id:d1p3_026
+@en Under motive for applying, you wrote ‘research and pay’.
+@ja 志望動機の欄には「研究と報酬」と書いていたな。
+char_graves: 좋은 대답이야. 이 층에서 그 이상을 바라는 사람은 오래 못 버티지. #id:d1p3_027
+@en A good answer. People who want more than that from this floor don't last long.
+@ja いい答えだ。この階でそれ以上を望む者は、長くはもたん。
+char_graves (blank): 그 이상의 이유는, 없나. #id:d1p3_126
+@en There's no reason beyond that?
+@ja それ以上の理由は、ないのかね。
+“없습니다.” #id:d1p3_127
+@en “None.”
+@ja 「ありません」
+거짓말이었다. 공고에 실린 흐릿한 사진 한 장. 그 손의 엄지 아래에, 내 왼손과 똑같은 흉터가 있었다. #id:d1p3_201
+@en It was a lie. The one blurred photo in the job notice. Under the thumb of that hand was a scar exactly like the one on my left hand.
+@ja 嘘だった。募集告知に載っていた、ぼやけた写真一枚。その手の親指の下に、私の左手と同じ傷痕があった。
+char_graves (blank): 그렇군. 사흘을 넘기면, 7호에 관한 건 전부 보여 주지. 자네가 보고 싶은 것까지. #id:d1p3_128
+@en I see. Last past three days, and I'll show you everything about No. 7. Even what you want to see.
+@ja そうか。三日を越えたら、七号のことはすべて見せてやろう。君が見たいものまでな。
+조건이었다. 그리고 소장은, 내가 무엇을 보고 싶어 하는지 이미 아는 사람처럼 말했다. #id:d1p3_129
+@en It was a condition. And the director spoke as if he already knew what I wanted to see.
+@ja 条件だった。そして所長は、私が何を見たがっているのかすでに知っている人のように言った。
 나는 서명란에 손가락을 댔다. 손끝이 조금 떨렸지만, 망설이지는 않았다. #id:d1p3_028
 @en I touched my finger to the signature field. My fingertip trembled a little, but I didn't hesitate.
 @ja 私は署名欄に指を置いた。指先が少し震えたが、ためらいはしなかった。
@@ -317,9 +320,9 @@ char_warden: 이 앞부터는 연구원님 혼자 들어가셔야 합니다. 저
 문 앞에 서자, 어디선가 아주 희미한 소리가 들린 것 같았다. #id:d1p3_065
 @en Standing at the door, I thought I heard a very faint sound from somewhere.
 @ja 扉の前に立つと、どこかでごくかすかな音が聞こえた気がした。
-선율이었다. 오르골 같은. 오늘 아침 티미가 흥얼거리던, 그리고 나도 모르게 다음 음을 알고 있던 그 노래. #id:d1p3_066
-@en A melody. Like a music box. The song Timmy had been humming this morning, the one whose next note I had somehow known.
-@ja 旋律だった。オルゴールのような。今朝ティミーが口ずさんでいた、そしてなぜか私が次の音を知っていた、あの歌。
+선율이었다. 오르골 같은. 석 달 동안 밤마다 항구에서 들려오던, 그리고 나도 모르게 다음 음을 알고 있던 그 노래. #id:d1p3_066
+@en A melody. Like a music box. The song that had drifted in from the harbour every night for three months, the one whose next note I somehow knew.
+@ja 旋律だった。オルゴールのような。三か月のあいだ毎晩港から聞こえていた、そしてなぜか私が次の音を知っていた、あの歌。
 귀를 기울이자 소리는 사라졌다. 남은 건 공조기의 낮은 숨소리뿐이었다. #id:d1p3_067
 @en When I strained to listen, it was gone. Only the low breathing of the air vents remained.
 @ja 耳を澄ますと、音は消えた。残ったのは空調の低い息遣いだけだった。

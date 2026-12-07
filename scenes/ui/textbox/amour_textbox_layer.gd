@@ -290,12 +290,12 @@ func _set_nvl(on: bool) -> void:
 func _turn_page(fast := false) -> void:
 	if not _nvl:
 		return
-	var t := create_tween()
 	if fast:
 		_nvl_history.text = ""
 		_nvl_lines = 0
 		_text.text = ""
 		return
+	var t := create_tween()
 	# a slow page turn: the old page fades out, a short pause, then the new one
 	t.tween_property(_nvl_box, "modulate:a", 0.0, 0.8).set_trans(Tween.TRANS_SINE)
 	t.tween_callback(func() -> void:

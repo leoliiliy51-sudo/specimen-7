@@ -68,7 +68,6 @@ CHARACTERS = [
     ["Character/rete/name", "표본 7호", "Specimen No. 7", "標本七号"],
     ["Character/seth/name", "세스", "Seth", "セス"],
     ["Character/graves/name", "그레이브스 소장", "Director Graves", "グレイヴス所長"],
-    ["Character/timmy/name", "티미", "Timmy", "ティミー"],
     ["Character/warden/name", "WARDEN", "WARDEN", "WARDEN"],
 ]
 with csv_path.open("w", encoding="utf-8", newline="") as f:

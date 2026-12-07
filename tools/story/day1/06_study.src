@@ -77,9 +77,9 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 	손가락이 키보드 위에서 잠시 멈췄다. 이 한 줄이 무엇을 바꿀지, 나는 몰랐다. #id:d1p6_012
 	@en My fingers stopped above the keyboard for a moment. I didn't know what this one line would change.
 	@ja 指がキーボードの上でしばらく止まった。この一行が何を変えるのか、私には分からなかった。
-	그래도 적었다. 이 도시의 아이들이, 티미가, 기다리고 있으니까. #id:d1p6_013
-	@en I wrote it anyway. Because the children of this city were waiting. Because Timmy was.
-	@ja それでも書いた。この街の子どもたちが、ティミーが、待っているのだから。
+	그래도 적었다. 이 도시의 아이들이, 지금도 기다리고 있으니까. #id:d1p6_013
+	@en I wrote it anyway. Because the children of this city were still waiting.
+	@ja それでも書いた。この街の子どもたちが、今も待っているのだから。
 char_warden: 일지를 임시 저장했습니다. 표본의 오늘 생체 요약을 첨부하시겠습니까. #id:d1p6_104
 @en Log saved as draft. Would you like to attach today's biometric summary for the specimen?
 @ja 日誌を一時保存しました。標本の本日の生体サマリーを添付しますか。
@@ -305,9 +305,9 @@ char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 �
 @en Ask nothing, and bow your head
 @ja 何も聞かず、頭を下げる
 	set {research} += 1
-	나는 고개만 숙였다. 첫날부터 소장의 눈 밖에 날 수는 없었다. 티미의 치료비는, 이 일자리에 달려 있었다. #id:d1p6_070
-	@en I only bowed my head. I couldn't fall out of the director's favour on my first day. Timmy's treatment depended on this job.
-	@ja 私は頭を下げるだけにした。初日から所長に睨まれるわけにはいかない。ティミーの治療費は、この仕事にかかっているのだから。
+	나는 고개만 숙였다. 첫날부터 소장의 눈 밖에 날 수는 없었다. 사흘을 버텨야, 그의 기록을 볼 수 있다. #id:d1p6_070
+	@en I only bowed my head. I couldn't fall out of the director's favour on my first day. Only if I lasted three days would I get to see his records.
+	@ja 私は頭を下げるだけにした。初日から所長に睨まれるわけにはいかない。三日もちこたえて、ようやく彼の記録が見られるのだから。
 	char_graves (blank): 현명하군. 이 건물에서 오래 버티는 사람들은, 대개 그렇게 하지. #id:d1p6_071
 	@en Wise. The people who last in this building usually do just that.
 	@ja 賢明だな。この建物で長く持つ人間は、たいていそうする。
@@ -318,9 +318,9 @@ leave char_graves [animation="fade out" length="0.4"]
 혼자 남은 연구실에서, 나는 한참 동안 꺼진 모니터를 보았다. #id:d1p6_120
 @en Alone in the office, I stared at the dark monitor for a long while.
 @ja 一人残された研究室で、私は長いこと消えたモニターを見ていた。
-티미의 치료비. 이 일의 계약금으로 겨우 석 달을 버틸 수 있다. 석 달 안에 무언가를 찾지 못하면, 그다음은 생각하지 않기로 했었다. #id:d1p6_121
-@en Timmy's treatment. The signing fee for this job would barely cover three months. I'd decided not to think about what came after, if I didn't find something within those three months.
-@ja ティミーの治療費。この仕事の契約金で、どうにか三か月はもつ。三か月のうちに何かを見つけられなければ、その先は考えないことにしていた。
+왼손 엄지 아래의 흉터를 엄지로 문질렀다. 열 살의 여름, 사흘. 그 빈칸을 메울 단서가, 이 건물 지하에 있다. 그것만 믿고 여기까지 왔다. #id:d1p6_121
+@en I rubbed the scar under my left thumb. The summer I was ten. Three days. The clue that could fill that blank was in this building's basement. That belief alone had brought me here.
+@ja 左手の親指の下の傷痕を、親指でこすった。十歳の夏の、三日間。その空白を埋める手がかりが、この建物の地下にある。それだけを信じてここまで来た。
 그 병을 낫게 하는 방법도 압니다. 그 목소리가, 지워진 줄보다도 선명하게 남아 있었다. #id:d1p6_122
 @en I also know how to cure it. That voice remained clearer than any deleted line.
 @ja あの病を治す方法も、知っています。その声が、消された行よりもはっきりと残っていた。
@@ -345,18 +345,21 @@ char_warden: 다만, 이번 달 기록에서 한 가지 경향이 확인됩니�
 char_warden: 변동은 모두, 담당 연구원이 말을 건넨 직후에 발생했습니다. #id:d1p6_078
 @en Every fluctuation occurred immediately after the assigned researcher spoke to him.
 @ja 変動はすべて、担当研究員が話しかけた直後に発生しています。
-손목 단말기가 짧게 떨렸다. 티미에게서 온 메시지였다. 오타투성이의, 열에 들뜬 손가락으로 친 글자들. #id:d1p6_116
-@en My wrist terminal buzzed briefly. A message from Timmy. Full of typos, typed with fever-hot fingers.
-@ja 手首の端末が短く震えた。ティミーからのメッセージだった。誤字だらけの、熱に浮かされた指で打った文字。
-[i]누나 언제와 괴물 봤어? 무서웠어? 나 오늘 오르골 노래 계속 생각나[/i] #id:d1p6_117
-@en [i]when r u coming did u see the monster? was it scary? i keep thinking of the music box song today[/i]
-@ja [i]ねえちゃんいつかえる かいぶつみた？こわかった？きょうずっとオルゴールのうたがあたまからはなれない[/i]
-괴물. 아침에는 나도 그렇게 생각했다. 지금은, 그 단어가 그에게 맞지 않는다는 것만은 알 수 있었다. 무엇이 맞는지는 몰랐지만. #id:d1p6_118
-@en Monster. That morning I'd thought so too. Now I knew only that the word didn't fit him. What did, I couldn't say.
-@ja 怪物。朝は私もそう思っていた。今は、その言葉が彼に合わないということだけは分かった。何が合うのかは分からないけれど。
-[i]금방 갈게. 괴물은 아니었어.[/i] 그렇게 답장을 보내고, 화면을 껐다. #id:d1p6_119
-@en [i]Coming soon. It wasn't a monster.[/i] I sent that back and turned off the screen.
-@ja [i]すぐ帰るね。怪物じゃなかったよ。[/i]そう返信して、画面を消した。
+퇴근하기 전에, 하나만 확인하고 싶었다. 시립 기록 보관소의 공개 데이터베이스에 접속했다. #id:d1p6_116
+@en Before leaving, there was one thing I wanted to check. I logged into the public database of the municipal archive.
+@ja 退勤する前に、ひとつだけ確かめたかった。市立記録保管所の公開データベースに接続した。
+검색창에 고향 마을의 이름을 넣었다. 그리고 그 여름의 날짜를. 열 살의 내가, 사흘 동안 사라졌던 날들. #id:d1p6_117
+@en I typed the name of my home village into the search bar. Then the dates of that summer. The days I'd vanished for three days, at ten years old.
+@ja 検索欄に故郷の村の名前を入れた。それから、あの夏の日付を。十歳の私が、三日間いなくなっていた日々。
+결과는 금방 떴다. 그 주의 기상 기록, 마을 회보, 주민 출입 기록. 모두 멀쩡했다. 그 사흘만 빼고. #id:d1p6_118
+@en The results came up at once. That week's weather records, the village bulletin, the residents' entry log. All intact. Except for those three days.
+@ja 結果はすぐに出た。その週の気象記録、村の会報、住民の出入り記録。どれも無事だった。あの三日間を除いては。
+[i]기록 손상 — 복구 불가.[/i] 사흘 치의 칸이, 똑같은 문구로 채워져 있었다. 비가 왔다는 기록조차 없었다. #id:d1p6_119
+@en [i]Record damaged — unrecoverable.[/i] Three days' worth of entries, all filled with the same phrase. Not even a record that it had rained.
+@ja [i]記録損傷 — 復旧不可。[/i]三日分の欄が、同じ文言で埋まっていた。雨が降ったという記録さえなかった。
+나는 기억을 잃었다. 그리고 세상도, 그 사흘을 잃었다. 그게 우연일 리 없다는 것만은, 이제 알 수 있었다. #id:d1p6_201
+@en I had lost my memory. And the world had lost those three days too. That much, at least, I now knew couldn't be a coincidence.
+@ja 私は記憶を失った。そして世界も、あの三日間を失っていた。それが偶然であるはずがないことだけは、もう分かった。
 단말기를 끄고, 코트를 걸쳤다. 책상 위가 평소보다 휑하다는 생각이 잠깐 들었지만, 그 이유까지 떠올리지는 못했다. #id:d1p6_079
 @en I shut down the terminal and put on my coat. For a moment the desk seemed emptier than usual, but I didn't stop to think why.
 @ja 端末を落とし、コートを羽織った。机の上がいつもより寂しい気がしたが、その理由までは思い至らなかった。

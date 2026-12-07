@@ -5,57 +5,42 @@
 손목 단말기가 여섯 시를 알리며 짧게 떨렸다. 나는 알람이 두 번 울리기 전에 눈을 떴다. #id:d1p2_001
 @en My wrist terminal buzzed once for six o'clock. I was awake before it could buzz twice.
 @ja 手首の端末が六時を告げて短く震えた。二度目が鳴る前に、私は目を開けた。
+눈을 뜨기 직전까지, 나는 또 그 강가에 있었다. #id:d1p2_201
+@en Right up until I opened my eyes, I was on that riverbank again.
+@ja 目を開ける直前まで、私はまたあの川辺にいた。
+비. 발목까지 차오른 물. 누군가 내 손을 잡고 있었다. 그 손은 이상할 만큼 차갑고, 젖어 있었다. #id:d1p2_202
+@en Rain. Water up to my ankles. Someone was holding my hand. The hand was strangely cold, and wet.
+@ja 雨。足首まで満ちた水。誰かが私の手を握っていた。その手は不思議なほど冷たくて、濡れていた。
+[i]“울지 마. 나는 괜찮아.”[/i] 소년의 목소리. 얼굴을 보려고 고개를 들면, 꿈은 언제나 거기서 끊긴다. #id:d1p2_203
+@en [i]“Don't cry. I'm all right.”[/i] A boy's voice. Whenever I lift my head to see his face, the dream always cuts off there.
+@ja [i]「泣かないで。僕は平気だよ」[/i]少年の声。顔を見ようと顔を上げると、夢はいつもそこで途切れる。
 창밖은 맑았다. 다만 항구에서 올라온 안개가 7층 창문 아래까지 차올라, 도시는 하얀 바다 밑에 가라앉아 있었다. #id:d1p2_002
 @en The sky outside was clear. But the fog from the harbour had risen to just below our seventh-floor window, and the city lay sunk beneath a white sea.
 @ja 窓の外は晴れていた。ただ、港から上がってきた霧が七階の窓の下まで満ちて、街は白い海の底に沈んでいた。
-옆 침대에서 티미가 몸을 웅크리고 자고 있었다. 이불 밖으로 나온 발끝이, 이상할 만큼 붉었다. #id:d1p2_003
-@en In the next bed, Timmy slept curled up. The tips of his toes, poking out from the blanket, were strangely red.
-@ja 隣のベッドで、ティミーが体を丸めて眠っていた。布団からはみ出したつま先が、妙に赤かった。
-단말기를 아이의 이마에 갖다 댔다. 작은 화면에 숫자가 떠올랐다. #id:d1p2_004
-@en I held my terminal to his forehead. A number rose on the little screen.
-@ja 端末を弟の額に当てた。小さな画面に数字が浮かんだ。
-39.4도. #id:d1p2_005
-@en 39.4°C.
-@ja 39.4度。
-어젯밤보다 0.2도 높다. 그저께보다는 0.5도. 숫자는 매일 조금씩, 약속이라도 한 것처럼 올라간다. #id:d1p2_006
-@en Two-tenths of a degree higher than last night. Half a degree higher than the day before. Every day the number climbs a little, as if it had promised to.
-@ja 昨夜より0.2度高い。一昨日よりは0.5度。数字は毎日少しずつ、約束でもしたかのように上がっていく。
-나는 해열 패치를 새로 뜯어 아이의 목덜미에 붙였다. 선반 위에 한 달 치가 쌓여 있던, 그 패치다. #id:d1p2_007
-@en I peeled open a new fever patch and stuck it to the back of his neck. One of the patches from the month's supply that had been waiting on the shelf.
-@ja 新しい解熱パッチを開けて、弟のうなじに貼った。棚の上に一か月分積まれていた、あのパッチだ。
-효과가 없다는 건 안다. 그래도 붙인다. 아무것도 하지 않는 것보다는, 무언가를 하고 있다는 기분이 필요했다. #id:d1p2_008
-@en I know they don't work. I put one on anyway. Better than doing nothing; I needed to feel I was doing something.
-@ja 効かないことはわかっている。それでも貼る。何もしないよりは、何かをしているという気持ちが必要だった。
-char_timmy: …차가워. #id:d1p2_009
-@en …That's cold.
-@ja ……つめたい。
-char_timmy: 누나 손이 차가운 거야, 패치가 차가운 거야? #id:d1p2_010
-@en Is it your hand that's cold, or the patch?
-@ja 姉さんの手がつめたいの？ パッチがつめたいの？
-“둘 다.” #id:d1p2_011
-@en “Both.”
-@ja 「両方」
-티미가 눈을 감은 채 웃었다. 열이 오른 뒤로, 아이는 웃을 때도 숨을 아껴 쉰다. #id:d1p2_012
-@en Timmy smiled with his eyes still closed. Since the fever came, he saves his breath even when he laughs.
-@ja ティミーは目を閉じたまま笑った。熱が出てから、この子は笑うときも息を惜しむように吸う。
+이불 밖으로 나온 왼손이 저려 있었다. 손바닥을 펴 보니, 흉터 주위가 희미하게 붉었다. #id:d1p2_204
+@en My left hand, out from under the covers, had gone numb. When I opened it, the skin around the scar was faintly red.
+@ja 布団から出ていた左手が痺れていた。手のひらを開くと、傷痕のまわりがうっすらと赤かった。
+단말기를 손목에서 풀어 흉터 위에 대 보았다. 36.9도. 흉터만, 미열이라도 있는 것처럼 따뜻했다. #id:d1p2_205
+@en I took the terminal off my wrist and held it to the scar. 36.9 degrees. Only the scar was warm, as if it had a slight fever of its own.
+@ja 端末を手首から外して傷痕に当ててみた。三十六・九度。傷痕だけが、微熱でもあるように温かかった。
+방은 조용했다. 혼자 사는 방은 늘 조용하다. 그래도 이 방의 조용함에는, 아직 익숙해지지 않았다. #id:d1p2_206
+@en The room was quiet. A room you live in alone is always quiet. Even so, I wasn't used to this room's particular quiet yet.
+@ja 部屋は静かだった。ひとりで暮らす部屋はいつも静かだ。それでも、この部屋の静けさにはまだ慣れない。
+회청색 커튼을 걷었다. 누구에게도 말한 적 없는, 내가 제일 좋아하는 색. 매일 아침, 그 사실이 다시 떠오른다. #id:d1p2_207
+@en I drew back the blue-grey curtains. My favourite colour, which I'd never told anyone. Every morning, that fact comes back to me.
+@ja 青灰色のカーテンを開けた。誰にも言ったことのない、いちばん好きな色。毎朝、そのことをまた思い出す。
 나는 부엌이라고 부르기도 민망한 벽 한쪽에서 토스트를 구웠다. 이사 온 지 사흘, 아직 이 토스터의 버릇을 모른다. #id:d1p2_013
 @en I made toast at the strip of wall I could hardly call a kitchen. Three days since we moved in, and I still don't know this toaster's moods.
 @ja 台所と呼ぶのもはばかられる壁際で、トーストを焼いた。越してきて三日、まだこのトースターの癖がわからない。
 가장자리가 새까맣게 탔다. 커피는 내리는 동안 잊어버려서 식었다. #id:d1p2_014
 @en The edges burned black. I forgot the coffee while it brewed, and it went cold.
 @ja 縁が真っ黒に焦げた。コーヒーは淹れているあいだに忘れて、冷めてしまった。
-char_timmy: 누나, 또 안 먹고 가려고 그러지. #id:d1p2_015
-@en You're going to skip breakfast again, aren't you.
-@ja 姉さん、また食べないで行くつもりでしょ。
-char_timmy: 첫 출근인데 배에서 꼬르륵 소리 나면 창피하잖아. 반이라도 먹어. 내가 볼 거야. #id:d1p2_016
-@en It's your first day. It'd be embarrassing if your stomach growled. Eat half, at least. I'm watching.
-@ja 初出勤なのにお腹が鳴ったら恥ずかしいでしょ。半分でも食べて。見てるからね。
-열 살짜리의 감시 아래, 나는 탄 토스트 반쪽과 식은 블랙커피를 억지로 넘겼다. #id:d1p2_017
-@en Under the supervision of a ten-year-old, I forced down half a slice of burnt toast and a cold black coffee.
-@ja 十歳の監視の下、私は焦げたトースト半分と冷めたブラックコーヒーを無理やり流し込んだ。
-티미 몫으로는 복숭아 통조림을 땄다. 아이는 두 조각을 먹고, 세 번째 조각은 포크로 오래 찔러 보기만 했다. #id:d1p2_018
-@en For Timmy I opened a tin of peaches. He ate two slices, and only poked at the third with his fork for a long time.
-@ja ティミーには桃の缶詰を開けた。二切れ食べて、三切れ目はフォークでずっとつついているだけだった。
+먹고 싶지 않았다. 그래도 첫 출근에 쓰러지는 연구원이 될 수는 없었다. #id:d1p2_208
+@en I didn't want to eat. But I couldn't be the researcher who fainted on her first day.
+@ja 食べたくはなかった。それでも、初出勤で倒れる研究員になるわけにはいかない。
+나는 탄 토스트 반쪽과 식은 블랙커피를 억지로 넘겼다. 나머지 반쪽은, 결국 버렸다. #id:d1p2_209
+@en I forced down half a slice of burnt toast and a cold black coffee. The other half, in the end, I threw away.
+@ja 焦げたトーストを半分と、冷めたブラックコーヒーを無理に流し込んだ。残りの半分は、結局捨てた。
 씻고, 셔츠를 입고, 연구소에서 받은 출입증을 목에 걸었다. 사진 속의 나는 생각보다 지쳐 보였다. #id:d1p2_019
 @en I washed, put on a shirt, and hung the institute's access card around my neck. The woman in the photo looked more tired than I'd thought.
 @ja 顔を洗い、シャツを着て、研究所から届いた入館証を首に掛けた。写真の私は、思っていたより疲れて見えた。
@@ -65,107 +50,81 @@ char_timmy: 첫 출근인데 배에서 꼬르륵 소리 나면 창피하잖아. 
 아주 오래된 핀이다. 작은 물방울 모양의 장식이 달린. 언제부터 가지고 있었는지는, 나도 모른다. #id:d1p2_021
 @en It's a very old pin, with a little teardrop ornament. How long I've had it, I don't know myself.
 @ja とても古いピンだ。小さな雫の形の飾りがついている。いつから持っているのか、自分でもわからない。
-char_timmy: 누나, 오늘 첫 출근이지? 콜록… 머리, 삐뚤어졌어. #id:d1o002
-@en Sis, it's your first day, right? *cough* …Your hair's crooked.
-@ja 姉さん、今日から初出勤でしょ？ ごほっ……髪、曲がってるよ。
-열 살짜리가 열에 들뜬 얼굴로 내 머리핀을 고쳐 준다. 손끝이 뜨겁다. #id:d1o003
-@en A ten-year-old with a flushed, feverish face fixes my hairpin. His fingertips are hot.
-@ja 熱に浮かされた顔の十歳の子が、私のヘアピンを直してくれる。指先が熱い。
-char_timmy: 됐다. 이제 진짜 연구원 같아. #id:d1p2_022
-@en There. Now you look like a real researcher.
-@ja よし。これで本物の研究員みたい。
-char_timmy: 근데 누나, 이 핀 엄청 오래된 거지? 엄마 사진에도 누나가 이거 하고 있던데. 그 강가에서 찍은 거. #id:d1p2_023
-@en But Sis, this pin's really old, right? You're wearing it in Mum's photos too. The ones by the river.
-@ja でも姉さん、このピンすごく古いよね？ ママの写真でも姉さんこれつけてたよ。あの川辺で撮ったやつ。
-“그랬나.” #id:d1p2_024
-@en “Did I?”
-@ja 「そうだっけ」
-고향의 사진은 몇 장 남아 있지 않다. 그중 어느 것에서 내가 무엇을 하고 있었는지, 잘 떠오르지 않았다. #id:d1p2_025
-@en Only a few photos of home survive. In any of them, what I was wearing, what I was doing, I couldn't quite recall.
-@ja 故郷の写真は数枚しか残っていない。その中のどれで、私が何をしていたのか、うまく思い出せなかった。
-티미가 침대에 다시 누우며, 천장을 보고 흥얼거리기 시작했다. #id:d1p2_026
-@en Timmy lay back down and began to hum at the ceiling.
-@ja ティミーはベッドにまた横になり、天井を見ながら鼻歌を歌いはじめた。
+거울 속에서 핀이 조금 삐뚤어져 있었다. 다시 꽂는데, 물방울 장식이 손끝에 차갑게 닿았다. #id:d1p2_210
+@en In the mirror, the pin sat a little crooked. As I fixed it, the teardrop ornament touched my fingertip, cold.
+@ja 鏡の中で、ピンが少し傾いていた。挿し直すと、雫の飾りが指先に冷たく触れた。
+고향에서 가져온 사진은 몇 장 없다. 그중 강가에서 찍은 열 살 무렵의 사진 속에서도, 나는 이 핀을 하고 있다. #id:d1p2_211
+@en I brought only a few photos from home. In one, taken by the river when I was about ten, I'm wearing this pin too.
+@ja 故郷から持ってきた写真は数枚しかない。そのうち十歳ごろに川辺で撮った一枚でも、私はこのピンをしている。
+누가 준 것인지, 어머니는 끝내 말해 주지 않았다. 아니, 어머니도 몰랐던 것 같다. #id:d1p2_212
+@en My mother never told me who gave it to me. No—I think she didn't know either.
+@ja 誰にもらったのか、母は最後まで教えてくれなかった。いや、母も知らなかったのだと思う。
+신발 끈을 묶다가, 내가 무언가를 흥얼거리고 있다는 걸 깨달았다. #id:d1p2_213
+@en Tying my shoelaces, I realised I was humming something.
+@ja 靴紐を結んでいて、自分が何かを口ずさんでいることに気づいた。
 단조로운 여섯 음. 끝나지 않고 되풀이되는. #id:d1p2_027
 @en Six plain notes. Repeating without end.
 @ja 単調な六つの音。終わりなく繰り返される。
 나는 신발 끈을 묶다 말고 손을 멈췄다. 왼쪽 손바닥의 흉터가, 또 욱신거렸다. #id:d1p2_028
 @en I stopped halfway through tying my shoelaces. The scar on my left palm was throbbing again.
 @ja 靴紐を結ぶ手が止まった。左の手のひらの傷痕が、また疼いた。
-“티미. 그 노래, 그만.” #id:d1p2_029
-@en “Timmy. That song. Stop.”
-@ja 「ティミー。その歌、やめて」
-char_timmy: 아, 미안. 자꾸 머리에서 맴돌아서. 쇼에서 들은 거야. 단장 아저씨가 시계를 열면 이 노래가 나왔어. #id:d1p2_030
-@en Oh, sorry. It keeps going round in my head. It's from the show. When the director opened his watch, this song came out.
-@ja あ、ごめん。頭の中でずっと回ってて。ショーで聞いたやつ。座長さんが時計を開けると、この歌が流れたんだ。
-char_timmy: 그 아저씨, 진짜 신기했어. 시계가 엄청 많았는데, 전부 다른 시간이었어. 하나도 안 맞았어. #id:d1p2_031
-@en That man was so weird. He had loads of watches, and they all showed different times. Not one of them matched.
-@ja あのおじさん、ほんとに不思議だった。時計がいっぱいあって、全部ちがう時間だったんだ。ひとつも合ってなかった。
-char_timmy: 그리고 내 이름을 물어봤어. 누나 이름도 물어봤어. 그래서 알려 줬어. #id:d1p2_032
-@en And he asked my name. He asked yours too. So I told him.
-@ja それで、僕の名前を聞かれた。姉さんの名前も聞かれた。だから教えたよ。
-“…내 이름을?” #id:d1p2_033
-@en “…My name?”
-@ja 「……私の名前を？」
-char_timmy: 응. “좋은 이름이군요” 그랬어. 그리고 누나한테 안부 전해 달랬는데, 까먹고 있었다. #id:d1p2_034
-@en Yeah. He said, “What a lovely name.” And he asked me to give you his regards, but I forgot.
-@ja うん。「いいお名前ですね」って。それで姉さんによろしくって言われたんだけど、忘れてた。
-처음 보는 아이에게 그 누나의 이름을 묻는 약장수. 나는 그 장면을 머릿속에 그려 보려 했지만, 얼굴이 있어야 할 자리는 하얗게 비어 있었다. #id:d1p2_035
-@en A medicine peddler who asks a strange child for his sister's name. I tried to picture it, but where his face should have been, there was only white.
-@ja 初めて会った子どもに、その姉の名前を尋ねる薬売り。その場面を思い浮かべようとしたが、顔があるはずの場所は白く抜け落ちていた。
-char_timmy: 연구소에 괴물이 있다며? 죽지 않는 남자. 무섭지 않아? #id:d1o004
-@en They say there's a monster at the institute. A man who doesn't die. Aren't you scared?
-@ja 研究所に怪物がいるんだって？ 死なない男。怖くないの？
-- “괴물이 아니라 표본이야. 무서울 거 없어.” #id:d1c001
-@en “He's not a monster, he's a specimen. Nothing to be scared of.”
-@ja 「怪物じゃなくて標本よ。怖がることなんてないわ」
+쇼가 떠난 지 석 달. 오르골은 이제 들리지 않는데, 노래는 내 안에서 멈추지 않는다. #id:d1p2_214
+@en Three months since the show left. The music box is gone, but the song won't stop inside me.
+@ja ショーが去って三か月。オルゴールはもう聞こえないのに、歌は私の中で止まらない。
+그리고 언제나, 여섯 번째 음 다음에서 막힌다. 그다음 음을, 나는 알고 있는 것 같은데. #id:d1p2_215
+@en And it always sticks after the sixth note. As if I know the next one.
+@ja そしていつも、六つ目の音の次で詰まる。その次の音を、私は知っている気がするのに。
+단말기를 켜고, 저장해 둔 공고 사진을 다시 열었다. 초점이 나간 손. 엄지 아래의 흉터. #id:d1p2_216
+@en I turned on the terminal and opened the saved notice photo again. The blurred hand. The scar below the thumb.
+@ja 端末をつけて、保存しておいた募集の写真をもう一度開いた。ピントの外れた手。親指の下の傷痕。
+백 번은 본 사진이다. 그런데 볼 때마다, 처음 보는 것처럼 숨이 막힌다. #id:d1p2_217
+@en I've looked at it a hundred times. Yet every time, it takes my breath away as if it were the first.
+@ja 百回は見た写真だ。なのに見るたびに、初めて見たように息が詰まる。
+- 우연일 거야. 흉터는 흔하니까. 사진을 닫는다 #id:d1p2_c201
+@en It's a coincidence. Scars are common. Close the photo
+@ja 偶然よ。傷痕なんてありふれてる。写真を閉じる
 	set {research} += 2
-	char_timmy: 역시 누나. 그럼 그 사람한테 물어봐. 내 병, 어떻게 고치는지. #id:d1o005
-	@en That's my sis. Then ask him how to cure me.
-	@ja さすが姉さん。じゃあその人に聞いてよ。僕の病気、どうやったら治るのか。
-	char_timmy: 죽지 않는 사람이면, 아픈 것도 다 알 거 아냐. 아마. #id:d1p2_036
-	@en If he can't die, he must know all about being sick. Probably.
-	@ja 死なない人なら、病気のこともなんでも知ってるでしょ。たぶん。
-- “조금 무서워. 그래도 너를 위해서라면 괜찮아.” #id:d1c002
-@en “A little. But for you, I'll be fine.”
-@ja 「少し怖い。でも、あなたのためなら平気よ」
-	set {sibling} += 2
-	char_timmy: …나 때문에 무리하지 마. 약속. #id:d1o006
-	@en …Don't push yourself because of me. Promise.
-	@ja ……僕のせいで無理しないでよ。約束。
-	아이가 새끼손가락을 내밀었다. 뜨거운 손가락에 내 손가락을 걸자, 티미는 그제야 안심한 듯 눈을 감았다. #id:d1p2_037
-	@en He held out his little finger. When I hooked mine around his hot one, he finally closed his eyes, as if relieved.
-	@ja 弟が小指を差し出した。熱い指に自分の指を絡めると、ティミーはようやく安心したように目を閉じた。
-char_timmy: 아, 맞다. 누나, 엄마가 옛날에 그랬는데. #id:d1p2_038
-@en Oh, right. Sis, Mum told me something once.
-@ja あ、そうだ。姉さん、ママが昔言ってたんだけど。
-char_timmy: 누나가 어렸을 때, 여름에 한 번 없어졌었대. 사흘 동안. #id:d1p2_039
-@en When you were little, you disappeared once, in the summer. For three days.
-@ja 姉さんが小さい頃、夏に一度いなくなったことがあるんだって。三日間。
-char_timmy: 비 오는 날 강가에서 찾았는데, 손 말고는 하나도 안 다쳤었대. 누나는 아무것도 기억 못 했고. #id:d1p2_040
-@en They found you by the river on a rainy day. Nothing hurt except your hand. And you didn't remember a thing.
-@ja 雨の日に川辺で見つかって、手のほかはどこもけがしてなかったって。姉さんは何も覚えてなかったって。
-char_timmy: 그 얘기 하면 누나가 슬퍼할 거라고, 엄마가 비밀이랬는데… 그냥, 갑자기 생각났어. #id:d1p2_041
-@en Mum said it was a secret because it'd make you sad… It just popped into my head.
-@ja その話をしたら姉さんが悲しむから内緒って、ママに言われてたんだけど……なんか、急に思い出して。
-나는 대답하지 못했다. 처음 듣는 이야기였다. 그런데 이상하게, 놀랍지가 않았다. #id:d1p2_042
-@en I couldn't answer. I had never heard that story. And yet, strangely, it didn't surprise me.
-@ja 私は答えられなかった。初めて聞く話だった。なのに不思議と、驚きはなかった。
+	나는 과학자다. 같은 모양의 흉터가 둘 있다고 해서, 두 사람이 이어져 있다는 증거는 되지 않는다. #id:d1p2_218
+	@en I'm a scientist. Two scars of the same shape are no proof that two people are connected.
+	@ja 私は科学者だ。同じ形の傷痕が二つあるからといって、二人がつながっている証拠にはならない。
+	그렇게 메모해 두고, 사진을 닫았다. 손바닥은 여전히 따뜻했다. #id:d1p2_219
+	@en I made a note of that and closed the photo. My palm was still warm.
+	@ja そう書き留めて、写真を閉じた。手のひらはまだ温かかった。
+- 사진 속의 손에, 내 손바닥을 겹쳐 본다 #id:d1p2_c202
+@en Lay my palm over the hand in the photo
+@ja 写真の中の手に、自分の手のひらを重ねてみる
+	set {truth} += 1
+	set {affection_rete} += 1
+	화면 위에 왼손을 펴서 포갰다. 차가운 유리 너머로, 흉터와 흉터가 정확히 겹쳤다. #id:d1p2_220
+	@en I spread my left hand over the screen. Through the cold glass, scar lay exactly over scar.
+	@ja 画面の上に左手を広げて重ねた。冷たいガラス越しに、傷痕と傷痕がぴたりと重なった。
+	그 순간, 어딘가에서 누군가도 손을 마주 대고 있는 것 같은 기분이 들었다. #id:d1p2_221
+	@en For a moment, I felt as if somewhere, someone was pressing a hand back against mine.
+	@ja その瞬間、どこかで誰かも手を合わせ返しているような気がした。
+열 살 무렵의 여름, 나는 사흘 동안 사라졌었다고 한다. #id:d1p2_222
+@en The summer I was about ten, I'm told, I vanished for three days.
+@ja 十歳ごろの夏、私は三日間いなくなっていたのだという。
+비 오는 날 강가에서 발견되었을 때, 다친 곳은 왼손뿐이었다. 그리고 나는 그 사흘을 하나도 기억하지 못했다. #id:d1p2_223
+@en When they found me by the river on a rainy day, the only injury was my left hand. And I remembered nothing of those three days.
+@ja 雨の日に川辺で見つかったとき、怪我は左手だけだった。そして私は、その三日間を何ひとつ覚えていなかった。
+어머니는 그 이야기가 나올 때마다 얼굴이 굳었다. 그래서 나도 묻지 않게 되었다. 어머니가 돌아가신 뒤로는, 물을 사람도 없다. #id:d1p2_224
+@en Whenever it came up, my mother's face went stiff. So I stopped asking. Since she passed away, there's no one left to ask.
+@ja その話になるたびに、母は顔をこわばらせた。だから私も聞かなくなった。母が亡くなってからは、聞く相手もいない。
 손바닥의 흉터를 엄지로 문질렀다. 비 냄새가 나는 것 같았다. 창밖은 맑은데. #id:d1p2_043
 @en I rubbed the scar on my palm with my thumb. I thought I could smell rain. Though the sky outside was clear.
 @ja 手のひらの傷痕を親指でこすった。雨の匂いがした気がした。窓の外は晴れているのに。
-“…다녀올게. 메이 아주머니 말씀 잘 듣고.” #id:d1p2_044
-@en “…I'm off. Be good for Mrs May.”
-@ja 「……行ってくるね。メイおばさんの言うこと、ちゃんと聞いてね」
-옆집 708호의 메이 아주머니는 은퇴한 간호사다. 이사 온 첫날, 사정을 듣자마자 낮 동안 티미를 봐 주겠다고 했다. #id:d1p2_045
-@en Mrs May next door in 708 is a retired nurse. The day we moved in, the moment she heard our situation, she offered to look after Timmy during the day.
-@ja 隣の七〇八号室のメイおばさんは、引退した看護師だ。越してきた初日、事情を聞くなり、昼のあいだティミーを見ていてくれると言ってくれた。
-문을 두드리자, 아주머니는 기다렸다는 듯이 앞치마 차림으로 나왔다. #id:d1p2_046
-@en When I knocked, she came out in her apron as if she'd been waiting.
-@ja ドアを叩くと、おばさんは待っていたかのようにエプロン姿で出てきた。
-“걱정 말고 다녀와요. 열이 사십 도를 넘으면 바로 연락할게요.” 아주머니는 내 출입증을 보더니, 잠깐 말을 멈췄다. #id:d1p2_047
-@en “Don't worry, off you go. If he goes over forty, I'll call you straight away.” Then she glanced at my access card and paused.
-@ja 「心配しないで行ってらっしゃい。四十度を超えたらすぐ連絡するから」おばさんは私の入館証を見て、少し言葉を切った。
+현관을 나서는데, 옆집 문이 기다렸다는 듯이 열렸다. #id:d1p2_225
+@en As I stepped out, the door next door opened as if it had been waiting.
+@ja 玄関を出ると、隣のドアが待っていたかのように開いた。
+옆집 708호의 메이 아주머니는 은퇴한 간호사다. 이사 온 첫날부터, 혼자 사는 내가 밥은 먹는지 매일같이 확인한다. #id:d1p2_226
+@en Mrs May in 708 is a retired nurse. Since the day I moved in, she's checked every day whether I, living alone, am eating.
+@ja 隣の七〇八号室のメイおばさんは、引退した看護師だ。越してきた初日から、ひとり暮らしの私がちゃんと食べているかを毎日確かめてくる。
+“아침은 먹었어요?” “반쪽이요.” “반쪽이면 안 먹은 거예요.” #id:d1p2_227
+@en “Did you eat breakfast?” “Half.” “Half means you didn't.”
+@ja 「朝ごはんは食べた？」「半分だけ」「半分なら食べてないのと同じよ」
+앞치마 차림의 아주머니는 내 손에 사과 하나를 쥐여 주더니, 목에 건 출입증을 보고 잠깐 말을 멈췄다. #id:d1p2_228
+@en Mrs May, in her apron, pressed an apple into my hand, then saw the pass around my neck and paused.
+@ja エプロン姿のおばさんは私の手にりんごをひとつ握らせると、首に下げた入館証を見て、少し言葉を止めた。
 “…지하 2층이에요? 그 남자가 있는 데.” #id:d1p2_048
 @en “…Basement Two? Where that man is?”
 @ja 「……地下二階？ あの男がいるところ？」
@@ -184,26 +143,15 @@ char_timmy: 그 얘기 하면 누나가 슬퍼할 거라고, 엄마가 비밀이
 “아니요. 다들 그러더래요. 그 남자가, 자기를 보고 있지 않아서 견딜 수가 없었다고.” #id:d1p2_053
 @en “No. They all said the same thing, apparently. That they couldn't bear it because the man never looked at them.”
 @ja 「いいえ。みんな同じことを言ってたそうよ。あの男が自分を見てくれないのが、耐えられなかったって」
-그게 무슨 뜻인지 묻기 전에, 아주머니는 티미를 부르며 방 안으로 들어가 버렸다. #id:d1p2_054
-@en Before I could ask what that meant, she went into our room, calling Timmy's name.
-@ja それがどういう意味か聞く前に、おばさんはティミーを呼びながら部屋の中へ入っていってしまった。
-- “저녁에는 일찍 올게.” 티미에게 손을 흔든다 #id:d1p2_c01
-@en “I'll be home early tonight.” Wave to Timmy
-@ja 「夜は早く帰るね」ティミーに手を振る
-	set {sibling} += 1
-	char_timmy: 진짜지? 그럼 별 보는 거 같이 해. 새 앱 깔았어. 안개 위로 별이 보이는 거. #id:d1p2_055
-	@en Really? Then let's look at the stars together. I got a new app. It shows the stars above the fog.
-	@ja ほんと？ じゃあ一緒に星見よう。新しいアプリ入れたんだ。霧の上の星が見えるやつ。
-- “그 남자한테, 꼭 물어보고 올게.” #id:d1p2_c02
-@en “I'll ask that man. I promise.”
-@ja 「あの男に、必ず聞いてくるから」
-	set {research} += 1
-	char_timmy: 응. 근데 누나, 대답 듣고 무서워지면 그냥 와. #id:d1p2_056
-	@en Okay. But Sis, if his answer scares you, just come home.
-	@ja うん。でも姉さん、答えを聞いて怖くなったら、そのまま帰ってきてね。
-죽지 않는 남자. 그를 곁에서 지켜볼 수 있다면, 이 아이의 열을 내릴 방법을 찾을 수 있을지도 모른다. #id:d1o007
-@en A man who doesn't die. If I can watch him up close, I might find a way to bring this child's fever down.
-@ja 死なない男。そばで彼を観察できれば、この子の熱を下げる方法が見つかるかもしれない。
+그게 무슨 뜻인지 묻기 전에, 아주머니는 “늦겠어요” 하며 문을 닫아 버렸다. #id:d1p2_229
+@en Before I could ask what that meant, she said, “You'll be late,” and shut the door.
+@ja それがどういう意味か聞く前に、おばさんは「遅れるわよ」と言ってドアを閉めてしまった。
+손에 남은 사과는 차갑고 단단했다. 누군가 나를 걱정해 준다는 것이, 이 도시에 와서 처음으로 조금 무거웠다. #id:d1p2_237
+@en The apple left in my hand was cold and firm. For the first time since coming to this city, being worried over felt a little heavy.
+@ja 手に残ったりんごは冷たくて固かった。誰かに心配されることが、この街に来て初めて、少し重く感じられた。
+죽지 않는 남자. 그의 손바닥에 정말 나와 같은 흉터가 있다면, 그는 내가 잃어버린 사흘을 알고 있을지도 모른다. #id:d1p2_230
+@en The man who does not die. If his palm really bears the same scar as mine, he may know the three days I lost.
+@ja 死なない男。その手のひらに本当に私と同じ傷痕があるのなら、彼は私の失くした三日間を知っているかもしれない。
 엘리베이터를 타고 내려가는 동안, 거울 속의 내가 머리핀을 한 번 더 만졌다. #id:d1p2_057
 @en On the way down in the lift, the woman in the mirror touched her hairpin once more.
 @ja エレベーターで降りるあいだ、鏡の中の私がもう一度ヘアピンに触れた。
@@ -219,9 +167,9 @@ char_timmy: 그 얘기 하면 누나가 슬퍼할 거라고, 엄마가 비밀이
 [i]“쇼의 열병 누적 환자, 오늘 오전 기준 312명. 시 보건국은 출처를 알 수 없는 약품의 복용을 삼가 달라고…”[/i] #id:d1p2_061
 @en [i]“Show Fever cases now total 312 as of this morning. The city health bureau urges residents not to take medicines of unknown origin…”[/i]
 @ja [i]「一座の熱病の累計患者数は、今朝の時点で312人。市保健局は出所不明の薬品を服用しないよう……」[/i]
-312. 어제는 305였다. 그 숫자 속에 티미가 있다. #id:d1p2_062
-@en 312. Yesterday it was 305. Timmy is inside that number.
-@ja 312。昨日は305だった。その数字の中に、ティミーがいる。
+312. 어제는 305였다. 숫자 하나하나가, 열에 들뜬 아이 하나하나다. #id:d1p2_231
+@en 312. Yesterday it was 305. Every one of those numbers is a feverish child.
+@ja 三一二。昨日は三〇五だった。その数字のひとつひとつが、熱にうかされた子どもひとりひとりだ。
 건너편 자리에는 엄마 품에 안긴 여자아이가 있었다. 마스크 위로 드러난 눈가가 붉었다. #id:d1p2_063
 @en Across from me, a little girl sat in her mother's arms. Above her mask, the skin around her eyes was red.
 @ja 向かいの席には、母親に抱かれた女の子がいた。マスクの上からのぞく目元が赤かった。
@@ -231,6 +179,18 @@ char_timmy: 그 얘기 하면 누나가 슬퍼할 거라고, 엄마가 비밀이
 여섯 음. #id:d1p2_065
 @en Six notes.
 @ja 六つの音。
+그 노래를 처음 들은 게 석 달 전이라고, 나는 지금까지 생각해 왔다. #id:d1p2_232
+@en Until now, I'd believed I first heard that song three months ago.
+@ja あの歌を初めて聞いたのは三か月前だと、今までずっと思っていた。
+하지만 아이의 입에서 흘러나오는 여섯 음을 듣는 동안, 이상한 확신이 들었다. 나는 이 노래를, 훨씬 더 오래전에 들었다. #id:d1p2_233
+@en But listening to the six notes slipping from the child's lips, a strange certainty came over me. I had heard this song long, long before.
+@ja けれど子どもの唇からこぼれる六つの音を聞いているうちに、奇妙な確信が湧いた。私はこの歌を、ずっと昔に聞いたことがある。
+비가 오던 날. 물소리 너머로. 누군가가, 아주 서툴게 불러 주던. #id:d1p2_234
+@en On a rainy day. Over the sound of water. Someone singing it to me, very clumsily.
+@ja 雨の日。水音の向こうで。誰かが、とても下手くそに歌ってくれていた。
+그 기억은 떠오르자마자, 젖은 종이처럼 찢어져 사라졌다. #id:d1p2_235
+@en The moment the memory surfaced, it tore apart and vanished like wet paper.
+@ja その記憶は浮かんだ瞬間、濡れた紙のように破れて消えた。
 아이의 엄마와 눈이 마주쳤다. 우리는 둘 다, 아무 말도 하지 않았다. #id:d1p2_066
 @en My eyes met her mother's. Neither of us said anything.
 @ja 女の子の母親と目が合った。私たちはどちらも、何も言わなかった。

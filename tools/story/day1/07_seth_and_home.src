@@ -30,9 +30,9 @@ char_seth: 오, 당신이 새 담당자로군요, 연구원 양. 연구소의 �
 “기적의 비약쇼… 단장님이시죠.” #id:d1p7_007
 @en “The Miracle Elixir Show… You're the director.”
 @ja 「奇跡の霊薬ショー……の、座長さんですよね」
-char_seth (grin): 기억해 주시다니 영광이에요! 맨 뒷줄에 계셨죠? 우산도 없이, 동생분 손을 꼭 잡고. #id:d1p7_008
-@en What an honour to be remembered! You were in the very back row, weren't you? No umbrella, holding your brother's hand tight.
-@ja 覚えていてくださるとは光栄です！ 一番後ろの列にいらしたでしょう？ 傘もささずに、弟さんの手をぎゅっと握って。
+char_seth (grin): 기억해 주시다니 영광이에요! 마지막 밤, 맨 뒷줄에 계셨죠? 우산도 없이, 혼자서. #id:d1p7_008
+@en I'm honoured you remember! The last night, back row, wasn't it? No umbrella. All alone.
+@ja 覚えていてくださるなんて光栄です！最終日の夜、いちばん後ろの列にいらっしゃいましたよね？傘もささずに、おひとりで。
 그날 객석에는 수백 명이 있었다. 무대 위에서 뒷줄의 얼굴까지 보였을 리가 없다. #id:d1p7_009
 @en There had been hundreds in the audience that day. He couldn't have seen faces in the back row from the stage.
 @ja あの日の客席には何百人もいた。舞台の上から後ろの列の顔まで見えたはずがない。
@@ -51,21 +51,27 @@ char_seth (sly): 게다가 저는 후원자니까요. 이 연구소의 지하에
 지하. 그 단어에, 등이 서늘해졌다. #id:d1p7_014
 @en The basement. At that word, a chill ran down my back.
 @ja 地下。その言葉に、背中が冷たくなった。
-char_seth (sly): 동생분 열은 좀 어때요? 기적의 비약이라면, 한 병으로 나을 텐데. #id:d1o041
-@en How is your brother's fever? A single bottle of the Miracle Elixir would cure it.
-@ja 弟さんの熱はいかがです？ 奇跡の霊薬なら、一瓶で治るでしょうに。
-동생 이야기를 한 적은 없다. #id:d1o042
-@en I had never mentioned my brother.
-@ja 弟の話をしたことはない。
-“…제 동생을 어떻게 아세요?” #id:d1p7_015
-@en “…How do you know about my brother?”
-@ja 「……どうして弟のことを知っているんですか」
-char_seth (smile): 티미 군이죠? 열 살. 별을 좋아하고, 저희 오르골 노래를 아주 잘 따라 부르던 꼬마. #id:d1p7_016
-@en Little Timmy, isn't it? Ten years old. Loves the stars, and sang along to our music box better than anyone.
-@ja ティミーくんでしょう？ 十歳。星が好きで、うちのオルゴールの歌を誰より上手に口ずさんでいた坊や。
+char_seth (sly): 고향 강가의 비 냄새는 아직 기억나요? 볕 좋은 여름이었는데, 사흘 내내 비가 왔었죠. #id:d1o041
+@en Do you still remember the smell of rain by the river back home? Such a sunny summer, and yet it rained for three days straight.
+@ja 故郷の川辺の雨の匂いは、まだ覚えていますか？よく晴れた夏だったのに、三日間ずっと雨でしたね。
+고향 이야기를 한 적은 없다. 사흘이라는 말도. #id:d1o042
+@en I had never mentioned home. Or three days.
+@ja 故郷の話などしていない。三日という言葉も。
+“…제 고향을 어떻게 아세요?” #id:d1p7_015
+@en “…How do you know where I'm from?”
+@ja 「……どうして私の故郷をご存じなんですか？」
+char_seth (smile): 강 하류의 작은 마을. {mc_name} 양, 열 살. 비 오는 날 강가에서 발견된 아이. 손바닥에 상처 하나. #id:d1p7_016
+@en A little village downriver. Miss {mc_name}, ten years old. The child they found by the river on a rainy day. One cut on her palm.
+@ja 川下の小さな村。{mc_name}嬢、十歳。雨の日に川辺で見つかった子。手のひらに傷がひとつ。
 char_seth (smile): 손님의 얼굴과 이름은 다 기억해요. 장사꾼의 기본이니까요. #id:d1p7_017
 @en I remember every customer's face and name. It's the first rule of trade.
 @ja お客様の顔と名前は、全部覚えていますよ。商売人の基本ですから。
+char_seth (sly): 잃어버린 사흘, 궁금하지 않아요? 돌려드릴 수도 있지요. #id:d1p7_201
+@en Don't you wonder about those three lost days? I could give them back.
+@ja 失くした三日間、気になりませんか？お返しすることもできますよ。
+char_seth (grin): 값은… 아주 작은 것. 정말로, 아주 작은 것이에요. #id:d1p7_202
+@en The price is… something very small. Truly, very small.
+@ja お代は……ほんの小さなもの。本当に、ほんの小さなものですよ。
 char_seth (smile): 걱정 마요. 저는 거짓말을 못 하는 사람이거든요. #id:d1o043
 @en Don't worry. I'm the sort of man who can't tell a lie.
 @ja ご心配なく。僕は嘘がつけない人間でしてね。
@@ -185,16 +191,16 @@ char_seth (grin): 저녁 식사, 어때요? 아직 시간 있어요. #id:d1o045
 	약속을 해 버렸다. 그런데 그가 왜 오늘이 아니라 내일이라고 했는지, 나는 묻지 않았다. #id:d1p7_043
 	@en I had made a promise. And I never asked why he said tomorrow instead of tonight.
 	@ja 約束してしまった。けれど、なぜ彼が今夜ではなく明日と言ったのか、私は尋ねなかった。
-- “동생이 기다려서요.” 거절한다 #id:d1c014
-@en “My brother is waiting.” Decline
-@ja 「弟が待っていますので」断る
-	set {sibling} += 1
-	char_seth (sly): 그래요, 그래요. 기다리는 사람이 있다는 건 좋은 일이죠. …오래 기다리게 하지 않는다면요. #id:d1o047
-	@en Of course, of course. It's a fine thing to have someone waiting. …As long as you don't keep them waiting too long.
-	@ja ええ、ええ。待つ人がいるのは良いことです。……あまり長く待たせなければ、ですがね。
-	char_seth (smile): 열은 밤에 오르는 법이니까요. 서둘러요, 연구원 양. #id:d1p7_044
-	@en Fevers do climb at night, after all. Hurry along, Miss Researcher.
-	@ja 熱は夜に上がるものですからね。お急ぎなさい、研究員のお嬢さん。
+- “오늘은 이만 가 볼게요.” 거절한다 #id:d1c014
+@en “I should be going.” Decline
+@ja 「今日はこれで失礼します」断る
+	set {suspicion} += 1
+	char_seth (sly): 그래요, 그래요. 혼자 사는 집엔 일찍 들어가야죠. 기다리는 사람이 없어도, 기다리는 것은 있는 법이니까. #id:d1o047
+	@en Of course, of course. You should get home early when you live alone. Even with no one waiting, something always is.
+	@ja ええ、ええ。ひとり暮らしの家には早く帰らないと。待つ人がいなくても、待っているものはあるものですから。
+	char_seth (smile): 꿈은 밤에 찾아오는 법이니까요. 좋은 꿈 꿔요, 연구원 양. #id:d1p7_044
+	@en Dreams do come at night, after all. Sweet dreams, Miss Researcher.
+	@ja 夢は夜に訪れるものですからね。良い夢を、研究員のお嬢さん。
 그는 모자를 벗듯 뿔 끝에 손가락을 대고, 우아하게 고개를 숙였다. #id:d1p7_045
 @en He touched a fingertip to the tip of a horn, as if tipping a hat, and bowed with great elegance.
 @ja 彼は帽子を取るように角の先へ指を添え、優雅に頭を下げた。
@@ -227,18 +233,18 @@ leave --All-- [animation="fade out" length="0.5"]
 석 달 전 그 밤이 떠올랐다. 보랏빛 천막 아래, 단장이 모자 속에서 유리병을 끝도 없이 꺼내던 무대. #id:d1p7_095
 @en I remembered that night three months ago. Under the violet tent, the director on stage pulling bottle after bottle from his hat without end.
 @ja 三か月前のあの夜を思い出した。紫の天幕の下、座長が帽子から果てしなくガラス瓶を取り出していた舞台。
-티미는 내 어깨 위에 올라타 손뼉을 쳤다. 그때 단장이, 객석 맨 뒤를 향해 정확히 한 번 윙크했다. #id:d1p7_096
-@en Timmy clapped from up on my shoulders. Then the director winked, exactly once, toward the very back of the audience.
-@ja ティミーは私の肩の上で手を叩いていた。そのとき座長が、客席のいちばん後ろへ向けて、きっちり一度だけウインクした。
-그때는 우리에게 한 거라고 생각하지 않았다. 지금은, 그렇다는 걸 안다. #id:d1p7_097
-@en At the time I didn't think it was meant for us. Now I knew it was.
-@ja あのときは、私たちに向けたものだとは思わなかった。今は、そうだとわかる。
-손목 단말기를 열어 집의 체온계와 연결했다. 티미, 39.4도. 아침보다 높았다. #id:d1p7_054
-@en I opened my wrist terminal and linked it to the thermometer at home. Timmy, 39.4 degrees. Higher than this morning.
-@ja 手首の端末を開いて、家の体温計とつないだ。ティミー、三十九・四度。朝より高い。
-화면 구석에 이웃 메이 아주머니의 메시지가 떠 있었다. [i]약 먹이고 재웠어요. 자꾸 누나를 찾네.[/i] #id:d1p7_055
-@en In the corner of the screen was a message from Mrs May, our neighbour. [i]Gave him his medicine and put him to bed. He keeps asking for his sister.[/i]
-@ja 画面の隅に、隣のメイおばさんからのメッセージがあった。[i]薬を飲ませて寝かせたよ。しきりにお姉ちゃんを呼んでる。[/i]
+나는 맨 뒷줄에서 우산도 없이 서 있었다. 그때 단장이, 객석 맨 뒤를 향해 정확히 한 번 웃어 보였다. #id:d1p7_096
+@en I stood in the back row with no umbrella. Then the showman smiled, exactly once, toward the very back of the crowd.
+@ja 私は最後列に傘もささず立っていた。そのとき座長が、客席のいちばん後ろへ向けて、きっかり一度だけ微笑んだ。
+그때는 나에게 한 거라고 생각하지 않았다. 지금은, 그렇다는 걸 안다. #id:d1p7_097
+@en Back then I didn't think it was meant for me. Now I know it was.
+@ja あのときは、私に向けたものだとは思わなかった。今は、そうだったと分かる。
+손목 단말기에 알림이 하나 떠 있었다. 발신자 B2-07. [i]퇴근 확인. 조심히 들어가십시오.[/i] #id:d1p7_054
+@en A notification was waiting on my wrist terminal. Sender: B2-07. [i]Departure confirmed. Get home safely.[/i]
+@ja 手首の端末に通知がひとつ来ていた。送信者B2-07。[i]退勤を確認。お気をつけてお帰りください。[/i]
+이웃 메이 아주머니의 메시지도 있었다. [i]저녁은 먹었어요? 국 끓였어요. 이따 가져갈게.[/i] #id:d1p7_055
+@en There was a message from Mrs May next door, too. [i]Have you eaten? I made soup. I'll bring some by.[/i]
+@ja 隣のメイおばさんからのメッセージもあった。[i]夕飯は食べた？スープを作ったの。あとで持っていくね。[/i]
 유리창에 비친 내 얼굴 너머로, 문득 다른 얼굴이 겹쳐 보였다. 깜박이지 않는 호박색 눈. #id:d1p7_056
 @en Beyond my own reflection in the window, another face seemed to overlap it for a moment. Amber eyes that never blinked.
 @ja 窓に映る自分の顔の向こうに、ふと別の顔が重なって見えた。瞬きをしない琥珀色の目。
@@ -246,101 +252,83 @@ leave --All-- [animation="fade out" length="0.5"]
 @en When I turned my head, the tram was, of course, empty.
 @ja 振り向いたとき、トラムの中にはやはり誰もいなかった。
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
-그날 밤, 티미의 열은 내리지 않았다. #id:d1o048
-@en That night, Timmy's fever didn't break.
-@ja その夜、ティミーの熱は下がらなかった。
-메이 아주머니는 현관에서 내 손을 꼭 쥐고, 아무 말 없이 고개만 저었다. #id:d1p7_058
-@en At the door, Mrs May squeezed my hand and only shook her head without a word.
-@ja メイおばさんは玄関で私の手をぎゅっと握り、何も言わずに首を振った。
-좁은 원룸에 열에 들뜬 숨소리가 가득했다. 젖은 수건을 갈아 주자, 티미가 눈을 떴다. #id:d1p7_059
-@en The tiny studio was full of feverish breathing. When I changed the wet towel, Timmy opened his eyes.
-@ja 狭いワンルームに、熱に浮かされた息遣いが満ちていた。濡れタオルを替えると、ティミーが目を開けた。
-냄비에 남은 죽을 데워 숟가락으로 떠 주었다. 티미는 세 숟가락을 먹고, 고개를 저었다. #id:d1p7_091
-@en I warmed the leftover porridge and fed him from a spoon. Timmy ate three spoonfuls and shook his head.
-@ja 鍋に残ったお粥を温めて、スプーンですくってあげた。ティミーは三口食べて、首を振った。
-그 모습에, 내가 볼 때까지 식판에 손대지 않던 하얀 손가락이 겹쳐 떠올랐다. 고개를 저어 그 얼굴을 지웠다. #id:d1p7_092
-@en The sight brought back those white fingers that wouldn't touch the tray until I looked. I shook my head to clear the image.
-@ja その姿に、私が見るまで食器に手をつけなかった白い指が重なった。首を振って、その顔を消した。
-머리맡에는 크레용으로 그린 그림이 놓여 있었다. 까만 종이 가득한 별. 그리고 구석에 작은 보랏빛 천막. #id:d1p7_093
-@en By his pillow lay a crayon drawing. Stars filling a black page. And in the corner, a small violet tent.
-@ja 枕元にはクレヨンで描いた絵が置いてあった。黒い紙いっぱいの星。そして隅に、小さな紫の天幕。
-천막 옆에는 하얀 사람이 하나 서 있었다. 얼굴은 그리지 않았다. 아니, 그리다 만 것처럼 지워져 있었다. #id:d1p7_094
-@en Beside the tent stood a white figure. He hadn't drawn its face. No, it looked as if he had started and rubbed it out.
-@ja 天幕の横には白い人がひとり立っていた。顔は描かれていなかった。いや、描きかけて消したようだった。
-char_timmy: 누나, 왔어? 괴물 봤어? 진짜 안 죽어? #id:d1p7_060
-@en Sis, you're back? Did you see the monster? Does he really not die?
-@ja 姉さん、おかえり。怪物、見た？ 本当に死なないの？
-“괴물 아니라니까. …그냥, 사람처럼 생긴 표본이야.” #id:d1p7_061
-@en “I told you, he's not a monster. …Just a specimen that looks like a person.”
-@ja 「怪物じゃないってば。……ただの、人みたいな標本よ」
-char_timmy: 어떤 사람이었어? #id:d1p7_062
-@en What was he like?
-@ja どんな人だった？
-- “다정했어. 밥도 잘 먹고.” #id:d1p7_c03
-@en “Gentle. He ate all his food.”
-@ja 「優しかったよ。ご飯もちゃんと食べたし」
-	set {affection_rete} += 1
-	char_timmy: 다행이다. 그럼 누나 안 괴롭히겠네. #id:d1p7_063
-	@en That's good. Then he won't be mean to you.
-	@ja よかった。じゃあ姉さんをいじめたりしないね。
-	다정했다. 그건 거짓이 아니다. 다만 그 다정함이, 어디까지 닿아 있는지를 몰랐다. #id:d1p7_064
-	@en He was gentle. That wasn't a lie. I just didn't know how far that gentleness reached.
-	@ja 優しかった。それは嘘じゃない。ただその優しさが、どこまで届いているのかがわからなかった。
-- “조금 무서웠어. 나만 계속 보더라.” #id:d1p7_c04
-@en “A little scary. He kept looking only at me.”
-@ja 「ちょっと怖かった。私のことばかり見てるの」
-	set {sibling} += 1
-	char_timmy: 누나가 예뻐서 그런가 보다. #id:d1p7_065
-	@en Maybe it's 'cause you're pretty.
-	@ja 姉さんが美人だからじゃない？
-	열이 펄펄 끓는데도 놀리는 말투였다. 웃어 주려고 했는데, 입꼬리가 잘 올라가지 않았다. #id:d1p7_066
-	@en Burning with fever and still teasing me. I tried to smile back, but my lips wouldn't quite lift.
-	@ja 熱でぐったりしているのに、からかう口ぶりだった。笑い返そうとしたのに、口角がうまく上がらなかった。
-티미는 베개에 얼굴을 묻은 채, 작게 콧노래를 불렀다. 쇼의 오르골 노래였다. #id:d1p7_067
-@en With his face in the pillow, Timmy hummed softly. It was the music-box song from the show.
-@ja ティミーは枕に顔をうずめたまま、小さく鼻歌を歌った。ショーのオルゴールの曲だった。
-여섯 개의 음이 올라갔다가, 하나가 반음 내려앉는 선율. 그 마지막 음에서, 또 비 냄새가 났다. #id:d1p7_068
-@en Six notes climbing, then one sinking by a half step. On that last note I smelled rain again.
-@ja 六つの音が上がって、ひとつが半音沈む旋律。その最後の音で、また雨の匂いがした。
+불 꺼진 원룸은, 아침에 나올 때와 한 치도 다르지 않았다. 혼자 사는 방은 늘 그렇다. #id:d1o048
+@en The dark studio was exactly as I had left it that morning. A room you live in alone always is.
+@ja 明かりの消えたワンルームは、朝出たときと寸分違わなかった。ひとりで暮らす部屋は、いつもそうだ。
+코트를 벗기도 전에 초인종이 울렸다. 메이 아주머니가 냄비를 들고 서 있었다. #id:d1p7_058
+@en The doorbell rang before I'd even taken off my coat. Mrs May stood there holding a pot.
+@ja コートを脱ぐ前に呼び鈴が鳴った。メイおばさんが鍋を抱えて立っていた。
+“또 굶었죠? 얼굴이 종잇장이야.” #id:d1p7_203
+@en “You skipped dinner again, didn't you? You're white as paper.”
+@ja 「また食べてないでしょう？顔が紙みたいに白いよ」
+아주머니는 내 대답도 듣지 않고 부엌 쪽 벽에 냄비를 내려놓았다. 감자와 양파를 오래 끓인 냄새가 났다. #id:d1p7_204
+@en She set the pot down by the kitchen wall without waiting for an answer. It smelled of potatoes and onions simmered a long time.
+@ja おばさんは私の返事も待たずに、台所の壁際に鍋を置いた。じゃがいもと玉ねぎを長く煮込んだ匂いがした。
+“지하에서 일한다면서요. 거기 사람들, 오래 못 버틴대. 그 남자가 쳐다보지도 않는다고.” #id:d1p7_205
+@en “They say you work in the basement. Folks down there never last, they say. That man won't even look at them.”
+@ja 「地下で働いてるんだって？あそこの人たち、長く続かないって。あの男が見向きもしないからって」
+“…저는 봐요. 계속.” 말해 놓고, 왜 그렇게 말했는지 알 수 없었다. #id:d1p7_206
+@en “…He looks at me. The whole time.” I said it before I knew why.
+@ja 「……私のことは見ます。ずっと」口にしてから、なぜそう言ったのか分からなかった。
+아주머니는 잠시 나를 보더니, 국이 식기 전에 먹으라는 말만 남기고 돌아갔다. #id:d1p7_207
+@en She looked at me for a moment, then left with nothing but an order to eat before it got cold.
+@ja おばさんは少し私を見つめてから、冷めないうちに食べなさいとだけ言って帰っていった。
+국을 몇 숟가락 떠먹었다. 따뜻했다. 그런데 세 숟가락째에서 손이 멈췄다. #id:d1p7_091
+@en I ate a few spoonfuls of soup. It was warm. On the third spoonful my hand stopped.
+@ja スープを何さじか口に運んだ。温かかった。三さじ目で、手が止まった。
+내가 볼 때까지 식판에 손대지 않던 하얀 손가락이 떠올랐다. 고개를 저어 그 얼굴을 지웠다. #id:d1p7_092
+@en The white fingers that wouldn't touch the tray until I looked came back to me. I shook my head to erase that face.
+@ja 私が見るまで食器に触れなかった白い指が浮かんだ。首を振って、その顔を消した。
+창밖의 비는 그칠 기미가 없었다. 이런 밤이면 늘 같은 꿈을 꾼다. 비와 강, 그리고 이름을 부르는 소년의 목소리. #id:d1p7_208
+@en Beyond the window the rain showed no sign of stopping. On nights like this I always have the same dream. Rain, a river, and a boy's voice calling a name.
+@ja 窓の外の雨は、やむ気配がなかった。こんな夜は、いつも同じ夢を見る。雨と川と、名前を呼ぶ少年の声。
+- 오르골 노래를 끝까지 불러 본다 #id:d1p7_c03
+@en Try to sing the music-box song to the end
+@ja オルゴールの歌を最後まで歌ってみる
+	set {truth} += 1
+	아무도 없는 방에서, 작게 그 노래를 흥얼거렸다. 쇼의 오르골 노래. #id:d1p7_067
+	@en In the empty room, I hummed it under my breath. The show's music-box song.
+	@ja 誰もいない部屋で、小さくあの歌を口ずさんだ。ショーのオルゴールの歌。
+	석 달 내내 창밖에서 들은 노래인데도, 끝을 들은 적은 없었다. 그런데 입술이 먼저 그다음 음을 알고 있었다. #id:d1p7_099
+	@en I'd heard it outside my window for three months, but never its ending. Yet my lips knew the next note before I did.
+	@ja 三か月ずっと窓の外で聞いていた歌なのに、終わりを聞いたことはなかった。それなのに、唇のほうが先に次の音を知っていた。
+	목이 멨다. 이유는 알 수 없었다. 나는 마지막 음을 부르지 못했다. #id:d1p7_100
+	@en My throat closed up. I didn't know why. I couldn't sing the last note.
+	@ja 喉が詰まった。理由はわからなかった。私は最後の音を歌えなかった。
+- 스탠드 불빛 아래에서 머리핀을 들여다본다 #id:d1p7_c04
+@en Look at the hairpin under the desk lamp
+@ja スタンドの明かりの下でヘアピンを見つめる
+	set {research} += 1
+	머리에서 은 머리핀을 빼 스탠드 아래에 비춰 보았다. 물방울 모양 장식. 언제부터 갖고 있었는지 모르는 물건. #id:d1p7_209
+	@en I took the silver hairpin from my hair and held it under the desk lamp. A teardrop ornament. I couldn't say how long I'd had it.
+	@ja 髪から銀のヘアピンを抜き、スタンドの光にかざした。しずく型の飾り。いつから持っているのか分からないもの。
+	장식 뒷면에 아주 작은 긁힌 자국이 있었다. 글자 같기도 했다. 일곱 개의 획. 읽을 수는 없었다. #id:d1p7_210
+	@en On the back of the ornament was a tiny scratch. It might have been letters. Seven strokes. I couldn't read them.
+	@ja 飾りの裏に、ごく小さな引っかき傷があった。文字のようにも見えた。七つの画。読めなかった。
+	처음 보는 자국인데, 이상하게 처음 보는 것 같지 않았다. #id:d1p7_211
+	@en I had never noticed the marks before, and yet, strangely, they didn't feel new.
+	@ja 初めて気づいた傷なのに、不思議と初めて見る気がしなかった。
+여섯 개의 음이 올라갔다가 하나가 반음 내려앉는 선율이, 머릿속에서 멎지 않았다. 그 끝에서 또 비 냄새가 났다. #id:d1p7_068
+@en The melody of six rising notes and one that sinks a half step would not stop in my head. At its end, I smelled rain again.
+@ja 六つの音が上がり、ひとつが半音沈む旋律が、頭の中で止まらなかった。その終わりで、また雨の匂いがした。
 왼손 바닥의 오래된 흉터를, 나도 모르게 엄지로 문질렀다. 언제 생겼는지 기억나지 않는 흉터. #id:d1p7_069
 @en Without thinking, I rubbed the old scar on my left palm with my thumb. A scar I couldn't remember getting.
 @ja 左の手のひらの古い傷痕を、知らず知らず親指でこすっていた。いつできたのか思い出せない傷痕。
-char_timmy: 있잖아, 누나. 꿈에서 하얀 머리 아저씨를 봤어. #id:d1p7_070
-@en Hey, Sis. I saw a man with white hair in my dream.
-@ja あのね、姉さん。夢で白い髪のおじさんを見たんだ。
-“하얀 머리?” #id:d1p7_071
-@en “White hair?”
-@ja 「白い髪？」
-char_timmy: 응. 유리 너머에 서서, 나한테 손을 흔들었어. 누나를 잘 부탁한다고. #id:d1p7_072
-@en Yeah. He stood behind some glass and waved at me. He said to take good care of you.
-@ja うん。ガラスの向こうに立って、僕に手を振ってた。姉さんをよろしくって。
-char_timmy: 시계 소리가 났던 것 같기도 하고… 잘 모르겠어. 졸려. #id:d1p7_073
-@en I think I heard clocks ticking, too… I'm not sure. I'm sleepy.
-@ja 時計の音がしてた気もするけど……よくわかんない。眠い。
+사흘. 세스가 말한 사흘. 그리고 유리 너머에서 본, 같은 자리에 흉터가 있던 손. #id:d1p7_212
+@en Three days. Seth's three days. And the hand I'd seen beyond the glass, with a scar in the same place.
+@ja 三日間。セスの言った三日間。そしてガラスの向こうで見た、同じ場所に傷のある手。
 유리 너머의 하얀 머리. 시계 소리. 오늘 만난 두 사람이, 차례로 떠올랐다가 겹쳐졌다. #id:d1p7_074
 @en White hair behind glass. The sound of clocks. The two men I had met today rose in my mind one after the other, and blurred together.
 @ja ガラスの向こうの白い髪。時計の音。今日会ったふたりが、順に浮かんでは重なった。
-char_timmy: 누나, 그 노래 불러 줘. 끝까지. #id:d1p7_098
-@en Sis, sing me that song. All the way to the end.
-@ja 姉さん、あの歌うたって。最後まで。
-아침 내내 들은 노래인데도, 끝을 들은 적은 없었다. 그런데 입술이 먼저 그다음 음을 알고 있었다. 여섯 음이 올라가고, 하나가 내려앉는 곳에서. #id:d1p7_099
-@en I'd heard it all morning, but never its ending. Yet my lips knew the next note before I did. Six notes rising, and at the place where one sinks—
-@ja 朝からずっと聞いていた歌なのに、終わりを聞いたことはなかった。それなのに、唇のほうが先に次の音を知っていた。六つの音が上がり、ひとつが沈むところで——
-목이 멨다. 이유는 알 수 없었다. 나는 마지막 음을 부르지 못했다. #id:d1p7_100
-@en My throat closed up. I didn't know why. I couldn't sing the last note.
-@ja 喉が詰まった。理由はわからなかった。私は最後の音を歌えなかった。
-char_timmy: 누나… 그 사람한테, 물어봤어? #id:d1o049
-@en Sis… did you ask him?
-@ja 姉さん……あの人に、聞いた？
-열을 내리는 방법. 오늘 아침, 그렇게 약속했었다. #id:d1p7_075
-@en How to bring the fever down. I had promised him that this morning.
-@ja 熱を下げる方法。今朝、そう約束していた。
-고치는 방법도 안다던 목소리가 귓가에 남아 있었다. 묻지 못했다. 아니, 묻지 않았다. #id:d1p7_076
-@en I could still hear that voice saying he knew how to cure it. I hadn't asked. No, I hadn't let myself ask.
-@ja 治し方も知っていると言った声が、まだ耳に残っていた。聞けなかった。いや、聞かなかったのだ。
-“내일 물어볼게.” 대답하고 가방을 열었을 때, 관찰용 태블릿이 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
-@en “I'll ask tomorrow,” I said, and when I opened my bag I found my observation tablet was gone. I had left it in the observation room.
-@ja 「明日聞くわ」と答えて鞄を開けたとき、観察用のタブレットがないことに気づいた。観察室に置いてきたのだ。
+기억을 찾으려고 이 일을 시작했다. 그런데 오늘, 그 기억을 쥔 사람이 둘이나 나타났다. 하나는 거짓말을 못 하고, 하나는 거짓말만 한다. #id:d1p7_213
+@en I took this job to find my memory. And today, two people holding it appeared. One cannot lie. The other does little else.
+@ja 記憶を探すためにこの仕事を始めた。なのに今日、その記憶を握る者がふたりも現れた。ひとりは嘘をつけず、ひとりは嘘ばかりつく。
+묻고 싶은 것은 산더미였다. 나를 아느냐고. 그 여름에 무슨 일이 있었느냐고. 오늘은 묻지 못했다. 아니, 묻지 않았다. #id:d1p7_076
+@en There were mountains of things I wanted to ask. Whether he knew me. What happened that summer. Today I couldn't. No — I didn't.
+@ja 聞きたいことは山ほどあった。私を知っているのか。あの夏に何があったのか。今日は聞けなかった。いや、聞かなかった。
+“내일은 물어볼 거야.” 혼잣말을 하고 가방을 열었을 때, 관찰용 태블릿이 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
+@en “Tomorrow I'll ask.” I said it to no one and opened my bag, and found my observation tablet was gone. I had left it in the observation room.
+@ja 「明日は聞く」とひとりごちて鞄を開けたとき、観察用のタブレットがないことに気づいた。観察室に置いてきたのだ。
 오늘의 관찰 기록, 바이탈 그래프, 내가 남긴 메모가 전부 그 안에 있었다. 연구소 밖으로 반출해선 안 되는 자료. #id:d1p7_077
 @en Today's observation records, the vital-sign graphs, every note I had made, all of it was on there. Data that must never leave the institute.
 @ja 今日の観察記録、バイタルのグラフ、私の残したメモが全部その中にあった。研究所の外へ持ち出してはならない資料。
@@ -350,9 +338,9 @@ char_timmy: 누나… 그 사람한테, 물어봤어? #id:d1o049
 밤에는 관찰실에 들어가지 말 것. 소장의 목소리가 떠올랐다. #id:d1o051
 @en Never enter the observation room at night. The director's voice came back to me.
 @ja 夜は観察室に入らないこと。所長の声がよみがえった。
-시계는 밤 열 시 오십 분을 가리키고 있었다. 티미는 어느새 잠들어, 고른 숨을 쉬고 있었다. #id:d1p7_079
-@en The clock read ten fifty at night. Timmy had fallen asleep and was breathing evenly.
-@ja 時計は夜十時五十分を指していた。ティミーはいつの間にか眠り、穏やかな息をしていた。
+시계는 밤 열 시 오십 분을 가리키고 있었다. 국그릇은 반쯤 비어 있었다. #id:d1p7_079
+@en The clock read ten fifty at night. The soup bowl was half empty.
+@ja 時計は夜の十時五十分を指していた。スープの器は半分ほど空いていた。
 - 지금 연구소로 돌아간다 #id:d1p7_c05
 @en Go back to the institute now
 @ja 今すぐ研究所へ戻る
@@ -360,19 +348,19 @@ char_timmy: 누나… 그 사람한테, 물어봤어? #id:d1o049
 	내일 아침 소장보다 먼저 가면 된다고, 스스로를 설득하는 일은 금방 그만두었다. 지금이어야 했다. #id:d1p7_080
 	@en I soon gave up trying to convince myself I could just beat the director in tomorrow morning. It had to be now.
 	@ja 明日の朝、所長より先に行けばいいと自分を説得するのは、すぐにやめた。今でなければならなかった。
-- 티미 곁에 조금만 더 있다가 간다 #id:d1p7_c06
-@en Stay with Timmy a little longer, then go
-@ja もう少しティミーのそばにいてから行く
-	set {sibling} += 1
-	작은 손을 잡고, 열이 조금 내릴 때까지 기다렸다. 손목 단말기의 시계가 열한 시를 넘겼다. #id:d1p7_081
-	@en I held his small hand and waited until the fever eased a little. The clock on my wrist terminal passed eleven.
-	@ja 小さな手を握って、熱が少し下がるまで待った。手首の端末の時計が十一時を過ぎた。
-	그래도 결국, 나는 코트를 집어 들었다. #id:d1p7_082
-	@en Even so, in the end, I picked up my coat.
-	@ja それでも結局、私はコートを手に取った。
-머리맡에 메모를 남겼다. [i]금방 올게. 누나가.[/i] #id:d1p7_083
-@en I left a note by his pillow. [i]Back soon. Love, Sis.[/i]
-@ja 枕元にメモを残した。[i]すぐ戻るね。姉さんより。[/i]
+- 아침까지 기다려 보려 한다 #id:d1p7_c06
+@en Try to wait until morning
+@ja 朝まで待ってみようとする
+	set {suspicion} += 1
+	침대에 누워 눈을 감았다. 내일 아침, 소장보다 먼저 가면 된다. #id:d1p7_081
+	@en I lay down on the bed and closed my eyes. Tomorrow morning I'd just get there before the director.
+	@ja ベッドに横になって目を閉じた。明日の朝、所長より先に行けばいい。
+	눈을 감자 유리 너머의 호박색 눈이 떠올랐다. 그 앞에 놓인 내 태블릿과, 내가 적은 모든 것. 결국 나는 코트를 집어 들었다. #id:d1p7_082
+	@en With my eyes shut, the amber eyes beyond the glass rose up. My tablet lying in front of them, and everything I had written. In the end, I picked up my coat.
+	@ja 目を閉じると、ガラスの向こうの琥珀色の目が浮かんだ。その前に置かれた私のタブレットと、私が書いたすべて。結局、私はコートを手に取った。
+현관에 서서, 아무도 없는 방을 향해 습관처럼 말했다. “다녀올게.” 대답하는 사람은 없었다. #id:d1p7_083
+@en Standing at the door, out of habit I said to the empty room, “I'm heading out.” No one answered.
+@ja 玄関で、誰もいない部屋に向かって癖のように言った。「行ってきます」答える人はいなかった。
 현관문을 닫기 전, 창밖을 보았다. 안개 너머로 연구소의 불빛이 희미하게 보였다. #id:d1p7_084
 @en Before closing the door I looked out the window. Beyond the fog, the institute's lights glimmered faintly.
 @ja 玄関の扉を閉める前に、窓の外を見た。霧の向こうに、研究所の明かりがかすかに見えた。
