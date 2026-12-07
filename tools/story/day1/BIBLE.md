@@ -186,3 +186,12 @@ river and a boy's voice, and a six-note tune she knows without knowing why.
   window; on the last night she walked to the pier without deciding to; the showman
   on stage looked straight at her across the crowd and smiled as if they'd met.
   (Leave “asked everyone's names” but he asks hers.)
+
+## Confirmed canon (approved by the author)
+- The MC's mother is dead. She stiffened whenever the missing summer came up and
+  never said who gave the MC the silver teardrop hairpin.
+- The back of the hairpin's teardrop has a tiny seven-stroke scratch. It is a hook
+  for Specimen No. 7's real name (Rete) — never explained on Day 1.
+- The MC wakes from her recurring dream with the boy saying “울지 마. 나는 괜찮아.”;
+  at the end of Day 1 the dream goes one second further (a bloodied small hand,
+  a lemon sweet, the boy says a name she wakes before hearing).
