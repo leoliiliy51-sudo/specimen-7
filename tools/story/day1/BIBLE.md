@@ -29,8 +29,11 @@ the source text; every `#id` line is followed by `@en` and `@ja`.
   hints: a smell of rain, a tune, a scar on her palm she can't explain).
   Narration is first person, past tense, Korean literary register (…했다).
 - **Specimen No. 7** (`char_rete`; his name *Rete* is NOT revealed on Day 1 —
-  the speaker shows “표본 7호”). Pale, long messy white hair, a stitched scar,
-  amber eyes. **Cannot lie. Cannot die.** Has loved the MC since she was a child
+  the speaker shows “표본 7호”). Tall, pale, long tangled white hair fading to pale pink at the ends, magenta
+  eyes with a black tear-track line under each, a too-wide smile, long white fingers.
+  Wears a white restraint jacket with long untied sleeves, dark blue-black straps
+  shaped like a spine and ribs, a collar buckled to the chin, arm bands; dark
+  trousers, black shoes. (Design: the author’s sheet, 2026-12-08.) **Cannot lie. Cannot die.** Has loved the MC since she was a child
   twelve years ago; **sold himself to the institute to be near her** (only hinted).
   Speech: soft, formal 존댓말 (…습니다/…세요), calls her **“아가씨”** (en “my lady”,
   ja “お嬢様”). Never says anything false; dodges with silence or

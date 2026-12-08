@@ -10,22 +10,34 @@
 WARDEN의 말대로, 그는 문을 향해 앉아 있었다. 문이 열리기 전부터, 열린 문을 보고 있던 것처럼. #id:d1p4_003
 @en Just as WARDEN had said, he was sitting facing the door. As if he had been looking at the open door before it ever opened.
 @ja WARDENの言った通り、彼は扉のほうを向いて座っていた。扉が開く前から、開いた扉を見ていたかのように。
-흰 머리카락이 어깨 아래까지 엉켜 흘러내렸다. 이마에서 관자놀이까지, 실로 꿰맨 오래된 자국. #id:d1p4_004
-@en Tangled white hair spilled past his shoulders. From his brow to his temple ran an old scar, closed with stitches.
-@ja 白い髪がもつれて肩の下まで流れ落ちていた。額からこめかみにかけて、糸で縫い合わせた古い痕。
+흰 머리카락이 가슴 아래까지 엉켜 흘러내렸다. 끝으로 갈수록, 물에 떨어뜨린 피처럼 옅은 분홍빛이 번져 있었다. #id:d1p4_004
+@en Tangled white hair spilled down past his chest. Toward the ends it was tinged a pale pink, like blood dropped into water.
+@ja 白い髪がもつれて胸の下まで流れ落ちていた。毛先へいくほど、水に落とした血のような淡い桃色が滲んでいた。
 수조 속의 것들처럼 생기 없는 피부를 예상했다. 하지만 그는 그저, 너무 오래 햇빛을 보지 못한 사람 같았다. #id:d1p4_005
 @en I had expected lifeless skin, like the things in the tanks. But he only looked like someone who hadn't seen the sun in far too long.
 @ja 水槽の中のもののように、生気のない肌を想像していた。けれど彼はただ、あまりにも長く日の光を浴びていない人に見えた。
+그가 입은 것은 흰 상의였다. 그 위로 검푸른 띠가 척추처럼 가슴 한가운데를 타고 내려오고, 갈비뼈처럼 양옆으로 뻗어 몸통을 감싸고 있었다. #id:d1p4_150
+@en He wore a white top. Over it, a dark blue-black strap ran down the middle of his chest like a spine, branching out to either side like ribs to wrap his body.
+@ja 彼が着ているのは白い上衣だった。その上を、紺黒の帯が背骨のように胸の真ん中を下り、肋骨のように左右へ伸びて胴を締めつけていた。
+구속복이었다. 깃은 턱 밑까지 버클로 채워져 있었고, 두 팔에도 띠가 한 줄씩 감겨 있었다. 다만 길게 늘어진 소매만은, 묶여 있지 않았다. #id:d1p4_151
+@en A restraint jacket. The collar was buckled up to his chin, and a strap circled each arm. Only the long, trailing sleeves had been left untied.
+@ja 拘束衣だった。襟は顎の下まで留め金で閉じられ、両腕にも帯が一本ずつ巻かれていた。ただ、長く垂れた袖だけは、縛られていなかった。
 내가 콘솔 앞에서 걸음을 멈추자, 그가 일어섰다. 소리 없이, 서두르지 않고. #id:d1p4_006
 @en When I stopped in front of the console, he stood. Soundlessly, without hurry.
 @ja 私がコンソールの前で足を止めると、彼は立ち上がった。音もなく、急ぐこともなく。
+앉아 있을 때는 몰랐는데, 키가 컸다. 소매 끝으로 드러난 손가락이 유난히 길고, 하얬다. #id:d1p4_152
+@en I hadn’t noticed while he was sitting, but he was tall. The fingers showing at the ends of his sleeves were unusually long, and white.
+@ja 座っているときは気づかなかったが、背が高かった。袖の先から覗く指は、やけに長く、白かった。
 그리고 유리벽 앞까지 걸어와, 멈췄다. 내가 선 자리의 정확히 맞은편이었다. 바닥에 표시라도 해 둔 것처럼. #id:d1p4_007
 @en Then he walked up to the glass and stopped. Exactly opposite the spot where I stood. As if he'd marked it on the floor.
 @ja そしてガラスの壁の前まで歩いてきて、止まった。私が立っている場所の、ちょうど真向かいだった。床に印でもつけてあったかのように。
 join char_rete (smile) center [animation="fade in" length="0.9"]
-호박색 눈이었다. 수조의 푸른 빛 속에서도, 그 눈만은 따뜻한 색으로 보였다. #id:d1p4_008
-@en His eyes were amber. Even in the blue light of the tanks, only those eyes looked a warm colour.
-@ja 琥珀色の瞳だった。水槽の青い光の中でも、その目だけは温かい色に見えた。
+자홍색 눈이었다. 수조의 푸른 빛 속에서도, 그 눈만은 따뜻한 색으로 보였다. 두 눈 밑으로는, 눈물이 마른 자리처럼 검은 선이 한 줄씩 그어져 있었다. #id:d1p4_008
+@en His eyes were magenta. Even in the blue light of the tanks, only those eyes looked a warm colour. Beneath each eye ran a single black line, like the track of a dried tear.
+@ja 赤紫の瞳だった。水槽の青い光の中でも、その目だけは温かい色に見えた。両目の下には、涙の乾いた跡のような黒い線が一本ずつ引かれていた。
+그리고 그가 웃었다. 입꼬리가, 사람이 웃을 때보다 조금 더 길게 올라갔다. #id:d1p4_153
+@en And then he smiled. The corners of his mouth rose a little further than a person’s do when they smile.
+@ja そして彼が笑った。口角が、人が笑うときよりも少しだけ長く上がった。
 char_rete: 좋은 아침입니다, {mc_ad}. #id:d1o016
 @en Good morning, {mc_ad}.
 @ja おはようございます、{mc_ad}。
@@ -77,9 +89,9 @@ char_rete (smile): 오른쪽 어깨만 축축합니다. 창문 틈으로 안개�
 [i]이름: 없음. (본인이 밝히기를 거부함.)[/i] #id:d1p4_116
 @en [i]Name: none. (Subject declined to give one.)[/i]
 @ja [i]氏名：なし。（本人が明かすことを拒否。）[/i]
-입소 사진 속의 그는 지금과 똑같았다. 젖은 머리카락, 같은 흉터. 석 달 동안 머리카락 한 올 자라지 않은 것처럼. #id:d1p4_117
-@en In his admission photo, he looked exactly as he did now. Wet hair, the same scar. As if not one strand of hair had grown in three months.
-@ja 入所写真の彼は、今とまったく同じだった。濡れた髪、同じ傷痕。三か月の間、髪の毛一本伸びていないかのように。
+입소 사진 속의 그는 지금과 똑같았다. 젖은 머리카락, 눈 밑의 같은 검은 선. 석 달 동안 머리카락 한 올 자라지 않은 것처럼. #id:d1p4_117
+@en In his admission photo, he looked exactly as he did now. Wet hair, the same black lines beneath his eyes. As if not one strand of hair had grown in three months.
+@ja 入所写真の彼は、今とまったく同じだった。濡れた髪、目の下の同じ黒い線。三か月の間、髪の毛一本伸びていないかのように。
 사진 속의 그는 카메라가 아니라, 카메라 옆의 무언가를 보고 있었다. 무엇을 보고 있었는지는 찍혀 있지 않았다. #id:d1p4_118
 @en In the photo, he wasn't looking at the camera but at something beside it. Whatever he was looking at hadn't made it into the frame.
 @ja 写真の彼はカメラではなく、カメラの横にある何かを見ていた。何を見ていたのかは、写っていなかった。
