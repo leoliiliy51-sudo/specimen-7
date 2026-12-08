@@ -32,9 +32,9 @@ WARDEN의 말대로, 그는 문을 향해 앉아 있었다. 문이 열리기 전
 @en Then he walked up to the glass and stopped. Exactly opposite the spot where I stood. As if he'd marked it on the floor.
 @ja そしてガラスの壁の前まで歩いてきて、止まった。私が立っている場所の、ちょうど真向かいだった。床に印でもつけてあったかのように。
 join char_rete (smile) center [animation="fade in" length="0.9"]
-자홍색 눈이었다. 수조의 푸른 빛 속에서도, 그 눈만은 따뜻한 색으로 보였다. 두 눈 밑으로는, 눈물이 마른 자리처럼 검은 선이 한 줄씩 그어져 있었다. #id:d1p4_008
-@en His eyes were magenta. Even in the blue light of the tanks, only those eyes looked a warm colour. Beneath each eye ran a single black line, like the track of a dried tear.
-@ja 赤紫の瞳だった。水槽の青い光の中でも、その目だけは温かい色に見えた。両目の下には、涙の乾いた跡のような黒い線が一本ずつ引かれていた。
+자홍색 눈이었다. 차갑고 하얀 조명 속에서도, 그 눈만은 따뜻한 색으로 보였다. 두 눈 밑으로는, 눈물이 마른 자리처럼 검은 선이 한 줄씩 그어져 있었다. #id:d1p4_008
+@en His eyes were magenta. Even under the cold white lights, only those eyes looked a warm colour. Beneath each eye ran a single black line, like the track of a dried tear.
+@ja 赤紫の瞳だった。冷たく白い照明の中でも、その目だけは温かい色に見えた。両目の下には、涙の乾いた跡のような黒い線が一本ずつ引かれていた。
 그리고 그가 웃었다. 입꼬리가, 사람이 웃을 때보다 조금 더 길게 올라갔다. #id:d1p4_153
 @en And then he smiled. The corners of his mouth rose a little further than a person’s do when they smile.
 @ja そして彼が笑った。口角が、人が笑うときよりも少しだけ長く上がった。
@@ -137,9 +137,9 @@ char_warden: 연구원님. 관찰 프로토콜에 따라, 첫 관찰 세션을 �
 나도 모르게 내 왼손을 쥐었다. 같은 자리에, 같은 모양의 흉터가 있었다. #id:d1p4_104
 @en Without meaning to, I closed my left hand. In the same place, I had a scar of the same shape.
 @ja 思わず自分の左手を握りしめた。同じ場所に、同じ形の傷痕があった。
-같은 자리, 같은 모양. 나는 그 사실을 아직 관찰 일지에 적지 않았다. #id:d1p4_105
-@en The same place, the same shape. I had not yet written that in the observation log.
-@ja 同じ場所、同じ形。私はそのことを、まだ観察日誌に書いていなかった。
+같은 자리, 같은 모양. 나는 그 사실을 아직 관찰 기록에 적지 않았다. #id:d1p4_105
+@en The same place, the same shape. I had not yet written that in the observation record.
+@ja 同じ場所、同じ形。私はそのことを、まだ観察記録に書いていなかった。
 그는 내가 주먹 쥔 손을 내려다보았다. 그리고 천천히, 유리에서 손을 떼었다. 무언가를 확인했다는 듯이. #id:d1p4_106
 @en He looked down at my clenched hand. Then, slowly, he took his own away from the glass. As though he had confirmed something.
 @ja 彼は私の握った手を見下ろした。それからゆっくりと、ガラスから手を離した。何かを確かめたとでもいうように。

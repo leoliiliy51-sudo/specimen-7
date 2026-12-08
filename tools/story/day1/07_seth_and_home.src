@@ -218,9 +218,9 @@ leave --All-- [animation="fade out" length="0.5"]
 @en “You've been standing there alone this whole time, Researcher.”
 @ja 「さっきからお一人で立っていらっしゃいましたよ、研究員さん」
 [background arg="" fade="1.0" wait="true"]
-무인 트램은 안개 속을 미끄러지듯 달렸다. 승객은 나 하나뿐이었다. #id:d1p7_050
-@en The driverless tram glided through the fog. I was its only passenger.
-@ja 無人トラムは霧の中を滑るように走った。乗客は私ひとりだった。
+무인 트램은 빗속을 미끄러지듯 달렸다. 승객은 나 하나뿐이었다. #id:d1p7_050
+@en The driverless tram glided through the rain. I was its only passenger.
+@ja 無人トラムは雨の中を滑るように走った。乗客は私ひとりだった。
 창밖으로, 정류장 벽에 붙은 공연 포스터가 스쳐 갔다. 비에 젖어 반쯤 벗겨진 보랏빛 천막. #id:d1p7_051
 @en Through the window, a show poster on a stop's wall slid past. A violet tent, rain-soaked and half peeled away.
 @ja 窓の外を、停留所の壁に貼られた公演ポスターが流れていった。雨に濡れて半分剥がれた紫の天幕。
@@ -361,9 +361,9 @@ leave --All-- [animation="fade out" length="0.5"]
 현관에 서서, 아무도 없는 방을 향해 습관처럼 말했다. “다녀올게.” 대답하는 사람은 없었다. #id:d1p7_083
 @en Standing at the door, out of habit I said to the empty room, “I'm heading out.” No one answered.
 @ja 玄関で、誰もいない部屋に向かって癖のように言った。「行ってきます」答える人はいなかった。
-현관문을 닫기 전, 창밖을 보았다. 안개 너머로 연구소의 불빛이 희미하게 보였다. #id:d1p7_084
-@en Before closing the door I looked out the window. Beyond the fog, the institute's lights glimmered faintly.
-@ja 玄関の扉を閉める前に、窓の外を見た。霧の向こうに、研究所の明かりがかすかに見えた。
+현관문을 닫기 전, 창밖을 보았다. 빗줄기 너머로 연구소의 불빛이 희미하게 보였다. #id:d1p7_084
+@en Before closing the door I looked out the window. Beyond the rain, the institute's lights glimmered faintly.
+@ja 玄関の扉を閉める前に、窓の外を見た。雨の向こうに、研究所の明かりがかすかに見えた。
 마치 누군가, 불을 켜 두고 기다리고 있는 것처럼. #id:d1p7_085
 @en As if someone had left the lights on, and was waiting.
 @ja まるで誰かが、明かりをつけたまま待っているかのように。

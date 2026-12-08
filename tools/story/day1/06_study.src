@@ -19,9 +19,9 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 손바닥을 펴 보았다. 흉터는 늘 그렇듯 희미했다. 그런데 오늘따라, 그 자리가 내 것이 아닌 것처럼 낯설었다. #id:d1p6_003
 @en I opened my palm. The scar was as faint as ever. But today, of all days, that spot felt foreign, as if it weren't mine.
 @ja 手のひらを開いてみた。傷痕はいつものように薄かった。なのに今日に限って、そこが自分のものではないように見えた。
-연구실로 돌아와 단말기에 첫 관찰 일지를 열었다. 오늘 무엇을 적을까. #id:d1o035
-@en Back in my office, I opened my first observation log on the terminal. What should I write today?
-@ja 研究室に戻り、端末で最初の観察日誌を開いた。今日は何を書こう。
+단말기에 첫 관찰 기록을 열었다. 오늘 무엇을 적을까. #id:d1o035
+@en I opened my first observation record on the terminal. What should I write today?
+@ja 端末で最初の観察記録を開いた。今日は何を書こう。
 빈 입력창 위에서 커서가 깜박였다. 그 깜박임이, 이상하게도 눈을 깜박이지 않던 그를 떠올리게 했다. #id:d1p6_004
 @en The cursor blinked over the empty field. That blinking, oddly, reminded me of him, who never blinked.
 @ja 空の入力欄の上でカーソルが点滅していた。その点滅が、なぜか瞬きをしなかった彼を思い出させた。
@@ -66,9 +66,9 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 	심박 기록을 첨부했다. 그가 대답하는 동안, 숫자는 단 한 번도 흔들리지 않았다. #id:d1p6_010
 	@en I attached the heart-rate record. While he answered, the numbers had not wavered once.
 	@ja 心拍の記録を添付した。彼が答えている間、数字は一度も揺れなかった。
-	흔들린 건 딱 한 번. 내가 그의 손목을 잡았을 때, 혹은 그에게 무언가를 건넸을 때뿐이었다. #id:d1p6_011
-	@en Only once had they moved. When I touched him, or handed him something. That was all.
-	@ja 揺れたのはたった一度。私が彼に触れた時か、何かを手渡した時だけだった。
+	흔들린 건, 내가 그의 손목을 잡았을 때, 혹은 그에게 무언가를 건넸을 때뿐이었다. #id:d1p6_011
+	@en They had moved only when I touched his wrist, or handed him something.
+	@ja 揺れたのは、私が彼の手首に触れた時か、何かを手渡した時だけだった。
 - “표본은 쇼의 열병의 치료법을 안다고 주장함.” | [if {q.fever} == 1] [else="hide"] #id:d1p6_c03
 @en “The specimen claims to know a cure for the Show Fever.”
 @ja 「標本は一座の熱病の治療法を知っていると主張」
@@ -80,9 +80,9 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 	그래도 적었다. 이 도시의 아이들이, 지금도 기다리고 있으니까. #id:d1p6_013
 	@en I wrote it anyway. Because the children of this city were still waiting.
 	@ja それでも書いた。この街の子どもたちが、今も待っているのだから。
-char_warden: 일지를 임시 저장했습니다. 표본의 오늘 생체 요약을 첨부하시겠습니까. #id:d1p6_104
-@en Log saved as draft. Would you like to attach today's biometric summary for the specimen?
-@ja 日誌を一時保存しました。標本の本日の生体サマリーを添付しますか。
+char_warden: 기록을 임시 저장했습니다. 표본의 오늘 생체 요약을 첨부하시겠습니까. #id:d1p6_104
+@en Record saved as draft. Would you like to attach today's biometric summary for the specimen?
+@ja 記録を一時保存しました。標本の本日の生体サマリーを添付しますか。
 오른쪽 모니터에 표가 떠올랐다. 맥박, 호흡, 체온, 수면. #id:d1p6_105
 @en A table appeared on the right-hand monitor. Pulse, breathing, temperature, sleep.
 @ja 右のモニターに表が浮かんだ。脈拍、呼吸、体温、睡眠。
@@ -95,9 +95,9 @@ char_warden: 일지를 임시 저장했습니다. 표본의 오늘 생체 요약
 char_warden: 기준 범위 이탈. 석 달 만의 첫 기록입니다. #id:d1p6_107
 @en Out of reference range. The first such entry in three months.
 @ja 基準範囲を逸脱。三か月で初めての記録です。
-일지를 저장하고, 오늘 세션의 영상 기록을 열었다. 관찰 일지에는 영상 검토 소견을 함께 첨부해야 한다. #id:d1p6_014
-@en I saved the log and opened the video record of today's session. Observation logs were supposed to include notes from a review of the footage.
-@ja 日誌を保存し、今日のセッションの映像記録を開いた。観察日誌には、映像確認の所見を添えなければならない。
+기록을 저장하고, 오늘 세션의 영상을 열었다. 관찰 기록에는 영상 검토 소견을 함께 첨부해야 한다. #id:d1p6_014
+@en I saved the record and opened the footage of today's session. Observation records were supposed to include notes from a review of the footage.
+@ja 記録を保存し、今日のセッションの映像を開いた。観察記録には、映像確認の所見を添えなければならない。
 “WARDEN, 오늘 B2 격리실 영상. 내가 자리를 비운 시간만 보여 줘.” #id:d1p6_015
 @en “WARDEN, today's footage from the B2 cell. Show me only the time I was away.”
 @ja 「WARDEN、今日のB2隔離室の映像。私が席を外していた時間だけ見せて」
@@ -125,9 +125,9 @@ char_warden: 확인했습니다. 담당 연구원 부재 시간, 12시 06분부�
 12시 40분쯤, 청소 로봇 한 대가 격리실 앞을 지나갔다. 그는 고개조차 돌리지 않았다. #id:d1p6_108
 @en Around 12:40, a cleaning robot passed in front of the cell. He didn't even turn his head.
 @ja 十二時四十分ごろ、清掃ロボットが一台、隔離室の前を通り過ぎた。彼は顔も向けなかった。
-13시 15분, 다른 층의 기술자가 수조 하나를 점검하고 돌아갔다. 그때도 마찬가지였다. #id:d1p6_108b
-@en At 13:15, a technician from another floor checked one of the tanks and left. The same again.
-@ja 十三時十五分、別の階の技術者が水槽をひとつ点検して戻っていった。その時も同じだった。
+13시 15분, 다른 층의 기술자 둘이 6호 수조의 물을 빼고 돌아갔다. 그때도 그는, 고개조차 돌리지 않았다. #id:d1p6_108b
+@en At 13:15, two technicians from another floor drained the No. 6 tank and left. Even then, he didn't so much as turn his head.
+@ja 十三時十五分、別の階の技術者が二人、六号の水槽の水を抜いて戻っていった。その時も彼は、顔すら向けなかった。
 그가 보고 있는 건 그 방의 어떤 것도 아니었다. 아직 열리지 않은 문, 아직 오지 않은 사람이었다. #id:d1p6_109
 @en What he was watching wasn't anything in that room. It was a door that hadn't opened yet. Someone who hadn't come yet.
 @ja 彼が見ているのは、その部屋のどんなものでもなかった。まだ開かない扉、まだ来ない人だった。
@@ -189,9 +189,9 @@ char_warden: 열람 가능한 항목만 표시합니다. #id:d1p6_040
 화면에 뜬 기록은 대부분 검은 막대로 지워져 있었다. 이름은 R로 시작했다. 그 뒤는 지워져 있었다. 담당 기간, 3일. 사직 사유, 공란. #id:d1p6_041
 @en Most of the record on the screen had been blacked out. The name began with an R. The rest was redacted. Assignment: three days. Reason for resignation: blank.
 @ja 画面に出た記録は、ほとんどが黒い線で消されていた。名前はRで始まり、その先は消されている。担当期間、三日。辞職理由、空欄。
-지워지지 않은 건 마지막 관찰 일지의 한 줄뿐이었다. #id:d1p6_042
-@en The only thing not blacked out was a single line from the last observation log.
-@ja 消されていないのは、最後の観察日誌の一行だけだった。
+지워지지 않은 건 마지막 관찰 기록의 한 줄뿐이었다. #id:d1p6_042
+@en The only thing not blacked out was a single line from the last observation record.
+@ja 消されていないのは、最後の観察記録の一行だけだった。
 [i]표본은 나에게 아무것도 묻지 않는다. 그는 다른 누군가를 기다리고 있다.[/i] #id:d1p6_043
 @en [i]The specimen asks me nothing. He is waiting for someone else.[/i]
 @ja [i]標本は私に何も聞かない。彼は誰か別の人を待っている。[/i]
@@ -214,18 +214,18 @@ R. 나는 그 글자를 손가락으로 따라 그려 보았다. 그도 첫날�
 @en Just then, my office door opened without a knock.
 @ja その時、研究室の扉がノックもなく開いた。
 join char_graves (blank) center [animation="fade in" length="0.5"]
-char_graves (blank): 첫날 일지는 올렸나. #id:d1p6_048
-@en Have you filed your first-day log?
-@ja 初日の日誌は上げたかね。
+char_graves (blank): 첫날 기록은 올렸나. #id:d1p6_048
+@en Have you filed your first-day record?
+@ja 初日の記録は上げたかね。
 소장은 대답을 기다리지 않고, 내 어깨 너머로 모니터를 들여다보았다. 이전 담당자의 지워진 기록이 아직 떠 있었다. #id:d1p6_049
 @en The director didn't wait for an answer. He looked past my shoulder at the monitor, where my predecessor's redacted file was still open.
 @ja 所長は答えを待たず、私の肩越しにモニターを覗き込んだ。前任者の消された記録が、まだ表示されたままだった。
 char_graves (displeased): 남의 기록을 볼 시간에, 자네 표본이나 보게. #id:d1p6_050
 @en Instead of reading other people's records, look at your own specimen.
 @ja 他人の記録を見る暇があるなら、自分の標本を見たまえ。
-그는 손가락 하나로 창을 닫고, 내 일지를 열었다. 천천히, 한 줄씩. #id:d1p6_051
-@en He closed the window with one finger and opened my log. Slowly, line by line.
-@ja 彼は指一本でウィンドウを閉じ、私の日誌を開いた。ゆっくりと、一行ずつ。
+그는 손가락 하나로 창을 닫고, 내 관찰 기록을 열었다. 천천히, 한 줄씩. #id:d1p6_051
+@en He closed the window with one finger and opened my observation record. Slowly, line by line.
+@ja 彼は指一本でウィンドウを閉じ、私の観察記録を開いた。ゆっくりと、一行ずつ。
 if {research} >= 4:
 	char_graves (blank): 숫자가 좋군. 깔끔해. 이 일에 필요한 건 숫자야. 감정은 숫자가 되지 않으니까. #id:d1p6_052
 	@en Good numbers. Clean. Numbers are what this job needs. Feelings don't turn into numbers.
@@ -327,9 +327,9 @@ leave char_graves [animation="fade out" length="0.4"]
 거짓말을 하지 못하는 남자. 믿지 말라는 조언. 둘 중 하나는 틀렸다. #id:d1p6_123
 @en A man who couldn’t lie. Advice that said not to believe him. One of the two was wrong.
 @ja 嘘をつけない男。信じるなという助言。どちらかが間違っている。
-창밖의 안개가 짙어지고 있었다. 항구의 불빛이 하나둘 번지기 시작했다. #id:d1p6_073
-@en The fog outside the window was thickening. One by one, the harbour lights began to blur.
-@ja 窓の外の霧が濃くなっていた。港の灯りが、ひとつ、またひとつとにじみはじめた。
+창밖의 안개 위로, 빗방울이 하나둘 맺히기 시작했다. 항구의 불빛이 번지기 시작했다. #id:d1p6_073
+@en Above the fog outside the window, raindrops began to bead one by one. The harbour lights started to blur.
+@ja 窓の外の霧の上に、雨粒がひとつ、またひとつと結びはじめた。港の灯りがにじみはじめた。
 char_warden: 18시입니다. 담당 연구원의 근무 시간이 종료되었습니다. 수고하셨습니다. #id:d1p6_074
 @en It is 18:00. The assigned researcher's working hours have ended. Thank you for your work.
 @ja 十八時です。担当研究員の勤務時間が終了しました。お疲れさまでした。
@@ -360,9 +360,9 @@ char_warden: 변동은 모두, 담당 연구원이 말을 건넨 직후에 발�
 나는 기억을 잃었다. 그리고 세상도, 그 사흘을 잃었다. 그게 우연일 리 없다는 것만은, 이제 알 수 있었다. #id:d1p6_201
 @en I had lost my memory. And the world had lost those three days too. That much, at least, I now knew couldn't be a coincidence.
 @ja 私は記憶を失った。そして世界も、あの三日間を失っていた。それが偶然であるはずがないことだけは、もう分かった。
-단말기를 끄고, 코트를 걸쳤다. 책상 위가 평소보다 휑하다는 생각이 잠깐 들었지만, 그 이유까지 떠올리지는 못했다. #id:d1p6_079
-@en I shut down the terminal and put on my coat. For a moment the desk seemed emptier than usual, but I didn't stop to think why.
-@ja 端末を落とし、コートを羽織った。机の上がいつもより寂しい気がしたが、その理由までは思い至らなかった。
+단말기를 끄고, 코트를 걸쳤다. 무언가 하나가 빠진 것 같다는 생각이 잠깐 들었지만, 그 이유까지 떠올리지는 못했다. #id:d1p6_079
+@en I shut down the terminal and put on my coat. For a moment it felt as if something were missing, but I didn't stop to think what.
+@ja 端末を落とし、コートを羽織った。何かひとつ足りない気がしたが、その理由までは思い至らなかった。
 로비로 내려가는 엘리베이터 안, 거울에 비친 내 얼굴이 낯설었다. 하루 종일 누군가에게 보여진 얼굴이었다. #id:d1p6_080
 @en In the lift down to the lobby, the face in the mirror looked unfamiliar. It was a face that had been watched all day.
 @ja ロビーへ降りるエレベーターの中、鏡に映る自分の顔が見知らぬものに見えた。一日じゅう、誰かに見られていた顔だった。

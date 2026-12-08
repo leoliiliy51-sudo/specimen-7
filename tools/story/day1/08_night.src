@@ -178,9 +178,9 @@ do Stage.nvl_page()
 [i]오늘 {mc_she}(이)가 왔다. 나를 ‘당신’이라고 불렀다. 그거면 충분했다.[/i] #id:d1n016
 @en [i]{mc_She} came today. {mc_She} called me “you.” That alone was enough.[/i]
 @ja [i]今日、{mc_she}が来た。僕を「あなた」と呼んだ。それだけでよかった。[/i]
-[i]아침으로 탄 토스트 반쪽과 식은 커피를 억지로 넘겼다. 오른쪽 어깨만 안개에 젖어 있었다. 머리를 한 번 다시 묶었다.[/i] #id:d1p8_036
-@en [i]For breakfast {mc_she} forced down half a slice of burnt toast and cold coffee. Only {mc_his} right shoulder was damp with fog. {mc_She} retied {mc_his} hair once.[/i]
-@ja [i]朝食に焦げたトーストを半分と、冷めたコーヒーを無理に流し込んだ。右肩だけが霧に濡れていた。髪を一度結び直した。[/i]
+[i]아침으로 탄 토스트 반쪽과 식은 커피를 넘겼다. 오른쪽 어깨만 안개에 젖어 있었다. 머리핀을 한 번 다시 꽂았다.[/i] #id:d1p8_036
+@en [i]For breakfast {mc_she} had half a slice of burnt toast and cold coffee. Only {mc_his} right shoulder was damp with fog. {mc_She} pinned {mc_his} hairpin back in once.[/i]
+@ja [i]朝食に焦げたトーストを半分と、冷めたコーヒーを流し込んだ。右肩だけが霧に濡れていた。髪留めを一度挿し直した。[/i]
 [i]내가 말할 때마다, 펜을 쥔 손에 힘을 주었다. 무서웠던 것 같다. 그래도 도망치지 않았다. 그때처럼.[/i] #id:d1p8_037
 @en [i]Every time I spoke, {mc_she} gripped {mc_his} pen tighter. I think {mc_she} was afraid. Still, {mc_she} didn't run. Just like back then.[/i]
 @ja [i]僕が話すたびに、ペンを握る手に力を込めていた。怖かったのだと思う。それでも逃げなかった。あの時のように。[/i]
@@ -212,9 +212,9 @@ char_rete (smile): 제 관찰 일지입니다. {mc_ad}께서 저를 기록하시
 char_rete (smile): 다만 저는, 조금 더 일찍 시작했을 뿐입니다. #id:d1p8_042
 @en I simply started a little earlier.
 @ja ただ僕は、少しだけ早く始めただけです。
-“…이걸, 왜 여기 두었어요?” #id:d1p8_043
-@en “…Why did you leave this here?”
-@ja 「……これを、どうしてここに置いたの？」
+“…내 태블릿이 여기 있는 것도, 알고 있었어요?” #id:d1p8_043
+@en “…Did you know my tablet was here, too?”
+@ja 「……私のタブレットがここにあることも、知ってたの？」
 char_rete (blank): 두고 가신 걸 보고, 치우지 않았을 뿐입니다. #id:d1p8_044
 @en I saw that you had left it, and I simply didn't put it away.
 @ja 置いていかれたのを見て、片付けなかっただけです。
@@ -251,9 +251,9 @@ char_rete (smile): {mc_ad}만, 사탕을 주셨습니다. 그걸로 충분했습
 “내 손바닥의 흉터… 그 일지에 적힌 게, 정말이에요?” #id:d1p8_052
 @en “The scar on my palm… is what's written in there true?”
 @ja 「私の手のひらの傷……その日誌に書いてあることは、本当なの？」
-char_rete (sad): 저는 거짓을 적을 수 없습니다. 말할 수도 없습니다. {mc_ad}도, 오늘 보셨잖아요. #id:d1p8_053
-@en I cannot write a falsehood. Nor speak one. You saw that for yourself today, {mc_ad}.
-@ja 僕は偽りを書けません。口にすることもできません。{mc_ad}も、今日ご覧になったでしょう。
+char_rete (sad): 저는 거짓을 적을 수 없습니다. 말할 수도 없습니다. {mc_ad}께서도, 오늘 보시지 않았습니까. #id:d1p8_053
+@en I cannot write a falsehood. Nor speak one. Did you not see that for yourself today, {mc_ad}?
+@ja 僕は偽りを書けません。口にすることもできません。{mc_ad}も、今日ご覧になったではありませんか。
 char_rete (sad): 그 상처는, 저 때문에 생긴 것입니다. 죄송합니다. 열두 해 동안, 그 말을 하고 싶었습니다. #id:d1p8_054
 @en That wound was my fault. I'm sorry. For twelve years, I have wanted to say that.
 @ja その傷は、僕のせいでできたものです。申し訳ありません。十二年間、それを言いたかった。
@@ -318,9 +318,9 @@ char_rete (smile): 오늘 질문은 끝났지만… 하나쯤은, 대답해 드�
 	char_rete (sad): 내일 뵙겠습니다, {mc_ad}. 여덟 시 사십 분에 오시겠지요. 오늘처럼. #id:d1o058
 	@en I'll see you tomorrow, {mc_ad}. You'll come at eight forty. Like today.
 	@ja 明日お会いしましょう、{mc_ad}。八時四十分にいらっしゃるでしょう。今日のように。
-	오늘 아침 내가 관찰실 문을 연 시각. 그는 그것조차 세고 있었다. #id:d1p8_060
-	@en The time I had opened the observation-room door this morning. He had been counting even that.
-	@ja 今朝、私が観察室の扉を開けた時刻。彼はそれさえも数えていた。
+	오늘 아침 내가 엘리베이터에서 내린 시각. 그는 그것조차 세고 있었다. #id:d1p8_060
+	@en The time I had stepped out of the elevator this morning. He had been counting even that.
+	@ja 今朝、私がエレベーターを降りた時刻。彼はそれさえも数えていた。
 	비상계단은 끝없이 이어지는 것 같았다. 발소리가 콘크리트 벽에 부딪혀, 두 사람의 발소리처럼 들렸다. #id:d1p8_081
 	@en The emergency stairs seemed to go on forever. My footsteps echoed off the concrete walls until they sounded like two people's.
 	@ja 非常階段は果てしなく続いているようだった。足音がコンクリートの壁に反響して、ふたり分の足音のように聞こえた。

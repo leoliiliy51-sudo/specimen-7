@@ -118,9 +118,9 @@ if {asked} >= 3:
 	거짓말을 하는 사람의 심장은 빨라진다고 배웠다. 그의 심장은 조금도 빨라지지 않았다. #id:d1p5_016
 	@en I had been taught that a liar's heart speeds up. His did not quicken in the slightest.
 	@ja 嘘をつく人の心臓は速くなると教わった。彼の心臓は、少しも速くならなかった。
-	계약이라는 단어를 일지에 적어야 할까. 소장은 아마 웃을 것이다. 그런데 그 단어를 말할 때 그의 눈은, 조금도 웃고 있지 않았다. #id:d1p5_110
-	@en Should I put the word “contract” in the log? The director would probably laugh. But when he'd said it, his eyes hadn't been laughing in the least.
-	@ja 「契約」という言葉を日誌に書くべきだろうか。所長はきっと笑うだろう。けれど、その言葉を口にした時の彼の目は、少しも笑っていなかった。
+	계약이라는 단어를 관찰 기록에 적어야 할까. 소장은 아마 웃을 것이다. 그런데 그 단어를 말할 때 그의 눈은, 조금도 웃고 있지 않았다. #id:d1p5_110
+	@en Should I put the word “contract” in the observation record? The director would probably laugh. But when he'd said it, his eyes hadn't been laughing in the least.
+	@ja 「契約」という言葉を観察記録に書くべきだろうか。所長はきっと笑うだろう。けれど、その言葉を口にした時の彼の目は、少しも笑っていなかった。
 	jump questions
 - “왜 계속 나만 봐요?” | [if {q.stare} == 0] [else="hide"] #id:d1p5_c01
 @en “Why do you keep looking only at me?”
@@ -295,9 +295,9 @@ char_rete (smile): 다시 오셨군요. 한 시간 오십이 분 만입니다. #
 나는 대답하지 않았다. #id:d1p5_132
 @en I didn’t answer.
 @ja 私は答えなかった。
-char_rete (smile): 옆방이 조용해졌지요. #id:d1p5_142
-@en It’s gone quiet next door, hasn’t it.
-@ja 隣が静かになりましたね。
+char_rete (smile): 옆 수조가 조용해졌지요. #id:d1p5_142
+@en The tank next door has gone quiet, hasn’t it.
+@ja 隣の水槽が静かになりましたね。
 char_rete (smile): 6호는 오늘 아침에, {mc_ad}(을)를 보았습니다. 아주 오랫동안. #id:d1p5_143
 @en No. 6 looked at you this morning, {mc_ad}. For a very long time.
 @ja 六号は今朝、{mc_ad}を見ていました。とても長いあいだ。
@@ -333,9 +333,9 @@ char_warden: 바깥 덮개를 여시면, 안쪽 덮개는 자동으로 잠깁니
 @ja 手袋を外し、給食口の向こうへ手を入れて脈を測る
 	set {care_touch} = 1
 	set {affection_rete} += 2
-	급식구의 덮개를 밀어 올리자, 그는 말없이 다가와 왼쪽 손목을 그 좁은 틈에 올려놓았다. 손바닥이 위를 향하게. #id:d1p5_043
-	@en When I pushed the hatch cover up, he came over without a word and laid his left wrist in the narrow gap, palm up.
-	@ja 給食口の蓋を押し上げると、彼は黙って近づき、左の手首をその狭い隙間に置いた。手のひらを上にして。
+	급식구의 덮개를 밀어 올리자, 그는 말없이 다가와 긴 소매를 걷고, 왼쪽 손목을 그 좁은 틈에 올려놓았다. 손바닥이 위를 향하게. #id:d1p5_043
+	@en When I pushed the hatch cover up, he came over without a word, pushed back his long sleeve, and laid his left wrist in the narrow gap, palm up.
+	@ja 給食口の蓋を押し上げると、彼は黙って近づき、長い袖をまくって、左の手首をその狭い隙間に置いた。手のひらを上にして。
 	do ScreenFX.closeup("char_rete", 1.3, 0.6)
 	손가락 끝을 손목 안쪽에 댔다. 차가웠다. 사람의 살이 이렇게 차가울 수 있나 싶을 만큼. #id:d1p5_044
 	@en I pressed my fingertips to the inside of his wrist. Cold. So cold I wondered whether human skin could be.
