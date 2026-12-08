@@ -13,9 +13,9 @@
 @ja 雨。足首まで満ちた水。誰かが私の手を握っていた。その手は不思議なほど冷たくて、濡れていた。
 [i]“울지 마. 나는 괜찮아.”[/i] 소년의 목소리. 얼굴을 보려고 고개를 들면, 꿈은 언제나 거기서 끊긴다. #id:d1p2_203
 @en [i]“Don't cry. I'm all right.”[/i] A boy's voice. Whenever I lift my head to see his face, the dream always cuts off there.
-@ja [i]「泣かないで。僕は平気だよ」[/i]少年の声。顔を見ようと顔を上げると、夢はいつもそこで途切れる。
+@ja [i]「泣かないで。僕は平気だよ」[/i]少年の声。顔を見ようと見上げると、夢はいつもそこで途切れる。
 창밖은 맑았다. 다만 항구에서 올라온 안개가 7층 창문 아래까지 차올라, 도시는 하얀 바다 밑에 가라앉아 있었다. #id:d1p2_002
-@en The sky outside was clear. But the fog from the harbour had risen to just below our seventh-floor window, and the city lay sunk beneath a white sea.
+@en The sky outside was clear. But the fog from the harbour had risen to just below my seventh-floor window, and the city lay sunk beneath a white sea.
 @ja 窓の外は晴れていた。ただ、港から上がってきた霧が七階の窓の下まで満ちて、街は白い海の底に沈んでいた。
 이불 밖으로 나온 왼손이 저려 있었다. 손바닥을 펴 보니, 흉터 주위가 희미하게 붉었다. #id:d1p2_204
 @en My left hand, out from under the covers, had gone numb. When I opened it, the skin around the scar was faintly red.
@@ -26,11 +26,11 @@
 방은 조용했다. 냉장고가 낮게 울리는 소리만 들렸다. #id:d1p2_206
 @en The room was quiet. Only the low hum of the fridge.
 @ja 部屋は静かだった。冷蔵庫の低い唸りだけが聞こえた。
-회청색 커튼을 걷었다. 창밖은 맑았다. #id:d1p2_207
-@en I drew back the blue-grey curtains. The sky outside was clear.
-@ja 青灰色のカーテンを開けた。窓の外は晴れていた。
+회청색 커튼을 걷었다. 안개는 아직 창문 아래까지 차 있었다. #id:d1p2_207
+@en I drew back the blue-grey curtains. The fog still filled the air just below the window.
+@ja 青灰色のカーテンを開けた。霧はまだ、窓のすぐ下まで満ちていた。
 나는 부엌이라고 부르기도 민망한 벽 한쪽에서 토스트를 구웠다. 이사 온 지 사흘, 아직 이 토스터의 버릇을 모른다. #id:d1p2_013
-@en I made toast at the strip of wall I could hardly call a kitchen. Three days since we moved in, and I still don't know this toaster's moods.
+@en I made toast at the strip of wall I could hardly call a kitchen. Three days since I moved in, and I still don't know this toaster's moods.
 @ja 台所と呼ぶのもはばかられる壁際で、トーストを焼いた。越してきて三日、まだこのトースターの癖がわからない。
 가장자리가 새까맣게 탔다. 커피는 내리는 동안 잊어버려서 식었다. #id:d1p2_014
 @en The edges burned black. I forgot the coffee while it brewed, and it went cold.
@@ -79,7 +79,7 @@
 @ja 端末をつけて、保存しておいた募集の写真をもう一度開いた。ピントの外れた手。親指の下の傷痕。
 백 번은 본 사진이다. 손바닥의 흉터와, 화면 속의 흉터. #id:d1p2_217
 @en I’ve looked at it a hundred times. The scar on my palm, and the scar on the screen.
-@ja 百回は見た写真だ。手のひらの傷跡と、画面の中の傷跡。
+@ja 百回は見た写真だ。手のひらの傷痕と、画面の中の傷痕。
 - 우연일 거야. 흉터는 흔하니까. 사진을 닫는다 #id:d1p2_c201
 @en It's a coincidence. Scars are common. Close the photo
 @ja 偶然よ。傷痕なんてありふれてる。写真を閉じる
@@ -264,7 +264,7 @@
 @en Her fingers came away from my sleeve one at a time. Until the last one let go, I thought she would never release me.
 @ja 女の指が、私の袖から一本ずつ離れていった。最後の一本が離れるまで、彼女は私を放さないような気がした。
 경비원이 다가오자, 사람들은 말없이 길을 텄다. 등 뒤로 시선이 꽂혔다. 스무 쌍의 눈. 아니, 사진 속의 눈까지 합하면 그 두 배. #id:d1p2_090
-@en When a guard approached, the crowd silently made way. I felt their stares in my back. Twenty pairs of eyes. No, twice that, if you counted the eyes in the photos.
+@en When a guard approached, the crowd silently made way. I felt their stares on my back. Twenty pairs of eyes. No, twice that, if you counted the eyes in the photos.
 @ja 警備員が近づくと、人々は黙って道を開けた。背中に視線が突き刺さった。二十組の目。いや、写真の中の目まで数えればその倍。
 그날 아침 내내, 나는 누군가에게 보여지고 있었다. #id:d1p2_091
 @en All that morning, I was being watched by someone.

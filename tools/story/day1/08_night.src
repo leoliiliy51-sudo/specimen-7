@@ -5,9 +5,9 @@
 정문은 닫혀 있었다. 건물 옆쪽의 직원 통용문만이, 작은 초록 불빛을 깜박이고 있었다. #id:d1p8_002
 @en The main gate was shut. Only the staff door at the side of the building blinked with a small green light.
 @ja 正門は閉まっていた。建物の脇にある職員通用口だけが、小さな緑の光を点滅させていた。
-사원증을 갖다 대자, 머리 위의 스피커에서 낮은 전자음이 울렸다. #id:d1p8_003
+출입증을 갖다 대자, 머리 위의 스피커에서 낮은 전자음이 울렸다. #id:d1p8_003
 @en When I held up my keycard, a low electronic tone sounded from the speaker overhead.
-@ja 社員証をかざすと、頭上のスピーカーから低い電子音が鳴った。
+@ja 入館証をかざすと、頭上のスピーカーから低い電子音が鳴った。
 char_warden: {mc_name} 연구원. 업무 시간 외 출입입니다. #id:d1p8_004
 @en Researcher {mc_name}. This is an after-hours entry.
 @ja {mc_name}研究員。業務時間外の入館です。
@@ -116,7 +116,7 @@ do GameState.unlock_keepsake("rete_1")
 @en [i]Lemon. It was the first sour thing I had ever eaten. When I made a face, {mc_she} laughed.[/i]
 @ja [i]レモン味。酸っぱいものを食べたのは初めてだった。僕が顔をしかめると、その子は笑った。[/i]
 기억에 없는 일이다. 그런데 그 마을의 이름은, 내가 태어난 마을이었다. #id:d1n013
-@en I have no memory of it. But the name of that town was the town where I was born.
+@en I have no memory of it. But that town was the town where I was born.
 @ja 覚えのない出来事だ。けれどその村の名前は、私の生まれた村だった。
 do Stage.nvl_page()
 [i]9월 12일. 비. 그 아이가 또 왔다. 천막 뒤, 내가 묶여 있는 곳까지.[/i] #id:d1p8_025
@@ -145,9 +145,9 @@ do Stage.nvl_page()
 [i]5년 전 여름. {mc_she}(이)가 혼자 옥상에 앉아 별을 세고 있었다. 나도 건너편 옥상에서 같이 셌다. 오리온은 겨울 별자리다.[/i] #id:d1p8_072
 @en [i]Five years ago, summer. {mc_She} sat alone on a rooftop counting stars. From the rooftop across the way, I counted with {mc_her}. Orion is a winter constellation.[/i]
 @ja [i]五年前の夏。{mc_she}はひとりで屋上に座り、星を数えていた。僕も向かいの屋上で一緒に数えた。オリオンは冬の星座だ。[/i]
-[i]{mc_she}(은)는 “연구원이 되고 싶어. 아무도 못 고치는 병을 고치는.” 이라고 말했다. 나는 그 말을 백 번 적었다.[/i] #id:d1p8_073
+[i]{mc_she}(은)는 “연구원이 되고 싶어. 아무도 못 고치는 병을 고치는.”라고 말했다. 나는 그 말을 백 번 적었다.[/i] #id:d1p8_073
 @en [i]{mc_She} said, “I want to be a researcher. One who cures what no one else can.” I wrote it down a hundred times.[/i]
-@ja [i]{mc_she}は「研究員になりたい。誰にも治せない病気を治せる」と言った。僕はその言葉を百回書いた。[/i]
+@ja [i]{mc_she}は「研究員になりたい。誰にも治せない病気を治せる研究員に」と言った。僕はその言葉を百回書いた。[/i]
 혼자 옥상에서 별을 세던 밤. 그건, 분명히 내가 기억하는 밤이었다. #id:d1p8_074
 @en The night I counted stars alone on the rooftop. That one, I definitely remembered.
 @ja ひとり屋上で星を数えた夜。それは、確かに私が覚えている夜だった。
@@ -214,7 +214,7 @@ char_rete (smile): 다만 저는, 조금 더 일찍 시작했을 뿐입니다. #
 @ja ただ僕は、少しだけ早く始めただけです。
 “…이걸, 왜 여기 두었어요?” #id:d1p8_043
 @en “…Why did you leave this here?”
-@ja 「……これを、どうしてここに置いたんですか」
+@ja 「……これを、どうしてここに置いたの？」
 char_rete (blank): 두고 가신 걸 보고, 치우지 않았을 뿐입니다. #id:d1p8_044
 @en I saw that you had left it, and I simply didn't put it away.
 @ja 置いていかれたのを見て、片付けなかっただけです。
@@ -281,7 +281,7 @@ char_rete (sad): 그 상처는, 저 때문에 생긴 것입니다. 죄송합니�
 @ja 一歩下がる
 	set {suspicion} += 1
 	내 발이 뒤로 물러나는 만큼, 그의 손이 유리를 따라 미끄러졌다. 닿지 않는 거리를 확인하듯이. #id:d1p8_079
-	@en As far as my foot drew back, his hand slid along the glass after me. As if measuring the distance he couldn't reach.
+	@en As I drew my foot back, his hand slid along the glass after me. As if measuring the distance he couldn't reach.
 	@ja 私の足が後ろへ下がった分だけ、彼の手がガラスを伝って滑った。届かない距離を確かめるように。
 	char_rete (sad): 괜찮습니다. 열두 해를 기다렸습니다. 한 걸음쯤은, 얼마든지 기다릴 수 있습니다. #id:d1p8_080
 	@en It's all right. I've waited twelve years. One step, I can wait for as long as it takes.
@@ -362,7 +362,7 @@ char_warden: 표본 7호는, 여전히 같은 자리에 서 있습니다. #id:d1
 @ja 目を開けると、窓の外はまだ暗かった。左の手のひらの傷が、誰かがたった今握って離したように温かかった。
 십이 년 만에 처음으로, 그 사흘 가운데 단 일 초가 내게 돌아와 있었다. #id:d1p8_204
 @en For the first time in twelve years, one single second of those three days had come back to me.
-@ja 十二年ぶりに初めて、あの三日間のうちのたった一秒が、私のもとへ戻っていた。
+@ja 十二年ぶりに、あの三日間のうちのたった一秒が、私のもとへ戻っていた。
 label journal_night
 다시 잠들 수는 없을 것 같았다. 책상 스탠드를 켜고, 서랍 맨 안쪽에서 공책 한 권을 꺼냈다. #id:d1p8_300
 @en I didn't think I'd sleep again. I switched on the desk lamp and took a notebook from the very back of the drawer.
@@ -391,11 +391,11 @@ do Journal.open(1)
 @ja 今日、いちばん長く残ったもの——
 - 유리 너머의 손. 내 것과 같은 자리에 있던 흉터. #id:d1p8_c53
 @en The hand behind the glass. The scar in the same place as mine.
-@ja ガラスの向こうの手。私と同じ場所にあった傷跡。
+@ja ガラスの向こうの手。私と同じ場所にあった傷痕。
 	do Journal.write("kept", "d1p8_c53")
 - 레몬 사탕의 신맛. #id:d1p8_c54
-@en The sourness of a lemon drop.
-@ja レモンキャンディの酸っぱさ。
+@en The sourness of a lemon sweet.
+@ja レモン飴の酸っぱさ。
 	do Journal.write("kept", "d1p8_c54")
 - 세스의 회중시계. 바늘 하나가 뒤로 걸었다. #id:d1p8_c55
 @en Seth’s pocket watch. One of its hands walked backwards.

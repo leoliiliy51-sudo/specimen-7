@@ -18,7 +18,7 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 @ja 地下二階から上がってくると、窓の外の曇った光さえまぶしかった。しばらく私は椅子に座ったまま、何もしなかった。
 손바닥을 펴 보았다. 흉터는 늘 그렇듯 희미했다. 그런데 오늘따라, 그 자리가 내 것이 아닌 것처럼 낯설었다. #id:d1p6_003
 @en I opened my palm. The scar was as faint as ever. But today, of all days, that spot felt foreign, as if it weren't mine.
-@ja 手のひらを開いてみた。傷跡はいつものように薄かった。なのに今日に限って、そこが自分のものではないように見知らぬものに思えた。
+@ja 手のひらを開いてみた。傷痕はいつものように薄かった。なのに今日に限って、そこが自分のものではないように見えた。
 연구실로 돌아와 단말기에 첫 관찰 일지를 열었다. 오늘 무엇을 적을까. #id:d1o035
 @en Back in my office, I opened my first observation log on the terminal. What should I write today?
 @ja 研究室に戻り、端末で最初の観察日誌を開いた。今日は何を書こう。
@@ -94,7 +94,7 @@ char_warden: 일지를 임시 저장했습니다. 표본의 오늘 생체 요약
 @ja 今日の日付の行だけが違っていた。脈拍の欄のひとつが、赤く表示されていた。
 char_warden: 기준 범위 이탈. 석 달 만의 첫 기록입니다. #id:d1p6_107
 @en Out of reference range. The first such entry in three months.
-@ja 基準範囲を逸脱。三か月ぶりの初めての記録です。
+@ja 基準範囲を逸脱。三か月で初めての記録です。
 일지를 저장하고, 오늘 세션의 영상 기록을 열었다. 관찰 일지에는 영상 검토 소견을 함께 첨부해야 한다. #id:d1p6_014
 @en I saved the log and opened the video record of today's session. Observation logs were supposed to include notes from a review of the footage.
 @ja 日誌を保存し、今日のセッションの映像記録を開いた。観察日誌には、映像確認の所見を添えなければならない。
@@ -250,9 +250,9 @@ if {reported_cure} == 1:
 	“…심박 기록은 첨부해 두었습니다.” #id:d1p6_058
 	@en “…I’ve attached the heart-rate record.”
 	@ja 「……心拍の記録は添付してあります」
-	char_graves (displeased): 세 번째 규칙을 벌써 잊었나. 표본의 말을 믿지 말 것. #id:d1p6_059
-	@en Have you already forgotten the third rule? Do not believe what the specimen says.
-	@ja もう三つ目の規則を忘れたのかね。標本の言葉を信じないこと。
+	char_graves (displeased): 내 조언을 벌써 잊었나. 표본의 말을 믿지 말 것. #id:d1p6_059
+	@en Have you already forgotten my advice? Do not believe what the specimen says.
+	@ja もう私の助言を忘れたのかね。標本の言葉を信じないこと。
 	그는 내 대답을 기다리지 않고, 직접 그 줄을 지웠다. 커서가 빈자리에서 깜박였다. #id:d1p6_060
 	@en Without waiting for my answer, he deleted the line himself. The cursor blinked in the empty space.
 	@ja 彼は私の返事を待たず、自らその行を消した。カーソルが空いた場所で点滅していた。
@@ -283,9 +283,9 @@ char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 �
 	소장이 문 앞에서 멈췄다. 한참 뒤에야 대답이 돌아왔다. #id:d1p6_063
 	@en The director stopped at the door. The answer came only after a long pause.
 	@ja 所長は扉の前で立ち止まった。しばらくしてから、ようやく答えが返ってきた。
-	char_graves (blank): 그는 두 번째 규칙을 어겼네. 표본에게 자기 이름을 말했지. #id:d1p6_064
-	@en He broke the second rule. He told the specimen his name.
-	@ja 彼は二つ目の規則を破った。標本に自分の名前を言ったのだ。
+	char_graves (blank): 그는 첫 번째 규칙을 어겼네. 표본에게 자기 이름을 말했지. #id:d1p6_064
+	@en He broke the first rule. He told the specimen his name.
+	@ja 彼は一つ目の規則を破った。標本に自分の名前を言ったのだ。
 	“그래서… 어떻게 됐는데요?” #id:d1p6_065
 	@en “And… what happened?”
 	@ja 「それで……どうなったんですか？」
@@ -324,9 +324,9 @@ leave char_graves [animation="fade out" length="0.4"]
 그 병을 낫게 하는 방법도 압니다. 그 목소리가, 지워진 줄보다도 선명하게 남아 있었다. #id:d1p6_122
 @en I also know how to cure it. That voice remained clearer than any deleted line.
 @ja あの病を治す方法も、知っています。その声が、消された行よりもはっきりと残っていた。
-거짓말을 하지 못하는 남자. 믿지 말라는 규칙. 둘 중 하나는 틀렸다. #id:d1p6_123
-@en A man who couldn’t lie. A rule that said not to believe him. One of the two was wrong.
-@ja 嘘をつけない男。信じるなという規則。どちらかが間違っている。
+거짓말을 하지 못하는 남자. 믿지 말라는 조언. 둘 중 하나는 틀렸다. #id:d1p6_123
+@en A man who couldn’t lie. Advice that said not to believe him. One of the two was wrong.
+@ja 嘘をつけない男。信じるなという助言。どちらかが間違っている。
 창밖의 안개가 짙어지고 있었다. 항구의 불빛이 하나둘 번지기 시작했다. #id:d1p6_073
 @en The fog outside the window was thickening. One by one, the harbour lights began to blur.
 @ja 窓の外の霧が濃くなっていた。港の灯りが、ひとつ、またひとつとにじみはじめた。
@@ -349,7 +349,7 @@ char_warden: 변동은 모두, 담당 연구원이 말을 건넨 직후에 발�
 @en Before leaving, there was one thing I wanted to check. I logged into the public database of the municipal archive.
 @ja 退勤する前に、ひとつだけ確かめたかった。市立記録保管所の公開データベースに接続した。
 검색창에 고향 마을의 이름을 넣었다. 그리고 그 여름의 날짜를. 열 살의 내가, 사흘 동안 사라졌던 날들. #id:d1p6_117
-@en I typed the name of my home village into the search bar. Then the dates of that summer. The days I'd vanished for three days, at ten years old.
+@en I typed the name of my home village into the search bar. Then the dates of that summer. The days I'd vanished, at ten years old.
 @ja 検索欄に故郷の村の名前を入れた。それから、あの夏の日付を。十歳の私が、三日間いなくなっていた日々。
 결과는 금방 떴다. 그 주의 기상 기록, 마을 회보, 주민 출입 기록. 모두 멀쩡했다. 그 사흘만 빼고. #id:d1p6_118
 @en The results came up at once. That week's weather records, the village bulletin, the residents' entry log. All intact. Except for those three days.

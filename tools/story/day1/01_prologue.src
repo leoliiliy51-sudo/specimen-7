@@ -132,7 +132,7 @@ do Stage.nvl_page()
 @ja 私の名前だった。あの人に名前を告げたことなど、一度もない。
 정신을 차렸을 때, 나는 집 앞 계단에 앉아 있었다. 다만 왼손의 오래된 흉터가, 열이 난 것처럼 뜨거웠다. #id:d1p1_210
 @en When I came back to myself, I was sitting on the steps outside my flat. Only the old scar on my left hand burned, as if with fever.
-@ja 我に返ると、私はアパートの前の階段に座っていた。ただ左手の古い傷痕だけが、熱を持ったように熱かった。
+@ja 我に返ると、私はアパートの前の階段に座っていた。ただ左手の古い傷痕だけが、熱を持ったように疼いていた。
 do Stage.nvl_page()
 그리고 어느 아침, 천막은 사라져 있었다. 트레일러도, 오르골 소리도. #id:d1p1_015
 @en And one morning, the tent was gone. The trailer, too, and the music box.
@@ -238,7 +238,7 @@ do Stage.nvl_page()
 @en When I opened the door, the room was already prepared. One bed, a small desk, a little potted plant on the sill.
 @ja ドアを開けると、部屋はすでに整えられていた。ベッドがひとつ、小さな机、窓辺の小さな鉢植え。
 책상 서랍에는 내가 쓰는 브랜드의 연필이 새것으로 한 다스 들어 있었다. 나는 그 이름을 서류 어디에도 적은 적이 없다. #id:d1p1_219
-@en In the desk drawer was a dozen new pencils of the brand I use. I had never written that name on any form.
+@en In the desk drawer were a dozen new pencils of the brand I use. I had never written that name on any form.
 @ja 机の引き出しには、私が使っている銘柄の鉛筆が新品で一ダース入っていた。その名前を書類のどこにも書いたことはない。
 커튼은 옅은 회청색이었다. 내가 제일 좋아하는 색이었다. 그 색을 누구에게 말한 적은 없었다. #id:d1p1_052
 @en The curtains were a pale blue-grey. My favourite colour. I had never told anyone that.

@@ -16,7 +16,7 @@
 @ja ロビーの壁の一面で、大型スクリーンが朝のニュースを流していた。音は消され、字幕だけが流れていく。
 [i]애쉬포드 시, ‘쇼의 열병’ 아동 환자 312명으로 늘어. 원인 여전히 불명.[/i] #id:d1p3_102
 @en [i]Ashford: ‘Show Fever’ cases among children rise to 312. Cause still unknown.[/i]
-@ja [i]アッシュフォード市、「ショーの熱病」の児童患者312人に増加。原因はいまだ不明。[/i]
+@ja [i]アッシュフォード市、「一座の熱病」の児童患者312人に増加。原因はいまだ不明。[/i]
 화면이 바뀌고, 석 달 전 부두 공터를 찍은 흐릿한 영상이 나왔다. 보랏빛 천막. 줄을 선 사람들. #id:d1p3_103
 @en The picture changed to blurry footage of the dockside lot three months ago. The violet tent. People standing in line.
 @ja 画面が切り替わり、三か月前の埠頭の空き地を映したぼやけた映像が流れた。紫色の天幕。列をなす人々。
@@ -120,7 +120,7 @@ char_graves (blank): 그 이상의 이유는, 없나. #id:d1p3_126
 @ja 「……」
 공고에 실린 흐릿한 사진 한 장. 그 손의 엄지 아래에, 내 왼손과 똑같은 흉터가 있었다. #id:d1p3_201
 @en The one blurred photo in the job notice. Under the thumb of that hand was a scar exactly like the one on my left hand.
-@ja 募集に載っていた、ぼやけた写真が一枚。その手の親指の下に、私の左手と同じ傷跡があった。
+@ja 募集に載っていた、ぼやけた写真が一枚。その手の親指の下に、私の左手と同じ傷痕があった。
 char_graves (blank): 그렇군. 사흘을 넘기면, 7호에 관한 건 전부 보여 주지. 자네가 보고 싶은 것까지. #id:d1p3_128
 @en I see. Last past three days, and I'll show you everything about No. 7. Even what you want to see.
 @ja そうか。三日を越えたら、七号のことはすべて見せてやろう。君が見たいものまでな。
