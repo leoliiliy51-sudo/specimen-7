@@ -266,15 +266,21 @@ leave char_rete [animation="fade out" length="0.5"]
 샌드위치는 반쯤 남겼다. 오후의 측정이 기다리고 있었다. #id:d1p5_117
 @en I left half the sandwich. The afternoon check was waiting.
 @ja サンドイッチは半分残した。午後の測定が待っていた。
-지하 2층으로 돌아가는 길, 수조들 사이를 지나며 처음으로 이름표를 하나하나 읽었다. 학명, 채집일, 보존액의 농도. #id:d1p5_128
-@en On the way back down to B2, walking between the tanks, I read their labels one by one for the first time. Scientific names, collection dates, preservative concentrations.
-@ja 地下二階へ戻る途中、水槽の間を歩きながら、初めて名札をひとつずつ読んだ。学名、採集日、保存液の濃度。
-격리실 바로 옆의 수조 하나만 비어 있었다. 이름표에는 숫자만 적혀 있었다. No. 6. 그 아래에 작은 글씨로, 폐기. #id:d1p5_129
-@en Only one tank, right beside the cell, was empty. Its label held nothing but a number. No. 6. Beneath it, in small letters: Disposed.
-@ja 隔離室のすぐ隣の水槽ひとつだけが空だった。名札には数字だけが書かれていた。No. 6。その下に小さな字で、廃棄。
-6이 있었다면, 1부터 5도 있었을 것이다. 그리고 7은, 아직 폐기되지 않았다. 죽지 않으니까. #id:d1p5_130
-@en If there had been a 6, there had been a 1 through 5 as well. And 7 had not been disposed of yet. Because he didn't die.
-@ja 6があったなら、1から5もあったはずだ。そして7は、まだ廃棄されていない。死なないから。
+지하 2층으로 돌아가는 길, 아침에 지나쳤던 수조들의 번호판을 하나하나 세었다. 1호, 2호, 3호, 4호, 5호. #id:d1p5_128
+@en On the way back down to B2, I counted the plates on the tanks I had passed that morning, one by one. No. 1, No. 2, No. 3, No. 4, No. 5.
+@ja 地下二階へ戻る途中、朝に通り過ぎた水槽の番号札をひとつずつ数えた。一号、二号、三号、四号、五号。
+6호 수조가 비어 있었다. 물은 빠져 있었고, 유리 안쪽에 무언가 긁고 간 자국만 남아 있었다. 번호판 아래에 새 줄이 덧붙어 있었다. 폐기 · 12:07. #id:d1p5_129
+@en The No. 6 tank was empty. The water had been drained, and all that was left were scratch marks on the inside of the glass. A new line had been added beneath the plate. Disposed · 12:07.
+@ja 六号の水槽が空になっていた。水は抜かれ、ガラスの内側に何かが引っ掻いた跡だけが残っていた。番号札の下に、新しい一行が書き足されていた。廃棄・12:07。
+아침에 몸을 돌렸던 그것. 빛 쪽으로, 내 쪽으로. 그리고 열두 시 칠 분, 나는 지상 1층에서 점심을 먹고 있었다. #id:d1p5_130
+@en The thing that had turned that morning. Toward the light. Toward me. And at seven past twelve, I had been eating lunch on the ground floor.
+@ja 朝、身を翻したあれ。光の方へ。私の方へ。そして十二時七分、私は地上一階で昼食をとっていた。
+char_warden: 6호 표본은 정오 무렵 생체 활동이 정지되었습니다. 외상은 없습니다. #id:d1p5_140
+@en Specimen No. 6 ceased all vital activity at around noon. There were no external injuries.
+@ja 六号標本は正午ごろ、生体活動を停止しました。外傷はありません。
+char_warden: 마지막 기록 영상에서 6호는, 7호 격리실 쪽 벽에 몸을 붙이고 있었습니다. #id:d1p5_141
+@en In its final recorded footage, No. 6 was pressed against the wall on the side of No. 7’s cell.
+@ja 最後の記録映像で、六号は七号の隔離室側の壁に身を寄せていました。
 [background arg="res://assets/bg/bg_lab_day.webp" fade="0.8" wait="true"]
 오후 두 시. 지하 2층은 여전히 차갑고 밝았다. 시간이 흐른다는 걸 알려 주는 건, 단말기의 숫자뿐이었다. #id:d1p5_037
 @en Two p.m. B2 was as cold and bright as before. Only the numbers on my terminal said that time had passed.
@@ -289,6 +295,18 @@ char_rete (smile): 다시 오셨군요. 한 시간 오십이 분 만입니다. #
 나는 대답하지 않았다. #id:d1p5_132
 @en I didn’t answer.
 @ja 私は答えなかった。
+char_rete (smile): 옆방이 조용해졌지요. #id:d1p5_142
+@en It’s gone quiet next door, hasn’t it.
+@ja 隣が静かになりましたね。
+char_rete (smile): 6호는 오늘 아침에, {mc_ad}(을)를 보았습니다. 아주 오랫동안. #id:d1p5_143
+@en No. 6 looked at you this morning, {mc_ad}. For a very long time.
+@ja 六号は今朝、{mc_ad}を見ていました。とても長いあいだ。
+char_rete (smile): 이제는 보지 않습니다. #id:d1p5_144
+@en It doesn’t anymore.
+@ja もう見ていません。
+그는 거짓말을 하지 못한다. 그리고 그는, 무엇 때문인지는 말하지 않았다. #id:d1p5_145
+@en He could not lie. And he had not said why.
+@ja 彼は嘘をつけない。そして彼は、何のせいなのかを言わなかった。
 char_warden: 오후 생체 측정. 프로토콜에 따라 담당 연구원의 수기 맥박 확인이 필요합니다. 급식구를 이용해 주십시오. #id:d1p5_039
 @en Afternoon biometric check. Protocol requires a manual pulse reading by the assigned researcher. Please use the feeding hatch.
 @ja 午後の生体測定。プロトコルに従い、担当研究員による手動での脈拍確認が必要です。給食口をご利用ください。
