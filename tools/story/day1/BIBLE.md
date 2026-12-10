@@ -231,3 +231,10 @@ other gendered words for the MC (woman, ma'am, 여자 연구원…).
 - End of Day 1 (Part 8, after the dream): the MC writes her own journal at the desk in 707. Separate from the institute's observation records. The player picks each line; refusing leaves a scribbled-out line.
 - Stored in Dialogic vars journal.d1_rete / d1_kept / d1_dream / d1_note = chosen choice id, or "x" if left unwritten. Rereadable from the quick menu (일지).
 - Hook: the drawer has "only one key — at least, I believed so". Later Rete turns out to have been reading the journal and can quote it back (cannot lie, so he admits it if asked). A scribbled-out line is something he asks about: "왜 적지 않으셨어요?"
+
+## REVISION 5 — Rete's yandere side, more open (author asked: "조금 더 노골적으로")
+- Predecessor (new question q.pred): he came at dawn on day 3 and sat in "her" chair; Rete told him the truth — it's {mc_ad}'s seat. Claw marks on the armrest. He never came back.
+- Pen: the MC leaves her pen on the tray at noon; at night it's beside the tablet, bitten. Rete asks to keep it.
+- Smell: at night Rete smells Seth's clock oil and Graves's cologne (Graves put a hand on her left shoulder in Part 6, ~4 s). Smile drops; promise: whoever takes anything from her, he takes it back — "as I did with No. 6". (He has now admitted No. 6.)
+- Leaving (end of Part 5): "If you don't come back — I will come and find you." He hasn't left the cell in three months, and he can't lie.
+- Day 1 ending: B2-07 messages her terminal after she locks the journal: "You put it in the drawer. There's only one key, isn't there." The drawer is still locked; the key is in her hand. (How he knows: open for Day 2+.)

@@ -82,6 +82,7 @@ variables={
 "fever": 0,
 "how_long": 0,
 "hurt": 0,
+"pred": 0,
 "sleep": 0,
 "song": 0,
 "stare": 0

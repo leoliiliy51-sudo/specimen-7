@@ -217,9 +217,9 @@ join char_graves (blank) center [animation="fade in" length="0.5"]
 char_graves (blank): 첫날 기록은 올렸나. #id:d1p6_048
 @en Have you filed your first-day record?
 @ja 初日の記録は上げたかね。
-소장은 대답을 기다리지 않고, 내 어깨 너머로 모니터를 들여다보았다. 이전 담당자의 지워진 기록이 아직 떠 있었다. #id:d1p6_049
-@en The director didn't wait for an answer. He looked past my shoulder at the monitor, where my predecessor's redacted file was still open.
-@ja 所長は答えを待たず、私の肩越しにモニターを覗き込んだ。前任者の消された記録が、まだ表示されたままだった。
+소장은 대답을 기다리지 않고, 내 왼쪽 어깨에 손을 얹은 채 모니터를 들여다보았다. 이전 담당자의 지워진 기록이 아직 떠 있었다. #id:d1p6_049
+@en The director didn't wait for an answer. With a hand on my left shoulder, he looked at the monitor, where my predecessor's redacted file was still open.
+@ja 所長は返事を待たずに、私の左肩に手を置いたまま、モニターを覗き込んだ。前任者の消された記録が、まだ表示されていた。
 char_graves (displeased): 남의 기록을 볼 시간에, 자네 표본이나 보게. #id:d1p6_050
 @en Instead of reading other people's records, look at your own specimen.
 @ja 他人の記録を見る暇があるなら、自分の標本を見たまえ。

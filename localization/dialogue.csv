@@ -612,7 +612,7 @@ Text/d1p6_110/text,"권한이 없다. 그 말이 오늘따라 유난히 길게 �
 Text/d1p6_111/text,"R. 나는 그 글자를 손가락으로 따라 그려 보았다. 그도 첫날에는 이 연구실에 앉아, 같은 영상을 보았을까.",R. I traced the letter with my finger. Had he too sat in this office on his first day and watched the same footage?,R。私はその文字を指でなぞってみた。彼も初日にはこの研究室に座って、同じ映像を見たのだろうか。
 Text/d1p6_047/text,"그때, 연구실 문이 노크도 없이 열렸다.","Just then, my office door opened without a knock.",その時、研究室の扉がノックもなく開いた。
 Text/d1p6_048/text,첫날 기록은 올렸나.,Have you filed your first-day record?,初日の記録は上げたかね。
-Text/d1p6_049/text,"소장은 대답을 기다리지 않고, 내 어깨 너머로 모니터를 들여다보았다. 이전 담당자의 지워진 기록이 아직 떠 있었다.","The director didn't wait for an answer. He looked past my shoulder at the monitor, where my predecessor's redacted file was still open.",所長は答えを待たず、私の肩越しにモニターを覗き込んだ。前任者の消された記録が、まだ表示されたままだった。
+Text/d1p6_049/text,"소장은 대답을 기다리지 않고, 내 왼쪽 어깨에 손을 얹은 채 모니터를 들여다보았다. 이전 담당자의 지워진 기록이 아직 떠 있었다.","The director didn't wait for an answer. With a hand on my left shoulder, he looked at the monitor, where my predecessor's redacted file was still open.",所長は返事を待たずに、私の左肩に手を置いたまま、モニターを覗き込んだ。前任者の消された記録が、まだ表示されていた。
 Text/d1p6_050/text,"남의 기록을 볼 시간에, 자네 표본이나 보게.","Instead of reading other people's records, look at your own specimen.",他人の記録を見る暇があるなら、自分の標本を見たまえ。
 Text/d1p6_051/text,"그는 손가락 하나로 창을 닫고, 내 관찰 기록을 열었다. 천천히, 한 줄씩.","He closed the window with one finger and opened my observation record. Slowly, line by line.",彼は指一本でウィンドウを閉じ、私の観察記録を開いた。ゆっくりと、一行ずつ。
 Text/d1p6_052/text,숫자가 좋군. 깔끔해. 이 일에 필요한 건 숫자야. 감정은 숫자가 되지 않으니까.,Good numbers. Clean. Numbers are what this job needs. Feelings don't turn into numbers.,数字がいいな。きれいだ。この仕事に必要なのは数字だよ。感情は数字にならんからな。
@@ -847,11 +847,22 @@ Text/d1p8_043/text,"“…내 태블릿이 여기 있는 것도, 알고 있었�
 Text/d1p8_044/text,"두고 가신 걸 보고, 치우지 않았을 뿐입니다.","I saw that you had left it, and I simply didn't put it away.",置いていかれたのを見て、片付けなかっただけです。
 Text/d1p8_045/text,"그리고 제 일지를, 그 옆에 두었습니다. {mc_ad}(이)가 돌아오실 테니까.",And I set my journal beside it. Because you would come back.,そして僕の日誌を、その隣に置きました。{mc_ad}は戻っていらっしゃるはずでしたから。
 Text/d1p8_046/text,"거짓말을 못 하는 입이, 담담하게 말했다.",The mouth that could not lie said it calmly.,嘘をつけない口が、淡々と言った。
+Text/d1p8_310/text,"태블릿 옆에는, 낮에 식판과 함께 넣었다가 돌려받지 못한 내 볼펜이 놓여 있었다. 끝이 조금 눌려 있었다. 이로 문 것처럼.","Beside the tablet lay my pen, the one I’d sent in with the tray at noon and never got back. Its end was slightly dented. As if it had been bitten.",タブレットの横には、昼にトレーと一緒に入れたまま返ってこなかった私のボールペンが置かれていた。端が少しへこんでいた。歯で噛んだように。
+Text/d1p8_311/text,그건… 돌려 드리지 않아도 되겠습니까. 하나쯤은.,That one… may I keep it? Just one thing.,それは……お返ししなくても、よろしいでしょうか。ひとつくらいは。
 Text/d1p8_047/text,"천장의 스피커에서, 낮은 전자음이 끼어들었다.",A low electronic tone cut in from the ceiling speaker.,天井のスピーカーから、低い電子音が割り込んだ。
 Text/d1p8_048/text,알림. 표본 7호의 심박수가 분당 41회에서 118회로 상승했습니다.,Notice. Specimen No. 7's heart rate has risen from 41 to 118 beats per minute.,通知。標本七号の心拍数が毎分四十一回から百十八回に上昇しました。
 Text/d1p8_049/text,원인 불명. 계속 기록합니다.,Cause unknown. Continuing to record.,原因不明。記録を続けます。
 Text/d1p8_050/text,…기계는 눈치가 없군요.,…Machines have no tact.,……機械は気が利きませんね。
 Text/d1p8_051/text,"그가 처음으로, 내 시선을 피했다. 유리에 닿은 손끝이, 아주 조금 오므라들었다.","For the first time, he looked away from me. His fingertips against the glass curled in, just slightly.",彼が初めて、私から目を逸らした。ガラスに触れた指先が、ほんの少しだけ丸まった。
+Text/d1p8_312/text,"그가 유리에 이마를 댔다. 그리고 천천히, 숨을 들이쉬었다.","He rested his forehead against the glass. Then, slowly, he breathed in.",彼がガラスに額をつけた。そしてゆっくりと、息を吸い込んだ。
+Text/d1p8_313/text,"…시계 기름 냄새가 납니다. 오래된 태엽 냄새. 그 사람 곁에, 한참 서 계셨군요.",…You smell of clock oil. Old clockwork. You stood beside that man for quite a while.,……時計油の匂いがします。古いぜんまいの匂い。あの男のそばに、しばらく立っていらしたんですね。
+Text/d1p8_314/text,"퇴근길에 세스를 만난 일은, 아무에게도 말하지 않았다.",I hadn’t told anyone about meeting Seth on my way out.,帰り道でセスに会ったことは、誰にも話していなかった。
+Text/d1p8_315/text,"그리고 왼쪽 어깨에서는, 소장님의 향수가. 사 초쯤이었겠지요.","And on your left shoulder, the director’s cologne. About four seconds, I would think.",それから左肩には、所長の香水が。四秒ほどでしょうか。
+Text/d1p8_316/text,"웃음이 지워졌다. 아침에 본 그 긴 미소가, 처음부터 없었던 것처럼.",The smile was gone. As if that long smile I’d seen in the morning had never been there at all.,笑みが消えた。朝に見たあの長い微笑みが、初めからなかったかのように。
+Text/d1p8_317/text,"{mc_ad}. 저는 거짓말을 하지 못합니다. 그러니 이건, 약속으로 들어 주세요.","{mc_Ad}. I cannot lie. So please, hear this as a promise.",{mc_ad}。僕は嘘をつけません。ですからこれは、約束として聞いてください。
+Text/d1p8_318/text,"누구든 {mc_ad}에게서 무언가를 가져가려 한다면, 저는 그걸 되찾아 오겠습니다. 어떤 방법으로든. 6호에게 그랬듯이.","If anyone tries to take anything from you, {mc_ad}, I will take it back. By whatever means. As I did with No. 6.",誰であれ{mc_ad}から何かを奪おうとするなら、僕はそれを取り戻します。どんな方法でも。六号のときのように。
+Text/d1p8_319/text,"유리에 닿은 그의 손가락 끝이, 하얗게 질릴 만큼 눌려 있었다.",His fingertips were pressed against the glass so hard they had gone white.,ガラスに触れた彼の指先が、白くなるほど押しつけられていた。
+Text/d1p8_320/text,"…놀라게 해 드렸군요. 다음에는, 그 사람들 곁에 조금만 멀리 서 주세요.","…I’ve frightened you. Next time, please stand just a little further from them.",……驚かせてしまいましたね。次は、あの人たちから少しだけ離れて立ってください。
 Text/d1p8_083/text,"“…왜 나예요? 그날, 마을에는 다른 아이들도 있었을 텐데.”",“…Why me? There must have been other children in the village that day.”,「……どうして私なの？ あの日、村にはほかの子どもたちもいたはずなのに」
 Text/d1p8_084/text,다른 아이들은 돌을 던졌습니다.,The other children threw stones.,ほかの子どもたちは、石を投げました。
 Text/d1p8_085/text,"{mc_ad}만, 사탕을 주셨습니다. 그걸로 충분했습니다. 지금도, 앞으로도.","Only you gave me a sweet. That was enough. It still is, and it always will be.",{mc_ad}だけが、飴をくださいました。それで十分でした。今も、これからも。
@@ -913,3 +924,6 @@ Choice/d1p8_c62/text,그 노래의 마지막 음을 기억해 낼 것.,Remember 
 Choice/d1p8_c63/text,(아무것도 적지 않는다),(Write nothing),（何も書かない）
 Text/d1p8_306/text,"펜을 내려놓았을 때, 창밖이 희미하게 밝아 오고 있었다.","By the time I put the pen down, the sky outside the window was beginning to pale.",ペンを置いたとき、窓の外がうっすらと白み始めていた。
 Text/d1p8_307/text,"공책을 서랍에 넣고 잠갔다. 열쇠는 하나뿐이었다. 적어도, 나는 그렇게 믿고 있었다.","I put the notebook in the drawer and locked it. There was only one key. At least, that was what I believed.",ノートを引き出しにしまい、鍵をかけた。鍵はひとつきりだった。少なくとも、私はそう信じていた。
+Text/d1p8_321/text,"불을 끄고 누웠을 때, 손목 단말기가 한 번 떨렸다.","When I’d turned out the light and lain down, my wrist terminal buzzed once.",明かりを消して横になったとき、手首の端末が一度震えた。
+Text/d1p8_322/text,"[i]B2-07: 서랍에 넣으셨군요. 열쇠는 하나뿐이지요. 잘 자요, {mc_ad}.[/i]","[i]B2-07: You put it in the drawer. There’s only one key, isn’t there. Sleep well, {mc_ad}.[/i]",[i]B2-07：引き出しにしまわれたのですね。鍵はひとつきりでしょう。おやすみなさい、{mc_ad}。[/i]
+Text/d1p8_323/text,"일어나 서랍을 당겨 보았다. 잠겨 있었다. 열쇠는, 내 손안에 있었다.",I got up and pulled at the drawer. It was locked. The key was in my hand.,起き上がって引き出しを引いてみた。鍵はかかっていた。鍵は、私の手の中にあった。

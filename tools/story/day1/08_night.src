@@ -224,6 +224,12 @@ char_rete (blank): 그리고 제 일지를, 그 옆에 두었습니다. {mc_ad}(
 거짓말을 못 하는 입이, 담담하게 말했다. #id:d1p8_046
 @en The mouth that could not lie said it calmly.
 @ja 嘘をつけない口が、淡々と言った。
+태블릿 옆에는, 낮에 식판과 함께 넣었다가 돌려받지 못한 내 볼펜이 놓여 있었다. 끝이 조금 눌려 있었다. 이로 문 것처럼. #id:d1p8_310
+@en Beside the tablet lay my pen, the one I’d sent in with the tray at noon and never got back. Its end was slightly dented. As if it had been bitten.
+@ja タブレットの横には、昼にトレーと一緒に入れたまま返ってこなかった私のボールペンが置かれていた。端が少しへこんでいた。歯で噛んだように。
+char_rete (blush): 그건… 돌려 드리지 않아도 되겠습니까. 하나쯤은. #id:d1p8_311
+@en That one… may I keep it? Just one thing.
+@ja それは……お返ししなくても、よろしいでしょうか。ひとつくらいは。
 천장의 스피커에서, 낮은 전자음이 끼어들었다. #id:d1p8_047
 @en A low electronic tone cut in from the ceiling speaker.
 @ja 天井のスピーカーから、低い電子音が割り込んだ。
@@ -239,6 +245,33 @@ char_rete (blush): …기계는 눈치가 없군요. #id:d1p8_050
 그가 처음으로, 내 시선을 피했다. 유리에 닿은 손끝이, 아주 조금 오므라들었다. #id:d1p8_051
 @en For the first time, he looked away from me. His fingertips against the glass curled in, just slightly.
 @ja 彼が初めて、私から目を逸らした。ガラスに触れた指先が、ほんの少しだけ丸まった。
+그가 유리에 이마를 댔다. 그리고 천천히, 숨을 들이쉬었다. #id:d1p8_312
+@en He rested his forehead against the glass. Then, slowly, he breathed in.
+@ja 彼がガラスに額をつけた。そしてゆっくりと、息を吸い込んだ。
+char_rete (blank): …시계 기름 냄새가 납니다. 오래된 태엽 냄새. 그 사람 곁에, 한참 서 계셨군요. #id:d1p8_313
+@en …You smell of clock oil. Old clockwork. You stood beside that man for quite a while.
+@ja ……時計油の匂いがします。古いぜんまいの匂い。あの男のそばに、しばらく立っていらしたんですね。
+퇴근길에 세스를 만난 일은, 아무에게도 말하지 않았다. #id:d1p8_314
+@en I hadn’t told anyone about meeting Seth on my way out.
+@ja 帰り道でセスに会ったことは、誰にも話していなかった。
+char_rete (blank): 그리고 왼쪽 어깨에서는, 소장님의 향수가. 사 초쯤이었겠지요. #id:d1p8_315
+@en And on your left shoulder, the director’s cologne. About four seconds, I would think.
+@ja それから左肩には、所長の香水が。四秒ほどでしょうか。
+웃음이 지워졌다. 아침에 본 그 긴 미소가, 처음부터 없었던 것처럼. #id:d1p8_316
+@en The smile was gone. As if that long smile I’d seen in the morning had never been there at all.
+@ja 笑みが消えた。朝に見たあの長い微笑みが、初めからなかったかのように。
+char_rete (eerie): {mc_ad}. 저는 거짓말을 하지 못합니다. 그러니 이건, 약속으로 들어 주세요. #id:d1p8_317
+@en {mc_Ad}. I cannot lie. So please, hear this as a promise.
+@ja {mc_ad}。僕は嘘をつけません。ですからこれは、約束として聞いてください。
+char_rete (eerie): 누구든 {mc_ad}에게서 무언가를 가져가려 한다면, 저는 그걸 되찾아 오겠습니다. 어떤 방법으로든. 6호에게 그랬듯이. #id:d1p8_318
+@en If anyone tries to take anything from you, {mc_ad}, I will take it back. By whatever means. As I did with No. 6.
+@ja 誰であれ{mc_ad}から何かを奪おうとするなら、僕はそれを取り戻します。どんな方法でも。六号のときのように。
+유리에 닿은 그의 손가락 끝이, 하얗게 질릴 만큼 눌려 있었다. #id:d1p8_319
+@en His fingertips were pressed against the glass so hard they had gone white.
+@ja ガラスに触れた彼の指先が、白くなるほど押しつけられていた。
+char_rete (smile): …놀라게 해 드렸군요. 다음에는, 그 사람들 곁에 조금만 멀리 서 주세요. #id:d1p8_320
+@en …I’ve frightened you. Next time, please stand just a little further from them.
+@ja ……驚かせてしまいましたね。次は、あの人たちから少しだけ離れて立ってください。
 “…왜 나예요? 그날, 마을에는 다른 아이들도 있었을 텐데.” #id:d1p8_083
 @en “…Why me? There must have been other children in the village that day.”
 @ja 「……どうして私なの？ あの日、村にはほかの子どもたちもいたはずなのに」
@@ -446,6 +479,15 @@ do Journal.close()
 공책을 서랍에 넣고 잠갔다. 열쇠는 하나뿐이었다. 적어도, 나는 그렇게 믿고 있었다. #id:d1p8_307
 @en I put the notebook in the drawer and locked it. There was only one key. At least, that was what I believed.
 @ja ノートを引き出しにしまい、鍵をかけた。鍵はひとつきりだった。少なくとも、私はそう信じていた。
+불을 끄고 누웠을 때, 손목 단말기가 한 번 떨렸다. #id:d1p8_321
+@en When I’d turned out the light and lain down, my wrist terminal buzzed once.
+@ja 明かりを消して横になったとき、手首の端末が一度震えた。
+[i]B2-07: 서랍에 넣으셨군요. 열쇠는 하나뿐이지요. 잘 자요, {mc_ad}.[/i] #id:d1p8_322
+@en [i]B2-07: You put it in the drawer. There’s only one key, isn’t there. Sleep well, {mc_ad}.[/i]
+@ja [i]B2-07：引き出しにしまわれたのですね。鍵はひとつきりでしょう。おやすみなさい、{mc_ad}。[/i]
+일어나 서랍을 당겨 보았다. 잠겨 있었다. 열쇠는, 내 손안에 있었다. #id:d1p8_323
+@en I got up and pulled at the drawer. It was locked. The key was in my hand.
+@ja 起き上がって引き出しを引いてみた。鍵はかかっていた。鍵は、私の手の中にあった。
 [background arg="" fade="1.0" wait="true"]
 do Stage.end_card(1)
 [end_timeline]
