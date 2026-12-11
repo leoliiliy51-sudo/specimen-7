@@ -33,7 +33,7 @@ char_seth: 오, 당신이 새 담당자로군요, {mc_seth}. 연구소의 새 �
 char_seth (grin): 기억해 주시다니 영광이에요! 마지막 밤, 맨 뒷줄에 계셨죠? 우산도 없이, 혼자서. #id:d1p7_008
 @en I'm honoured you remember! The last night, back row, wasn't it? No umbrella. All alone.
 @ja 覚えていてくださるなんて光栄です！最終日の夜、いちばん後ろの列にいらっしゃいましたよね？傘もささずに、おひとりで。
-그날 객석에는 수백 명이 있었다. 무대 위에서 뒷줄의 얼굴까지 보였을 리가 없다. #id:d1p7_009
+그날 객석에는 수백 명이 있었다. 무대 위에서 맨 뒷줄의 얼굴까지 보였을 리 없었다. #id:d1p7_009
 @en There had been hundreds in the audience that day. He couldn't have seen faces in the back row from the stage.
 @ja あの日の客席には何百人もいた。舞台の上から後ろの列の顔まで見えたはずがない。
 게이트 옆의 경비원은 고개도 들지 않았다. 출입증도 없는 남자가, 보안 구역 한가운데 서 있는데도. #id:d1p7_010
@@ -54,7 +54,7 @@ char_seth (sly): 게다가 저는 후원자니까요. 이 연구소의 지하에
 char_seth (sly): 고향 강가의 비 냄새는 아직 기억나요? 볕 좋은 여름이었는데, 사흘 내내 비가 왔었죠. #id:d1o041
 @en Do you still remember the smell of rain by the river back home? Such a sunny summer, and yet it rained for three days straight.
 @ja 故郷の川辺の雨の匂いは、まだ覚えていますか？よく晴れた夏だったのに、三日間ずっと雨でしたね。
-고향 이야기를 한 적은 없다. 사흘이라는 말도. #id:d1o042
+고향 이야기를 꺼낸 적은 없었다. 사흘이라는 말도. #id:d1o042
 @en I had never mentioned home. Or three days.
 @ja 故郷の話などしていない。三日という言葉も。
 “…제 고향을 어떻게 아세요?” #id:d1p7_015
@@ -103,9 +103,9 @@ char_seth (smile): 별것 아니에요. 꿀이랑, 약초 조금. 그게 전부�
 이번에는 분명히 보았다. 맨 아래에 매달린 은색 시계의 바늘이, 한 칸 뒤로 물러났다. #id:d1p7_025
 @en This time I saw it clearly. The hand of the silver watch hanging lowest stepped back one mark.
 @ja 今度ははっきり見た。いちばん下に吊るされた銀の時計の針が、一目盛り後ろへ下がった。
-병 속의 붉은빛이, 어째서인지 지하 2층의 공기를 떠올리게 했다. 차갑고, 무언가를 기다리는 냄새. #id:d1p7_026
-@en Somehow the red glow in the bottle reminded me of the air on B2. Cold, with the smell of something waiting.
-@ja 瓶の中の赤い光が、なぜか地下二階の空気を思い出させた。冷たくて、何かを待っている匂い。
+병 속의 붉은빛에서, 지하 2층의 공기가 떠올랐다. 차갑고, 무언가를 기다리는 냄새. #id:d1p7_026
+@en The red glow in the bottle brought back the air on B2. Cold, with the smell of something waiting.
+@ja 瓶の中の赤い光から、地下二階の空気が思い出された。冷たく、何かを待っている匂い。
 - 병을 받는다 #id:d1p7_c01
 @en Take the bottle
 @ja 瓶を受け取る
@@ -133,7 +133,7 @@ char_seth (smile): 별것 아니에요. 꿀이랑, 약초 조금. 그게 전부�
 	@en That's all right. Everyone says that at first.
 	@ja 構いませんよ。皆さん、最初はそうおっしゃいますから。
 	그는 병을 다시 안주머니에 넣었다. 연미복 안쪽에서, 유리끼리 부딪히는 소리가 났다. 여러 개였다. #id:d1p7_033
-	@en He tucked the bottle back into his inner pocket. Inside his coat, glass clinked against glass. There were many.
+	@en He tucked the bottle back into his inner pocket. Inside his tailcoat, glass clinked against glass. There were many.
 	@ja 彼は瓶を内ポケットに戻した。燕尾服の内側で、ガラス同士がぶつかる音がした。いくつもあった。
 char_seth (sly): 그나저나, 7호는 잘 지내던가요? #id:d1p7_034
 @en By the way, how is Number Seven keeping?
@@ -227,9 +227,9 @@ leave --All-- [animation="fade out" length="0.5"]
 [i]기적의 비약쇼 — 무엇이든, 낫게 해 드립니다.[/i] #id:d1p7_052
 @en [i]The Miracle Elixir Show — We Cure Anything.[/i]
 @ja [i]奇跡の霊薬ショー――どんな病も、治してみせます。[/i]
-포스터 속 단장의 얼굴만은, 이상할 만큼 젖지 않고 선명했다. #id:d1p7_053
-@en Only the director's face on the poster was strangely dry and sharp.
-@ja ポスターの座長の顔だけが、妙に濡れずにくっきりとしていた。
+포스터 속 단장의 얼굴만, 젖지 않은 채 선명했다. #id:d1p7_053
+@en Only the director's face on the poster stayed dry and sharp.
+@ja ポスターの座長の顔だけが、濡れずにくっきりとしていた。
 석 달 전 그 밤이 떠올랐다. 보랏빛 천막 아래, 단장이 모자 속에서 유리병을 끝도 없이 꺼내던 무대. #id:d1p7_095
 @en I remembered that night three months ago. Under the violet tent, the director on stage pulling bottle after bottle from his hat without end.
 @ja 三か月前のあの夜を思い出した。紫の天幕の下、座長が帽子から果てしなくガラス瓶を取り出していた舞台。
@@ -261,10 +261,10 @@ leave --All-- [animation="fade out" length="0.5"]
 “또 굶었죠? 얼굴이 종잇장이야.” #id:d1p7_203
 @en “You skipped dinner again, didn't you? You're white as paper.”
 @ja 「また食べてないでしょう？顔が紙みたいに白いよ」
-아주머니는 내 대답도 듣지 않고 부엌 쪽 벽에 냄비를 내려놓았다. 감자와 양파를 오래 끓인 냄새가 났다. #id:d1p7_204
-@en She set the pot down by the kitchen wall without waiting for an answer. It smelled of potatoes and onions simmered a long time.
-@ja おばさんは私の返事も待たずに、台所の壁際に鍋を置いた。じゃがいもと玉ねぎを長く煮込んだ匂いがした。
-“지하에서 일한다면서요. 거기 사람들, 오래 못 버틴대. 그 남자가 쳐다보지도 않는다고.” #id:d1p7_205
+아주머니는 내 대답도 듣지 않고 부엌 조리대에 냄비를 내려놓았다. 감자와 양파를 오래 끓인 냄새가 났다. #id:d1p7_204
+@en She set the pot down on the kitchen counter without waiting for my answer. It smelled of potatoes and onions simmered a long time.
+@ja おばさんは私の返事も待たずに、台所の調理台に鍋を置いた。じゃがいもと玉ねぎを長く煮込んだ匂いがした。
+“지하에서 일한다면서요. 거기 들어간 사람들, 오래 못 버틴대요. 그 남자가 눈길 한 번을 안 준다고.” #id:d1p7_205
 @en “They say you work in the basement. Folks down there never last, they say. That man won't even look at them.”
 @ja 「地下で働いてるんだって？あそこの人たち、長く続かないって。あの男が見向きもしないからって」
 나는 대답하지 않았다. #id:d1p7_206
@@ -312,8 +312,8 @@ leave --All-- [animation="fade out" length="0.5"]
 @en The melody of six rising notes and one that sinks a half step would not stop in my head. At its end, I smelled rain again.
 @ja 六つの音が上がり、ひとつが半音沈む旋律が、頭の中で止まらなかった。その終わりで、また雨の匂いがした。
 왼손 바닥의 오래된 흉터를, 나도 모르게 엄지로 문질렀다. #id:d1p7_069
-@en Without thinking, I rubbed the old scar on my left palm with my thumb. A scar I couldn't remember getting.
-@ja 左の手のひらの古い傷痕を、知らず知らず親指でこすっていた。いつできたのか思い出せない傷痕。
+@en Without thinking, I rubbed the old scar on my left palm with my thumb.
+@ja 左の手のひらの古い傷痕を、知らず知らず親指でこすっていた。
 사흘. 세스가 말한 사흘. 그리고 유리 너머에서 본, 같은 자리에 흉터가 있던 손. #id:d1p7_212
 @en Three days. Seth's three days. And the hand I'd seen beyond the glass, with a scar in the same place.
 @ja 三日間。セスの言った三日間。そしてガラスの向こうで見た、同じ場所に傷のある手。
@@ -326,15 +326,15 @@ leave --All-- [animation="fade out" length="0.5"]
 묻고 싶은 것은 산더미였다. 나를 아느냐고. 그 여름에 무슨 일이 있었느냐고. 오늘은 묻지 않았다. #id:d1p7_076
 @en There were mountains of things I wanted to ask. Whether he knew me. What happened that summer. Today I didn’t ask.
 @ja 訊きたいことは山ほどあった。私を知っているのか。あの夏に何があったのか。今日は訊かなかった。
-“내일은 물어볼 거야.” 혼잣말을 하고 가방을 열었을 때, 관찰용 태블릿이 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
+“내일은 물어볼 거야.” 혼잣말을 하고 가방을 열었을 때, 관찰용 태블릿이 없다는 걸 알았다. 관찰실에 두고 왔다. #id:d1o050
 @en “Tomorrow I'll ask.” I said it to no one and opened my bag, and found my observation tablet was gone. I had left it in the observation room.
 @ja 「明日は聞く」とひとりごちて鞄を開けたとき、観察用のタブレットがないことに気づいた。観察室に置いてきたのだ。
 오늘의 관찰 기록, 바이탈 그래프, 내가 남긴 메모가 전부 그 안에 있었다. 연구소 밖으로 반출해선 안 되는 자료. #id:d1p7_077
 @en Today's observation records, the vital-sign graphs, every note I had made, all of it was on there. Data that must never leave the institute.
 @ja 今日の観察記録、バイタルのグラフ、私の残したメモが全部その中にあった。研究所の外へ持ち出してはならない資料。
-그리고 연구소 안에 두고 와서도 안 되는 것이었다. 그의 바로 앞에는. #id:d1p7_078
-@en And something that must never be left lying in the institute either. Not right in front of him.
-@ja そして研究所の中に置いてきてもいけないものだった。彼のすぐ目の前には。
+그리고 그의 바로 앞에 두고 와서는, 더더욱 안 되는 것이었다. #id:d1p7_078
+@en And still less should it be left right in front of him.
+@ja ましてや、彼のすぐ目の前に置いてくるなど、なおさらだった。
 밤에는 관찰실에 들어가지 말 것. 소장의 목소리가 떠올랐다. #id:d1o051
 @en Never enter the observation room at night. The director's voice came back to me.
 @ja 夜は観察室に入らないこと。所長の声がよみがえった。

@@ -38,9 +38,9 @@ char_warden: 판단은 연구원의 권한입니다. 저는 기록할 뿐입니�
 불 꺼진 로비를 지났다. 저녁에 그 남자가 서 있던 자리에는, 젖은 발자국 하나 남아 있지 않았다. #id:d1p8_013
 @en I crossed the darkened lobby. Where that man had stood this evening, there wasn't a single wet footprint.
 @ja 明かりの消えたロビーを抜けた。夕方にあの男が立っていた場所には、濡れた足跡ひとつ残っていなかった。
-엘리베이터가 내려가는 동안, 층수 표시가 B1에서 B2로 바뀌기까지 유난히 길게 느껴졌다. #id:d1p8_014
-@en On the way down, the floor display seemed to take an unusually long time to change from B1 to B2.
-@ja エレベーターの階数表示がB1からB2に変わるまでが、やけに長く感じられた。
+층수 표시가 B1에서 B2로 바뀌기까지가, 유난히 길었다. #id:d1p8_014
+@en The floor display took an unusually long time to change from B1 to B2.
+@ja 階数表示がB1からB2に変わるまでが、やけに長かった。
 문이 열리자, 붉은 빛이 쏟아져 들어왔다. #id:d1p8_015
 @en When the doors opened, red light poured in.
 @ja 扉が開くと、赤い光がなだれ込んできた。
@@ -72,9 +72,9 @@ char_warden: 덧붙여, 연구원이 퇴근한 18시 2분부터 22시 51분까�
 char_warden: 필기입니다. 카메라 각도상 내용은 판독할 수 없었습니다. #id:d1p8_070
 @en Writing. The content could not be read from the camera's angle.
 @ja 筆記です。カメラの角度上、内容は判読できませんでした。
-내 태블릿은 급식구 옆에 놓여 있었다. 그리고 그 옆에, 낯선 공책이 한 권 있었다. 이 건물에서 종이를 보는 건 처음이었다. #id:d1o053
-@en My tablet lay beside the feeding hatch. And next to it was a notebook I didn't recognise. The first paper I had seen anywhere in this building.
-@ja 私のタブレットは給食口の横に置いてあった。そしてその隣に、見知らぬノートが一冊あった。この建物で紙を見るのは初めてだった。
+태블릿은 급식구 옆 선반에 있었다. 그 옆에 낯선 공책이 한 권. 이 건물에서 종이를 본 건 처음이었다. #id:d1o053
+@en My tablet was on the shelf beside the feeding hatch. Next to it lay a notebook I didn't recognise. The first paper I had seen anywhere in this building.
+@ja タブレットは給食口の横の棚にあった。その隣に、見知らぬノートが一冊。この建物で紙を見るのは初めてだった。
 급식구의 안쪽 덮개는 유리 안에서만 열린다. 이쪽 선반에 무언가를 내놓을 수 있는 건, 유리 안쪽의 그뿐이다. #id:d1p8_018
 @en The hatch's inner cover opens only from behind the glass. The only one who could set something out on this side was him.
 @ja 給食口の内側の蓋は、ガラスの内側からしか開かない。こちらの棚に何かを出せるのは、ガラスの内側にいる彼だけだ。
@@ -168,9 +168,9 @@ do Stage.nvl_page()
 [i]그래서, 나를 이곳에 두었다.[/i] #id:d1p8_034
 @en [i]So I put myself here.[/i]
 @ja [i]だから、僕は自分をここに置いた。[/i]
-한 줄 아래에는 숫자들이 빼곡했다. 하루에 하나씩 그은 선. 나는 그 선을 세지 않았다. #id:d1p8_035
+그 아래로는 빗금이 빼곡했다. 하루에 하나씩 그은 선. 나는 그 선을 세지 않았다. #id:d1p8_035
 @en Below that line the page was crowded with tally marks, one stroke a day. I didn’t count them.
-@ja その下には、短い線がびっしりと並んでいた。一日に一本ずつ引いた線。私はその線を数えなかった。
+@ja その下には斜線がびっしりと並んでいた。一日に一本ずつ引いた線。私はその線を数えなかった。
 do Stage.nvl_page()
 마지막 장은 오늘 날짜였다. #id:d1n015
 @en The last page was dated today.
@@ -224,9 +224,9 @@ char_rete (blank): 그리고 제 일지를, 그 옆에 두었습니다. {mc_ad}(
 거짓말을 못 하는 입이, 담담하게 말했다. #id:d1p8_046
 @en The mouth that could not lie said it calmly.
 @ja 嘘をつけない口が、淡々と言った。
-그러고 보니 공책 아래에, 아침에 식판과 함께 넣었다가 돌려받지 못한 내 볼펜이 있었다. 끝이 조금 눌려 있었다. 이로 문 것처럼. #id:d1p8_310
-@en Under the notebook, I now saw, lay my pen, the one I’d sent in with the tray that morning and never got back. Its end was slightly dented. As if it had been bitten.
-@ja そういえばノートの下に、朝トレーと一緒に入れたまま返ってこなかった私のボールペンがあった。端が少しへこんでいた。歯で噛んだように。
+그제야 공책 아래의 볼펜이 눈에 들어왔다. 아침에 식판과 함께 넣었다가, 돌려받지 못한 내 볼펜. 끝이 눌려 있었다. 이로 문 것처럼. #id:d1p8_310
+@en Only then did I notice the pen under the notebook. My pen, the one I'd sent in with the tray that morning and never got back. Its end was dented. As if it had been bitten.
+@ja そのとき初めて、ノートの下のボールペンが目に入った。朝トレーと一緒に入れたまま、返ってこなかった私のボールペン。端がへこんでいた。歯で噛んだように。
 char_rete (blush): 그건… 돌려 드리지 않아도 되겠습니까. 하나쯤은. #id:d1p8_311
 @en That one… may I keep it? Just one thing.
 @ja それは……お返ししなくても、よろしいでしょうか。ひとつくらいは。
@@ -242,7 +242,7 @@ char_warden: 원인 불명. 계속 기록합니다. #id:d1p8_049
 char_rete (blush): …기계는 눈치가 없군요. #id:d1p8_050
 @en …Machines have no tact.
 @ja ……機械は気が利きませんね。
-그가 처음으로, 내 시선을 피했다. 유리에 닿은 손끝이, 아주 조금 오므라들었다. #id:d1p8_051
+그가 처음으로, 내 시선을 피했다. 유리에 닿은 손끝이 조금 오므라들었다. #id:d1p8_051
 @en For the first time, he looked away from me. His fingertips against the glass curled in, just slightly.
 @ja 彼が初めて、私から目を逸らした。ガラスに触れた指先が、ほんの少しだけ丸まった。
 그가 유리에 이마를 댔다. 그리고 천천히, 숨을 들이쉬었다. #id:d1p8_312
@@ -263,13 +263,13 @@ char_rete (blank): 그리고 왼쪽 어깨에서는, 소장님의 향수가. 사
 char_rete (eerie): {mc_ad}. 저는 거짓말을 하지 못합니다. 그러니 이건, 약속으로 들어 주세요. #id:d1p8_317
 @en {mc_Ad}. I cannot lie. So please, hear this as a promise.
 @ja {mc_ad}。僕は嘘をつけません。ですからこれは、約束として聞いてください。
-char_rete (eerie): 누구든 {mc_ad}에게서 무언가를 가져가려 한다면, 저는 그걸 되찾아 오겠습니다. 어떤 방법으로든. 6호에게 그랬듯이. #id:d1p8_318
-@en If anyone tries to take anything from you, {mc_ad}, I will take it back. By whatever means. As I did with No. 6.
-@ja 誰であれ{mc_ad}から何かを奪おうとするなら、僕はそれを取り戻します。どんな方法でも。六号のときのように。
+char_rete (eerie): 누구든 {mc_ad}에게서 무언가를 가져가려 하면, 저는 되찾아 오겠습니다. 어떤 방법을 써서라도. {mc_ad}(을)를 너무 오래 본 6호에게, 그랬듯이. #id:d1p8_318
+@en If anyone tries to take anything from you, {mc_ad}, I will take it back. By whatever means it takes. As I did with No. 6, which looked at you for too long.
+@ja 誰であれ{mc_ad}から何かを奪おうとするなら、僕は取り戻します。どんな手を使ってでも。{mc_ad}を長く見すぎた、六号にそうしたように。
 유리에 닿은 그의 손가락 끝이, 하얗게 질릴 만큼 눌려 있었다. #id:d1p8_319
 @en His fingertips were pressed against the glass so hard they had gone white.
 @ja ガラスに触れた彼の指先が、白くなるほど押しつけられていた。
-char_rete (smile): …놀라게 해 드렸군요. 다음에는, 그 사람들 곁에 조금만 멀리 서 주세요. #id:d1p8_320
+char_rete (smile): …놀라게 해 드렸군요. 다음에는 그 사람들에게서, 조금만 떨어져 서 주세요. #id:d1p8_320
 @en …I’ve frightened you. Next time, please stand just a little further from them.
 @ja ……驚かせてしまいましたね。次は、あの人たちから少しだけ離れて立ってください。
 “…왜 나예요? 그날, 마을에는 다른 아이들도 있었을 텐데.” #id:d1p8_083
@@ -290,9 +290,9 @@ char_rete (sad): 저는 거짓을 적을 수 없습니다. 말할 수도 없습�
 char_rete (sad): 그 상처는, 저 때문에 생긴 것입니다. 죄송합니다. 열두 해 동안, 그 말을 하고 싶었습니다. #id:d1p8_054
 @en That wound was my fault. I'm sorry. For twelve years, I have wanted to say that.
 @ja その傷は、僕のせいでできたものです。申し訳ありません。十二年間、ずっとそれを申し上げたかったのです。
-그의 목소리가 아주 조금 갈라졌다. 흉터가 다시 욱신거렸다. 기억은 없는데, 몸이 먼저 무언가를 알아보고 있었다. #id:d1p8_055
-@en His voice cracked, just a little. The scar throbbed again. I had no memory of it, yet my body seemed to recognise something before I did.
-@ja 彼の声がほんの少しかすれた。傷痕がまたずきんとした。記憶はないのに、体のほうが先に何かに気づいていた。
+그의 목소리가 갈라졌다. 흉터가 다시 욱신거렸다. 기억은 없는데, 몸이 먼저 알아보고 있었다. #id:d1p8_055
+@en His voice cracked. The scar throbbed again. I had no memory of it, but my body recognised it first.
+@ja 彼の声がかすれた。傷痕がまたずきんと疼いた。記憶はないのに、体のほうが先に気づいていた。
 - 흉터가 있는 손바닥을, 유리에 가만히 갖다 댄다 #id:d1p8_c03
 @en Quietly press my scarred palm against the glass
 @ja 傷のある手のひらを、そっとガラスに当てる
@@ -306,9 +306,9 @@ char_rete (sad): 그 상처는, 저 때문에 생긴 것입니다. 죄송합니�
 	char_warden: 표본 7호의 심박수, 분당 131회. #id:d1p8_077
 	@en Specimen No. 7's heart rate: 131 beats per minute.
 	@ja 標本七号の心拍数、毎分百三十一回。
-	그는 아무 말 없이 눈을 감았다. 오늘 하루 동안 처음 보는, 그의 감긴 눈이었다. #id:d1p8_078
-	@en Instead of answering, he closed his eyes. The first time all day I had seen them closed.
-	@ja 彼は答える代わりに、目を閉じた。今日一日で初めて見る、彼の閉じた目だった。
+	그는 말없이 눈을 감았다. 그가 눈을 감는 걸, 오늘 처음 보았다. #id:d1p8_078
+	@en He closed his eyes without a word. It was the first time all day I had seen him close them.
+	@ja 彼は黙って目を閉じた。彼が目を閉じるのを見たのは、今日が初めてだった。
 - 한 걸음 물러선다 #id:d1p8_c04
 @en Take a step back
 @ja 一歩下がる
@@ -354,7 +354,7 @@ char_rete (smile): 오늘 질문은 끝났지만… 하나쯤은, 대답해 드�
 	오늘 아침 내가 엘리베이터에서 내린 시각. 그는 그것조차 세고 있었다. #id:d1p8_060
 	@en The time I had stepped out of the lift this morning. He had been counting even that.
 	@ja 今朝、私がエレベーターを降りた時刻。彼はそれさえも数えていた。
-	비상계단은 끝없이 이어지는 것 같았다. 발소리가 콘크리트 벽에 부딪혀, 두 사람의 발소리처럼 들렸다. #id:d1p8_081
+	비상계단은 끝이 없을 것 같았다. 콘크리트 벽에 부딪힌 발소리가, 두 사람 몫으로 울렸다. #id:d1p8_081
 	@en The emergency stairs seemed to go on forever. My footsteps echoed off the concrete walls until they sounded like two people's.
 	@ja 非常階段は果てしなく続いているようだった。足音がコンクリートの壁に反響して、ふたり分の足音のように聞こえた。
 leave --All-- [animation="fade out" length="1.0"]
@@ -368,9 +368,9 @@ char_warden: 퇴실을 기록했습니다. 안녕히 가십시오, {mc_name} 연
 char_warden: 표본 7호는, 여전히 같은 자리에 서 있습니다. #id:d1p8_063
 @en Specimen No. 7 is still standing in the same place.
 @ja 標本七号は、まだ同じ場所に立っています。
-빗속에서 왼손을 펼쳐 보았다. 오래된 흉터 위로 빗물이 고였다. 레몬 사탕의 신맛이, 혀끝에 맴도는 것 같았다. #id:d1p8_064
-@en In the rain I opened my left hand. Rainwater pooled over the old scar. For a moment I almost tasted the sourness of a lemon sweet.
-@ja 雨の中で左手を開いてみた。古い傷痕の上に雨水がたまった。レモン飴の酸っぱさが、舌先に残っているような気がした。
+빗속에서 왼손을 펼쳐 보았다. 오래된 흉터 위로 빗물이 고였다. 혀끝에, 레몬 사탕의 신맛이 돌았다. #id:d1p8_064
+@en In the rain I opened my left hand. Rainwater pooled over the old scar. The sourness of a lemon sweet spread across my tongue.
+@ja 雨の中で左手を開いてみた。古い傷痕の上に雨水がたまった。舌先に、レモン飴の酸っぱさが広がった。
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
 집에 돌아왔을 때는 새벽 한 시가 넘어 있었다. 젖은 코트를 벗을 기운도 없이, 그대로 침대에 쓰러졌다. #id:d1p8_086
 @en By the time I got home it was past one in the morning. Too tired even to take off my wet coat, I collapsed onto the bed.
@@ -445,9 +445,9 @@ do Journal.open(1)
 @en The dream went one step further. A small bloodied hand would not let go of mine.
 @ja 夢が一歩先へ進んだ。血まみれの小さな手が、私の手を離さなかった。
 	do Journal.write("dream", "d1p8_c57")
-- 소년이 이름을 말하려 했다. 조금만 더 있었다면, 들을 수 있었다. #id:d1p8_c58
-@en The boy tried to say a name. A little longer, and I would have heard it.
-@ja 少年が名前を言おうとした。もう少しだけいられたら、聞こえたはずだった。
+- 소년이 이름을 말하려 했다. 조금만 더 잤다면, 들었을 것이다. #id:d1p8_c58
+@en The boy tried to say a name. Had I slept a little longer, I would have heard it.
+@ja 少年が名前を言おうとした。もう少し眠っていたら、聞こえたはずだ。
 	do Journal.write("dream", "d1p8_c58")
 - (꿈 이야기는 적지 않는다) #id:d1p8_c59
 @en (Leave the dream out)

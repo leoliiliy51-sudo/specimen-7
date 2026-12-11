@@ -32,14 +32,14 @@ do Stage.nvl(true)
 사각, 사각. #id:d1n001
 @en Scritch, scritch.
 @ja カリ、カリ。
-어둠 속에서 연필이 종이를 긁는 소리가 난다. 아주 천천히, 한 글자도 틀리지 않으려는 것처럼. #id:d1n002
+어둠 속에서 연필이 종이를 긁는다. 느리게. 한 글자도 틀려서는 안 된다는 듯이. #id:d1n002
 @en In the dark, a pencil scrapes across paper. Very slowly, as if it must not get a single letter wrong.
 @ja 暗闇の中で、鉛筆が紙を引っかく音がする。とてもゆっくりと、一文字も間違えまいとするように。
 do ScreenFX.glitch(0.7, 0.6)
 [i]2XXX년 10월 3일. 맑음.[/i] #id:d1n003
 @en [i]October 3rd, 2XXX. Clear.[/i]
 @ja [i]2XXX年10月3日。晴れ。[/i]
-[i]창문은 없지만, 오늘은 맑다는 것을 안다. 위층 사람들의 발소리가 가볍다.[/i] #id:d1p1_001
+[i]창문은 없다. 그래도 오늘이 맑다는 건 안다. 위층의 발소리가 가볍다.[/i] #id:d1p1_001
 @en [i]There is no window, but I know it is clear today. The footsteps upstairs are light.[/i]
 @ja [i]窓はないけれど、今日が晴れだとわかる。上の階の足音が軽い。[/i]
 [i]4,383일째.[/i] #id:d1p1_002
@@ -48,7 +48,7 @@ do ScreenFX.glitch(0.7, 0.6)
 [i]새벽에 머리를 빗었다. 손톱을 깎았다. 유리를 닦았다. 안쪽에서 닿는 곳까지만.[/i] #id:d1p1_003
 @en [i]At dawn I combed my hair. I cut my nails. I wiped the glass, as far as I can reach from the inside.[/i]
 @ja [i]明け方に髪をとかした。爪を切った。ガラスを拭いた。内側から届くところまで。[/i]
-[i]처음 할 말은 정해 두었다. 나는 거짓말을 할 수 없으니, 말은 잘 골라야 한다.[/i] #id:d1p1_004
+[i]첫마디는 정해 두었다. 나는 거짓말을 하지 못한다. 그러니 말을 골라야 한다.[/i] #id:d1p1_004
 @en [i]I have decided on the first thing I will say. I cannot lie, so I must choose my words with care.[/i]
 @ja [i]最初に言う言葉は決めてある。僕は嘘がつけないから、言葉はよく選ばなければならない。[/i]
 do Stage.nvl_page()
@@ -58,21 +58,21 @@ do Stage.nvl_page()
 [i]{mc_she}(이)가 서게 될 자리를 생각했다. 유리 앞, 바닥의 노란 선에서 한 걸음 뒤.[/i] #id:d1p1_032
 @en [i]I thought about where {mc_she} will stand. In front of the glass, one step behind the yellow line on the floor.[/i]
 @ja [i]{mc_she}が立つ場所を考えた。ガラスの前、床の黄色い線から一歩うしろ。[/i]
-[i]사람들은 모두 그 자리에 선다. 그 이상 다가오는 사람은 없었다.[/i] #id:d1p1_033
+[i]사람들은 모두 거기에 선다. 그보다 가까이 오는 사람은 없다.[/i] #id:d1p1_033
 @en [i]Everyone stands there. No one has ever come closer.[/i]
 @ja [i]みんなそこに立つ。それ以上近づいた人はいなかった。[/i]
 [i]그러니 나는 그 정면에 서 있을 것이다. {mc_she}(이)가 고개를 들면, 맨 처음 보는 것이 나이도록.[/i] #id:d1p1_034
 @en [i]So I will stand directly opposite that spot. So that when {mc_she} lifts {mc_his} head, the first thing {mc_she} sees is me.[/i]
 @ja [i]だから僕はその真正面に立っていよう。{mc_she}が顔を上げたとき、最初に見るのが僕であるように。[/i]
-[i]{mc_she}(은)는 아침을 거르는 버릇이 있다. 오늘은 무언가 먹고 왔으면 좋겠다.[/i] #id:d1p1_035
+[i]{mc_she}(은)는 아침을 거르는 버릇이 있다. 오늘은 뭐라도 먹고 왔으면 좋겠다.[/i] #id:d1p1_035
 @en [i]{mc_She} has a habit of skipping breakfast. I hope {mc_she} eats something today.[/i]
 @ja [i]{mc_she}は朝ごはんを抜く癖がある。今日は何か食べてきてくれるといい。[/i]
 [i]그리고 만약 {mc_she}(이)가 묻는다면,[/i] #id:d1p1_036
 @en [i]And if {mc_she} asks,[/i]
 @ja [i]そしてもし{mc_she}が尋ねたら、[/i]
-사각, 사각. 연필이 잠시 멈춘다. 무언가를 오래 망설이는 것처럼. #id:d1p1_006
-@en Scritch, scritch. The pencil stops, and hesitates for a long while.
-@ja カリ、カリ。鉛筆がしばし止まる。何かを長いあいだためらうように。
+사각, 사각. 연필이 멈춘다. 다음 말을 오래 고르는 것처럼. #id:d1p1_006
+@en Scritch, scritch. The pencil stops, as if taking a long time to choose the next words.
+@ja カリ、カリ。鉛筆が止まる。次の言葉を長いあいだ選んでいるように。
 [i]오늘, {mc_she}(이)가 온다.[/i] #id:d1n004
 @en [i]Today, {mc_she} comes.[/i]
 @ja [i]今日、{mc_she}が来る。[/i]
@@ -85,7 +85,7 @@ do Stage.nvl_page()
 유리병이 가득한 낡은 트레일러, 보랏빛 천막, 무엇이든 낫게 한다는 “기적의 비약”. 처방전도 인증 마크도 없는 약을, 사람들은 앞다투어 샀다. #id:d1n006
 @en A battered trailer full of glass bottles, a violet tent, and a “Miracle Elixir” said to cure anything. No prescription, no certification mark, and still people fought to buy it.
 @ja ガラス瓶だらけの古いトレーラー、紫色の天幕、何でも治すという「奇跡の霊薬」。処方箋も認証マークもない薬を、人々は先を争って買った。
-천막은 폐쇄된 옛 부두의 공터에 세워졌다. 허가를 내준 사람은 아무도 없었는데, 아무도 그걸 이상하게 여기지 않았다. #id:d1p1_007
+천막은 문 닫은 옛 부두의 공터에 섰다. 허가를 내준 사람은 없었다. 그런데도 이상하게 여기는 사람 역시 없었다. #id:d1p1_007
 @en The tent went up on the empty lot by the old, closed pier. No one had issued a permit, and no one thought that strange.
 @ja 天幕は、閉鎖された古い埠頭の空き地に張られた。許可を出した者は誰もいなかったのに、誰もそれを不思議に思わなかった。
 do Stage.nvl_page()
@@ -98,9 +98,9 @@ do Stage.nvl_page()
 나는 쇼에 가지 않았다. 적어도, 가려고 한 적은 없었다. 시립 검사소의 야간 근무가 이어지던 때였다. #id:d1p1_010
 @en I never went to the show. At least, I never meant to. I was working nights at the municipal testing lab those weeks.
 @ja 私はショーには行かなかった。少なくとも、行こうとしたことはなかった。市立検査所の夜勤が続いていた頃だった。
-대신 밤마다 창문을 조금 열어 두었다. 노래가 끝나는 곳을 들으려고. 하지만 오르골은 늘 여섯 번째 음에서 처음으로 돌아갔다. #id:d1p1_201
-@en Instead, every night I left the window open a crack, trying to hear where the song ended. But the music box always went back to the start after the sixth note.
-@ja 代わりに毎晩、窓を少しだけ開けておいた。歌の終わりを聞こうとして。けれどオルゴールはいつも、六つ目の音で最初に戻った。
+대신 밤마다 창문을 한 뼘쯤 열어 두었다. 노래가 끝나는 곳을 들으려고. 오르골은 언제나 여섯 번째 음에서 처음으로 되감겼다. #id:d1p1_201
+@en Instead, every night I left the window open a hand's width, to hear where the song ended. The music box always rewound to the start at the sixth note.
+@ja 代わりに毎晩、窓を手のひらひとつ分開けておいた。歌の終わる場所を聞こうとして。オルゴールはいつも、六つ目の音で最初に巻き戻った。
 do Stage.nvl_page()
 공연 마지막 날 밤, 야간 근무를 마치고 돌아오는 길이었다. 정신을 차려 보니, 나는 부두 공터에 서 있었다. #id:d1p1_202
 @en On the show's last night, walking home from my night shift, I came to and found myself standing on the pier lot.
@@ -111,20 +111,20 @@ do Stage.nvl_page()
 무대 위의 단장. 파란 연미복에, 조끼에는 셀 수 없이 많은 회중시계가 매달려 있었다. #id:d1p1_204
 @en The showman on stage. A blue tailcoat, and more pocket watches than I could count hanging from his waistcoat.
 @ja 舞台の上の座長。青い燕尾服に、チョッキには数えきれないほどの懐中時計がぶら下がっていた。
-마이크도 없는데, 그 목소리는 맨 뒷줄까지 닿았다. 그 사람은 웃으며 이렇게 말했다. #id:d1p1_205
-@en He had no microphone, yet his voice carried to the very back row. Smiling, he said:
-@ja マイクもないのに、その声はいちばん後ろの列まで届いた。その人は笑って、こう言った。
+마이크도 없는데, 목소리는 맨 뒷줄까지 또렷했다. #id:d1p1_205
+@en He had no microphone, yet his voice carried clearly to the very back row.
+@ja マイクもないのに、その声はいちばん後ろの列まではっきり届いた。
 [i]“무엇이든 낫게 해 드립니다. 대가는, 아주 조금이면 됩니다.”[/i] #id:d1p1_014
 @en [i]“I can cure anything at all. And the price is only the smallest thing.”[/i]
 @ja [i]「何でも治してさしあげます。お代は、ほんの少しで結構」[/i]
 do Stage.nvl_page()
-그 사람은 비약을 팔기 전에, 꼭 사람들의 이름을 물었다. 맨 앞줄의 아이들부터 하나하나. #id:d1p1_206
-@en Before selling a single elixir, he asked people their names. One by one, starting with the children in the front row.
-@ja その人は霊薬を売る前に、必ず人々の名前を尋ねた。最前列の子どもたちから、ひとりずつ。
+비약을 건네기 전에, 그는 반드시 이름부터 물었다. 맨 앞줄의 아이들부터, 하나씩. #id:d1p1_206
+@en Before handing over any elixir, he always asked for names first. One by one, starting with the children in the front row.
+@ja 霊薬を渡す前に、彼は必ずまず名前を尋ねた。最前列の子どもたちから、ひとりずつ。
 그러다 그가 고개를 들었다. 수백 명의 머리 너머, 맨 뒤의 어둠 속에 서 있던 나를 향해. #id:d1p1_207
 @en Then he raised his head. Past hundreds of heads, toward me, standing in the dark at the very back.
 @ja やがて彼は顔を上げた。何百もの頭の向こう、いちばん後ろの暗がりに立つ私のほうへ。
-그는 웃었다. 오래 기다린 손님을 알아본 것처럼. 그리고 입 모양만으로, 무언가를 말했다. #id:d1p1_208
+그가 웃었다. 오래 기다린 손님을 알아본 얼굴로. 그리고 소리 없이, 입술만 움직였다. #id:d1p1_208
 @en He smiled, like a host recognising a guest he had long been waiting for. And with his lips alone, he said something.
 @ja 彼は笑った。長く待っていた客に気づいたように。そして唇の形だけで、何かを言った。
 내 이름이었다. 나는 그 사람에게 이름을 말한 적이 없다. #id:d1p1_209
@@ -134,10 +134,10 @@ do Stage.nvl_page()
 @en When I came back to myself, I was sitting on the steps outside my flat. Only the old scar on my left hand burned, as if with fever.
 @ja 我に返ると、私はアパートの前の階段に座っていた。ただ左手の古い傷痕だけが、熱を持ったように疼いていた。
 do Stage.nvl_page()
-그리고 어느 아침, 천막은 사라져 있었다. 트레일러도, 오르골 소리도. #id:d1p1_015
+어느 아침, 천막이 사라져 있었다. 트레일러도, 오르골 소리도. #id:d1p1_015
 @en And one morning, the tent was gone. The trailer, too, and the music box.
 @ja そしてある朝、天幕は消えていた。トレーラーも、オルゴールの音も。
-공터에는 천막이 서 있던 자리만큼, 동그랗게 시든 풀밭이 남았다. #id:d1p1_016
+공터에는 천막이 섰던 자리를 따라, 풀이 동그랗게 말라 죽어 있었다. #id:d1p1_016
 @en On the empty lot, where the tent had stood, there was only a perfect circle of withered grass.
 @ja 空き地には、天幕が張られていた場所の分だけ、丸く枯れた草地が残った。
 쇼가 떠나고 일주일 뒤, 아이들이 하나둘 열병으로 쓰러지기 시작했다. #id:d1n007
@@ -156,8 +156,8 @@ do Stage.nvl_page()
 학교가 문을 닫았다. 거리에는 마스크와 격리 안내문이 늘었다. 뉴스는 매일 아침 환자 수를 새로 읽었다. #id:d1p1_019
 @en The schools closed. Masks and quarantine notices multiplied in the streets. Every morning, the news read out a new count of the sick.
 @ja 学校が閉まった。通りにはマスクと隔離の案内が増えた。ニュースは毎朝、新しい患者数を読み上げた。
-그런데도 사람들은 뒷골목에서 남은 비약 병을 찾아다녔다. 병을 옮긴 게 그 약일지도 모르는데, 그 약만이 고칠 수 있을 것 같아서. #id:d1p1_020
-@en And still people searched the back alleys for leftover bottles of elixir. The medicine might have spread the sickness, yet it felt like the only thing that could cure it.
+그런데도 사람들은 뒷골목을 뒤져 남은 비약을 찾았다. 병을 옮긴 게 그 약일지도 모른다는 걸 알면서. 그 약만이 고쳐 줄 것 같아서. #id:d1p1_020
+@en And still people combed the back alleys for leftover elixir, knowing it might be what had spread the sickness. Feeling it was the only thing that could cure it.
 @ja それでも人々は、裏通りで残った霊薬の瓶を探し回った。病を運んだのはあの薬かもしれないのに、あの薬だけが治せるような気がして。
 검사소에도 매일 아이들의 혈액 샘플이 밀려들었다. 나는 그 샘플들을 밤새 기계에 넣고 또 넣었다. #id:d1p1_038
 @en At the testing lab, children's blood samples poured in every day. I fed them into the machines, one after another, all night long.
@@ -187,8 +187,8 @@ do Stage.nvl_page()
 @ja 雨の降る川辺。水に沈んだ石。そしてどこからか、私の名前を呼ぶ少年の声。
 do Stage.nvl_page()
 그러던 어느 날, 애쉬포드 생명과학연구소에 공고가 하나 올라왔다. #id:d1p1_021
-@en Around that time, the Ashford Institute of Life Sciences posted a notice.
-@ja その頃、アッシュフォード生命科学研究所がひとつの募集を出した。
+@en Then one day, a notice went up from the Ashford Institute of Life Sciences.
+@ja そんなある日、アッシュフォード生命科学研究所の募集がひとつ出た。
 [i]생체 표본 관찰 연구원 1명 모집. 대상: 지하 2층 격리 표본. 특이사항: 사망하지 않음.[/i] #id:d1p1_022
 @en [i]Wanted: one researcher to observe a living specimen. Subject: isolated specimen, Basement 2. Notes: does not die.[/i]
 @ja [i]生体標本観察研究員一名募集。対象：地下二階隔離標本。特記事項：死亡しない。[/i]
@@ -212,21 +212,21 @@ do Stage.nvl_page()
 @en I sent the application at three in the morning. The acceptance came three minutes later.
 @ja 応募書類を送ったのは午前三時だった。合格の通知は三分後に届いた。
 do Stage.nvl_page()
-면접도, 서류 심사도 없었다. 사택 열쇠와 출근 날짜만이, 이미 정해져 있었던 것처럼 적혀 있었다. #id:d1p1_028
+면접도 서류 심사도 없었다. 사택 열쇠와 출근 날짜만 적혀 있었다. 처음부터 정해져 있었던 것처럼. #id:d1p1_028
 @en No interview, no review. Only a key to staff housing and a start date, written down as if they had been decided long before.
 @ja 面接も書類審査もなかった。社宅の鍵と出勤日だけが、もうずっと前から決まっていたかのように書かれていた。
-계약서 어디에도, 그 이유는 적혀 있지 않았다. #id:d1p1_029
-@en Nowhere in the contract was there any reason given.
-@ja 契約書のどこにも、その理由は書かれていなかった。
+왜 나인지는, 계약서 어디에도 없었다. #id:d1p1_029
+@en Why me, the contract never said.
+@ja なぜ私なのかは、契約書のどこにもなかった。
 통보를 읽는 동안, 왼쪽 손바닥의 오래된 흉터가 이유 없이 욱신거렸다. #id:d1p1_046
 @en While I read the message, the old scar on my left palm throbbed for no reason.
 @ja 通知を読んでいるあいだ、左の手のひらの古い傷痕が、わけもなく疼いた。
 언제 생긴 상처인지 나는 모른다. 열 살 무렵의 어느 여름이라고, 어머니가 말해 준 적이 있을 뿐이다. #id:d1p1_047
 @en I don’t know how I got it. The summer I was about ten, my mother told me once. Nothing more.
 @ja いつできた傷なのか、私は知らない。十歳ぐらいのある夏だと、母が一度教えてくれただけだ。
-그 여름의 일은, 이상하게도 하나도 기억나지 않는다. 고향 강가의 비 냄새 말고는. #id:d1p1_048
-@en Strangely, I remember nothing at all from that summer. Nothing but the smell of rain by the river back home.
-@ja あの夏のことは、不思議なほど何ひとつ覚えていない。故郷の川辺の、雨の匂いのほかには。
+그 여름의 일은 하나도 기억나지 않는다. 고향 강가의 비 냄새 말고는. #id:d1p1_048
+@en I remember nothing at all from that summer. Nothing but the smell of rain by the river back home.
+@ja あの夏のことは、何ひとつ覚えていない。故郷の川辺の、雨の匂いのほかには。
 그 여름에 무슨 일이 있었는지. 그 남자는, 알고 있을지도 모른다. #id:d1p1_216
 @en What happened that summer. That man might know.
 @ja あの夏に何があったのか。あの男なら、知っているかもしれない。
@@ -237,7 +237,7 @@ do Stage.nvl_page()
 문을 열었을 때, 방은 이미 준비되어 있었다. 침대 하나, 작은 책상, 창가의 화분 하나. #id:d1p1_218
 @en When I opened the door, the room was already prepared. One bed, a small desk, a little potted plant on the sill.
 @ja ドアを開けると、部屋はすでに整えられていた。ベッドがひとつ、小さな机、窓辺の小さな鉢植え。
-책상 서랍에는 내가 쓰는 브랜드의 연필이 새것으로 한 다스 들어 있었다. 나는 그 이름을 서류 어디에도 적은 적이 없다. #id:d1p1_219
+책상 서랍에는 내가 늘 쓰는 브랜드의 연필이, 새것으로 한 다스 들어 있었다. 그 브랜드를 나는 어떤 서류에도 적은 적이 없다. #id:d1p1_219
 @en In the desk drawer were a dozen new pencils of the brand I use. I had never written that name on any form.
 @ja 机の引き出しには、私がいつも使っている銘柄の新しい鉛筆が、一ダース入っていた。その名前を書類のどこにも書いたことはない。
 커튼은 옅은 회청색이었다. 내가 제일 좋아하는 색이었다. 그 색을 누구에게 말한 적은 없었다. #id:d1p1_052
@@ -269,8 +269,8 @@ do Stage.nvl_page()
 연필이 멈췄다. 어둠 속에서 누군가 일어서는 소리. 딱딱한 밑창이 차가운 바닥을 디디는 소리. #id:d1p1_065
 @en The pencil stopped. In the dark, the sound of someone rising. Hard soles on a cold floor.
 @ja 鉛筆が止まった。暗闇の中で、誰かが立ち上がる音。硬い靴底が冷たい床を踏む音。
-그리고 정확히 한 걸음 앞에서, 그 소리도 멈췄다. #id:d1p1_066
-@en After exactly one step forward, that sound stopped too.
-@ja そしてちょうど一歩前で、その音も止まった。
+유리 앞 정확히 한 걸음에서, 발소리가 멈췄다. #id:d1p1_066
+@en Exactly one step from the glass, the footsteps stopped.
+@ja ガラスのちょうど一歩手前で、足音が止まった。
 do Stage.nvl(false)
 do Stage.day_card(1)

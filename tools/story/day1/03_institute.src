@@ -11,7 +11,7 @@
 출근하는 직원들이 보안 게이트를 지날 때마다, 짧고 맑은 전자음이 울렸다. #id:d1p3_003
 @en Each time an employee passed through the security gates, a short, clear chime rang out.
 @ja 出勤する職員がセキュリティゲートを通るたび、短く澄んだ電子音が鳴った。
-로비 한쪽 벽면의 대형 화면에서 아침 뉴스가 흘러나오고 있었다. 소리는 꺼져 있고, 자막만 지나갔다. #id:d1p3_101
+로비 한쪽 벽의 대형 화면에 아침 뉴스가 떠 있었다. 소리 없이, 자막만 흘렀다. #id:d1p3_101
 @en On one wall of the lobby, a huge screen was playing the morning news. The sound was off; only subtitles scrolled past.
 @ja ロビーの壁の一面で、大型スクリーンが朝のニュースを流していた。音は消され、字幕だけが流れていく。
 [i]애쉬포드 시, ‘쇼의 열병’ 아동 환자 312명으로 늘어. 원인 여전히 불명.[/i] #id:d1p3_102
@@ -20,7 +20,7 @@
 화면이 바뀌고, 석 달 전 부두 공터를 찍은 흐릿한 영상이 나왔다. 보랏빛 천막. 줄을 선 사람들. #id:d1p3_103
 @en The picture changed to blurry footage of the dockside lot three months ago. The violet tent. People standing in line.
 @ja 画面が切り替わり、三か月前の埠頭の空き地を映したぼやけた映像が流れた。紫色の天幕。列をなす人々。
-무대 위에 누군가 서 있었다. 얼굴은 번져서 보이지 않았는데, 가슴께에서 금빛 무언가가 여러 개 반짝였다. #id:d1p3_104
+무대 위에 누군가 서 있었다. 얼굴은 번져 알아볼 수 없었다. 가슴께에서만 금빛 점들이 여러 개 반짝였다. #id:d1p3_104
 @en Someone stood on the stage. His face was smeared beyond recognition, but several gold things glinted at his chest.
 @ja 舞台の上に誰かが立っていた。顔はにじんで見えなかったが、胸元で金色の何かがいくつもきらめいていた。
 [i]공연단은 이미 도시를 떠났으며, 행방은 확인되지 않고 있습니다.[/i] #id:d1p3_105
@@ -41,9 +41,9 @@
 단말기 화면에 손바닥을 대자, 초록빛 선이 손금을 따라 천천히 훑고 지나갔다. #id:d1p3_005
 @en When I pressed my palm to the screen, a line of green light crawled slowly along the creases of my hand.
 @ja 端末の画面に手のひらを当てると、緑色の光の線が掌の皺をなぞるように、ゆっくりと走っていった。
-선이 왼손 엄지 아래, 오래된 흉터 위에서 잠깐 멈췄다. 언제 생긴 건지 나도 모르는 흉터였다. #id:d1p3_006
-@en The line paused for a moment below my left thumb, over an old scar. A scar I couldn't remember getting.
-@ja 光は左手の親指の下、古い傷痕の上で一瞬止まった。いつできたのか、自分でも覚えていない傷だった。
+선이 왼손 엄지 아래, 오래된 흉터 위에서 멈칫했다. 다시 움직이기까지 한 박자가 걸렸다. #id:d1p3_006
+@en The line hesitated below my left thumb, over an old scar. It took a beat before it moved on.
+@ja 光の線は左手の親指の下、古い傷痕の上でためらった。再び動き出すまで、一拍かかった。
 char_warden: 생체 정보를 확인했습니다. 신규 직원 등록을 시작합니다. #id:d1p3_007
 @en Biometric data confirmed. Beginning new staff registration.
 @ja 生体情報を確認しました。新規職員の登録を開始します。
@@ -66,9 +66,9 @@ WARDEN은 그 이상 덧붙이지 않았다. #id:d1p3_012
 @en Footsteps approached behind me. A stride that neither hurried nor hesitated.
 @ja 背後から革靴の音が近づいてきた。急ぎもせず、ためらいもしない足取りだった。
 join char_graves (blank) center [animation="fade in up" length="0.6"]
-회색 머리를 빗어 넘긴 남자였다. 그가 다가오자, 주위의 직원들이 조금씩 걸음을 비켰다. #id:d1p3_014
-@en A man with grey hair combed straight back. As he came closer, the staff around us stepped quietly out of his way.
-@ja 灰色の髪を撫でつけた男だった。彼が近づくと、周りの職員たちが少しずつ道を空けた。
+회색 머리를 단정히 빗어 넘긴 남자였다. 그가 지나는 곳마다, 직원들의 걸음이 비켜섰다. #id:d1p3_014
+@en A man with grey hair combed neatly back. Wherever he passed, the staff stepped out of his way.
+@ja 灰色の髪をきちんと撫でつけた男だった。彼が通るところでは、職員たちの足が道を空けた。
 그레이브스 소장. 연구소 홈페이지의 사진으로만 본 얼굴이었다. #id:d1p3_015
 @en Director Graves. I had only ever seen his face in a photo on the institute’s website.
 @ja グレイブス所長。研究所のホームページの写真でしか見たことのない顔だった。
@@ -109,7 +109,7 @@ char_graves: 따라오게. #id:d1p3_019
 char_graves: 지원 동기란에는 ‘연구와 보수’라고 적었더군. #id:d1p3_026
 @en Under motive for applying, you wrote ‘research and pay’.
 @ja 志望動機の欄には「研究と報酬」と書いていたな。
-char_graves: 좋은 대답이야. 이 층에서 그 이상을 바라는 사람은 오래 못 버티지. #id:d1p3_027
+char_graves: 좋은 대답일세. 이 층에서 그 이상을 바라는 사람은 오래 못 버티지. #id:d1p3_027
 @en A good answer. People who want more than that from this floor don't last long.
 @ja いい答えだ。この階でそれ以上を望む者は、長くはもたん。
 char_graves (blank): 그 이상의 이유는, 없나. #id:d1p3_126
@@ -139,7 +139,7 @@ char_graves (blank): 솔직히 말하지. 자네 경력으로는 원래 이 자�
 char_graves (displeased): 운이 좋았다고 해 두지. #id:d1p3_111
 @en Let's say you were lucky.
 @ja 運が良かった、ということにしておこう。
-그가 대답하기 직전, 시선이 아주 잠깐 바닥을 향했다. 그 아래, 지하 어딘가를 내려다보듯이. #id:d1p3_112
+대답하기 직전, 그의 시선이 한순간 바닥으로 떨어졌다. 그 아래, 지하 어딘가를 내려다보듯이. #id:d1p3_112
 @en Just before he answered, his eyes dropped to the floor for a moment. As if looking at something far beneath it, deep underground.
 @ja 答える直前、彼の視線がほんの一瞬床に落ちた。その下の、地下のどこかを見下ろすように。
 char_graves: {mc_name}. 자네의 담당은 지하의 표본 7호일세. 전임자는 사흘 만에 그만뒀지. #id:d1o010
@@ -154,7 +154,7 @@ char_graves (displeased): 아무 일도. 표본은 그 사람에게 손가락 �
 char_graves (blank): 그런데도 사흘째 아침, 그는 사직서를 내고 이 도시를 떠났네. 이유는 적혀 있지 않았지. #id:d1p3_031
 @en And still, on the third morning, he handed in his resignation and left the city. No reason given.
 @ja それでも三日目の朝、彼は辞表を出してこの街を去った。理由は書いていなかったよ。
-그는 그 이상 말할 생각이 없어 보였다. 유리잔의 물이, 공조기 바람에 아주 조금 흔들렸다. #id:d1p3_032
+그는 더 말할 생각이 없어 보였다. 유리잔의 물이 공조기 바람에 가늘게 떨렸다. #id:d1p3_032
 @en He clearly meant to say no more. The water in the glass trembled, just slightly, in the draught from the vents.
 @ja 彼にそれ以上話すつもりはないようだった。グラスの水が、空調の風にほんの少し揺れた。
 char_graves: 표본 7호는 이 연구소에서 가장 값비싼 자산일세. 죽지 않는 생명체. 세상에 하나뿐이지. #id:d1p3_033
@@ -232,7 +232,7 @@ leave --All-- [animation="fade out" length="0.4"]
 엘리베이터에는 층 버튼이 없었다. 출입 카드를 대자, 문이 저 혼자 닫혔다. #id:d1p3_050
 @en The lift had no floor buttons. When I touched my card to the reader, the doors closed on their own.
 @ja エレベーターには階数ボタンがなかった。カードをかざすと、扉がひとりでに閉まった。
-숫자가 줄어들었다. 1, B1. 그리고 B2 앞에서, 아주 잠깐 멈칫했다. #id:d1p3_051
+숫자가 줄어들었다. 1, B1. 그리고 B2 앞에서, 한 번 멈칫했다. #id:d1p3_051
 @en The numbers counted down. 1, B1. And just before B2, it hesitated for the briefest moment.
 @ja 数字が減っていく。1、B1。そしてB2の手前で、ほんの一瞬ためらった。
 “WARDEN. 전임자는 왜 그만뒀어요? 당신은 다 기록했다면서요.” #id:d1p3_113
@@ -250,9 +250,9 @@ char_warden: 공개 가능한 정보는 한 가지입니다. 사흘째 새벽 2�
 char_warden: 네. 그래서 규칙이 되었습니다. #id:d1p3_117
 @en Yes. That is why it became a rule.
 @ja はい。ですから、規則になりました。
-엘리베이터 안이 조금 더 추워진 것 같았다. #id:d1p3_118
-@en It seemed to grow a little colder inside the lift.
-@ja エレベーターの中が、少しだけ寒くなった気がした。
+환기구에서 찬 바람이 한 줄기 내려왔다. #id:d1p3_118
+@en A thread of cold air came down from the vent.
+@ja 換気口から、冷たい風がひと筋降りてきた。
 char_warden: 도착 전에, 표본 7호에 관한 기본 정보를 전달합니다. #id:d1p3_052
 @en Before we arrive, I will relay the basic information on Specimen No. 7.
 @ja 到着前に、標本七号に関する基本情報をお伝えします。
@@ -317,7 +317,7 @@ char_warden: 저는 공포를 측정하지 못합니다. 다만, 동물이 몸�
 char_warden: 이 앞부터는 연구원님 혼자 들어가셔야 합니다. 저는 안에서도 계속 지켜보겠습니다. #id:d1p3_064
 @en From here, you go in alone. I will be watching inside as well.
 @ja ここから先は、研究員様おひとりでお入りください。私は中でも見守り続けます。
-문 앞에 서자, 어디선가 아주 희미한 소리가 들린 것 같았다. #id:d1p3_065
+문 앞에 서자, 어디선가 희미한 소리가 들린 것 같았다. #id:d1p3_065
 @en Standing at the door, I thought I heard a very faint sound from somewhere.
 @ja 扉の前に立つと、どこかでごくかすかな音が聞こえた気がした。
 선율이었다. 오르골 같은. 석 달 전 밤마다 항구에서 들려오던, 그리고 언제나 여섯 번째 음 다음에서 막히던 그 노래. #id:d1p3_066
