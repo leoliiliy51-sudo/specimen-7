@@ -13,20 +13,20 @@ char_warden: 질문 세션을 시작합니다. 모든 대화는 기록됩니다.
 char_warden: 안내합니다. 표본과의 대화는 인터폰으로만 가능합니다. 표본이 유리벽에 접촉할 경우, 경고음이 울립니다. #id:d1p5_101
 @en Notice. Conversation with the specimen is possible only through the intercom. If the specimen touches the glass, an alarm will sound.
 @ja ご案内します。標本との会話はインターホンでのみ可能です。標本がガラスの壁に接触した場合、警告音が鳴ります。
-경고음. 그 말을 듣고서야 이상하다는 걸 알았다. 아까 첫 관찰 때 그가 유리에 손바닥을 댔을 때, 경고음은 울리지 않았다. #id:d1p5_102
+경고음. 그 말을 듣고서야 이상하다는 걸 알았다. 아까 첫 관찰에서 그가 유리에 손바닥을 댔을 때, 경고음은 울리지 않았다. #id:d1p5_102
 @en An alarm. Only on hearing that did something strike me as wrong. This morning, when he laid his palm on the glass, no alarm had sounded.
 @ja 警告音。それを聞いて初めて、おかしいと気づいた。今朝の観察で彼がガラスに手のひらを当てたとき、警告音は鳴らなかった。
-그 뒤로 그는, 바로 앞에 서 있을 때조차 손가락 한 마디만큼의 거리를 정확히 남겨 두었다. 마치 그 거리가 규칙이 아니라, 약속이라도 되는 것처럼. #id:d1p5_103
+그 뒤로 그는, 바로 앞에 서 있을 때조차 손가락 한 마디만큼의 거리를 정확히 남겨 두었다. 마치 그 거리가 규칙이 아니라, 그가 스스로 정한 선이라도 되는 것처럼. #id:d1p5_103
 @en Since then, even standing right in front of it, he had left exactly a finger's width between himself and the glass. As if that distance weren't a rule but a promise.
 @ja それ以来彼は、すぐ目の前に立っている時でさえ、指一本分の距離をきっちり残していた。まるでその距離が規則ではなく、約束ででもあるかのように。
 버튼을 누르자 패널에 초록 불이 들어왔다. 내 숨소리가 저쪽 스피커로 넘어가는 게, 유리 너머 그의 얼굴에서 먼저 보였다. #id:d1p5_104
-@en When I pressed the button, a green light came on in the panel. I saw it on his face before I heard it: my breathing reaching the speaker on his side.
-@ja ボタンを押すと、パネルに緑の灯りがついた。私の息遣いが向こうのスピーカーに届いたのが、ガラス越しの彼の顔に先に表れた。
+@en When I pressed the button, a green light came on in the panel. Before I heard anything, I saw it on his face: my breathing had reached the speaker on his side.
+@ja ボタンを押すと、パネルに緑の灯りがついた。私の息遣いが向こうへ届いたことは、パネルより先に、ガラス越しの彼の顔でわかった。
 그는 눈을 아주 조금 감았다. 좋아하는 음악의 첫 음을 들은 사람처럼. #id:d1p5_105
 @en He closed his eyes, just slightly. Like someone hearing the first note of a song he loved.
 @ja 彼はほんの少し目を閉じた。好きな音楽の最初の一音を聞いた人のように。
 세 개. 소장이 정한 숫자였다. 그런데 그의 입에서 나오자, 마치 그가 나와 맺은 약속처럼 들렸다. #id:d1p5_003
-@en Three. The number the director had set. But from his mouth, it sounded like a promise he had made with me.
+@en Three. The number the director had set. But from his mouth, it sounded like a promise between the two of us.
 @ja 三つ。所長が決めた数だった。なのに彼の口から出ると、まるで彼が私と交わした約束のように聞こえた。
 버튼 위에 엄지를 올린 채, 나는 무엇부터 물어야 할지 골랐다. #id:d1p5_004
 @en With my thumb resting on the button, I chose what to ask first.
@@ -46,7 +46,7 @@ if {asked} >= 3:
 	@en Cell temperature sixteen degrees Celsius. Set according to specimen preservation standards.
 	@ja 隔離室の温度、摂氏十六度。標本保存基準に基づく設定値です。
 	보존. 나는 그 단어를 관찰 기록에 그대로 옮겨 적었다. #id:d1p5_006
-	@en Preservation. I copied the word into the observation log exactly as it was.
+	@en Preservation. I copied the word into the observation record exactly as it was.
 	@ja 保存。私はその言葉を、そのまま観察記録に書き写した。
 	char_rete (blank): 추위에는 익숙합니다. 비가 많이 오는 곳에서 오래 지냈으니까요. #id:d1p5_007
 	@en I'm used to the cold. I spent a long time somewhere it rained a great deal.
@@ -55,13 +55,13 @@ if {asked} >= 3:
 	@en Somewhere it rained a great deal. For some reason I thought I smelled wet earth. There was no earth anywhere in B2.
 	@ja 雨の多いところ。なぜか、鼻先を湿った土の匂いがかすめた気がした。地下二階に土などないのに。
 	관찰 기록: 체온 낮음. 추위에 대한 반응 없음. #id:d1o025
-	@en Observation log: body temperature low. No response to the cold.
+	@en Observation record: body temperature low. No response to the cold.
 	@ja 観察記録：体温低め。寒さへの反応なし。
 	WARDEN에게 온도 조정 절차를 물었다. 대답은 짧았다. 소장님의 승인이 필요합니다. #id:d1p5_106
 	@en I asked WARDEN about the procedure for adjusting the temperature. The answer was short. The director’s approval is required.
-	@ja WARDENに温度調整の手続きを訊いた。答えは短かった。所長の承認が必要です。
+	@ja WARDENに温度調整の手続きを訊いた。答えは短かった。所長の承認が必要です、と。
 	char_rete (smile): 괜찮습니다, {mc_ad}. 저를 위해 무언가를 부탁하려 하셨다는 것만으로, 오늘은 따뜻합니다. #id:d1p5_107
-	@en It's all right, {mc_ad}. Just knowing you tried to ask for something on my behalf, today is warm enough.
+	@en It’s all right, {mc_ad}. Knowing you tried to ask for something on my behalf is enough to make today warm.
 	@ja 大丈夫です、{mc_ad}。僕のために何かを頼もうとしてくださった、それだけで今日は暖かいです。
 	jump questions
 - “여기 온 지 얼마나 됐어요?” | [if {q.how_long} == 0] [else="hide"] #id:d1c008
@@ -72,13 +72,13 @@ if {asked} >= 3:
 	char_rete (blank): 석 달 하고 나흘입니다. {mc_ad}(이)가 오시기 전까지는, 세지 않았습니다. #id:d1o026
 	@en Three months and four days. Until you came, {mc_ad}, I wasn't counting.
 	@ja 三か月と四日です。{mc_ad}がいらっしゃるまでは、数えていませんでした。
-	…그럼 오늘부터 세기 시작했다는 말인가. 이상한 대답이다. #id:d1o027
+	…그럼 오늘부터 세기 시작했다는 말인가. 이상한 대답이었다. #id:d1o027
 	@en …So he started counting today? A strange answer.
 	@ja ……では今日から数えはじめたということ？ 奇妙な答えだ。
-	석 달 하고 나흘. 쇼가 이 도시에 온 것도, 꼭 그 무렵이었다. #id:d1p5_009
+	석 달 하고 나흘. 소장이 말한 비 오는 밤과, 쇼가 이 도시에 온 무렵이 겹쳤다. #id:d1p5_009
 	@en Three months and four days. The show had come to this city at just about that time, too.
 	@ja 三か月と四日。一座がこの街に来たのも、ちょうどその頃だった。
-	char_rete (smile): 정확히는, 오늘 아침 여덟 시 사십 분부터 셌습니다. {mc_ad}의 발소리가 엘리베이터에서 내린 순간부터. #id:d1p5_010
+	char_rete (smile): 정확히는, 오늘 아침 여덟 시 사십 분부터 셌습니다. {mc_ad}(이)가 엘리베이터에서 내리신 순간부터. #id:d1p5_010
 	@en To be precise, I've been counting since eight forty this morning. From the moment your footsteps left the lift.
 	@ja 正確には、今朝の八時四十分から数えています。{mc_ad}の足音がエレベーターを降りた瞬間から。
 	char_rete (smile): 지금까지 세 시간 십이 분입니다. #id:d1p5_011
@@ -86,9 +86,9 @@ if {asked} >= 3:
 	@ja 今のところ、三時間十二分です。
 	손목 단말기를 내려다봤다. 11시 52분. 틀린 데가 없었다. #id:d1p5_012
 	@en I glanced at my wrist terminal. 11:52. He wasn't wrong.
-	@ja 手首の端末に目を落とした。十一時五十二分。どこも間違っていなかった。
+	@ja 手首の端末に目を落とした。十一時五十二分。一分の狂いもなかった。
 	“…그럼 그전 석 달은 어떻게 보냈어요?” 질문이 아니라, 혼잣말처럼 흘러나왔다. #id:d1p5_108
-	@en “…Then how did you spend the three months before that?” It came out not as a question, but like something said to myself.
+	@en “…Then how did you spend the three months before that?” It came out less as a question than as something I said to myself.
 	@ja 「……じゃあ、その前の三か月はどうやって過ごしていたんですか？」質問というより、独り言のようにこぼれた。
 	char_rete (blank): 기다렸습니다. 세지 않고 기다리는 편이, 덜 길었습니다. #id:d1p5_109
 	@en I waited. Waiting without counting made it feel less long.
@@ -104,14 +104,14 @@ if {asked} >= 3:
 	@en Because of a contract I made long ago.
 	@ja ずっと昔に結んだ契約のせいです。
 	계약. 실험이나 체질이 아니라, 계약. 연구원이 받아 적기에는 너무 이상한 단어였다. #id:d1p5_013
-	@en A contract. Not an experiment, not a constitution. A contract. Far too strange a word for a researcher to write down.
+	@en A contract. Not an experiment, not some quirk of biology. A contract. Far too strange a word for a researcher to write down.
 	@ja 契約。実験でも体質でもなく、契約。研究員が書き留めるには、あまりに奇妙な言葉だった。
 	“누구와요?” 나도 모르게 다음 말이 나갔다. 질문으로 세지 않을 만큼 작은 목소리였다. #id:d1p5_014
 	@en “With whom?” The words slipped out before I could stop them, in a voice too small to count as a question.
 	@ja 「誰と？」思わず次の言葉が出た。質問に数えないほど小さな声だった。
 	char_rete (blank): 그 이상은 묻지 않는 게 좋습니다. 저는 대답할 수밖에 없고, 그 대답은 {mc_ad}(을)를 다치게 할 테니까요. #id:d1o029
 	@en It would be better not to ask more. I would have to answer, and the answer would hurt you, {mc_ad}.
-	@ja それ以上は聞かないほうがいい。僕は答えるしかないし、その答えは{mc_ad}を傷つけるでしょうから。
+	@ja それ以上は、お聞きにならないほうがいいでしょう。僕は答えるしかありませんし、その答えは{mc_ad}を傷つけるでしょうから。
 	char_warden: 표본의 심박, 변화 없음. #id:d1p5_015
 	@en Specimen heart rate: no change.
 	@ja 標本の心拍、変化なし。
@@ -139,7 +139,7 @@ if {asked} >= 3:
 	@ja 「観察するのは、私のほうです」
 	char_rete (blush): 네. 그러니 {mc_ad}(은)는 저를 보시고, 저는 {mc_ad}(을)를 봅니다. 공평하지 않습니까. #id:d1p5_020
 	@en Yes. So you look at me, {mc_ad}, and I look at you. Isn't that fair?
-	@ja はい。ですから、{mc_ad}は僕をご覧になって、僕は{mc_ad}を見ます。公平でしょう？
+	@ja はい。ですから、{mc_ad}は僕をご覧になって、僕は{mc_ad}を見ます。公平ではありませんか。
 	char_rete (smile): 저는 {mc_ad}(을)를 연구하지는 않습니다. 그저 기억할 뿐입니다. 전부. #id:d1p5_021
 	@en I don't study you, {mc_ad}. I only remember. All of it.
 	@ja 僕は{mc_ad}を研究したりはしません。ただ覚えているだけです。全部。
@@ -169,7 +169,7 @@ if {asked} >= 3:
 	@en “How did you know?”
 	@ja 「どうして分かったんですか？」
 	char_rete (blank): 어제 오후, 소장님이 새 담당자의 서류를 이 유리 앞에서 넘기셨습니다. 사진이 붙어 있었습니다. #id:d1p5_027
-	@en Yesterday afternoon the director leafed through the new keeper's file in front of this glass. There was a photograph attached.
+	@en Yesterday afternoon the director leafed through the new researcher’s file in front of this glass. There was a photograph attached.
 	@ja 昨日の午後、所長が新しい担当者の書類を、このガラスの前でめくっていました。写真が貼ってありました。
 	설명이 되는 대답이었다. 그다음 말을 듣기 전까지는. #id:d1p5_028
 	@en It was an answer that explained itself. Until I heard what came next.
@@ -180,8 +180,8 @@ if {asked} >= 3:
 	char_warden: 정정합니다. 서류가 유리 앞에 노출된 시간은 1.4초입니다. #id:d1p5_112
 	@en Correction. The file was exposed in front of the glass for 1.4 seconds.
 	@ja 訂正します。書類がガラスの前に露出していた時間は一・四秒です。
-	char_rete (blush): 그렇다면, 1.4초였습니다. 저는 거짓말을 하지 않으니까, 고쳐 주셔서 감사합니다. #id:d1p5_113
-	@en Then it was 1.4 seconds. I don't lie, so thank you for correcting me.
+	char_rete (blush): 그렇다면, 1.4초였습니다. 저는 거짓말을 하지 않습니다. 고쳐 주셔서 감사합니다. #id:d1p5_113
+	@en Then it was 1.4 seconds. I don’t lie, so thank you for the correction.
 	@ja では、一・四秒でした。僕は嘘をつきませんから、訂正してくださってありがとうございます。
 	jump questions
 - “그 노래, 어디서 들었어요?” | [if {q.song} == 0] [else="hide"] #id:d1p5_c301
@@ -209,6 +209,34 @@ if {asked} >= 3:
 	@en “Who was that child?” I almost asked. I had to save my questions.
 	@ja 「その子って、誰ですか」と危うく聞きそうになった。質問は、取っておかなければならなかった。
 	jump questions
+- “전임자는 왜 그만뒀어요?” | [if {q.pred} == 0] [else="hide"] #id:d1p5_c07
+@en “Why did your last researcher quit?”
+@ja 「前の担当者は、どうして辞めたの？」
+	set {q.pred} = 1
+	set {asked} += 1
+	set {suspicion} += 1
+	char_rete (blank): 사흘째 새벽에, 그분이 이 방에 오셨습니다. 혼자서. #id:d1p5_150
+	@en On the third day, before dawn, he came to this room. Alone.
+	@ja 三日目の明け方、あの方がこの部屋に来られました。おひとりで。
+	char_rete (blank): 그리고 저에게 물으셨습니다. 제가 기다리는 사람이 누구냐고. #id:d1p5_151
+	@en And he asked me who it was I was waiting for.
+	@ja そして僕に訊かれました。僕が待っているのは誰なのか、と。
+	char_rete (smile): 저는 거짓말을 하지 못하니까, 사실대로 대답했습니다. #id:d1p5_152
+	@en I cannot lie, so I told him the truth.
+	@ja 僕は嘘をつけませんから、ありのままにお答えしました。
+	char_rete (eerie): 그분이 앉아 계신 그 의자는, {mc_ad}의 자리라고. 당신은 거기 앉으면 안 된다고. #id:d1p5_153
+	@en That the chair he sat in was yours, {mc_ad}. That he had no business sitting there.
+	@ja あの方が座っているその椅子は、{mc_ad}の席だと。あなたがそこに座ってはいけない、と。
+	나는 내가 앉아 있는 의자를 내려다보았다. 팔걸이 끝에, 손톱으로 긁은 듯한 가는 자국이 몇 줄 나 있었다. #id:d1p5_154
+	@en I looked down at the chair I was sitting in. At the end of the armrest were a few thin marks, as if someone had clawed at it.
+	@ja 私は自分が座っている椅子を見下ろした。肘掛けの先に、爪で引っ掻いたような細い跡が何本かついていた。
+	char_rete (smile): 그 뒤로 그분은, 다시 오지 않으셨습니다. 그게 전부입니다. #id:d1p5_155
+	@en He never came back after that. That is all.
+	@ja それきり、あの方は二度といらっしゃいませんでした。それで全部です。
+	그는 거짓말을 하지 못한다. 그러니 그건, 정말로 전부였다. #id:d1p5_156
+	@en He could not lie. So that really was all.
+	@ja 彼は嘘をつけない。だからそれは、本当に全部だった。
+	jump questions
 - “쇼의 열병을 알아요?” | [if {q.fever} == 0] [else="hide"] #id:d1c010
 @en “Do you know about the Show Fever?”
 @ja 「一座の熱病を知っていますか？」
@@ -229,7 +257,7 @@ if {asked} >= 3:
 		@en “How?” I almost asked, then shut my mouth. That would be another question. I had to spend the rest carefully.
 		@ja 「どうやって？」と聞きかけて、口をつぐんだ。それもまた一つの質問だった。残りの質問は、大事に使わなければならない。
 		jump questions
-	다음 질문을 하려는 순간, 손목 단말기가 정오를 알렸다. 오늘 몫의 질문은, 여기까지다. #id:d1o032
+	다음 질문을 하려는 순간, 손목 단말기가 정오를 알렸다. 오늘 몫의 질문은, 여기까지였다. #id:d1o032
 	@en Just as I opened my mouth to ask more, my wrist terminal chimed noon. That was all the questions I had for today.
 	@ja 次の質問をしようとした瞬間、手首の端末が正午を告げた。今日の分の質問は、ここまでだ。
 	char_warden: 정오입니다. 오전 질문 세션을 종료합니다. #id:d1p5_031
@@ -266,20 +294,20 @@ leave char_rete [animation="fade out" length="0.5"]
 샌드위치는 반쯤 남겼다. 오후의 측정이 기다리고 있었다. #id:d1p5_117
 @en I left half the sandwich. The afternoon check was waiting.
 @ja サンドイッチは半分残した。午後の測定が待っていた。
-지하 2층으로 돌아가는 길, 아침에 지나쳤던 수조들의 번호판을 하나하나 세었다. 1호, 2호, 3호, 4호, 5호. #id:d1p5_128
+지하 2층으로 돌아가는 길, 아침에 지나쳤던 수조의 명판을 하나씩 세었다. 1호, 2호, 3호, 4호, 5호. #id:d1p5_128
 @en On the way back down to B2, I counted the plates on the tanks I had passed that morning, one by one. No. 1, No. 2, No. 3, No. 4, No. 5.
-@ja 地下二階へ戻る途中、朝に通り過ぎた水槽の番号札をひとつずつ数えた。一号、二号、三号、四号、五号。
-6호 수조가 비어 있었다. 물은 빠져 있었고, 유리 안쪽에 무언가 긁고 간 자국만 남아 있었다. 번호판 아래에 새 줄이 덧붙어 있었다. 폐기 · 12:07. #id:d1p5_129
+@ja 地下二階へ戻る途中、朝に通り過ぎた水槽の銘板をひとつずつ数えた。一号、二号、三号、四号、五号。
+6호 수조가 비어 있었다. 물은 빠져 있었고, 유리 안쪽에 무언가 긁고 간 자국만 남아 있었다. 명판 아래에 새 줄이 덧붙어 있었다. 폐기 · 12:07. #id:d1p5_129
 @en The No. 6 tank was empty. The water had been drained, and all that was left were scratch marks on the inside of the glass. A new line had been added beneath the plate. Disposed · 12:07.
-@ja 六号の水槽が空になっていた。水は抜かれ、ガラスの内側に何かが引っ掻いた跡だけが残っていた。番号札の下に、新しい一行が書き足されていた。廃棄・12:07。
+@ja 六号の水槽が空になっていた。水は抜かれ、ガラスの内側に何かが引っ掻いた跡だけが残っていた。銘板の下に、新しい一行が書き足されていた。廃棄・12:07。
 아침에 몸을 돌렸던 그것. 빛 쪽으로, 내 쪽으로. 그리고 열두 시 칠 분, 나는 지상 1층에서 점심을 먹고 있었다. #id:d1p5_130
 @en The thing that had turned that morning. Toward the light. Toward me. And at seven past twelve, I had been eating lunch on the ground floor.
-@ja 朝、身を翻したあれ。光の方へ。私の方へ。そして十二時七分、私は地上一階で昼食をとっていた。
+@ja 朝、身を翻したあれ。光のほうへ。私のほうへ。そして十二時七分、私は地上一階で昼食をとっていた。
 char_warden: 6호 표본은 정오 무렵 생체 활동이 정지되었습니다. 외상은 없습니다. #id:d1p5_140
 @en Specimen No. 6 ceased all vital activity at around noon. There were no external injuries.
 @ja 六号標本は正午ごろ、生体活動を停止しました。外傷はありません。
 char_warden: 마지막 기록 영상에서 6호는, 7호 격리실 쪽 벽에 몸을 붙이고 있었습니다. #id:d1p5_141
-@en In its final recorded footage, No. 6 was pressed against the wall on the side of No. 7’s cell.
+@en In its final recorded footage, No. 6 was pressed against the wall nearest No. 7’s cell.
 @ja 最後の記録映像で、六号は七号の隔離室側の壁に身を寄せていました。
 [background arg="res://assets/bg/bg_lab_day.webp" fade="0.8" wait="true"]
 오후 두 시. 지하 2층은 여전히 차갑고 밝았다. 시간이 흐른다는 걸 알려 주는 건, 단말기의 숫자뿐이었다. #id:d1p5_037
@@ -304,9 +332,9 @@ char_rete (smile): 6호는 오늘 아침에, {mc_ad}(을)를 보았습니다. �
 char_rete (smile): 이제는 보지 않습니다. #id:d1p5_144
 @en It doesn’t anymore.
 @ja もう見ていません。
-그는 거짓말을 하지 못한다. 그리고 그는, 무엇 때문인지는 말하지 않았다. #id:d1p5_145
+그는 거짓말을 하지 못한다. 그리고 무엇 때문인지는, 말하지 않았다. #id:d1p5_145
 @en He could not lie. And he had not said why.
-@ja 彼は嘘をつけない。そして彼は、何のせいなのかを言わなかった。
+@ja 彼は嘘をつけない。そして彼は、それが何のせいなのかは言わなかった。
 char_warden: 오후 생체 측정. 프로토콜에 따라 담당 연구원의 수기 맥박 확인이 필요합니다. 급식구를 이용해 주십시오. #id:d1p5_039
 @en Afternoon biometric check. Protocol requires a manual pulse reading by the assigned researcher. Please use the feeding hatch.
 @ja 午後の生体測定。プロトコルに従い、担当研究員による手動での脈拍確認が必要です。給食口をご利用ください。
@@ -333,7 +361,7 @@ char_warden: 바깥 덮개를 여시면, 안쪽 덮개는 자동으로 잠깁니
 @ja 手袋を外し、給食口の向こうへ手を入れて脈を測る
 	set {care_touch} = 1
 	set {affection_rete} += 2
-	급식구의 덮개를 밀어 올리자, 그는 말없이 다가와 긴 소매를 걷고, 왼쪽 손목을 그 좁은 틈에 올려놓았다. 손바닥이 위를 향하게. #id:d1p5_043
+	급식구의 덮개를 밀어 올리자, 그는 말없이 긴 소매를 걷고 왼쪽 손목을 그 좁은 틈에 올려놓았다. 손바닥이 위를 향하게. #id:d1p5_043
 	@en When I pushed the hatch cover up, he came over without a word, pushed back his long sleeve, and laid his left wrist in the narrow gap, palm up.
 	@ja 給食口の蓋を押し上げると、彼は黙って近づき、長い袖をまくって、左の手首をその狭い隙間に置いた。手のひらを上にして。
 	do ScreenFX.closeup("char_rete", 1.3, 0.6)
@@ -344,7 +372,7 @@ char_warden: 바깥 덮개를 여시면, 안쪽 덮개는 자동으로 잠깁니
 	@en He held as still as someone holding his breath. Not a knuckle moved, not an eyelash.
 	@ja 彼は息を止めたように、ぴくりとも動かなかった。指の関節ひとつ、まつげ一本さえ。
 	하나, 둘, 셋. 맥박은 아침의 숫자대로 느렸다. 열다섯 번째 박동까지는. #id:d1p5_046
-	@en One, two, three. His pulse was slow, just as the morning's numbers said. Until the fifteenth beat.
+	@en One, two, three. His pulse was slow, just as the morning’s numbers had shown. Until the fifteenth beat.
 	@ja 一、二、三。脈は朝の数字のとおり遅かった。十五回目の拍動までは。
 	char_warden: 표본 심박, 분당 41회에서 63회로 상승. #id:d1p5_047
 	@en Specimen heart rate rising, from 41 to 63 per minute.
@@ -364,18 +392,18 @@ char_warden: 바깥 덮개를 여시면, 안쪽 덮개는 자동으로 잠깁니
 	char_rete (blank): 지금 보였습니다. 그래서 말씀드렸습니다. #id:d1p5_052
 	@en I saw it just now. So I told you.
 	@ja 今、見えました。ですから申し上げました。
-	거짓말은 아니었다. 그는 거짓말을 하지 못하니까. 하지만 그것이 대답의 전부도 아니라는 걸, 나는 알 수 있었다. #id:d1p5_053
+	거짓말은 아니었다. 그는 거짓말을 하지 못하니까. 하지만 그게 대답의 전부가 아니라는 것도, 알 수 있었다. #id:d1p5_053
 	@en It wasn't a lie. He couldn't lie. But I could tell it wasn't the whole answer, either.
 	@ja 嘘ではなかった。彼は嘘をつけないのだから。けれど、それが答えのすべてでもないことは、私にも分かった。
 	do ScreenFX.closeup_end("char_rete", 0.5)
-	손바닥의 흉터가, 오랜만에 따끔거렸다. #id:d1p5_054
+	손바닥의 흉터가, 또 따끔거렸다. #id:d1p5_054
 	@en The scar on my palm stung, for the first time in years.
-	@ja 手のひらの傷痕が、久しぶりにちくりと疼いた。
+	@ja 手のひらの傷痕が、またちくりと疼いた。
 	char_warden: 표본이 손을 거두었습니다. 수기 측정값, 분당 63회. 기록합니다. #id:d1p5_121
 	@en The specimen has withdrawn his hand. Manual reading: 63 per minute. Recording.
 	@ja 標本が手を引きました。手動測定値、毎分六十三回。記録します。
 	그는 손을 거둔 뒤에도, 내가 닿았던 손목을 다른 손으로 감싸 쥐고 있었다. 온기가 새어 나가지 않게 막기라도 하듯이. #id:d1p5_122
-	@en Even after withdrawing his hand, he kept his other hand wrapped around the wrist I had touched. As if to stop the warmth from leaking out.
+	@en Even after he had drawn back, he kept his other hand wrapped around the wrist I had touched. As if to stop the warmth from leaking out.
 	@ja 手を引いた後も、彼は私が触れた手首をもう片方の手で包むように握っていた。温もりが漏れ出さないよう塞ぐかのように。
 - 장갑을 낀 채, 급식구로 담요를 넣어 준다 #id:d1p5_c04
 @en Keep the gloves on and pass the blanket through the hatch
@@ -422,14 +450,14 @@ char_rete (blank): {mc_ad}. 질문 하나만, 드려도 되겠습니까. #id:d1p
 첫 번째 규칙이 머리를 스쳤다. 표본에게 이름을 알려 주지 말 것. #id:d1p5_065
 @en The first rule flashed through my mind. Do not tell the specimen your name.
 @ja 一つ目の規則が頭をよぎった。標本に名前を教えないこと。
-char_rete (smile): 걱정하지 마세요. 이름은 묻지 않겠습니다. 그건, {mc_ad}(이)가 스스로 말해 주실 때까지 기다릴 겁니다. #id:d1p5_066
-@en Don't worry. I won't ask your name. That, I will wait for, until you tell me of your own accord.
+char_rete (smile): 걱정하지 마세요. 이름은 묻지 않겠습니다. 그건, {mc_ad}(이)가 스스로 말해 주실 때까지 기다리겠습니다. #id:d1p5_066
+@en Don’t worry. I won’t ask your name. That I will wait for, until you tell me yourself.
 @ja ご心配なく。お名前は聞きません。それは、{mc_ad}がご自分から教えてくださるまで待ちます。
 마치 내 생각을 유리 너머에서 읽은 것 같은 말이었다. #id:d1p5_067
 @en It was as if he had read my thoughts through the glass.
 @ja まるで私の考えを、ガラス越しに読んだかのような言葉だった。
 char_rete (blank): 오늘 아침, 무슨 꿈을 꾸셨습니까. #id:d1p5_068
-@en This morning, what did you dream?
+@en What did you dream this morning?
 @ja 今朝、どんな夢をご覧になりましたか。
 꿈 이야기는 한 적이 없다. 누구에게도, 이 건물 안에서는. #id:d1p5_069
 @en I had never spoken of the dream. Not to anyone, not inside this building.
@@ -438,13 +466,13 @@ char_rete (blank): 오늘 아침, 무슨 꿈을 꾸셨습니까. #id:d1p5_068
 @en “…Why a dream, of all things?”
 @ja 「……どうして、よりによって夢なんですか？」
 char_rete (blank): {mc_ad}의 눈 밑이 젖은 채로 말랐습니다. 울다 깬 사람의 자국입니다. 그리고 오늘, 왼손을 세 번 쥐었다 펴셨습니다. #id:d1p5_071
-@en The skin under your eyes dried while it was still wet. The mark of someone who woke up crying. And today you clenched and opened your left hand three times.
-@ja {mc_ad}の目の下が、濡れたまま乾いています。泣きながら目覚めた人の跡です。それに今日、左手を三度、握っては開かれました。
+@en The skin under your eyes has dried with tears still on it. The mark of someone who woke up crying. And today you clenched and opened your left hand three times.
+@ja {mc_ad}の目の下に、濡れて乾いた跡があります。泣きながら目覚めた人のものです。それに今日、左手を三度、握っては開かれました。
 char_rete (sad): 꿈에서 누군가의 손을 놓친 사람이, 그렇게 합니다. #id:d1p5_072
 @en People who let go of someone's hand in a dream do that.
 @ja 夢の中で誰かの手を離してしまった人が、そうするのです。
 틀린 데가 하나도 없었다. #id:d1p5_073
-@en There wasn’t a single thing wrong with it.
+@en He hadn’t got a single thing wrong.
 @ja 間違っているところは、ひとつもなかった。
 - “…비가 오고, 강이 있었어요. 그리고 남자아이 목소리가.” 사실대로 말한다 #id:d1p5_c05
 @en “…It was raining, and there was a river. And a boy's voice.” Tell him the truth
@@ -493,6 +521,21 @@ char_rete (smile): 내일도 오시겠지요, {mc_ad}. #id:d1o033
 질문이 아니었다. 그는 이미 알고 있다는 듯이 말했다. #id:d1o034
 @en It wasn't a question. He said it as if he already knew.
 @ja 質問ではなかった。彼は、もう知っているかのように言った。
+char_rete (smile): 오늘 밤에는 비가 옵니다. 트램이 늦을 겁니다. #id:d1p5_160
+@en It will rain tonight. The trams will be late.
+@ja 今夜は雨になります。トラムは遅れるでしょう。
+char_rete (blank): {mc_ad}(이)가 나가시면, 이 층은 다시 조용해집니다. 6호처럼. #id:d1p5_161
+@en When you leave, {mc_ad}, this floor goes quiet again. Like No. 6.
+@ja {mc_ad}がお帰りになると、この階はまた静かになります。六号のように。
+char_rete (eerie): 저는 조용한 게 싫습니다. 그러니 꼭 돌아와 주세요. #id:d1p5_162
+@en I don’t like the quiet. So please, do come back.
+@ja 僕は静かなのが嫌いです。ですから、必ず戻ってきてください。
+char_rete (eerie): 돌아오지 않으시면— 제가, 찾으러 가겠습니다. #id:d1p5_163
+@en If you don’t— I will come and find you.
+@ja 戻ってこられなければ——僕が、探しに行きます。
+유리벽 너머의 남자는, 석 달 동안 그 방에서 한 걸음도 나온 적이 없었다. 그리고 그는, 거짓말을 하지 못한다. #id:d1p5_164
+@en The man behind the glass had not taken a single step out of that room in three months. And he could not lie.
+@ja ガラスの向こうの男は、三か月のあいだ一歩もあの部屋から出たことがなかった。そして彼は、嘘をつけない。
 엘리베이터 문이 닫힐 때까지, 그는 유리 앞에 서서 나를 보고 있었다. 손을 흔들지도, 웃지도 않고. 그저, 보고 있었다. #id:d1p5_082
 @en Until the lift doors closed, he stood at the glass and watched me. He didn't wave, didn't smile. He only watched.
 @ja エレベーターの扉が閉まるまで、彼はガラスの前に立って私を見ていた。手を振りも、笑いもせずに。ただ、見ていた。

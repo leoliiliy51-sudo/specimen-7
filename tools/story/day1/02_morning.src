@@ -10,9 +10,9 @@
 @ja 目を開ける直前まで、私はまたあの川辺にいた。
 비. 발목까지 차오른 물. 누군가 내 손을 잡고 있었다. 그 손은 이상할 만큼 차갑고, 젖어 있었다. #id:d1p2_202
 @en Rain. Water up to my ankles. Someone was holding my hand. The hand was strangely cold, and wet.
-@ja 雨。足首まで満ちた水。誰かが私の手を握っていた。その手は不思議なほど冷たくて、濡れていた。
+@ja 雨。足首まで浸かる水。誰かが私の手を握っていた。その手は不思議なほど冷たくて、濡れていた。
 [i]“울지 마. 나는 괜찮아.”[/i] 소년의 목소리. 얼굴을 보려고 고개를 들면, 꿈은 언제나 거기서 끊긴다. #id:d1p2_203
-@en [i]“Don't cry. I'm all right.”[/i] A boy's voice. Whenever I lift my head to see his face, the dream always cuts off there.
+@en [i]“Don't cry. I'm all right.”[/i] A boy's voice. Whenever I lift my head to see his face, the dream ends.
 @ja [i]「泣かないで。僕は平気だよ」[/i]少年の声。顔を見ようと見上げると、夢はいつもそこで途切れる。
 창밖은 맑았다. 다만 항구에서 올라온 안개가 7층 창문 아래까지 차올라, 도시는 하얀 바다 밑에 가라앉아 있었다. #id:d1p2_002
 @en The sky outside was clear. But the fog from the harbour had risen to just below my seventh-floor window, and the city lay sunk beneath a white sea.
@@ -26,13 +26,13 @@
 방은 조용했다. 냉장고가 낮게 울리는 소리만 들렸다. #id:d1p2_206
 @en The room was quiet. Only the low hum of the fridge.
 @ja 部屋は静かだった。冷蔵庫の低い唸りだけが聞こえた。
-회청색 커튼을 걷었다. 안개는 아직 창문 아래까지 차 있었다. #id:d1p2_207
-@en I drew back the blue-grey curtains. The fog still filled the air just below the window.
-@ja 青灰色のカーテンを開けた。霧はまだ、窓のすぐ下まで満ちていた。
+회청색 커튼을 걷었다. 하얀 안개 위로, 건물 꼭대기들만 섬처럼 떠 있었다. #id:d1p2_207
+@en I drew back the blue-grey curtains. The fog had not lifted.
+@ja 青灰色のカーテンを開けた。霧はまだ、窓のすぐ下に溜まっていた。
 나는 부엌이라고 부르기도 민망한 벽 한쪽에서 토스트를 구웠다. 이사 온 지 사흘, 아직 이 토스터의 버릇을 모른다. #id:d1p2_013
 @en I made toast at the strip of wall I could hardly call a kitchen. Three days since I moved in, and I still don't know this toaster's moods.
 @ja 台所と呼ぶのもはばかられる壁際で、トーストを焼いた。越してきて三日、まだこのトースターの癖がわからない。
-가장자리가 새까맣게 탔다. 커피는 내리는 동안 잊어버려서 식었다. #id:d1p2_014
+가장자리가 새까맣게 탔다. 커피는 내려 놓고 잊어버리는 바람에 식어 버렸다. #id:d1p2_014
 @en The edges burned black. I forgot the coffee while it brewed, and it went cold.
 @ja 縁が真っ黒に焦げた。コーヒーは淹れているあいだに忘れて、冷めてしまった。
 첫 출근 날 아침이었다. #id:d1p2_208
@@ -53,9 +53,9 @@
 거울 속에서 핀이 조금 삐뚤어져 있었다. 다시 꽂는데, 물방울 장식이 손끝에 차갑게 닿았다. #id:d1p2_210
 @en In the mirror, the pin sat a little crooked. As I fixed it, the teardrop ornament touched my fingertip, cold.
 @ja 鏡の中で、ピンが少し傾いていた。挿し直すと、雫の飾りが指先に冷たく触れた。
-고향에서 가져온 사진은 몇 장 없다. 그중 강가에서 찍은 열 살 무렵의 사진 속에서도, 나는 이 핀을 하고 있다. #id:d1p2_211
+고향에서 가져온 사진은 몇 장 없다. 그중 강가에서 찍은 열 살 무렵의 사진 속에서도, 나는 이 핀을 꽂고 있다. #id:d1p2_211
 @en I brought only a few photos from home. In one, taken by the river when I was about ten, I'm wearing this pin too.
-@ja 故郷から持ってきた写真は数枚しかない。そのうち十歳ごろに川辺で撮った一枚でも、私はこのピンをしている。
+@ja 故郷から持ってきた写真は数枚しかない。そのうちの一枚、十歳ごろに川辺で撮った写真でも、私はこのピンを挿している。
 누가 준 것인지, 어머니는 끝내 말해 주지 않았다. 아니, 어머니도 몰랐던 것 같다. #id:d1p2_212
 @en My mother never told me who gave it to me. No—I think she didn't know either.
 @ja 誰にもらったのか、母は最後まで教えてくれなかった。いや、母も知らなかったのだと思う。
@@ -65,8 +65,8 @@
 단조로운 여섯 음. 끝나지 않고 되풀이되는. #id:d1p2_027
 @en Six plain notes. Repeating without end.
 @ja 単調な六つの音。終わりなく繰り返される。
-나는 신발 끈을 묶다 말고 손을 멈췄다. 왼쪽 손바닥의 흉터가, 또 욱신거렸다. #id:d1p2_028
-@en I stopped halfway through tying my shoelaces. The scar on my left palm was throbbing again.
+손이 멈췄다. 왼쪽 손바닥의 흉터가, 또 욱신거렸다. #id:d1p2_028
+@en I stopped, one lace still undone. The scar on my left palm was throbbing again.
 @ja 靴紐を結ぶ手が止まった。左の手のひらの傷痕が、また疼いた。
 쇼가 떠난 지 석 달. 오르골은 이제 들리지 않는데, 노래는 내 안에서 멈추지 않는다. #id:d1p2_214
 @en Three months since the show left. The music box is gone, but the song won't stop inside me.
@@ -114,10 +114,10 @@
 @en I rubbed the scar on my palm with my thumb. I thought I could smell rain. Though the sky outside was clear.
 @ja 手のひらの傷痕を親指でこすった。雨の匂いがした気がした。窓の外は晴れているのに。
 현관을 나서는데, 옆집 문이 기다렸다는 듯이 열렸다. #id:d1p2_225
-@en As I stepped out, the door next door opened as if it had been waiting.
+@en As I stepped out, the neighbouring door opened as if it had been waiting.
 @ja 玄関を出ると、隣のドアが待っていたかのように開いた。
 옆집 708호의 메이 아주머니는 은퇴한 간호사다. 이사 온 첫날부터, 혼자 사는 내가 밥은 먹는지 매일같이 확인한다. #id:d1p2_226
-@en Mrs May in 708 is a retired nurse. Since the day I moved in, she's checked every day whether I, living alone, am eating.
+@en Mrs May in 708 is a retired nurse. Ever since I moved in, she has checked every day that I’m eating, since I live alone.
 @ja 隣の七〇八号室のメイおばさんは、引退した看護師だ。越してきた初日から、ひとり暮らしの私がちゃんと食べているかを毎日確かめてくる。
 “아침은 먹었어요?” “반쪽이요.” “반쪽이면 안 먹은 거예요.” #id:d1p2_227
 @en “Did you eat breakfast?” “Half.” “Half means you didn't.”
@@ -138,7 +138,7 @@
 @en “Do they quit because they're scared?”
 @ja 「怖くて辞めるんですか？」
 아주머니는 고개를 저었다. 그리고 조금 곤란한 얼굴로 웃었다. #id:d1p2_052
-@en She shook her head. Then she smiled, looking a little troubled.
+@en She shook her head. Then she gave a slightly troubled smile.
 @ja おばさんは首を振った。それから少し困ったような顔で笑った。
 “아니요. 다들 그러더래요. 그 남자가, 자기를 보고 있지 않아서 견딜 수가 없었다고.” #id:d1p2_053
 @en “No. They all said the same thing, apparently. That they couldn't bear it because the man never looked at them.”
@@ -153,13 +153,13 @@
 @en The man who does not die. If his palm really bears the same scar as mine, he may know the three days I lost.
 @ja 死なない男。その手のひらに本当に私と同じ傷痕があるのなら、彼は私の失くした三日間を知っているかもしれない。
 엘리베이터를 타고 내려가는 동안, 거울 속의 내가 머리핀을 한 번 더 만졌다. #id:d1p2_057
-@en On the way down in the lift, my reflection in the mirror touched the hairpin once more.
+@en In the lift mirror on the way down, I touched the hairpin once more.
 @ja エレベーターで降りるあいだ、鏡の中の私がもう一度ヘアピンに触れた。
 사택 앞 정류장에는 3번 자율 트램이 정확히 7시 40분에 미끄러져 들어왔다. #id:d1p2_058
 @en At the stop in front of staff housing, the Line 3 self-driving tram slid in at precisely 7:40.
 @ja 社宅前の停留所に、三番の自動運転トラムがきっかり七時四十分に滑り込んできた。
 안개 속을 달리는 트램은 소리가 없다. 창밖으로 지나가는 건물들이 하얀 물속의 그림자처럼 흔들렸다. #id:d1p2_059
-@en The tram makes no sound as it runs through the fog. The buildings passing outside swayed like shadows under white water.
+@en The tram made no sound as it ran through the fog. The buildings passing outside swayed like shadows under white water.
 @ja 霧の中を走るトラムには音がない。窓の外を過ぎる建物が、白い水の中の影のように揺れた。
 천장 화면에서 아침 뉴스가 흘러나왔다. #id:d1p2_060
 @en The morning news played on the screen in the ceiling.
@@ -200,7 +200,7 @@
 [i]기적의 비약쇼 — 단 사흘간의 특별 공연.[/i] 보랏빛 바탕이 비에 바래 있었다. #id:d1p2_068
 @en [i]The Miracle Elixir Show — Three Nights Only.[/i] The violet paper had faded in the rain.
 @ja [i]奇跡の霊薬ショー――三夜限りの特別公演。[/i]紫色の地が雨に褪せていた。
-누군가 단장의 얼굴 부분만 날카로운 것으로 긁어 놓았다. 그런데 조끼에 매달린 시계들만은, 이상할 만큼 선명하게 남아 있었다. #id:d1p2_069
+누군가 날카로운 것으로 단장의 얼굴을 긁어 놓았다. 그런데 조끼에 매달린 시계들만은, 이상할 만큼 선명하게 남아 있었다. #id:d1p2_069
 @en Someone had scratched out the director's face with something sharp. Only the watches hanging from his waistcoat remained, strangely vivid.
 @ja 誰かが座長の顔の部分だけを鋭いもので引っかいていた。なのにチョッキに下がった時計だけは、妙にくっきりと残っていた。
 트램이 지나간 뒤에도, 그 시계들의 바늘이 눈꺼풀 안쪽에서 째깍거리는 것 같았다. #id:d1p2_070
@@ -209,9 +209,9 @@
 [i]“다음 정류장은 애쉬포드 생명과학연구소 앞입니다.”[/i] #id:d1p2_071
 @en [i]“Next stop: Ashford Institute of Life Sciences.”[/i]
 @ja [i]「次は、アッシュフォード生命科学研究所前です」[/i]
-안개 위로 하얀 건물이 솟아 있었다. 위층은 유리로 반짝이는데, 아래쪽 몇 층에는 창문이 하나도 없다. #id:d1p2_072
+안개 위로 하얀 건물이 솟아 있었다. 위층은 유리로 반짝이는데, 아래쪽 몇 층에는 창문이 하나도 없었다. #id:d1p2_072
 @en A white building rose above the fog. The upper floors glittered with glass, but the lowest few had no windows at all.
-@ja 霧の上に白い建物がそびえていた。上の階はガラスにきらめいているのに、下の数階には窓がひとつもない。
+@ja 霧の上に白い建物がそびえていた。上層階はガラス張りできらめいているのに、下の数階には窓がひとつもない。
 건물 발치의 환기구에서, 흰 김이 천천히 오르내렸다. 마치 땅속의 무언가가 숨을 쉬고 있는 것처럼. #id:d1p2_073
 @en From the vents at the building's foot, white steam rose and fell slowly. As if something underground were breathing.
 @ja 建物の足元の換気口から、白い湯気がゆっくりと上がっては沈んだ。まるで地中の何かが息をしているかのように。
@@ -227,8 +227,8 @@
 정문 앞 광장에는 사람들이 모여 있었다. 스무 명 남짓. 하나같이 잠을 못 잔 얼굴의 부모들이었다. #id:d1p2_077
 @en A crowd had gathered in the square before the main gate. Twenty or so. Parents, every one of them with the face of someone who hadn't slept.
 @ja 正門前の広場に、人が集まっていた。二十人ほど。みな眠れていない顔の、親たちだった。
-그들은 하나같이 사진을 들고 있었다. 액자 속에서, 화면 속에서, 아이들이 웃고 있었다. #id:d1p2_078
-@en Every one of them was holding a photo. In frames, on screens, children smiled.
+그들은 저마다 사진을 들고 있었다. 액자 속에서, 화면 속에서, 아이들이 웃고 있었다. #id:d1p2_078
+@en Each of them held a photo. In frames, on screens, children smiled.
 @ja 彼らはみな、写真を手にしていた。額縁の中で、画面の中で、子どもたちが笑っていた。
 [i]“우리 아이들에게 그것을 써라.”[/i] 젖은 현수막의 글씨가 안개 속에서 번져 있었다. #id:d1p2_079
 @en [i]“Use it on our children.”[/i] The letters on a wet banner bled into the fog.
@@ -260,15 +260,15 @@
 “그럼 관찰해서 알아 와요. 어떻게 하면 죽지 않는지.” #id:d1p2_088
 @en “Then observe, and find out. How not to die.”
 @ja 「じゃあ観察して、突き止めてきて。どうすれば死なずにすむのか」
-여자의 손가락이 내 소매에서 하나씩 떨어져 나갔다. 마지막 손가락이 떨어질 때까지, 그녀는 나를 놓아주지 않을 것 같았다. #id:d1p2_089
-@en Her fingers came away from my sleeve one at a time. Until the last one let go, I thought she would never release me.
-@ja 女の指が、私の袖から一本ずつ離れていった。最後の一本が離れるまで、彼女は私を放さないような気がした。
+여자의 손가락이 내 소매에서 하나씩 떨어져 나갔다. 아주 느리게. 마지막 하나가 떨어지기 직전까지, 그녀는 나를 보고 있었다. #id:d1p2_089
+@en Her fingers came away from my sleeve one at a time. Very slowly. Until just before the last one let go, she kept looking at me.
+@ja 女の指が、私の袖から一本ずつ離れていった。ひどくゆっくりと。最後の一本が離れる直前まで、彼女は私を見ていた。
 경비원이 다가오자, 사람들은 말없이 길을 텄다. 등 뒤로 시선이 꽂혔다. 스무 쌍의 눈. 아니, 사진 속의 눈까지 합하면 그 두 배. #id:d1p2_090
 @en When a guard approached, the crowd silently made way. I felt their stares on my back. Twenty pairs of eyes. No, twice that, if you counted the eyes in the photos.
 @ja 警備員が近づくと、人々は黙って道を開けた。背中に視線が突き刺さった。二十組の目。いや、写真の中の目まで数えればその倍。
 그날 아침 내내, 나는 누군가에게 보여지고 있었다. #id:d1p2_091
-@en All that morning, I was being watched by someone.
+@en All morning, someone had been watching me.
 @ja その朝ずっと、私は誰かに見られていた。
-그리고 그것이, 앞으로 매일이 될 거라는 걸 나는 아직 몰랐다. #id:d1p2_092
-@en And I didn't yet know that this would be every day from now on.
+그리고 그게 앞으로 매일 이어질 거라는 걸, 나는 아직 몰랐다. #id:d1p2_092
+@en I didn’t know yet that every day would be like this from now on.
 @ja そしてそれが、これから毎日のことになるのを、私はまだ知らなかった。

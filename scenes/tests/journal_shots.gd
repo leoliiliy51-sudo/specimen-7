@@ -15,7 +15,7 @@ func _ready() -> void:
 	if OS.has_environment("JS_LOCALE"):
 		Locale.set_locale(OS.get_environment("JS_LOCALE"))
 	Dialogic.VAR.set_variable("mc_gender", 0)
-	Dialogic.start("day1", "journal_night")
+	Dialogic.start("day1", OS.get_environment("JS_LABEL") if OS.has_environment("JS_LABEL") else "journal_night")
 	Dialogic.Choices.question_shown.connect(func(_i: Dictionary) -> void:
 		_asking[0] = true
 		await get_tree().create_timer(1.2).timeout

@@ -122,7 +122,7 @@ char_graves (blank): 그 이상의 이유는, 없나. #id:d1p3_126
 @en The one blurred photo in the job notice. Under the thumb of that hand was a scar exactly like the one on my left hand.
 @ja 募集に載っていた、ぼやけた写真が一枚。その手の親指の下に、私の左手と同じ傷痕があった。
 char_graves (blank): 그렇군. 사흘을 넘기면, 7호에 관한 건 전부 보여 주지. 자네가 보고 싶은 것까지. #id:d1p3_128
-@en I see. Last past three days, and I'll show you everything about No. 7. Even what you want to see.
+@en I see. Last three days, and I’ll show you everything about No. 7. Even what you want to see.
 @ja そうか。三日を越えたら、七号のことはすべて見せてやろう。君が見たいものまでな。
 조건이었다. 그리고 소장은, 내가 무엇을 보고 싶어 하는지 이미 아는 사람처럼 말했다. #id:d1p3_129
 @en It was a condition. And the director spoke as if he already knew what I wanted to see.
@@ -140,7 +140,7 @@ char_graves (displeased): 운이 좋았다고 해 두지. #id:d1p3_111
 @en Let's say you were lucky.
 @ja 運が良かった、ということにしておこう。
 그가 대답하기 직전, 시선이 아주 잠깐 바닥을 향했다. 그 아래, 지하 어딘가를 내려다보듯이. #id:d1p3_112
-@en Just before he answered, his eyes dropped to the floor for a moment. As if looking down at somewhere beneath it, deep underground.
+@en Just before he answered, his eyes dropped to the floor for a moment. As if looking at something far beneath it, deep underground.
 @ja 答える直前、彼の視線がほんの一瞬床に落ちた。その下の、地下のどこかを見下ろすように。
 char_graves: {mc_name}. 자네의 담당은 지하의 표본 7호일세. 전임자는 사흘 만에 그만뒀지. #id:d1o010
 @en {mc_name}. You are assigned to Specimen No. 7 in the basement. Your predecessor quit after three days.
@@ -178,10 +178,10 @@ char_graves (displeased): 계약서에 서명까지 했어. 대가로 요구한 
 그 우연을 입 밖에 내기 전에, 소장이 손가락 세 개를 펴 보였다. #id:d1p3_039
 @en Before I could say the coincidence out loud, the director held up three fingers.
 @ja その偶然を口に出す前に、所長が指を三本立ててみせた。
-char_graves (displeased): 규칙은 세 가지. 표본에게 자네 이름을 알려주지 말 것. 질문은 하루 세 개까지. 밤에는 관찰실에 들어가지 말 것. #id:d1o011
+char_graves (displeased): 규칙은 세 가지. 표본에게 자네 이름을 알려 주지 말 것. 질문은 하루 세 개까지. 밤에는 관찰실에 들어가지 말 것. #id:d1o011
 @en Three rules. Do not tell the specimen your name. No more than three questions a day. Never enter the observation room at night.
 @ja 規則は三つ。標本に君の名前を教えないこと。質問は一日三つまで。夜は観察室に入らないこと。
-- “이름을 알려주면 안 되는 이유가 있나요?” #id:d1c003
+- “이름을 알려 주면 안 되는 이유가 있나요?” #id:d1c003
 @en “Is there a reason I mustn't tell it my name?”
 @ja 「名前を教えてはいけない理由があるんですか？」
 	char_graves: 이유를 묻는 연구원은 오래 못 가더군. 표본은 표본으로만 보게. #id:d1o012
@@ -208,7 +208,7 @@ char_graves (displeased): 표본이 하는 말을 믿지 말게. 그것이 무�
 @en Don't believe what the specimen tells you. Whatever it says.
 @ja 標本の言うことを信じるな。何を言われてもだ。
 믿지 말라는 말을, 소장은 날씨 이야기처럼 했다. #id:d1p3_130
-@en The director said not to believe it as if he were talking about the weather.
+@en The director told me not to believe it the way someone mentions the weather.
 @ja 信じるなという言葉を、所長は天気の話のように口にした。
 char_warden: 덧붙여, 관찰 프로토콜을 안내합니다. #id:d1p3_044
 @en In addition, I will outline the observation protocol.
@@ -232,7 +232,7 @@ leave --All-- [animation="fade out" length="0.4"]
 엘리베이터에는 층 버튼이 없었다. 출입 카드를 대자, 문이 저 혼자 닫혔다. #id:d1p3_050
 @en The lift had no floor buttons. When I touched my card to the reader, the doors closed on their own.
 @ja エレベーターには階数ボタンがなかった。カードをかざすと、扉がひとりでに閉まった。
-숫자가 줄어든다. 1, B1. 그리고 B2 앞에서, 아주 잠깐 멈칫했다. #id:d1p3_051
+숫자가 줄어들었다. 1, B1. 그리고 B2 앞에서, 아주 잠깐 멈칫했다. #id:d1p3_051
 @en The numbers counted down. 1, B1. And just before B2, it hesitated for the briefest moment.
 @ja 数字が減っていく。1、B1。そしてB2の手前で、ほんの一瞬ためらった。
 “WARDEN. 전임자는 왜 그만뒀어요? 당신은 다 기록했다면서요.” #id:d1p3_113
@@ -249,7 +249,7 @@ char_warden: 공개 가능한 정보는 한 가지입니다. 사흘째 새벽 2�
 @ja 「夜は入ってはいけないって……」
 char_warden: 네. 그래서 규칙이 되었습니다. #id:d1p3_117
 @en Yes. That is why it became a rule.
-@ja はい。だから規則になったのです。
+@ja はい。ですから、規則になりました。
 엘리베이터 안이 조금 더 추워진 것 같았다. #id:d1p3_118
 @en It seemed to grow a little colder inside the lift.
 @ja エレベーターの中が、少しだけ寒くなった気がした。
@@ -272,18 +272,18 @@ char_warden: 그리고 오늘 오전 6시 정각부터, 표본은 같은 자세�
 @en “Six sharp… That's when I woke up.”
 @ja 「6時ちょうどって……私が目を覚ました時間です」
 char_warden: 확인했습니다. 연관성은, 현재 데이터로는 판단할 수 없습니다. #id:d1p3_058
-@en Noted. With current data, a correlation cannot be determined.
+@en Noted. Correlation cannot be determined from current data.
 @ja 確認しました。関連性は、現在のデータでは判断できません。
 6시 정각. 나는 출입 카드를 내려다보았다. #id:d1p3_059
 @en Six o’clock exactly. I looked down at my access card.
 @ja 六時ちょうど。私は入館カードを見下ろした。
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
-엘리베이터가 지하 2층에 멈추자 공기가 차가워졌다. 벽을 따라 늘어선 수조 속에서, 이름 모를 것들이 나를 보고 있었다. #id:d1o014
-@en The air turned cold as the lift stopped at B2. In the tanks along the walls, nameless things watched me.
-@ja エレベーターが地下二階で止まると、空気が冷たくなった。壁に並ぶ水槽の中から、名も知らぬものたちが私を見ていた。
+엘리베이터가 지하 2층에 멈추자 공기가 차가워졌다. 벽을 따라 수조가 늘어서 있었고, 그 안에서 이름 모를 것들이 웅크리고 있었다. #id:d1o014
+@en The air turned cold as the lift stopped at B2. Tanks lined the walls, and inside them nameless things lay curled.
+@ja エレベーターが地下二階で止まると、空気が冷たくなった。壁に沿って水槽が並び、その中で名も知らぬものたちがうずくまっていた。
 하얀 복도였다. 수조마다 푸른 조명이 깔려 있었고, 물속의 것들은 조명이 닿지 않는 쪽으로만 몸을 돌리고 있었다. #id:d1p3_060
 @en A white corridor. Every tank was lit from below in blue, and the things inside kept their bodies turned toward wherever the light didn't reach.
-@ja 白い廊下だった。水槽にはどれも青い照明が敷かれ、水の中のものたちは、光の届かない側へと身を向けていた。
+@ja 白い廊下だった。どの水槽にも底から青い照明が当てられ、水の中のものたちは、光の届かない側へと身を向けていた。
 접힌 날개. 비늘 대신 털이 난 물고기. 사람의 손가락을 닮은 무언가. 수조 앞의 명판에는 번호만 적혀 있었다. #id:d1p3_061
 @en Folded wings. A fish with fur instead of scales. Something that looked like a human finger. The plates on the tanks bore only numbers.
 @ja 畳まれた翼。鱗の代わりに毛の生えた魚。人の指に似た何か。水槽の銘板には、番号しか書かれていなかった。
@@ -315,7 +315,7 @@ char_warden: 저는 공포를 측정하지 못합니다. 다만, 동물이 몸�
 @en [i]CELL 07[/i].
 @ja [i]CELL 07[/i]。
 char_warden: 이 앞부터는 연구원님 혼자 들어가셔야 합니다. 저는 안에서도 계속 지켜보겠습니다. #id:d1p3_064
-@en From here on, you must go in alone. I will keep watching from inside, too.
+@en From here, you go in alone. I will be watching inside as well.
 @ja ここから先は、研究員様おひとりでお入りください。私は中でも見守り続けます。
 문 앞에 서자, 어디선가 아주 희미한 소리가 들린 것 같았다. #id:d1p3_065
 @en Standing at the door, I thought I heard a very faint sound from somewhere.

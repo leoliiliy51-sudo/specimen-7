@@ -10,7 +10,7 @@ set {q.fever} = 0
 set {seth_dinner} = 0
 [background arg="" fade="0.0"]
 char_warden: 신규 담당 연구원 등록. 기록에 사용할 지칭을 선택해 주십시오. #id:d1p0_001
-@en New keeper registration. Please select how the records should refer to you.
+@en Registering new researcher. Please select how the records should refer to you.
 @ja 新規担当研究員の登録です。記録で用いる呼称を選択してください。
 - 그녀 #id:d1p0_c01
 @en she
@@ -62,7 +62,7 @@ do Stage.nvl_page()
 @en [i]Everyone stands there. No one has ever come closer.[/i]
 @ja [i]みんなそこに立つ。それ以上近づいた人はいなかった。[/i]
 [i]그러니 나는 그 정면에 서 있을 것이다. {mc_she}(이)가 고개를 들면, 맨 처음 보는 것이 나이도록.[/i] #id:d1p1_034
-@en [i]So I will stand directly across from it. So that when {mc_she} lifts {mc_his} head, the first thing {mc_she} sees is me.[/i]
+@en [i]So I will stand directly opposite that spot. So that when {mc_she} lifts {mc_his} head, the first thing {mc_she} sees is me.[/i]
 @ja [i]だから僕はその真正面に立っていよう。{mc_she}が顔を上げたとき、最初に見るのが僕であるように。[/i]
 [i]{mc_she}(은)는 아침을 거르는 버릇이 있다. 오늘은 무언가 먹고 왔으면 좋겠다.[/i] #id:d1p1_035
 @en [i]{mc_She} has a habit of skipping breakfast. I hope {mc_she} eats something today.[/i]
@@ -71,7 +71,7 @@ do Stage.nvl_page()
 @en [i]And if {mc_she} asks,[/i]
 @ja [i]そしてもし{mc_she}が尋ねたら、[/i]
 사각, 사각. 연필이 잠시 멈춘다. 무언가를 오래 망설이는 것처럼. #id:d1p1_006
-@en Scritch, scritch. The pencil pauses, as if hesitating over something for a long time.
+@en Scritch, scritch. The pencil stops, and hesitates for a long while.
 @ja カリ、カリ。鉛筆がしばし止まる。何かを長いあいだためらうように。
 [i]오늘, {mc_she}(이)가 온다.[/i] #id:d1n004
 @en [i]Today, {mc_she} comes.[/i]
@@ -87,7 +87,7 @@ do Stage.nvl_page()
 @ja ガラス瓶だらけの古いトレーラー、紫色の天幕、何でも治すという「奇跡の霊薬」。処方箋も認証マークもない薬を、人々は先を争って買った。
 천막은 폐쇄된 옛 부두의 공터에 세워졌다. 허가를 내준 사람은 아무도 없었는데, 아무도 그걸 이상하게 여기지 않았다. #id:d1p1_007
 @en The tent went up on the empty lot by the old, closed pier. No one had issued a permit, and no one thought that strange.
-@ja 天幕は閉鎖された古い埠頭の空き地に立った。許可を出した者は誰もいなかったのに、誰もそれを不思議に思わなかった。
+@ja 天幕は、閉鎖された古い埠頭の空き地に張られた。許可を出した者は誰もいなかったのに、誰もそれを不思議に思わなかった。
 do Stage.nvl_page()
 밤마다 항구 쪽에서 오르골 소리가 들려왔다. 단조로운 여섯 음이, 끝나지 않고 되풀이되었다. #id:d1p1_008
 @en Every night a music box could be heard from the harbour. Six plain notes, repeating without end.
@@ -96,13 +96,13 @@ do Stage.nvl_page()
 @en The first time I heard it, I stopped in the middle of the dishes. It sounded like a song I knew. I never did remember where from.
 @ja 初めてその音を聞いたとき、私は皿洗いの手を止めた。知っている歌のような気がした。どこで聞いたのかは、とうとう思い出せなかった。
 나는 쇼에 가지 않았다. 적어도, 가려고 한 적은 없었다. 시립 검사소의 야간 근무가 이어지던 때였다. #id:d1p1_010
-@en I never went to the show. At least, I never meant to. Those were the weeks of night shifts at the municipal testing lab.
+@en I never went to the show. At least, I never meant to. I was working nights at the municipal testing lab those weeks.
 @ja 私はショーには行かなかった。少なくとも、行こうとしたことはなかった。市立検査所の夜勤が続いていた頃だった。
 대신 밤마다 창문을 조금 열어 두었다. 노래가 끝나는 곳을 들으려고. 하지만 오르골은 늘 여섯 번째 음에서 처음으로 돌아갔다. #id:d1p1_201
 @en Instead, every night I left the window open a crack, trying to hear where the song ended. But the music box always went back to the start after the sixth note.
 @ja 代わりに毎晩、窓を少しだけ開けておいた。歌の終わりを聞こうとして。けれどオルゴールはいつも、六つ目の音で最初に戻った。
 do Stage.nvl_page()
-공연 마지막 날 밤, 야간 근무를 마치고 돌아오던 나는, 정신을 차려 보니 부두 공터에 서 있었다. #id:d1p1_202
+공연 마지막 날 밤, 야간 근무를 마치고 돌아오는 길이었다. 정신을 차려 보니, 나는 부두 공터에 서 있었다. #id:d1p1_202
 @en On the show's last night, walking home from my night shift, I came to and found myself standing on the pier lot.
 @ja 公演最後の夜、夜勤を終えて帰る途中だった私は、気がつくと埠頭の空き地に立っていた。
 그쪽으로 가겠다고 마음먹은 기억은 없었다. 발이 먼저 그 노래를 따라간 것처럼. #id:d1p1_203
@@ -130,7 +130,7 @@ do Stage.nvl_page()
 내 이름이었다. 나는 그 사람에게 이름을 말한 적이 없다. #id:d1p1_209
 @en It was my name. I had never told him my name.
 @ja 私の名前だった。あの人に名前を告げたことなど、一度もない。
-정신을 차렸을 때, 나는 집 앞 계단에 앉아 있었다. 다만 왼손의 오래된 흉터가, 열이 난 것처럼 뜨거웠다. #id:d1p1_210
+그다음 기억은 집 앞 계단이었다. 왼손의 오래된 흉터만이, 열이 난 것처럼 뜨거웠다. #id:d1p1_210
 @en When I came back to myself, I was sitting on the steps outside my flat. Only the old scar on my left hand burned, as if with fever.
 @ja 我に返ると、私はアパートの前の階段に座っていた。ただ左手の古い傷痕だけが、熱を持ったように疼いていた。
 do Stage.nvl_page()
@@ -139,9 +139,9 @@ do Stage.nvl_page()
 @ja そしてある朝、天幕は消えていた。トレーラーも、オルゴールの音も。
 공터에는 천막이 서 있던 자리만큼, 동그랗게 시든 풀밭이 남았다. #id:d1p1_016
 @en On the empty lot, where the tent had stood, there was only a perfect circle of withered grass.
-@ja 空き地には、天幕が立っていた場所の分だけ、丸く枯れた草地が残った。
+@ja 空き地には、天幕が張られていた場所の分だけ、丸く枯れた草地が残った。
 쇼가 떠나고 일주일 뒤, 아이들이 하나둘 열병으로 쓰러지기 시작했다. #id:d1n007
-@en A week after the show left, the children began to fall to a fever, one after another.
+@en A week after the show left, children began to fall ill with fever, one after another.
 @ja 一座が去って一週間後、子どもたちがひとり、またひとりと熱病に倒れはじめた。
 열은 사십 도 가까이 올랐다가, 내려가지 않았다. 어떤 해열제도 듣지 않았다. #id:d1p1_017
 @en Their temperatures climbed close to forty degrees and stayed there. No fever reducer made any difference.
@@ -149,7 +149,7 @@ do Stage.nvl_page()
 아이들은 잠결에 같은 노래를 흥얼거렸다. 단조로운 여섯 음. 항구의 오르골과 똑같은. #id:d1p1_018
 @en In their sleep, the children hummed the same song. Six plain notes. The same as the music box at the harbour.
 @ja 子どもたちは眠りの中で、同じ歌を口ずさんだ。単調な六つの音。港のオルゴールと同じ。
-어떤 검사기도 병의 원인을 찾지 못했다. 사람들은 그것을 “쇼의 열병”이라고 불렀다. #id:d1n008
+어떤 검사기도 병의 원인을 찾지 못했다. 사람들은 그 병을 “쇼의 열병”이라고 불렀다. #id:d1n008
 @en No scanner could find a cause. People called it “the Show Fever.”
 @ja どの検査機も病の原因を見つけられなかった。人々はそれを「一座の熱病」と呼んだ。
 do Stage.nvl_page()
@@ -178,7 +178,7 @@ do Stage.nvl_page()
 @ja まるでその血が、腐ることを忘れてしまったかのように。
 보고서에 적었지만, 아무도 다시 묻지 않았다. 병원 침대가 모자란 도시에서, 썩지 않는 피는 누구의 관심사도 아니었다. #id:d1p1_043
 @en I put it in my report, but no one ever asked about it. In a city short of hospital beds, blood that would not rot was nobody's concern.
-@ja 報告書に書いたが、誰も聞き返してこなかった。病院のベッドが足りない街で、腐らない血など誰の関心事でもなかった。
+@ja 報告書に書いたが、誰も聞き返してこなかった。病院のベッドが足りない街で、腐らない血など誰の関心も引かなかった。
 그 무렵부터, 나는 같은 꿈을 꾸기 시작했다. #id:d1p1_211
 @en Around then, I began having the same dream.
 @ja その頃から、私は同じ夢を見るようになった。
@@ -186,7 +186,7 @@ do Stage.nvl_page()
 @en A riverbank in the rain. Stones under the water. And from somewhere, a boy's voice calling my name.
 @ja 雨の降る川辺。水に沈んだ石。そしてどこからか、私の名前を呼ぶ少年の声。
 do Stage.nvl_page()
-그 무렵, 애쉬포드 생명과학연구소가 공고를 하나 냈다. #id:d1p1_021
+그러던 어느 날, 애쉬포드 생명과학연구소에 공고가 하나 올라왔다. #id:d1p1_021
 @en Around that time, the Ashford Institute of Life Sciences posted a notice.
 @ja その頃、アッシュフォード生命科学研究所がひとつの募集を出した。
 [i]생체 표본 관찰 연구원 1명 모집. 대상: 지하 2층 격리 표본. 특이사항: 사망하지 않음.[/i] #id:d1p1_022
@@ -222,7 +222,7 @@ do Stage.nvl_page()
 @en While I read the message, the old scar on my left palm throbbed for no reason.
 @ja 通知を読んでいるあいだ、左の手のひらの古い傷痕が、わけもなく疼いた。
 언제 생긴 상처인지 나는 모른다. 열 살 무렵의 어느 여름이라고, 어머니가 말해 준 적이 있을 뿐이다. #id:d1p1_047
-@en I don't know when I got it. Some summer when I was about ten, my mother once told me. Nothing more.
+@en I don’t know how I got it. The summer I was about ten, my mother told me once. Nothing more.
 @ja いつできた傷なのか、私は知らない。十歳ぐらいのある夏だと、母が一度教えてくれただけだ。
 그 여름의 일은, 이상하게도 하나도 기억나지 않는다. 고향 강가의 비 냄새 말고는. #id:d1p1_048
 @en Strangely, I remember nothing at all from that summer. Nothing but the smell of rain by the river back home.
@@ -234,12 +234,12 @@ do Stage.nvl_page()
 사흘 전, 나는 연구소 사택으로 짐을 옮겼다. 7층 끝 방, 707호. #id:d1p1_217
 @en Three days ago, I moved my things into the institute's staff housing. The end room on the seventh floor, 707.
 @ja 三日前、私は研究所の社宅に荷物を移した。七階の突き当たり、七〇七号室。
-문을 열었을 때, 방은 이미 준비되어 있었다. 침대 하나, 작은 책상, 창가에 놓인 작은 화분. #id:d1p1_218
+문을 열었을 때, 방은 이미 준비되어 있었다. 침대 하나, 작은 책상, 창가의 화분 하나. #id:d1p1_218
 @en When I opened the door, the room was already prepared. One bed, a small desk, a little potted plant on the sill.
 @ja ドアを開けると、部屋はすでに整えられていた。ベッドがひとつ、小さな机、窓辺の小さな鉢植え。
 책상 서랍에는 내가 쓰는 브랜드의 연필이 새것으로 한 다스 들어 있었다. 나는 그 이름을 서류 어디에도 적은 적이 없다. #id:d1p1_219
 @en In the desk drawer were a dozen new pencils of the brand I use. I had never written that name on any form.
-@ja 机の引き出しには、私が使っている銘柄の鉛筆が新品で一ダース入っていた。その名前を書類のどこにも書いたことはない。
+@ja 机の引き出しには、私がいつも使っている銘柄の新しい鉛筆が、一ダース入っていた。その名前を書類のどこにも書いたことはない。
 커튼은 옅은 회청색이었다. 내가 제일 좋아하는 색이었다. 그 색을 누구에게 말한 적은 없었다. #id:d1p1_052
 @en The curtains were a pale blue-grey. My favourite colour. I had never told anyone that.
 @ja カーテンは淡い青灰色だった。私のいちばん好きな色だった。その色を誰かに話したことはなかった。
@@ -256,7 +256,7 @@ do Stage.nvl_page()
 @ja カリ、カリ。
 [i]여섯 시. {mc_she}(이)가 일어났을 것이다. 알람이 두 번 울리기 전에.[/i] #id:d1p1_061
 @en [i]Six o'clock. {mc_She} will be awake now. Before the alarm can sound twice.[/i]
-@ja [i]六時。{mc_she}は起きたはずだ。アラームが二度鳴る前に。[/i]
+@ja [i]六時。{mc_she}は起きたはずだ。二度目のアラームが鳴る前に。[/i]
 [i]{mc_she}(은)는 오늘도 그 꿈을 꾸었을 것이다. 비와, 강과, 이름을 부르는 목소리.[/i] #id:d1p1_221
 @en [i]{mc_She} will have had the dream again today. The rain, the river, a voice calling {mc_his} name.[/i]
 @ja [i]{mc_she}は今日もあの夢を見ただろう。雨と、川と、名前を呼ぶ声。[/i]
@@ -270,7 +270,7 @@ do Stage.nvl_page()
 @en The pencil stopped. In the dark, the sound of someone rising. Hard soles on a cold floor.
 @ja 鉛筆が止まった。暗闇の中で、誰かが立ち上がる音。硬い靴底が冷たい床を踏む音。
 그리고 정확히 한 걸음 앞에서, 그 소리도 멈췄다. #id:d1p1_066
-@en And exactly one step forward, that sound stopped too.
+@en After exactly one step forward, that sound stopped too.
 @ja そしてちょうど一歩前で、その音も止まった。
 do Stage.nvl(false)
 do Stage.day_card(1)

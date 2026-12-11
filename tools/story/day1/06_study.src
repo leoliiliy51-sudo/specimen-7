@@ -7,7 +7,7 @@ set {asked_predecessor} = 0
 B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 눈들이, 내 등에 닿았다가 떨어졌다. #id:d1p6_102
 @en The B2 badge was more conspicuous than I'd expected. Eyes watched me through gaps in doorways, touched my back, and fell away.
 @ja B2の入館証は思ったより目立った。扉の隙間から私を見る目が、背中に触れては離れていった。
-하루 종일 누군가에게 보여졌다. 이 층의 시선은, 지하의 시선과 달랐다. #id:d1p6_103
+여기서도 시선은 따라왔다. 다만 이 층의 시선은, 지하의 시선과 달랐다. #id:d1p6_103
 @en I had been watched all day. The eyes on this floor were not like the eyes below.
 @ja 一日じゅう、誰かに見られていた。この階の視線は、地下の視線とは違った。
 내 연구실은 지상 3층 끝에 있었다. 책상 하나, 모니터 세 대, 그리고 안개에 잠긴 항구가 보이는 좁은 창. #id:d1p6_001
@@ -22,7 +22,7 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 단말기에 첫 관찰 기록을 열었다. 오늘 무엇을 적을까. #id:d1o035
 @en I opened my first observation record on the terminal. What should I write today?
 @ja 端末で最初の観察記録を開いた。今日は何を書こう。
-빈 입력창 위에서 커서가 깜박였다. 그 깜박임이, 이상하게도 눈을 깜박이지 않던 그를 떠올리게 했다. #id:d1p6_004
+빈 입력창 위에서 커서가 깜박였다. 그 깜박임을 보다가, 눈을 깜박이지 않던 그가 떠올랐다. #id:d1p6_004
 @en The cursor blinked over the empty field. That blinking, oddly, reminded me of him, who never blinked.
 @ja 空の入力欄の上でカーソルが点滅していた。その点滅が、なぜか瞬きをしなかった彼を思い出させた。
 - “표본 7호. 맥박 분당 41회. 체온 낮음. 한 시간 동안 거의 움직이지 않음.” #id:d1c011
@@ -40,7 +40,7 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 @ja 「標本は観察の間じゅう、研究員の顔を見ていた」
 	set {affection_rete} += 1
 	set {suspicion} += 1
-	적고 나서야, 그것이 관찰 결과가 아니라 내 느낌이라는 걸 깨달았다. #id:d1o037
+	적고 나서야, 그게 관찰 결과가 아니라 내 느낌이라는 걸 깨달았다. #id:d1o037
 	@en Only after I'd written it did I realise it wasn't a result. It was a feeling.
 	@ja 書いてから、それが観察結果ではなく私の感覚だと気づいた。
 	지우려다가 그만두었다. 느낌도, 기록해 두면 언젠가 데이터가 된다. 대학 시절 지도 교수가 그렇게 말했었다. #id:d1p6_006
@@ -60,7 +60,7 @@ B2 출입증은 생각보다 눈에 잘 띄었다. 문틈으로 나를 보는 �
 	@en What would he have said, if he’d heard?
 	@ja 彼が聞いていたら、何と言っただろう。
 - “표본은 질문에 지체 없이, 일관되게 답한다. 거짓을 말하는 징후 없음.” #id:d1p6_c02
-@en “The specimen answers questions without hesitation and consistently. No sign of deception.”
+@en “The specimen answers questions promptly and consistently. No sign of deception.”
 @ja 「標本は質問に遅滞なく、一貫して答える。虚偽の兆候なし」
 	set {truth} += 1
 	심박 기록을 첨부했다. 그가 대답하는 동안, 숫자는 단 한 번도 흔들리지 않았다. #id:d1p6_010
@@ -126,7 +126,7 @@ char_warden: 확인했습니다. 담당 연구원 부재 시간, 12시 06분부�
 @en Around 12:40, a cleaning robot passed in front of the cell. He didn't even turn his head.
 @ja 十二時四十分ごろ、清掃ロボットが一台、隔離室の前を通り過ぎた。彼は顔も向けなかった。
 13시 15분, 다른 층의 기술자 둘이 6호 수조의 물을 빼고 돌아갔다. 그때도 그는, 고개조차 돌리지 않았다. #id:d1p6_108b
-@en At 13:15, two technicians from another floor drained the No. 6 tank and left. Even then, he didn't so much as turn his head.
+@en At 13:15, two technicians from another floor drained the No. 6 tank and left. Even then, his eyes never left the lift.
 @ja 十三時十五分、別の階の技術者が二人、六号の水槽の水を抜いて戻っていった。その時も彼は、顔すら向けなかった。
 그가 보고 있는 건 그 방의 어떤 것도 아니었다. 아직 열리지 않은 문, 아직 오지 않은 사람이었다. #id:d1p6_109
 @en What he was watching wasn't anything in that room. It was a door that hadn't opened yet. Someone who hadn't come yet.
@@ -204,8 +204,8 @@ char_warden: 열람 가능한 항목만 표시합니다. #id:d1p6_040
 char_warden: 열람 권한이 없습니다. 소장님의 승인이 필요합니다. #id:d1p6_046
 @en You do not have access. The director's approval is required.
 @ja 閲覧権限がありません。所長の承認が必要です。
-권한이 없다. 그 말이 오늘따라 유난히 길게 들렸다. 지하의 문들은 내 출입증으로 다 열리는데, 정작 그 문 안에서 무슨 일이 있었는지는 볼 수가 없었다. #id:d1p6_110
-@en No access. Today, of all days, those words sounded unusually long. My badge opened every door in the basement, and yet I couldn't see what had happened behind them.
+권한이 없다. 그 말이 유난히 길게 들렸다. 지하의 문들은 내 출입증으로 다 열리는데, 정작 그 문 안에서 무슨 일이 있었는지는 볼 수가 없었다. #id:d1p6_110
+@en No access. Today, of all days, those words weighed more than usual. My badge opened every door in the basement, and yet I couldn’t see what had happened behind them.
 @ja 権限がない。その言葉が今日はやけに長く聞こえた。地下の扉は私の入館証で全部開くのに、その扉の中で何があったのかは見ることができなかった。
 R. 나는 그 글자를 손가락으로 따라 그려 보았다. 그도 첫날에는 이 연구실에 앉아, 같은 영상을 보았을까. #id:d1p6_111
 @en R. I traced the letter with my finger. Had he too sat in this office on his first day and watched the same footage?
@@ -219,7 +219,7 @@ char_graves (blank): 첫날 기록은 올렸나. #id:d1p6_048
 @ja 初日の記録は上げたかね。
 소장은 대답을 기다리지 않고, 내 왼쪽 어깨에 손을 얹은 채 모니터를 들여다보았다. 이전 담당자의 지워진 기록이 아직 떠 있었다. #id:d1p6_049
 @en The director didn't wait for an answer. With a hand on my left shoulder, he looked at the monitor, where my predecessor's redacted file was still open.
-@ja 所長は返事を待たずに、私の左肩に手を置いたまま、モニターを覗き込んだ。前任者の消された記録が、まだ表示されていた。
+@ja 所長は返事を待たずに私の左肩に手を置き、モニターを覗き込んだ。前任者の消された記録が、まだ表示されていた。
 char_graves (displeased): 남의 기록을 볼 시간에, 자네 표본이나 보게. #id:d1p6_050
 @en Instead of reading other people's records, look at your own specimen.
 @ja 他人の記録を見る暇があるなら、自分の標本を見たまえ。
@@ -256,15 +256,15 @@ if {reported_cure} == 1:
 	그는 내 대답을 기다리지 않고, 직접 그 줄을 지웠다. 커서가 빈자리에서 깜박였다. #id:d1p6_060
 	@en Without waiting for my answer, he deleted the line himself. The cursor blinked in the empty space.
 	@ja 彼は私の返事を待たず、自らその行を消した。カーソルが空いた場所で点滅していた。
-	열병을 고칠 방법이 있다는 말에, 이 사람은 놀라지 않았다. 처음 듣는 말이 아니라는 듯이. #id:d1p6_061
-	@en At the claim that there was a way to cure the fever, this man had not been surprised. As though it were nothing new to him.
+	열병을 고칠 방법이 있다는 말에, 소장은 놀라지 않았다. 처음 듣는 말이 아니라는 듯이. #id:d1p6_061
+	@en This man had not been surprised to hear there was a cure for the fever. As though it were nothing new to him.
 	@ja 熱病を治す方法があるという言葉に、この人は驚かなかった。初めて聞く話ではないかのように。
 	set {suspicion} += 1
 char_graves (blank): 하나만 기억하게. 7호는 이 연구소가 가진 것 중 가장 값비싼 자산이야. 이 건물을 통째로 팔아도 그 값은 안 나오지. #id:d1p6_112
 @en Remember one thing. No. 7 is the most valuable asset this institute owns. Sell this whole building and you still wouldn't cover his price.
 @ja ひとつだけ覚えておきたまえ。七号はこの研究所が持つ中で最も高価な資産だ。この建物を丸ごと売っても、その値には届かん。
 자산. 아침에는 표본, 오후에는 보존, 그리고 이제는 자산. 그를 부르는 단어가, 하루 사이에 셋이 되었다. #id:d1p6_113
-@en Asset. Specimen in the morning, preservation in the afternoon, and now an asset. In a single day, the words for him had become three.
+@en Asset. Specimen in the morning, preservation in the afternoon, and now an asset. In a single day, there were three words for him.
 @ja 資産。朝は標本、午後は保存、そして今は資産。彼を呼ぶ言葉が、一日で三つになった。
 char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 상대하지 말게. 요즘 로비에 허가 없는 잡상인이 드나든다는 보고가 있어. #id:d1p6_114
 @en And if a stranger speaks to you on your way out, don't engage. There have been reports of unlicensed pedlars wandering into the lobby lately.
@@ -310,7 +310,7 @@ char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 �
 	@ja 私は頭を下げるだけにした。初日から所長に睨まれるわけにはいかない。三日もちこたえて、ようやく彼の記録が見られるのだから。
 	char_graves (blank): 현명하군. 이 건물에서 오래 버티는 사람들은, 대개 그렇게 하지. #id:d1p6_071
 	@en Wise. The people who last in this building usually do just that.
-	@ja 賢明だな。この建物で長く持つ人間は、たいていそうする。
+	@ja 賢明だな。この建物で長くもつ人間は、たいていそうする。
 	문이 닫혔다. 사흘. 그 숫자가 머릿속에서 떠나지 않았다. #id:d1p6_072
 	@en The door closed. Three days. The number wouldn't leave my head.
 	@ja 扉が閉まった。三日。その数字が頭から離れなかった。
@@ -318,7 +318,7 @@ leave char_graves [animation="fade out" length="0.4"]
 혼자 남은 연구실에서, 나는 한참 동안 꺼진 모니터를 보았다. #id:d1p6_120
 @en Alone in the office, I stared at the dark monitor for a long while.
 @ja 一人残された研究室で、私は長いこと消えたモニターを見ていた。
-왼손 엄지 아래의 흉터를 엄지로 문질렀다. 열 살의 여름, 사흘. 그 빈칸을 메울 단서가, 이 건물 지하에 있다. 그것만 믿고 여기까지 왔다. #id:d1p6_121
+왼손의 흉터를 엄지로 문질렀다. 열 살의 여름, 사흘. 그 빈칸을 메울 단서가, 이 건물 지하에 있다. 그것만 믿고 여기까지 왔다. #id:d1p6_121
 @en I rubbed the scar under my left thumb. The summer I was ten. Three days. The clue that could fill that blank was in this building's basement. That belief alone had brought me here.
 @ja 左手の親指の下の傷痕を、親指でこすった。十歳の夏の、三日間。その空白を埋める手がかりが、この建物の地下にある。それだけを信じてここまで来た。
 그 병을 낫게 하는 방법도 압니다. 그 목소리가, 지워진 줄보다도 선명하게 남아 있었다. #id:d1p6_122
@@ -327,9 +327,9 @@ leave char_graves [animation="fade out" length="0.4"]
 거짓말을 하지 못하는 남자. 믿지 말라는 조언. 둘 중 하나는 틀렸다. #id:d1p6_123
 @en A man who couldn’t lie. Advice that said not to believe him. One of the two was wrong.
 @ja 嘘をつけない男。信じるなという助言。どちらかが間違っている。
-창밖의 안개 위로, 빗방울이 하나둘 맺히기 시작했다. 항구의 불빛이 번지기 시작했다. #id:d1p6_073
+창유리에 빗방울이 하나둘 맺히기 시작했다. 안개 너머로, 항구의 불빛이 번져 보였다. #id:d1p6_073
 @en Above the fog outside the window, raindrops began to bead one by one. The harbour lights started to blur.
-@ja 窓の外の霧の上に、雨粒がひとつ、またひとつと結びはじめた。港の灯りがにじみはじめた。
+@ja 窓の外の霧に、雨粒がひとつ、またひとつ混じりはじめた。港の灯りが、ぼんやりとにじんだ。
 char_warden: 18시입니다. 담당 연구원의 근무 시간이 종료되었습니다. 수고하셨습니다. #id:d1p6_074
 @en It is 18:00. The assigned researcher's working hours have ended. Thank you for your work.
 @ja 十八時です。担当研究員の勤務時間が終了しました。お疲れさまでした。
@@ -340,7 +340,7 @@ char_warden: 질문을 이해하지 못했습니다. 표본의 행동은 담당 
 @en I did not understand the question. The specimen's behaviour is recorded regardless of whether the assigned researcher is on duty.
 @ja 質問を理解できませんでした。標本の行動は、担当研究員の勤務の有無にかかわらず記録されます。
 char_warden: 다만, 이번 달 기록에서 한 가지 경향이 확인됩니다. 표본의 심박은 오늘 처음으로, 일정하지 않았습니다. #id:d1p6_077
-@en However, one trend can be seen in this month's records. Today, for the first time, the specimen's heart rate was not constant.
+@en However, this month’s records show one trend. Today, for the first time, the specimen’s heart rate was not constant.
 @ja ただし、今月の記録からひとつの傾向が確認できます。標本の心拍は今日初めて、一定ではありませんでした。
 char_warden: 변동은 모두, 담당 연구원이 말을 건넨 직후에 발생했습니다. #id:d1p6_078
 @en Every fluctuation occurred immediately after the assigned researcher spoke to him.
