@@ -184,8 +184,8 @@ func _place_text_adv() -> void:
 	_text.fit_content = false
 	_text.scroll_active = false
 	_text.custom_minimum_size = Vector2.ZERO
-	_text.position = Vector2(TEXT_LEFT, 96)
-	_text.size = Vector2(1920 - TEXT_LEFT * 2, 150)
+	_text.position = Vector2(TEXT_LEFT, 80)
+	_text.size = Vector2(1920 - TEXT_LEFT * 2, 162)
 
 
 func _place_text_nvl() -> void:
@@ -528,7 +528,7 @@ func _fit_adv_text(t: String) -> void:
 		var plain := RegEx.create_from_string("\\[[^\\]]*\\]").sub(t, "", true)
 		var font: Font = locale.body_font
 		var width := _text.size.x - 8.0
-		while size > int(base * 0.8):
+		while size > int(base * 0.72):
 			var sz := font.get_multiline_string_size(plain, HORIZONTAL_ALIGNMENT_LEFT, width, size)
 			var lines: float = round(sz.y / font.get_height(size))
 			if sz.y + (lines - 1.0) * 12.0 <= _text.size.y:
