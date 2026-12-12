@@ -144,7 +144,7 @@ Keep every existing line unless it conflicts; you may rephrase lightly.
 ## REVISION 2 — Timmy removed (authoritative; overrides anything above)
 The MC has **no brother**. Timmy, `char_timmy`, the fever patches, the porridge,
 the star drawing and every Timmy line are gone. She **lives alone** in Room 707
-of the staff housing (still eerily prepared for her: the blue-grey curtains, her
+of the staff housing (still eerily prepared for her: the pale-pink lampshade, her
 favourite colour; nothing she ever wrote down).
 
 **Her motive is to recover her lost memory.** One summer when she was about ten
