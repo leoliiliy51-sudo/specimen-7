@@ -30,7 +30,8 @@ the source text; every `#id` line is followed by `@en` and `@ja`.
   Narration is first person, past tense, Korean literary register (…했다).
 - **Specimen No. 7** (`char_rete`; his name *Rete* is NOT revealed on Day 1 —
   the speaker shows “표본 7호”). Tall, pale, long tangled white hair fading to pale pink at the ends, magenta
-  eyes with a black tear-track line under each, a too-wide smile, long white fingers.
+  eyes: black sclera with magenta irises; a too-wide smile, long white fingers. When sad he cries
+  thin magenta tears (sprite rete_sad).
   Wears a white restraint jacket with long untied sleeves, dark blue-black straps
   shaped like a spine and ribs, a collar buckled to the chin, arm bands; dark
   trousers, black shoes. (Design: the author’s sheet, 2026-12-08.) **Cannot lie. Cannot die.** Has loved the MC since she was a child

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ct214wfsbs8g0"
-path="res://.godot/imported/rete_base.webp-0bd3088e923811ce4ee60470eecf37aa.ctex"
+uid="uid://cgd4tb22jrsgw"
+path="res://.godot/imported/rete_eerie.webp-922c7b2dd9537fdf4e055ab6df3c312a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/rete/packed/rete_base.webp"
-dest_files=["res://.godot/imported/rete_base.webp-0bd3088e923811ce4ee60470eecf37aa.ctex"]
+source_file="res://assets/characters/rete/packed/rete_eerie.webp"
+dest_files=["res://.godot/imported/rete_eerie.webp-922c7b2dd9537fdf4e055ab6df3c312a.ctex"]
 
 [params]
 
