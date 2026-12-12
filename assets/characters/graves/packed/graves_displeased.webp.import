@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://odyv8uyjesf4"
-path="res://.godot/imported/graves_base.webp-fca817864e469418a3872b19b23c414e.ctex"
+uid="uid://b5e0v4868unxr"
+path="res://.godot/imported/graves_displeased.webp-734001b98919b2b628f424583af4f884.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/graves/packed/graves_base.webp"
-dest_files=["res://.godot/imported/graves_base.webp-fca817864e469418a3872b19b23c414e.ctex"]
+source_file="res://assets/characters/graves/packed/graves_displeased.webp"
+dest_files=["res://.godot/imported/graves_displeased.webp-734001b98919b2b628f424583af4f884.ctex"]
 
 [params]
 

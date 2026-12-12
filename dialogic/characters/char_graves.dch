@@ -17,7 +17,7 @@
 "portraits": {
 "blank": {
 "export_overrides": {
-"image": "\"res://assets/characters/graves/packed/graves_base.webp\""
+"image": "\"res://assets/characters/graves/packed/graves_displeased.webp\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -26,7 +26,7 @@
 },
 "displeased": {
 "export_overrides": {
-"image": "\"res://assets/characters/graves/packed/graves_base.webp\"",
+"image": "\"res://assets/characters/graves/packed/graves_displeased.webp\"",
 "reaction": "\"shake\""
 },
 "mirror": false,
