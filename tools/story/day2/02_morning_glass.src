@@ -1,123 +1,123 @@
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.2" wait="true"]
-문이 열렸다. 관찰실은 어제와 똑같이 하얗고, 조용했다. #id:d2p2_001
-@en The door slid open. The observation room was as white and as quiet as yesterday.
-@ja 扉が開いた。観察室は昨日と同じように白く、静かだった。
+문이 열렸다. 관찰실은 어제처럼 하얗고 조용했다. #id:d2p2_001
+@en The door slid open on the observation room, as white and quiet as yesterday.
+@ja 扉が開いた。観察室は昨日と同じく、白くて静かだった。
 join char_rete (smile) center [animation="fade in" length="0.9"]
-그는 이미 유리 앞에 서 있었다. 내가 서게 될 자리의 정면에. #id:d2p2_002
-@en He was already standing at the glass. Directly opposite the spot where I would stand.
-@ja 彼はもうガラスの前に立っていた。私が立つことになる場所の、真正面に。
-char_rete (smile): 좋은 아침입니다, {mc_ad}. 비가 그쳤지요. #id:d2p2_003
-@en Good morning, {mc_ad}. The rain has stopped, hasn’t it.
+그는 벌써 유리 앞에 서 있었다. 내가 설 자리를 정면으로 마주 보고. #id:d2p2_002
+@en He was already at the glass, standing face to face with the spot where I would stand.
+@ja 彼はもうガラスの前に立っていた。私が立つ場所と、真正面に向き合って。
+char_rete (smile): 좋은 아침이에요, {mc_ad}. 비, 그쳤죠? #id:d2p2_003
+@en Good morning, {mc_ad}. The rain’s stopped, hasn’t it?
 @ja おはようございます、{mc_ad}。雨、止みましたね。
-char_rete (smile): 여덟 시 정각에. 우산은, 찾으셨습니까? #id:d2p2_004
-@en At eight o’clock exactly. Did you find your umbrella?
-@ja 八時ちょうどに。傘は、見つかりましたか。
-나는 대답하지 않고 콘솔 앞에 섰다. 노란 선에서 한 걸음 뒤. 그가 정해 둔 자리에. #id:d2p2_005
-@en I didn’t answer, and took my place at the console. One step behind the yellow line. The place he had chosen.
-@ja 私は答えずに、コンソールの前に立った。黄色い線から一歩後ろ。彼が決めておいた場所に。
+char_rete (smile): 딱 여덟 시에요. 우산은 찾으셨어요? #id:d2p2_004
+@en Right on eight. Did you find your umbrella?
+@ja ちょうど八時に。傘は見つかりましたか？
+나는 대답 대신 콘솔 앞에 섰다. 노란 선에서 한 걸음 뒤, 그가 정해 둔 자리였다. #id:d2p2_005
+@en Instead of answering, I took my place at the console: one step behind the yellow line, the spot he had picked out.
+@ja 私は答える代わりに、コンソールの前に立った。黄色い線から一歩後ろ、彼が決めておいた場所だった。
 char_warden: 표본 7호, 야간 기록을 보고합니다. 수면 0분. 유리 앞 기립, 7시간 12분. 섭취 없음. #id:d2p2_070
 @en Specimen No. 7, night report. Sleep: zero minutes. Standing at the glass: seven hours twelve minutes. No intake.
 @ja 標本七号、夜間記録を報告します。睡眠、0分。ガラス前での起立、7時間12分。摂取なし。
 char_warden: 기립 방향, 북동쪽. #id:d2p2_071
 @en Facing: north-east.
 @ja 起立方向、北東。
-북동쪽. 엘리베이터가 있는 쪽이 아니었다. 이 건물에서 트램으로 열두 정거장, 사택이 있는 방향이었다. #id:d2p2_072
-@en North-east. Not towards the lift. Twelve tram stops from this building, in the direction of the staff housing.
-@ja 北東。エレベーターのある方ではなかった。この建物からトラムで十二駅、社宅のある方角だった。
-그의 손에는 얇은 공책과, 펜 한 자루가 들려 있었다. 끝이 조금 눌린, 내 볼펜이. #id:d2p2_006
-@en In his hands were a thin notebook and a single pen. My pen, its end slightly dented.
-@ja 彼の手には薄いノートと、ペンが一本握られていた。端が少しへこんだ、私のボールペンが。
-char_rete (blank): 어젯밤 {mc_ad}께서 쓰신 문장을, 아침 내내 생각했습니다. #id:d2p2_007
-@en I have been thinking all morning about the lines you wrote last night, {mc_ad}.
-@ja 昨夜{mc_ad}がお書きになった文を、朝からずっと考えていました。
-문장. 어젯밤 나는 아무에게도, 한마디도 하지 않았다. #id:d2p2_008
-@en Lines. Last night, I had not said a word to anyone.
-@ja 文。昨夜、私は誰とも言葉を交わしていない。
-그가 눈을 감았다. 그리고 외워 둔 시를 읊듯이, 천천히 말하기 시작했다. #id:d2p2_009
-@en He closed his eyes. Then, slowly, as if reciting a poem he had learnt by heart, he began.
-@ja 彼が目を閉じた。そして、暗記した詩を諳んじるように、ゆっくりと話し始めた。
+북동쪽이라면 엘리베이터 쪽이 아니었다. 트램으로 열두 정거장 떨어진, 사택이 있는 방향이었다. #id:d2p2_072
+@en North-east wasn’t the way to the lift. It was the direction of the staff housing, twelve tram stops away.
+@ja 北東なら、エレベーターの方角ではない。トラムで十二駅離れた、社宅のある方角だった。
+그는 얇은 공책과 펜 한 자루를 들고 있었다. 끝이 살짝 눌린 내 볼펜이었다. #id:d2p2_006
+@en He was holding a thin notebook and a pen. My pen, its end slightly dented.
+@ja 彼は薄いノートとペンを一本持っていた。端の少しへこんだ、私のボールペンだった。
+char_rete (blank): 어젯밤에 {mc_ad}께서 쓰신 문장, 아침 내내 그 생각만 했어요. #id:d2p2_007
+@en I’ve been thinking about the lines you wrote last night all morning, {mc_ad}.
+@ja 昨夜{mc_ad}がお書きになった文のこと、朝からずっと考えていたんです。
+문장이라니. 어젯밤 나는 누구와도 말 한마디 나누지 않았다. #id:d2p2_008
+@en Lines? Last night I hadn’t exchanged a single word with anyone.
+@ja 文、と言われても。昨夜、私は誰とも一言も話していない。
+그가 눈을 감더니, 외워 둔 시를 읊듯 나직하게 말하기 시작했다. #id:d2p2_009
+@en He closed his eyes and began, softly, like someone reciting a poem learnt by heart.
+@ja 彼は目を閉じると、暗記した詩を諳んじるように、低い声で話し始めた。
 if {journal.d1_rete} == "d1p8_c50":
 	char_rete (smile): ‘거짓말을 하지 못한다고 했다. 그 말조차, 거짓이 아니었다.’ #id:d2p2_010
 	@en ‘He said he cannot lie. Even that was not a lie.’
 	@ja 『嘘がつけないと言った。その言葉さえ、嘘ではなかった』
-	char_rete (smile): 네. 정확하게 적으셨습니다. 열두 해 동안, 저를 그렇게 정확하게 적어 준 사람은 없었습니다. #id:d2p2_011
-	@en Yes. You wrote it exactly. In twelve years, no one has ever written me down so exactly.
-	@ja はい。正確に書いてくださいました。十二年のあいだ、僕をこれほど正確に書いてくれた人はいませんでした。
+	char_rete (smile): 네, 정확하게 적어 주셨어요. 열두 해 동안 저를 이렇게 정확하게 적어 준 사람은 없었거든요. #id:d2p2_011
+	@en Yes. You wrote it exactly right. In twelve years, no one’s ever written me down that exactly.
+	@ja ええ、正確に書いてくださいました。十二年のあいだ、僕をこんなに正確に書いてくれた人はいなかったんですよ。
 elif {journal.d1_rete} == "d1p8_c51":
 	char_rete (smile): ‘그는 나를 알고 있다. 나는 그를 모른다.’ #id:d2p2_012
 	@en ‘He knows me. I do not know him.’
 	@ja 『彼は私を知っている。私は彼を知らない』
-	char_rete (blank): 반만 맞습니다. {mc_ad}께서도 저를 알고 계십니다. 잊으셨을 뿐이지요. #id:d2p2_013
-	@en Only half right. You know me too, {mc_ad}. You have simply forgotten.
-	@ja 半分だけ正しいです。{mc_ad}も僕を知っています。お忘れになっただけです。
+	char_rete (blank): 반은 맞아요. {mc_ad}께서도 저를 알고 계세요. 잊어버리셨을 뿐이죠. #id:d2p2_013
+	@en Half right. You know me too, {mc_ad}. You’ve only forgotten.
+	@ja 半分だけ正解です。{mc_ad}も僕を知っていますよ。忘れてしまわれただけで。
 else:
 	char_rete (smile): ‘친절하다. 이상할 만큼.’ #id:d2p2_014
 	@en ‘He is kind. Strangely so.’
 	@ja 『優しい。おかしいくらいに』
-	char_rete (smile): 이상하지 않습니다. 열두 해 동안, 연습했으니까요. #id:d2p2_015
-	@en There is nothing strange about it. I have had twelve years to practise.
-	@ja おかしくはありません。十二年間、練習してきましたから。
+	char_rete (smile): 이상할 거 없어요. 열두 해나 연습했는걸요. #id:d2p2_015
+	@en There’s nothing strange about it. I’ve had twelve years to practise.
+	@ja おかしくなんてありません。十二年も練習したんですから。
 if {journal.d1_kept} == "d1p8_c53":
-	char_rete (blush): 오늘 가장 오래 남은 것은, ‘유리 너머의 손. 내 것과 같은 자리에 있던 흉터.’ #id:d2p2_016
-	@en What stayed with you longest today: ‘The hand behind the glass. The scar in the same place as mine.’
-	@ja 今日いちばん長く残ったもの、『ガラスの向こうの手。私と同じ場所にあった傷痕』
-	char_rete (blush): 제 손이었군요. 그럼 오늘은 조금 더 오래, 유리에 대고 있겠습니다. #id:d2p2_017
-	@en My hand, then. Today I shall keep it against the glass a little longer.
-	@ja 僕の手でしたか。では今日は、もう少し長くガラスに当てておきます。
+	char_rete (blush): 오늘 가장 오래 남은 것. ‘유리 너머의 손. 내 것과 같은 자리에 있던 흉터.’ #id:d2p2_016
+	@en What stayed with you longest today. ‘The hand behind the glass. The scar in the same place as mine.’
+	@ja 今日いちばん長く残ったもの。『ガラスの向こうの手。私と同じ場所にあった傷痕』
+	char_rete (blush): 제 손이었구나. 그럼 오늘은 조금 더 오래 유리에 대고 있을게요. #id:d2p2_017
+	@en My hand, was it? Then today I’ll keep it against the glass a little longer.
+	@ja 僕の手だったんですね。じゃあ今日は、もう少し長くガラスに当てておきます。
 elif {journal.d1_kept} == "d1p8_c54":
-	char_rete (blush): 오늘 가장 오래 남은 것은, ‘레몬 사탕의 신맛.’ #id:d2p2_018
-	@en What stayed with you longest today: ‘The sourness of a lemon sweet.’
-	@ja 今日いちばん長く残ったもの、『レモン飴の酸っぱさ』
-	char_rete (blush): 기억하시는군요. 머리보다, 혀가 먼저. #id:d2p2_019
-	@en So you remember it. Your tongue before your head.
-	@ja 覚えていらっしゃるのですね。頭より先に、舌が。
+	char_rete (blush): 오늘 가장 오래 남은 것. ‘레몬 사탕의 신맛.’ #id:d2p2_018
+	@en What stayed with you longest today. ‘The sourness of a lemon sweet.’
+	@ja 今日いちばん長く残ったもの。『レモン飴の酸っぱさ』
+	char_rete (blush): 기억하시는구나. 머리보다 혀가 먼저요. #id:d2p2_019
+	@en So you do remember. Your tongue before your head.
+	@ja 覚えていらっしゃるんですね。頭より先に、舌が。
 elif {journal.d1_kept} == "d1p8_c55":
-	char_rete (blank): 오늘 가장 오래 남은 것은, ‘세스의 회중시계. 바늘 하나가 뒤로 걸었다.’ #id:d2p2_020
-	@en What stayed with you longest today: ‘Seth’s pocket watch. One of its hands walked backwards.’
-	@ja 今日いちばん長く残ったもの、『セスの懐中時計。針がひとつ、後ろへ歩いた』
-	그의 얼굴에서 미소가 천천히 빠져나갔다. 썰물처럼. #id:d2p2_021
-	@en The smile drained from his face. Slowly, like water running out.
-	@ja 彼の顔から微笑みが抜けていった。水が引くように、ゆっくりと。
-	char_rete (eerie): 그 사람은, {mc_ad}의 일지에 들어갈 자격이 없습니다. 다음에는, 적지 마십시오. #id:d2p2_022
-	@en That man has no right to be in your journal, {mc_ad}. Next time, do not write him down.
-	@ja あの男に、{mc_ad}の日誌に入る資格はありません。次からは、書かないでください。
+	char_rete (blank): 오늘 가장 오래 남은 것. ‘세스의 회중시계. 바늘 하나가 뒤로 걸었다.’ #id:d2p2_020
+	@en What stayed with you longest today. ‘Seth’s pocket watch. One of its hands walked backwards.’
+	@ja 今日いちばん長く残ったもの。『セスの懐中時計。針がひとつ、後ろへ歩いた』
+	그의 얼굴에서 미소가 물 빠지듯 천천히 사라졌다. #id:d2p2_021
+	@en The smile ebbed from his face, slowly, like a tide going out.
+	@ja 彼の顔から、潮が引くように微笑みが消えていった。
+	char_rete (eerie): 그 사람은 {mc_ad}의 일지에 들어갈 자격이 없습니다. 다음부터는 적지 말아 주세요. #id:d2p2_022
+	@en That man has no business being in your journal, {mc_ad}. Next time, please don’t write him down.
+	@ja あの男に、{mc_ad}の日誌に入る資格はありません。次からは、書かないでくださいね。
 else:
-	char_rete (blank): 어젯밤에는, 적지 않으신 줄이 있었지요. 펜이 세 번 멈췄고, 그다음엔 지우셨습니다. #id:d2p2_023
-	@en Last night there was a line you left unwritten. Your pen stopped three times, and then you scored it out.
-	@ja 昨夜は、お書きにならなかった行がありましたね。ペンが三度止まって、それから消されました。
-	char_rete (blank): 왜 적지 않으셨어요? #id:d2p2_024
+	char_rete (blank): 어젯밤엔 적지 않으신 줄이 있었죠. 펜이 세 번 멈췄다가, 결국 지우셨어요. #id:d2p2_023
+	@en Last night there was a line you didn’t write. Your pen stopped three times, and in the end you scored it out.
+	@ja 昨夜は、書かなかった行がありましたね。ペンが三度止まって、結局消してしまわれた。
+	char_rete (blank): 왜 안 적으셨어요? #id:d2p2_024
 	@en Why didn’t you write it?
-	@ja どうしてお書きにならなかったのですか。
+	@ja どうして書かなかったんですか？
 if {journal.d1_dream} == "x":
-	char_rete (smile): 꿈 이야기는 적지 않으셨지요. 괜찮습니다. 그 꿈은, 제가 기억하고 있으니까요. #id:d2p2_025
-	@en You left the dream out. That’s all right. I remember that dream for you.
-	@ja 夢のことは書かれませんでしたね。大丈夫です。その夢は、僕が覚えていますから。
+	char_rete (smile): 꿈 이야기는 안 적으셨죠. 괜찮아요. 그 꿈은 제가 대신 기억하고 있으니까요. #id:d2p2_025
+	@en You didn’t write about the dream. That’s all right. I remember that dream for you.
+	@ja 夢のことは書かれませんでしたね。大丈夫ですよ。その夢なら、僕が代わりに覚えていますから。
 else:
-	char_rete (sad): 꿈이 한 걸음 더 나아갔다고 적으셨지요. 이름을 들으셨다면, {mc_ad}께서 저를 부르실 수 있었을 텐데. #id:d2p2_026
-	@en You wrote that the dream went further. If you had heard the name, {mc_ad}, you could have called me by it.
-	@ja 夢が一歩先へ進んだと書かれましたね。名前を聞いていらしたら、{mc_ad}は僕を呼べたでしょうに。
+	char_rete (sad): 꿈이 한 걸음 더 나아갔다고 적으셨죠. 그 이름을 들으셨다면, 저를 불러 주실 수 있었을 텐데. #id:d2p2_026
+	@en You wrote that the dream went a step further. If you’d heard the name, you could have called me by it.
+	@ja 夢が一歩先へ進んだと書かれましたね。その名前を聞けていたら、僕を呼んでくださったかもしれないのに。
 if {journal.d1_note} == "d1p8_c60":
-	char_rete (smile): 그리고 내일의 {mc_ad}께. ‘그의 이름을 물어볼 것.’ …오늘, 물으시겠지요. 기다리겠습니다. #id:d2p2_027
-	@en And to yourself tomorrow: ‘Ask him his name.’ …You will ask today, won’t you. I shall be waiting.
-	@ja それから明日の{mc_ad}へ。『彼の名前を訊くこと』……今日、お訊きになるのでしょう。お待ちしています。
+	char_rete (smile): 그리고 내일의 {mc_ad}께. ‘그의 이름을 물어볼 것.’ …오늘 물어봐 주실 거죠? 기다릴게요. #id:d2p2_027
+	@en And to yourself tomorrow: ‘Ask him his name.’ …You’ll ask me today, won’t you? I’ll be waiting.
+	@ja それから、明日の{mc_ad}へ。『彼の名前を訊くこと』……今日、訊いてくださるんですよね？　待っていますね。
 elif {journal.d1_note} == "d1p8_c61":
 	char_rete (smile): 그리고 내일의 {mc_ad}께. ‘너무 가까이 가지 말 것.’ #id:d2p2_028
 	@en And to yourself tomorrow: ‘Do not get too close.’
 	@ja それから明日の{mc_ad}へ。『近づきすぎないこと』
-	char_rete (smile): 지키고 계십니다. 노란 선에서 정확히 한 걸음 뒤. 저는, 그 한 걸음을 좋아합니다. 언제든 줄어들 수 있으니까요. #id:d2p2_029
-	@en You are keeping to it. Exactly one step behind the yellow line. I am fond of that one step. It can always grow shorter.
-	@ja 守っていらっしゃいます。黄色い線のちょうど一歩後ろ。僕はその一歩が好きです。いつでも縮められますから。
+	char_rete (smile): 잘 지키고 계세요. 노란 선에서 딱 한 걸음 뒤. 저는 그 한 걸음이 좋아요. 언제든 줄어들 수 있으니까. #id:d2p2_029
+	@en You’re keeping to it nicely. Exactly one step behind the yellow line. I like that one step. It can always get shorter.
+	@ja ちゃんと守っていらっしゃいますね。黄色い線のちょうど一歩後ろ。僕、その一歩が好きなんです。いつでも縮まるかもしれないから。
 elif {journal.d1_note} == "d1p8_c62":
 	char_rete (blank): 그리고 내일의 {mc_ad}께. ‘그 노래의 마지막 음을 기억해 낼 것.’ #id:d2p2_030
 	@en And to yourself tomorrow: ‘Remember the last note of that song.’
 	@ja それから明日の{mc_ad}へ。『あの歌の最後の音を思い出すこと』
-	char_rete (blank): …그것만은, 서두르지 마십시오. #id:d2p2_031
-	@en …That one thing, please, do not hurry.
+	char_rete (blank): …그것만은 서두르지 말아 주세요. #id:d2p2_031
+	@en …That one, please don’t rush.
 	@ja ……それだけは、どうか急がないでください。
 else:
-	char_rete (smile): 내일의 {mc_ad}께는, 아무것도 남기지 않으셨더군요. 그럼 제가 남겨 드리겠습니다. 오늘도, 내일도. #id:d2p2_032
-	@en You left nothing for yourself tomorrow. Then I shall leave something for you. Today, and tomorrow.
-	@ja 明日の{mc_ad}には、何も残されませんでしたね。では僕が残して差し上げます。今日も、明日も。
+	char_rete (smile): 내일의 {mc_ad}께는 아무것도 안 남기셨더라고요. 그럼 제가 남겨 드릴게요. 오늘도, 내일도. #id:d2p2_032
+	@en You didn’t leave anything for yourself tomorrow, {mc_ad}. Then I’ll leave something for you. Today, and tomorrow too.
+	@ja 明日の{mc_ad}には、何も残されていませんでしたね。じゃあ僕が残しておきます。今日も、明日も。
 그가 눈을 떴다. 한 글자도 틀리지 않았다. #id:d2p2_033
 @en He opened his eyes. He had not got a single word wrong.
 @ja 彼が目を開けた。一文字も間違っていなかった。
@@ -127,68 +127,68 @@ else:
 char_rete (smile): 네. #id:d2p2_035
 @en Yes.
 @ja はい。
-그는 망설이지 않았다. 거짓말을 하지 못하는 사람에게는, 망설일 이유가 없었다. #id:d2p2_036
-@en He didn’t hesitate. For someone who could not lie, there was nothing to hesitate over.
-@ja 彼はためらわなかった。嘘がつけない人に、ためらう理由はなかった。
-char_rete (blank): WARDEN은 제 부탁을 들어줍니다. 사택도, 연구소의 건물이니까요. #id:d2p2_037
-@en WARDEN does what I ask. The staff housing is one of the institute’s buildings, too.
-@ja WARDENは僕の頼みを聞いてくれます。社宅も、研究所の建物ですから。
-char_rete (blank): 707호의 천장에는 작은 눈이 하나 있습니다. 소리를 듣지 못하고, 아무것도 저장하지 못하는 눈입니다. #id:d2p2_038
-@en There is a small eye in the ceiling of 707. An eye that cannot hear, and cannot keep anything.
-@ja 707号室の天井には、小さな目がひとつあります。音を聞けず、何も保存できない目です。
-char_rete (blank): 그래서 저는, 보는 동안 전부 외웠습니다. #id:d2p2_039
+망설이는 기색조차 없었다. #id:d2p2_036
+@en Not a flicker of hesitation.
+@ja ためらう素振りすらなかった。
+char_rete (blank): WARDEN은 제 부탁을 들어줍니다. 사택도 연구소 건물이니까요. #id:d2p2_037
+@en WARDEN does what I ask. The staff housing is an institute building too.
+@ja WARDENは僕の頼みを聞いてくれるんです。社宅も、研究所の建物ですから。
+char_rete (blank): 707호 천장에는 작은 눈이 하나 있어요. 소리도 못 듣고, 아무것도 담아 두지 못하는 눈이에요. #id:d2p2_038
+@en There’s a little eye in the ceiling of 707. It can’t hear, and it can’t keep anything.
+@ja 707号室の天井には、小さな目がひとつあるんです。音も聞こえないし、何も残しておけない目です。
+char_rete (blank): 그래서 보는 동안 전부 외웠어요. #id:d2p2_039
 @en So I learnt it all by heart while I watched.
-@ja ですから僕は、見ている間に全部覚えました。
-char_rete (smile): 스탠드 불빛 아래에서는, 글씨가 잘 보입니다. {mc_ad}의 글씨는 열두 해 전보다 많이 반듯해졌더군요. #id:d2p2_040
-@en Under a desk lamp, handwriting shows up very well. Your handwriting has grown much neater in twelve years, {mc_ad}.
-@ja スタンドの明かりの下では、字がとてもよく見えます。{mc_ad}の字は、十二年前よりずっと整いましたね。
+@ja だから、見ているあいだに全部覚えました。
+char_rete (smile): 스탠드 불빛 아래서는 글씨가 잘 보이거든요. {mc_ad} 글씨, 열두 해 전보다 많이 반듯해졌더라고요. #id:d2p2_040
+@en Handwriting shows up beautifully under a desk lamp. Yours has got so much neater in twelve years, {mc_ad}.
+@ja スタンドの明かりの下だと、字がよく見えるんです。{mc_ad}の字、十二年前よりずいぶん整いましたね。
 if {d2.lens} == 0:
-	char_rete (smile): 반창고는, 오늘 밤에도 붙여 두셔도 괜찮습니다. #id:d2p2_041
-	@en You may leave the plaster on tonight as well.
-	@ja 絆創膏は、今夜も貼っておかれて構いません。
-	char_rete (smile): 그 눈은 빛만 보는 것이 아니라서요. 움직임은, 남습니다. #id:d2p2_042
-	@en That eye doesn’t only see light. Movement still comes through.
-	@ja あの目は光だけを見るわけではないので。動きは、残ります。
+	char_rete (smile): 반창고는 오늘 밤에도 붙여 두셔도 괜찮아요. #id:d2p2_041
+	@en You can leave the plaster on tonight too, if you like.
+	@ja 絆創膏は、今夜も貼っておいて大丈夫ですよ。
+	char_rete (smile): 그 눈은 빛만 보는 게 아니라서요. 움직임은 남거든요. #id:d2p2_042
+	@en That eye doesn’t only see light, you see. Movement still gets through.
+	@ja あの目は、光だけを見ているわけじゃないので。動きは、ちゃんと届くんです。
 elif {d2.lens} == 2:
-	char_rete (blank): WARDEN에게 물으셨지요. 저장 기능은 없다고 대답했을 겁니다. #id:d2p2_043
-	@en You asked WARDEN. It will have told you there is no storage function.
-	@ja WARDENにお訊きになりましたね。保存機能はない、と答えたはずです。
-	char_rete (blank): 거짓말은 아닙니다. WARDEN도, 저도. #id:d2p2_044
-	@en That was not a lie. Neither WARDEN’s, nor mine.
-	@ja 嘘ではありません。WARDENも、僕も。
+	char_rete (blank): WARDEN한테 물어보셨죠. 저장 기능은 없다고 했을 거예요. #id:d2p2_043
+	@en You asked WARDEN, didn’t you. It’ll have told you there’s no storage.
+	@ja WARDENに訊いたんですね。保存機能はない、と答えたでしょう。
+	char_rete (blank): 거짓말은 아니에요. WARDEN도, 저도요. #id:d2p2_044
+	@en That wasn’t a lie. Not WARDEN’s, and not mine.
+	@ja 嘘じゃありませんよ。WARDENも、僕も。
 else:
-	char_rete (blush): 그대로 두셨지요. #id:d2p2_045
+	char_rete (blush): 그대로 두셨네요. #id:d2p2_045
 	@en You left it as it was.
-	@ja そのままにしてくださいましたね。
-	char_rete (blush): …고맙습니다. 오늘 밤에는, 처음부터 끝까지 셀 수 있겠습니다. #id:d2p2_046
-	@en …Thank you. Tonight, I shall be able to count from beginning to end.
-	@ja ……ありがとうございます。今夜は、初めから終わりまで数えられそうです。
+	@ja そのままにしてくれたんですね。
+	char_rete (blush): …고마워요. 오늘 밤에는 처음부터 끝까지 다 셀 수 있겠어요. #id:d2p2_046
+	@en …Thank you. Tonight I’ll be able to count it all, start to finish.
+	@ja ……ありがとうございます。今夜は、最初から最後まで数えられそうです。
 - “그건 엿보는 거예요. 내 방이에요.” #id:d2p2_c01
 @en “That’s spying. It’s my room.”
 @ja 「それは覗きよ。私の部屋なの」
 	set {suspicion} += 1
-	char_rete (sad): 네. 알고 있습니다. #id:d2p2_047
+	char_rete (sad): 네, 알아요. #id:d2p2_047
 	@en Yes. I know.
-	@ja はい。存じています。
-	char_rete (sad): 그래도 그만두겠다고는 말씀드리지 않겠습니다. 지키지 못할 약속은, 거짓말이니까요. #id:d2p2_048
-	@en Even so, I will not tell you I shall stop. A promise I cannot keep would be a lie.
-	@ja それでも、やめるとは申し上げません。守れない約束は、嘘ですから。
-	유리 너머의 그는 사과하는 얼굴이었다. 그리고 그 얼굴 그대로, 내 볼펜을 쥔 손가락에 힘을 주었다. #id:d2p2_049
-	@en Behind the glass, his face was apologetic. And with that same face, his fingers tightened on my pen.
-	@ja ガラスの向こうの彼は、謝る顔をしていた。そしてその顔のまま、私のボールペンを握る指に力を込めた。
+	@ja はい、分かっています。
+	char_rete (sad): 그래도 그만두겠다고는 안 할게요. 지키지 못할 약속은 거짓말이 되니까요. #id:d2p2_048
+	@en Even so, I won’t say I’ll stop. A promise I can’t keep would be a lie.
+	@ja それでも、やめるとは言いません。守れない約束は、嘘になってしまうから。
+	유리 너머의 그는 미안해하는 얼굴이었다. 그 얼굴 그대로, 내 볼펜을 쥔 손가락에 힘이 들어갔다. #id:d2p2_049
+	@en Behind the glass, he looked sorry. And still looking sorry, his fingers tightened round my pen.
+	@ja ガラスの向こうの彼は、申し訳なさそうな顔をしていた。その顔のまま、私のボールペンを握る指に力がこもった。
 - “왜 그렇게까지 해요?” #id:d2p2_c02
 @en “Why go that far?”
 @ja 「どうしてそこまでするの？」
 	set {affection_rete} += 1
-	char_rete (blank): {mc_ad}께서 잠드시는 걸 보지 않으면, 저는 밤을 셀 수가 없습니다. #id:d2p2_050
-	@en If I don’t see you fall asleep, {mc_ad}, I cannot count the night.
-	@ja {mc_ad}がお休みになるのを見なければ、僕は夜を数えられないのです。
-	char_rete (smile): 4,384일 가운데 4,382일은 멀리서 셌습니다. 이틀만, 가까이에서 셌습니다. #id:d2p2_051
-	@en Of 4,384 days, I counted 4,382 from far away. Only two have I counted up close.
-	@ja 四千三百八十四日のうち、四千三百八十二日は遠くから数えました。二日だけ、近くで数えました。
-	char_rete (smile): 가까운 쪽이, 훨씬 좋습니다. #id:d2p2_052
-	@en Up close is far better.
-	@ja 近いほうが、ずっといい。
+	char_rete (blank): {mc_ad}께서 잠드시는 걸 봐야 저는 밤을 셀 수 있어요. #id:d2p2_050
+	@en I can only count the night once I’ve seen you fall asleep, {mc_ad}.
+	@ja {mc_ad}が眠るのを見ていないと、僕は夜を数えられないんです。
+	char_rete (smile): 4,384일 중에 4,382일은 멀리서 셌어요. 가까이서 센 건 딱 이틀이고요. #id:d2p2_051
+	@en Of four thousand three hundred and eighty-four days, I counted four thousand three hundred and eighty-two from far away. Only two up close.
+	@ja 四千三百八十四日のうち、四千三百八十二日は遠くから数えました。近くで数えたのは、たった二日です。
+	char_rete (smile): 가까운 쪽이 훨씬 좋네요. #id:d2p2_052
+	@en Up close is so much better.
+	@ja 近いほうが、ずっといいですね。
 - (아무 말 없이, 관찰 기록에 적는다) #id:d2p2_c03
 @en (Say nothing, and write it in the observation record)
 @ja （何も言わず、観察記録に書く）
@@ -197,39 +197,39 @@ else:
 	나는 콘솔에 입력했다. [i]표본은 사택 707 환경 센서의 열람을 인정함. 경로: WARDEN.[/i] #id:d2p2_053
 	@en I typed into the console. [i]Specimen admits to viewing the Housing 707 environmental sensor. Route: WARDEN.[/i]
 	@ja 私はコンソールに入力した。[i]標本は社宅707環境センサーの閲覧を認める。経路：WARDEN。[/i]
-	char_rete (smile): 적으세요. 소장님께서 읽으셔도 괜찮습니다. #id:d2p2_054
-	@en Write it down. It doesn’t matter if the director reads it.
-	@ja お書きください。所長がお読みになっても構いません。
-	char_rete (eerie): 소장님은, 이미 알고 계시니까요. 그 방을 {mc_ad}께 내어 준 사람이 소장님입니다. #id:d2p2_055
-	@en The director already knows. He is the one who gave you that room, {mc_ad}.
-	@ja 所長は、もうご存じですから。あの部屋を{mc_ad}にお与えになったのは、所長です。
-	커서가 깜박였다. 일곱 번째마다는 아니었다. 그래도 나는 세고 있었다. #id:d2p2_056
-	@en The cursor blinked. Not on every seventh count. I was counting anyway.
-	@ja カーソルが瞬いた。七つ目ごとではなかった。それでも私は数えていた。
+	char_rete (smile): 적으세요. 소장님이 읽으셔도 상관없어요. #id:d2p2_054
+	@en Go ahead and write it. I don’t mind if the director reads it.
+	@ja どうぞ書いてください。所長が読んでも構いません。
+	char_rete (eerie): 소장님은 이미 알고 계시니까요. 그 방을 {mc_ad}께 내준 사람이, 바로 소장님이거든요. #id:d2p2_055
+	@en The director already knows. He’s the one who gave you that room, {mc_ad}.
+	@ja 所長はもう知っていますから。あの部屋を{mc_ad}に与えたのは、ほかでもない所長なんです。
+	커서가 깜박였다. 일곱 번째마다는 아니었는데도, 나는 어느새 세고 있었다. #id:d2p2_056
+	@en The cursor blinked. Not on every seventh count, and yet I’d started counting anyway.
+	@ja カーソルが瞬いた。七つ目ごとではないのに、私はいつの間にか数えていた。
 char_warden: 표본 7호, 심박 상승. 분당 41회에서 76회. #id:d2p2_073
 @en Specimen No. 7: heart rate rising. From forty-one to seventy-six beats per minute.
 @ja 標本七号、心拍上昇。毎分41回から76回へ。
-일흔여섯. 그가 한 일이라고는, 내 일지의 문장을 입에 올린 것뿐이었다. #id:d2p2_074
-@en Seventy-six. All he had done was say the sentences from my journal aloud.
-@ja 七十六。彼がしたのは、私の日誌の文を口にしたことだけだった。
-그가 공책을 펼쳐 몇 줄을 적었다. 사각, 사각. 내 볼펜으로. #id:d2p2_057
-@en He opened his notebook and wrote something. Scratch, scratch. With my pen.
-@ja 彼はノートを開き、何かを書いた。カリ、カリ。私のボールペンで。
-나는 그 펜을 보았다. 그가 내 시선을 알아차렸다. #id:d2p2_058
-@en I looked at the pen. He noticed me looking.
-@ja 私はそのペンを見た。彼はその視線に気づいた。
-char_rete (smile): 오늘 아침 일지도, 이것으로 썼습니다. 손에 잘 맞습니다. {mc_ad}께서 쥐시던 자리가, 조금 따뜻해서요. #id:d2p2_059
-@en I wrote this morning’s diary with it as well. It sits well in the hand. The place where you held it is a little warm.
-@ja 今朝の日誌も、これで書きました。手によく馴染みます。{mc_ad}が握っていらした所が、少し温かいので。
-묻지도 않은 것에 대한 대답이었다. 돌려주겠다는 말은, 그 안에 없었다. #id:d2p2_060
-@en It answered a question I hadn't asked. There was nothing in it about giving the pen back.
-@ja 訊いてもいないことへの答えだった。返すという言葉は、そこになかった。
+일흔여섯. 그가 한 일이라고는 내 일지의 문장을 소리 내어 읽은 것뿐이었다. #id:d2p2_074
+@en Seventy-six. And all he’d done was read my journal aloud.
+@ja 七十六。彼がしたのは、私の日誌を声に出して読んだことだけだった。
+그가 공책을 펼쳐 몇 줄 적어 내려갔다. 사각, 사각. 내 볼펜으로. #id:d2p2_057
+@en He opened the notebook and wrote a few lines. Scratch, scratch. With my pen.
+@ja 彼はノートを開いて、数行書きつけた。カリ、カリ。私のボールペンで。
+내가 그 펜을 보고 있다는 걸, 그는 금방 알아챘다. #id:d2p2_058
+@en He caught me looking at the pen almost at once.
+@ja 私がそのペンを見ていることに、彼はすぐ気づいた。
+char_rete (smile): 오늘 아침 일지도 이걸로 썼어요. 손에 잘 맞아요. {mc_ad}께서 쥐시던 자리가 아직 조금 따뜻한 것 같아서. #id:d2p2_059
+@en I wrote this morning’s diary with it too. It fits my hand so well. The place where you held it, {mc_ad}, still feels a little warm.
+@ja 今朝の日誌も、これで書いたんです。手によく馴染んで。{mc_ad}が握っていたところが、まだ少し温かい気がして。
+묻지도 않은 말에 대한 대답이었고, 돌려주겠다는 말은 거기 없었다. #id:d2p2_060
+@en It answered a question I hadn’t asked, and there was nothing in it about giving the pen back.
+@ja 訊いてもいないことへの答えで、返すという言葉はどこにもなかった。
 char_warden: 오전 9시. 오전 돌봄 항목을 안내합니다. 위생 관리, 모발. #id:d2p2_061
 @en 9 a.m. Announcing this morning’s care item. Hygiene. Hair.
 @ja 午前九時。午前のケア項目をご案内します。衛生管理、毛髪。
-급식구 옆의 작은 서랍이 저절로 열렸다. 안에는 멸균 봉투에 든 빗이 하나 놓여 있었다. #id:d2p2_062
-@en The small drawer beside the hatch slid open on its own. Inside lay a comb in a sterile pouch.
-@ja 給食口の横の小さな引き出しが、ひとりでに開いた。中には滅菌袋に入った櫛がひとつ置かれていた。
-유리 너머에서, 그가 천천히 자신의 머리카락을 쓸어 넘겼다. 분홍빛 끝이 손가락 사이로 흘러내렸다. #id:d2p2_063
-@en Behind the glass, very slowly, he swept his hair back. The pink ends slid down between his fingers.
-@ja ガラスの向こうで、彼がとてもゆっくりと髪をかき上げた。桃色の毛先が、指の間を流れ落ちた。
+급식구 옆의 작은 서랍이 저절로 열렸다. 멸균 봉투에 든 빗이 하나 들어 있었다. #id:d2p2_062
+@en The small drawer beside the hatch slid open by itself. Inside was a comb in a sterile pouch.
+@ja 給食口の横の小さな引き出しが、ひとりでに開いた。滅菌袋に入った櫛がひとつ入っていた。
+유리 너머에서 그가 천천히 머리카락을 쓸어 넘겼다. 분홍빛 머리끝이 손가락 사이로 흘러내렸다. #id:d2p2_063
+@en Behind the glass, he swept his hair back slowly, the pink ends slipping through his fingers.
+@ja ガラスの向こうで、彼がゆっくり髪をかき上げた。桃色の毛先が、指のあいだを滑り落ちた。

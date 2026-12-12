@@ -1,215 +1,215 @@
 # Day 2 · Part 5 — Graves and the consent form (~13:00–14:10).
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
-열두 시 사십 분. 일요일의 1층은 텅 비어 있었다. 접수대의 불은 꺼져 있었고, 회전문만 혼자 천천히 돌았다. #id:d2p5_001
-@en Twelve forty. On a Sunday the ground floor was empty. The reception lights were off, and only the revolving door turned, slowly, by itself.
-@ja 十二時四十分。日曜の一階はがらんとしていた。受付の明かりは消え、回転ドアだけがひとりでゆっくりと回っていた。
-식당 자판기에서 샌드위치 하나를 뽑았다. 포장지에 찍힌 날짜는 어제였다. #id:d2p5_002
-@en I got a sandwich from the vending machine in the canteen. The date printed on the wrapper was yesterday's.
-@ja 食堂の自販機でサンドイッチをひとつ買った。包装に印字された日付は昨日のものだった。
-창가 자리에 앉았다. 비는 그쳤지만, 유리에는 아직 빗방울 자국이 남아 있었다. #id:d2p5_003
-@en I sat by the window. The rain had stopped, but the glass still held the tracks of it.
-@ja 窓際の席に座った。雨はやんでいたが、ガラスにはまだ雨粒の跡が残っていた。
-포장지를 벗기다가, 코트 소매에 붙은 것을 보았다. #id:d2p5_004
-@en As I peeled off the wrapper, I noticed something clinging to the sleeve of my coat.
-@ja 包装をはがしかけて、コートの袖についているものに気づいた。
-길고 하얀 머리카락 한 올. 끝으로 갈수록, 옅은 분홍빛이 번져 있었다. #id:d2p5_005
-@en A single long white hair. Toward the end, it faded into a pale pink.
+열두 시 사십 분, 일요일의 1층은 텅 비어 있었다. 접수대의 불은 꺼졌고, 회전문만 저 혼자 느릿느릿 돌고 있었다. #id:d2p5_001
+@en Twelve forty, and on a Sunday the ground floor was deserted. The reception lights were off; only the revolving door kept turning by itself, unhurried.
+@ja 十二時四十分、日曜の一階はがらんとしていた。受付の明かりは落ち、回転ドアだけがひとりでのろのろと回っていた。
+식당 자판기에서 샌드위치를 하나 뽑았더니, 포장지에 찍힌 날짜가 어제였다. #id:d2p5_002
+@en I bought a sandwich from the canteen vending machine. The date stamped on the wrapper was yesterday's.
+@ja 食堂の自販機でサンドイッチを買ったら、包みに印字された日付は昨日だった。
+창가 자리에 앉았다. 비는 그쳤는데 유리에는 아직 빗자국이 줄줄이 남아 있었다. #id:d2p5_003
+@en I took a seat by the window. The rain had stopped, but the glass was still streaked with it.
+@ja 窓際の席に座った。雨はやんだのに、ガラスにはまだ雨の筋が幾本も残っていた。
+포장지를 벗기다가 코트 소매에 뭔가 붙어 있는 걸 발견했다. #id:d2p5_004
+@en Halfway through unwrapping it, I noticed something caught on the sleeve of my coat.
+@ja 包みをはがしかけて、コートの袖に何かがついているのに気づいた。
+길고 하얀 머리카락 한 올이었다. 끝으로 갈수록 연한 분홍빛이 번져 있었다. #id:d2p5_005
+@en One long white hair, flushing to a pale pink towards the tip.
 @ja 長く白い髪が一本。毛先へいくほど、淡い桃色が滲んでいた。
 if {d2.comb} == 1:
-	급식구 너머로 빗을 넣었을 때, 내 소매가 그의 어깨에 닿았던 게 떠올랐다. 그때 옮겨 왔을 것이다. #id:d2p5_006
-	@en I remembered my sleeve brushing his shoulder when I reached through the hatch with the comb. It must have come across then.
-	@ja 給食口越しに櫛を入れたとき、私の袖が彼の肩に触れたのを思い出した。そのとき移ったのだろう。
+	급식구 너머로 빗을 넣었을 때 소매가 그의 어깨를 스쳤던 게 떠올랐다. 아마 그때 옮겨 붙었겠지. #id:d2p5_006
+	@en I remembered my sleeve brushing his shoulder as I reached through the hatch with the comb. It must have come across then.
+	@ja 給食口越しに櫛を入れたとき、袖が彼の肩をかすめたのを思い出した。たぶん、そのとき移ったのだろう。
 else:
-	나는 빗만 건넸다. 그의 머리카락에 손을 댄 적은 없었다. 급식구에서 빗을 돌려받을 때 말고는. #id:d2p5_007
-	@en I had only handed him the comb. I hadn't touched his hair. Except when I took the comb back from the hatch.
-	@ja 私は櫛を渡しただけだった。彼の髪に触れてはいない。給食口から櫛を受け取ったとき以外は。
-	그런데도 그 한 올은, 실밥처럼 단정하게 소매 단추에 감겨 있었다. #id:d2p5_008
-	@en And yet that one strand was wound around my cuff button, neat as a stitch.
-	@ja それなのにその一本は、縫い糸のようにきちんと袖のボタンに巻きついていた。
+	나는 빗만 건넸을 뿐 그의 머리카락에는 손도 대지 않았다. 급식구에서 빗을 돌려받을 때를 빼면. #id:d2p5_007
+	@en All I'd done was hand him the comb; I never touched his hair. Not unless you counted taking the comb back through the hatch.
+	@ja 私は櫛を渡しただけで、彼の髪には触れてもいない。給食口から櫛を受け取ったときを別にすれば。
+	그런데도 그 한 올은 소매 단추에 바느질이라도 한 듯 가지런히 감겨 있었다. #id:d2p5_008
+	@en And yet that single strand was wound round my cuff button as neatly as if someone had stitched it there.
+	@ja それなのにその一本は、縫い付けでもしたように袖のボタンにきちんと巻きついていた。
 - 머리카락을 떼어 버린다 #id:d2p5_c01
 @en Pick the hair off and throw it away
 @ja 髪を取って捨てる
-	손끝으로 집어 휴지통에 떨어뜨렸다. 하얀 한 올이, 검은 봉투 안에서 오래 보였다. #id:d2p5_009
-	@en I picked it off with my fingertips and dropped it in the bin. The white strand stayed visible in the black bag for a long time.
-	@ja 指先でつまんで、ゴミ箱に落とした。白い一本が、黒い袋の中でいつまでも見えていた。
+	손끝으로 집어 휴지통에 떨어뜨렸다. 검은 봉투 속에서도 그 하얀 한 올은 한참이나 눈에 띄었다. #id:d2p5_009
+	@en I pinched it off and dropped it in the bin. Even against the black liner, that white strand caught my eye for a long while.
+	@ja 指先でつまんでゴミ箱に落とした。黒い袋の中でも、その白い一本はいつまでも目についた。
 - 그대로 둔다 #id:d2p5_c02
 @en Leave it where it is
 @ja そのままにしておく
 	set {affection_rete} += 1
-	떼지 않았다. 소매 끝에서, 하얀 한 올이 공기를 따라 가늘게 흔들렸다. #id:d2p5_010
-	@en I left it there. At the edge of my sleeve, the hair stirred faintly with the air.
-	@ja 私はそれをそのままにした。袖の先で、髪が空気に揺られてかすかに動いた。
+	떼어 내지 않았다. 소매 끝에 매달린 하얀 한 올이 숨결에도 가늘게 흔들렸다. #id:d2p5_010
+	@en I left it. The white strand clinging to my cuff trembled at the slightest breath.
+	@ja 取らずにおいた。袖の先にとまった白い一本が、息ひとつにもかすかに揺れた。
 - 수첩 사이에 끼워 둔다 #id:d2p5_c03
 @en Tuck it between the pages of my notebook
 @ja 手帳のページに挟んでおく
 	set {research} += 1
-	수첩을 펴서, 빈 페이지 사이에 끼웠다. 시료는 버리지 않는다. 그게 연구원의 습관이다. #id:d2p5_011
-	@en I opened my notebook and laid it between two blank pages. You don't throw a sample away. That's a researcher's habit.
-	@ja 手帳を開いて、白紙のページの間に挟んだ。試料は捨てない。研究員の習慣だ。
+	수첩을 펴서 빈 페이지 사이에 조심스럽게 끼웠다. 시료는 함부로 버리지 않는 법이다. 연구원이 되고 나서 몸에 밴 버릇이었다. #id:d2p5_011
+	@en I opened my notebook and laid it carefully between two blank pages. You don't throw a sample away lightly. It was a habit that had settled into me since I became a researcher.
+	@ja 手帳を開いて、白紙のページのあいだにそっと挟んだ。試料はむやみに捨てないもの。研究員になってから身についた癖だった。
 - 샌드위치를 끝까지 먹는다 #id:d2p5_c08
 @en Eat the whole sandwich
 @ja サンドイッチを最後まで食べる
 	set {affection_rete} += 1
-	어제 날짜의 샌드위치를 끝까지 먹었다. 포장지를 접는 동안, 손목 단말기가 짧게 떨렸다. #id:d2p5_075
-	@en I ate the whole of yesterday's sandwich. As I folded the wrapper, my wrist terminal gave a short buzz.
-	@ja 昨日の日付のサンドイッチを最後まで食べた。包み紙をたたんでいると、手首の端末が短く震えた。
-	[i]B2-07: 다 드셨군요. 어제 날짜였지만, 괜찮습니다. 탈이 나시면, 제가 먼저 알 테니까요.[/i] #id:d2p5_076
-	@en [i]B2-07: You finished it. It was yesterday's, but no matter. If it disagrees with you, I shall know first.[/i]
-	@ja [i]B2-07：全部召し上がりましたね。昨日の日付でしたが、大丈夫です。お腹を壊されたら、僕が先にわかりますから。[/i]
+	어제 날짜가 찍힌 샌드위치를 끝까지 먹었다. 포장지를 접고 있는데 손목 단말기가 짧게 울렸다. #id:d2p5_075
+	@en I finished yesterday's sandwich to the last bite. I was folding up the wrapper when my wrist terminal gave a short buzz.
+	@ja 昨日の日付のサンドイッチを最後まで食べた。包み紙をたたんでいると、手首の端末が短く鳴った。
+	[i]B2-07: 다 드셨네요. 어제 날짜였지만 괜찮아요. 혹시 탈이 나면, 제가 제일 먼저 알 테니까요.[/i] #id:d2p5_076
+	@en [i]B2-07: You ate it all. It was yesterday's, but that's all right. If it does disagree with you, I'll be the first to know.[/i]
+	@ja [i]B2-07：全部召し上がりましたね。昨日の日付でしたけど、大丈夫ですよ。もしお腹を壊されたら、僕がいちばんに気づきますから。[/i]
 - 반쯤 남기고 일어선다 #id:d2p5_c09
 @en Leave half and get up
 @ja 半分残して席を立つ
 	set {suspicion} += 1
-	샌드위치는 반쯤 먹고 그만두었다. 손목 단말기가 짧게 떨렸다. #id:d2p5_012
-	@en I gave up on the sandwich halfway through. My wrist terminal buzzed once.
-	@ja サンドイッチは半分ほどでやめた。手首の端末が短く震えた。
-	[i]B2-07: 그 샌드위치는 어제 날짜입니다. 남기시길 잘하셨습니다.[/i] #id:d2p5_061
-	@en [i]B2-07: That sandwich is dated yesterday. You were right to leave the rest.[/i]
-	@ja [i]B2-07：そのサンドイッチは昨日の日付です。残されたのは正解でした。[/i]
-식당에는 나 말고 아무도 없었다. 천장 구석의, 작은 렌즈 하나 말고는. #id:d2p5_062
-@en There was no one in the canteen but me. Apart from one small lens in a corner of the ceiling.
-@ja 食堂には私のほか誰もいなかった。天井の隅の、小さなレンズひとつを除けば。
-단말기가 한 번 더 떨렸다. 이번에는 다른 목소리였다. #id:d2p5_063
-@en The terminal buzzed again. This time it was a different voice.
-@ja 端末がもう一度震えた。今度は別の声だった。
+	샌드위치는 반쯤 먹다 말았다. 손목 단말기가 짧게 울렸다. #id:d2p5_012
+	@en I gave up on the sandwich halfway. My wrist terminal buzzed.
+	@ja サンドイッチは半分で食べるのをやめた。手首の端末が短く鳴った。
+	[i]B2-07: 그 샌드위치, 어제 날짜예요. 남기신 건 잘하신 거예요.[/i] #id:d2p5_061
+	@en [i]B2-07: That sandwich is yesterday's. You were right to leave it.[/i]
+	@ja [i]B2-07：そのサンドイッチ、昨日の日付なんです。残されて正解ですよ。[/i]
+식당에는 나뿐이었다. 천장 구석에 박힌 작은 렌즈 하나를 빼면. #id:d2p5_062
+@en There was nobody in the canteen but me, unless you counted the small lens set into a corner of the ceiling.
+@ja 食堂には私しかいなかった。天井の隅に埋め込まれた小さなレンズを除けば。
+단말기가 다시 울렸는데, 이번에는 다른 목소리였다. #id:d2p5_063
+@en The terminal buzzed again, and this time it was a different voice.
+@ja 端末がまた鳴った。今度は別の声だった。
 char_warden: 소장님의 호출입니다. 담당 연구원은 3층 연구실로 이동해 주십시오. #id:d2p5_013
-@en Summons from the director. The assigned researcher is to proceed to the third-floor office.
+@en Summons from the director. Assigned researcher, proceed to the third-floor office.
 @ja 所長からの呼び出しです。担当研究員は三階の研究室へ移動してください。
-“소장실이 아니라, 내 연구실로?” #id:d2p5_014
-@en “Not his office? Mine?”
+“소장실이 아니라 내 연구실로요?” #id:d2p5_014
+@en “Not his office—mine?”
 @ja 「所長室じゃなくて、私の研究室に？」
 char_warden: 소장님은 이미 담당 연구원의 연구실에 계십니다. #id:d2p5_015
 @en The director is already in the assigned researcher's office.
 @ja 所長はすでに担当研究員の研究室にいらっしゃいます。
 [background arg="res://assets/bg/bg_study.webp" fade="1.0" wait="true"]
-연구실 문은 열려 있었다. 소장은 내 의자에 앉아 있었다. #id:d2p5_016
-@en The office door was open. The director was sitting in my chair.
-@ja 研究室のドアは開いていた。所長は私の椅子に座っていた。
+연구실 문이 열려 있었고, 소장은 내 의자에 앉아 있었다. #id:d2p5_016
+@en The office door stood open, and the director was sitting in my chair.
+@ja 研究室のドアは開いていて、所長は私の椅子に座っていた。
 join char_graves (blank) center [animation="fade in" length="0.5"]
-그는 일어나지 않았다. 모니터 세 대가 모두 꺼져 있었고, 책상 위에는 종이 한 장만 놓여 있었다. #id:d2p5_017
-@en He didn't get up. All three monitors were off, and a single sheet of paper lay on the desk.
-@ja 彼は立ち上がらなかった。モニターは三台とも消え、机の上には紙が一枚だけ置かれていた。
-이 건물에 온 뒤로, 처음 보는 종이였다. #id:d2p5_018
-@en Paper. The first I'd seen in this building.
-@ja 紙だった。この建物で初めて見る。
-char_graves (blank): 앉게. 아, 자리가 하나뿐이군. 그럼 서 있게. #id:d2p5_019
-@en Sit. Ah, there's only the one chair. Then stand.
-@ja 座りたまえ。ああ、椅子はひとつきりか。では立っていたまえ。
-char_graves (blank): 오늘이 이틀째지. 내일이면 사흘이야. #id:d2p5_020
-@en Today is your second day. Tomorrow makes three.
-@ja 今日で二日目だな。明日で三日になる。
-char_graves (blank): 오늘 오전에도 질문을 세 개 했더군. 무엇을 물었는지는 묻지 않겠네. 표본의 대답은 자료가 아니니까. #id:d2p5_064
-@en You asked three questions again this morning. I won't ask what they were. The specimen's answers aren't data.
-@ja 今朝も質問を三つしたそうだな。何を訊いたかは訊かん。標本の答えは資料ではないからな。
+그는 일어설 생각이 없어 보였다. 모니터 세 대는 모두 꺼져 있고, 책상 위에는 종이 한 장만 덩그러니 놓여 있었다. #id:d2p5_017
+@en He showed no sign of getting up. All three monitors were dark, and a single sheet of paper lay alone on the desk.
+@ja 彼は立ち上がる気配もなかった。モニターは三台とも消え、机の上には紙が一枚、ぽつんと置かれていた。
+이 건물에 와서 종이를 보는 건 처음이었다. #id:d2p5_018
+@en It was the first paper I'd seen since coming to this building.
+@ja この建物に来て、紙を見るのは初めてだった。
+char_graves (blank): 앉게. 아, 의자가 하나뿐이었군. 그럼 서 있게. #id:d2p5_019
+@en Sit. Ah—there's only the one chair. Stand, then.
+@ja 座りたまえ。ああ、椅子はひとつきりだったな。では立っていたまえ。
+char_graves (blank): 오늘이 이틀째지. 내일이면 사흘이고. #id:d2p5_020
+@en Today is day two. Tomorrow makes three.
+@ja 今日で二日目だな。明日で三日だ。
+char_graves (blank): 오늘 오전에도 질문을 세 개 했더군. 뭘 물었는지는 묻지 않겠네. 표본의 대답은 자료가 아니니까. #id:d2p5_064
+@en You asked your three questions again this morning. I shan't ask what they were. A specimen's answers are not data.
+@ja 今朝も質問を三つしたそうだな。何を訊いたかは訊かんよ。標本の答えは資料ではない。
 if {q2.note} == 1:
-	char_graves (blank): 하지만 심박은 자료지. 오늘 오전, 7호의 심박이 두 번 기준을 넘었네. 한 번은 자네가 노래를 흥얼거렸을 때. 한 번은 자네가 빗을 건넸을 때. #id:d2p5_065
-	@en But a heart rate is data. This morning No. 7's went out of range twice. Once when you hummed a song. Once when you handed over a comb.
-	@ja だが心拍は資料だ。今朝、七号の心拍が二度基準を超えた。一度は君が歌を口ずさんだとき。一度は君が櫛を渡したとき。
+	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 노래를 흥얼거렸을 때 한 번, 빗을 건넸을 때 또 한 번. #id:d2p5_065
+	@en But a heart rate is data. No. 7's went out of range twice this morning alone. Once when you hummed a tune, and again when you handed over a comb.
+	@ja だが心拍は資料だ。今朝だけで七号の心拍が二度、基準を超えた。君が歌を口ずさんだときに一度、櫛を渡したときにもう一度。
 else:
-	char_graves (blank): 하지만 심박은 자료지. 오늘 오전, 7호의 심박이 두 번 기준을 넘었네. 한 번은 자네가 유리 앞에 오래 서 있었을 때. 한 번은 자네가 빗을 건넸을 때. #id:d2p5_066
-	@en But a heart rate is data. This morning No. 7's went out of range twice. Once when you stood at the glass a long while. Once when you handed over a comb.
-	@ja だが心拍は資料だ。今朝、七号の心拍が二度基準を超えた。一度は君がガラスの前に長く立っていたとき。一度は君が櫛を渡したとき。
-char_graves (displeased): 석 달 동안 한 번도 흔들리지 않던 숫자가, 이틀 사이에 열 번 넘게 흔들렸어. 자네 덕분에. 그게 칭찬인지는, 내일 정하지. #id:d2p5_067
-@en A number that didn't waver once in three months has wavered more than ten times in two days. Thanks to you. Whether that's praise, I'll decide tomorrow.
-@ja 三か月一度も揺れなかった数字が、二日で十回以上揺れた。君のおかげでな。それが褒め言葉かどうかは、明日決める。
-char_graves (blank): 사흘을 버틴 연구원은 정규직이 되네. 계약서에 적힌 대로. 다만 그 전에, 형식적인 심사가 하나 있지. #id:d2p5_021
-@en A researcher who lasts three days becomes permanent staff. Just as the contract says. But before that, there's one formality. A review.
-@ja 三日もった研究員は正規職になる。契約書のとおりだ。ただその前に、形式的な審査がひとつある。
-그가 종이를 손가락 두 개로 밀었다. 양식 한가운데에, 굵은 글씨가 박혀 있었다. #id:d2p5_022
-@en He slid the paper toward me with two fingers. In the middle of the table, the letters were set in bold.
-@ja 彼は指二本で紙を押しやった。表の真ん中に、太字が刻まれていた。
+	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 유리 앞에 오래 서 있었을 때 한 번, 빗을 건넸을 때 또 한 번. #id:d2p5_066
+	@en But a heart rate is data. No. 7's went out of range twice this morning alone. Once when you stood at the glass for a long while, and again when you handed over a comb.
+	@ja だが心拍は資料だ。今朝だけで七号の心拍が二度、基準を超えた。君がガラスの前に長く立っていたときに一度、櫛を渡したときにもう一度。
+char_graves (displeased): 석 달 동안 꿈쩍도 않던 숫자가 이틀 새 열 번 넘게 흔들렸어. 자네 덕분에 말이야. 그게 칭찬인지는 내일 정하겠네. #id:d2p5_067
+@en A figure that didn't so much as flicker in three months has jumped more than ten times in two days. All thanks to you. Whether that's a compliment, I'll decide tomorrow.
+@ja 三か月びくともしなかった数字が、二日で十回以上揺れた。君のおかげでな。それが褒め言葉かどうかは、明日決めよう。
+char_graves (blank): 사흘을 버틴 연구원은 계약서대로 정규직이 되네. 다만 그 전에 형식적인 심사가 하나 있지. #id:d2p5_021
+@en A researcher who lasts three days is made permanent, as the contract says. There is one small formality first, however. A review.
+@ja 三日もった研究員は、契約書どおり正規職になる。ただしその前に、形式的な審査がひとつある。
+그가 손가락 두 개로 종이를 내 쪽으로 밀었다. 양식 한가운데에 굵은 글씨가 박혀 있었다. #id:d2p5_022
+@en He slid the paper towards me with two fingers. Heavy type sat in the middle of the form.
+@ja 彼は指二本で紙をこちらへ押しやった。書式の真ん中に、太い文字が刻まれていた。
 [i]표본 7호 정기 채혈 — 기계식. 일시: 10월 5일 02:00. 채혈량: 회당 400ml, 3회. 담당 연구원 동의: ____[/i] #id:d2p5_023
 @en [i]Specimen No. 7, scheduled blood draw — mechanical. Date: 5 October, 02:00. Volume: 400 ml per draw, 3 draws. Assigned researcher's consent: ____[/i]
 @ja [i]標本七号 定期採血――機械式。日時：10月5日 02:00。採血量：一回400ml、三回。担当研究員の同意：____[/i]
 “내일 새벽 두 시요?” #id:d2p5_024
-@en “Two in the morning, tomorrow?”
+@en “Two in the morning—tomorrow?”
 @ja 「明日の、午前二時ですか？」
-char_graves (blank): 정확히는 내일 밤이지. 자네가 퇴근한 뒤야. 밤에는 관찰실에 들어가지 않는다. 세 번째 규칙, 기억하겠지. #id:d2p5_025
-@en Tomorrow night, strictly speaking. After you've gone home. No entering the observation room at night. The third rule. You'll remember it.
-@ja 正確には明日の夜だ。君が退勤したあとだよ。夜は観察室に入らない。三つ目の規則、覚えているだろう。
-char_graves (blank): 자네가 할 일은 없네. 바늘은 기계가 꽂고, 기록은 WARDEN이 남기지. 자네는 여기에 이름만 적으면 돼. #id:d2p5_026
-@en There's nothing for you to do. The machine puts the needle in, and WARDEN keeps the record. All you do is write your name here.
-@ja 君がすることは何もない。針は機械が刺し、記録はWARDENが残す。君はここに名前を書くだけでいい。
-“채혈량이 너무 많아요. 사람이라면, 세 번째에서—” #id:d2p5_027
-@en “That's far too much blood. For a person, by the third draw—”
-@ja 「採血量が多すぎます。人間なら、三回目で――」
-char_graves (displeased): 사람이라면. #id:d2p5_028
-@en For a person.
-@ja 人間なら、か。
-그는 그 말을 한 번 되풀이하고, 그대로 내버려 두었다. #id:d2p5_029
-@en He repeated it once and left it lying there.
-@ja 彼はその言葉を一度繰り返し、そのまま放っておいた。
-char_graves (blank): 7호는 죽지 않네. 상처는 아물고, 피는 다시 차오르지. 그러니 이건 상처가 아니야. 수확이지. #id:d2p5_030
-@en No. 7 does not die. Wounds close, and the blood fills back up. So this isn't a wound. It's a harvest.
-@ja 七号は死なない。傷はふさがり、血はまた満ちる。だからこれは傷ではない。収穫だよ。
-char_graves (blank): 그리고 자네가 서명하지 않아도, 채혈은 하네. 그때는 심사 기록에 한 줄이 남지. 담당 연구원, 동의 거부. #id:d2p5_031
-@en And the draw goes ahead whether you sign or not. In that case, one line remains in your review. Assigned researcher: consent refused.
-@ja それに君が署名しなくても、採血は行う。その場合、審査記録に一行残る。担当研究員、同意拒否。
-char_graves (blank): 사흘째에 그 한 줄을 단 연구원이, 7호의 기록을 열어 볼 수 있을 것 같나. #id:d2p5_032
-@en A researcher with that line on the record by day three—do you think they'll be allowed to open No. 7's file?
-@ja 三日目にその一行がついた研究員が、七号の記録を開けると思うかね。
-종이 위의 빈칸이, 펜을 기다리고 있었다. 내 펜은 지금 유리 너머에 있었다. #id:d2p5_033
-@en The blank on the paper was waiting for a pen. My pen was on the other side of the glass.
-@ja 紙の上の空欄が、ペンを待っていた。私のペンは今、ガラスの向こうにあった。
-소장이 자기 만년필을 꺼내, 뚜껑을 연 채 종이 옆에 내려놓았다. #id:d2p5_034
-@en The director took out his own fountain pen, uncapped it, and set it down beside the paper.
-@ja 所長は自分の万年筆を取り出し、キャップを外したまま紙の横に置いた。
+char_graves (blank): 정확히는 내일 밤이지. 자네가 퇴근한 뒤야. 밤에는 관찰실에 들어가지 않는다. 세 번째 규칙, 잊지 않았겠지. #id:d2p5_025
+@en Tomorrow night, to be precise. Long after you've gone home. No one enters the observation room at night. The third rule. You haven't forgotten it.
+@ja 正確には明日の夜だ。君が退勤したあとのな。夜は観察室に入らない。三つ目の規則だ、忘れてはおるまい。
+char_graves (blank): 자네가 할 일은 없네. 바늘은 기계가 꽂고 기록은 WARDEN이 남기지. 자네는 여기에 이름만 적으면 돼. #id:d2p5_026
+@en There's nothing for you to do. The machine places the needle and WARDEN keeps the record. All you do is put your name here.
+@ja 君がすることは何もない。針は機械が刺し、記録はWARDENが残す。君はここに名前を書けばいい。
+“양이 너무 많아요. 사람이었다면 세 번째에서—” #id:d2p5_027
+@en “That's far too much. If it were a person, by the third draw—”
+@ja 「量が多すぎます。人間だったら、三回目で――」
+char_graves (displeased): 사람이었다면, 이라. #id:d2p5_028
+@en “If it were a person.”
+@ja 人間だったら、か。
+그는 내 말을 그대로 되받아 놓고는 더 잇지 않았다. #id:d2p5_029
+@en He handed my words back to me and said nothing more.
+@ja 彼は私の言葉をそのまま返して、それ以上は続けなかった。
+char_graves (blank): 7호는 죽지 않네. 상처는 아물고 피는 다시 차오르지. 그러니 이건 상처가 아니라 수확이야. #id:d2p5_030
+@en No. 7 does not die. The wounds close and the blood comes back. So this isn't wounding him. It's a harvest.
+@ja 七号は死なんよ。傷はふさがり、血はまた満ちる。だからこれは傷ではない。収穫だ。
+char_graves (blank): 그리고 자네가 서명을 하든 말든 채혈은 하네. 하지 않으면 심사 기록에 한 줄이 남을 뿐이지. 담당 연구원, 동의 거부. #id:d2p5_031
+@en And the draw goes ahead whether you sign or not. If you don't, your review simply gains a line. Assigned researcher: consent refused.
+@ja それに、君が署名しようがしまいが採血は行う。しなければ審査記録に一行残るだけだ。担当研究員、同意拒否。
+char_graves (blank): 사흘째에 그런 줄을 달고 있는 연구원한테, 7호의 기록을 열어 줄 것 같나? #id:d2p5_032
+@en Do you suppose a researcher carrying a line like that on day three will be given No. 7's file?
+@ja 三日目にそんな一行を抱えた研究員に、七号の記録を開かせると思うかね？
+빈칸은 펜을 기다리고 있었다. 정작 내 펜은 지금 유리 너머에 있었다. #id:d2p5_033
+@en The blank was waiting for a pen. Mine, as it happened, was on the other side of the glass.
+@ja 空欄はペンを待っていた。肝心の私のペンは、今ガラスの向こうにある。
+소장이 제 만년필을 꺼내 뚜껑을 열고는, 종이 옆에 가만히 내려놓았다. #id:d2p5_034
+@en The director drew out his own fountain pen, uncapped it and laid it quietly beside the paper.
+@ja 所長が自分の万年筆を取り出し、キャップを外して、紙の横に静かに置いた。
 - 서명한다 #id:d2p5_c04
 @en Sign it
 @ja 署名する
 	set {d2.signed} = 1
 	set {research} += 2
 	set {suspicion} -= 1
-	만년필은 무거웠다. 빈칸에 이름을 적는 데, 삼 초가 걸렸다. #id:d2p5_035
-	@en The fountain pen was heavy. Writing my name in the blank took three seconds.
-	@ja 万年筆は重かった。空欄に名前を書くのに、三秒かかった。
-	잉크가 마르기도 전에, 소장이 종이를 집어 들었다. #id:d2p5_036
-	@en Before the ink had even dried, the director picked the paper up.
-	@ja インクが乾くより先に、所長は紙を取り上げた。
+	만년필은 손에 묵직했다. 빈칸에 이름을 적는 동안 펜촉이 종이를 긁는 소리만 들렸다. #id:d2p5_035
+	@en The fountain pen was heavy in my hand. While I wrote my name in the blank, the only sound was the nib scratching the paper.
+	@ja 万年筆は手にずしりと重かった。空欄に名前を書くあいだ、ペン先が紙を引っかく音だけがしていた。
+	잉크가 채 마르기도 전에 소장이 종이를 집어 들었다. #id:d2p5_036
+	@en The ink wasn't even dry before the director picked the sheet up.
+	@ja インクが乾ききらないうちに、所長が紙を取り上げた。
 	char_graves (blank): 좋아. 그게 숫자로 일하는 사람의 손이지. #id:d2p5_037
-	@en Good. That is the hand of someone who works in numbers.
+	@en Good. That's the hand of someone who works in numbers.
 	@ja よろしい。それが数字で仕事をする者の手だ。
-	그는 종이를 반으로 접어, 안주머니에 넣었다. 내 이름이 그 안에서 접혔다. #id:d2p5_038
-	@en He folded the paper in half and slipped it into his inside pocket. My name folded with it.
-	@ja 彼は紙を二つに折り、内ポケットにしまった。私の名前が、その中で折りたたまれた。
+	그는 종이를 반으로 접어 안주머니에 넣었다. 내 이름도 그 안에서 함께 접혔다. #id:d2p5_038
+	@en He folded the sheet in half and put it in his inside pocket, my name folded away with it.
+	@ja 彼は紙を二つに折って内ポケットにしまった。私の名前も、その中で一緒に折りたたまれた。
 - 내일 아침까지 미룬다 #id:d2p5_c05
 @en Put it off until tomorrow morning
 @ja 明日の朝まで保留する
 	set {d2.signed} = 0
 	set {suspicion} += 2
 	set {affection_rete} += 1
-	“동의서는, 내일 아침에 다시 읽고 서명하겠습니다.” #id:d2p5_039
-	@en “I'll read the consent form again tomorrow morning and sign it then.”
+	“동의서는 내일 아침에 한 번 더 읽어 보고 서명할게요.” #id:d2p5_039
+	@en “I'll read the consent form through once more tomorrow morning and sign it then.”
 	@ja 「同意書は、明日の朝もう一度読んでから署名します」
-	char_graves (displeased): 다시 읽어도 글자는 바뀌지 않네. #id:d2p5_040
-	@en Reading it again won't change the words.
-	@ja 読み直しても文字は変わらんよ。
-	char_graves (blank): 내일 아침 아홉 시. 그때까지 빈칸이면, 빈칸인 채로 올리지. #id:d2p5_041
-	@en Nine tomorrow morning. If it's still blank by then, it goes up blank.
-	@ja 明日の朝九時だ。それまで空欄なら、空欄のまま上げる。
-	그는 만년필의 뚜껑을 닫았다. 딸깍. 작은 소리가, 이 방에서 가장 크게 울렸다. #id:d2p5_042
-	@en He capped the fountain pen. Click. That small sound was the loudest thing in the room.
-	@ja 彼は万年筆にキャップをはめた。カチリ。小さな音が、この部屋でいちばん大きく響いた。
-소장이 일어서자, 그와 나 사이에는 거리가 거의 남지 않았다. 한 걸음 물러설 자리도, 이 방에는 없었다. #id:d2p5_043
-@en The director stood. Standing, he was far too close to me. There was no room in this office to take a step back.
-@ja 所長が立ち上がった。立ち上がると、彼は私とあまりにも近かった。一歩下がる場所が、この部屋にはなかった。
-그의 시선이 내 소매에서 멈췄다. #id:d2p5_044
-@en His eyes stopped at my sleeve.
-@ja 彼の視線が、私の袖で止まった。
+	char_graves (displeased): 다시 읽는다고 글자가 바뀌지는 않네. #id:d2p5_040
+	@en Reading it again won't change a word of it.
+	@ja 読み直したところで文字は変わらんよ。
+	char_graves (blank): 내일 아침 아홉 시. 그때까지 비어 있으면 빈칸 그대로 올리겠네. #id:d2p5_041
+	@en Nine tomorrow morning. If it's still blank then, it goes up blank.
+	@ja 明日の朝九時だ。それまで空いていれば、空欄のまま上げる。
+	그가 만년필 뚜껑을 닫았다. 딸깍, 하는 작은 소리가 방 안에서 유난히 크게 울렸다. #id:d2p5_042
+	@en He capped the fountain pen. The small click sounded strangely loud in the room.
+	@ja 彼が万年筆のキャップを閉めた。カチリという小さな音が、部屋の中でやけに大きく響いた。
+소장이 일어서자 그와 나 사이에 남은 거리는 한 뼘도 되지 않았다. 이 좁은 방에는 물러설 자리도 없었다. #id:d2p5_043
+@en When the director stood, barely a hand's breadth was left between us. In an office this cramped there was nowhere to step back to.
+@ja 所長が立ち上がると、彼と私のあいだには手のひらひとつ分の距離も残らなかった。この狭い部屋には、退く場所もなかった。
+그의 시선이 내 소매 위에서 멎었다. #id:d2p5_044
+@en His gaze came to rest on my sleeve.
+@ja 彼の視線が、私の袖の上で止まった。
 if {d2.comb} == 1:
-	char_graves (blank): 표본의 머리를 빗겼다더군. WARDEN의 보고는 꼼꼼하지. #id:d2p5_045
-	@en I hear you combed the specimen's hair. WARDEN's reports are thorough.
+	char_graves (blank): 표본의 머리를 빗겨 줬다더군. WARDEN의 보고는 꼼꼼하지. #id:d2p5_045
+	@en I hear you combed the specimen's hair for it. WARDEN's reports are thorough.
 	@ja 標本の髪を梳いてやったそうだな。WARDENの報告は細かい。
 else:
-	char_graves (blank): 빗을 건넸다더군. 손이 닿지 않게. WARDEN의 보고는 꼼꼼하지. #id:d2p5_046
-	@en I hear you handed it a comb. Without touching. WARDEN's reports are thorough.
-	@ja 櫛を渡したそうだな。手が触れないように。WARDENの報告は細かい。
-char_graves (blank): 머리카락 한 올이면 충분하네. 이름도 그렇지. 한번 쥐여 주면, 그건 손잡이가 되는 거야. #id:d2p5_047
-@en A single hair is enough. So is a name. Once you put it in its hand, it becomes a handle.
-@ja 髪一本で十分なのだよ。名前も同じだ。一度握らせれば、それは取っ手になる。
-char_graves (blank): 자네 이름은, 아직 자네 것이겠지. #id:d2p5_048
-@en Your name is still yours, I trust.
-@ja 君の名前は、まだ君のものだろうね。
+	char_graves (blank): 빗을 건넸다더군. 손은 닿지 않게. WARDEN의 보고는 꼼꼼하지. #id:d2p5_046
+	@en I hear you handed it a comb. Careful not to touch. WARDEN's reports are thorough.
+	@ja 櫛を渡したそうだな。手は触れないように。WARDENの報告は細かい。
+char_graves (blank): 머리카락 한 올이면 충분하네. 이름도 마찬가지고. 한번 쥐여 주면 그게 손잡이가 되는 거야. #id:d2p5_047
+@en A single hair is plenty. A name, likewise. Put it in its hand once and it becomes a handle.
+@ja 髪一本で十分なのだよ。名前も同じだ。一度握らせれば、それが取っ手になる。
+char_graves (blank): 자네 이름은 아직 자네 것이겠지? #id:d2p5_048
+@en Your name is still your own, I trust?
+@ja 君の名前は、まだ君のものだろうね？
 - “말하지 않았습니다.” #id:d2p5_c06
 @en “I haven't told it.”
 @ja 「言っていません」
@@ -217,9 +217,9 @@ char_graves (blank): 자네 이름은, 아직 자네 것이겠지. #id:d2p5_048
 	char_graves (blank): 그렇겠지. 7호는 자네를 이름으로 부르지 않으니까. #id:d2p5_049
 	@en So I gather. No. 7 doesn't call you by your name.
 	@ja そうだろうな。七号は君を名前で呼ばないのだから。
-	그건 질문이 아니었다. 소장은 이미 알고 있었다. 유리 너머의 그가, 나를 무엇이라 부르는지까지. #id:d2p5_050
-	@en It wasn't a question. He already knew. Even what it was that he called me.
-	@ja それは質問ではなかった。彼はすでに知っていた。彼が私を何と呼んでいるかまで。
+	묻는 말이 아니었다. 유리 너머의 그가 나를 뭐라고 부르는지까지, 소장은 이미 다 알고 있었다. #id:d2p5_050
+	@en It wasn't a question. The director already knew everything, down to what the man behind the glass called me.
+	@ja 問いではなかった。ガラスの向こうの彼が私を何と呼ぶのかまで、所長はとうに知っていた。
 - “그가 무엇이라고 부르는지도, 보고받으셨겠죠.” #id:d2p5_c07
 @en “You'll have had a report on what it calls me, too.”
 @ja 「彼が私を何と呼んでいるかも、報告を受けていらっしゃるんでしょう」
@@ -228,54 +228,51 @@ char_graves (blank): 자네 이름은, 아직 자네 것이겠지. #id:d2p5_048
 	char_graves (displeased): {mc_ad}. #id:d2p5_051
 	@en {mc_Ad}.
 	@ja {mc_ad}。
-	소장의 입에서 나온 그 말은, 아무것도 담고 있지 않았다. 빈 그릇처럼. #id:d2p5_052
-	@en From the director's mouth, the word held nothing. Like an empty bowl.
-	@ja 所長の口から出たその言葉は、何も入っていなかった。空の器のように。
-	char_graves (blank): 이름보다 나은 손잡이일세. 이름은 하나지만, 그 말은 자네가 들을 때마다 새로 쥐여지거든. #id:d2p5_053
-	@en A better handle than a name. A name is given once, but that word is pressed into your hand again every time you hear it.
-	@ja 名前よりもいい取っ手だ。名前はひとつきりだが、その言葉は君が聞くたびに新しく握らされる。
-그는 내 소매에 손을 대지 않았다. 머리카락을 털어 내지도 않았다. 그저 오래 보았다. 어제 어깨에 머물렀던 그 손이, 오늘은 주머니 안에 있었다. #id:d2p5_054
-@en He didn't touch my sleeve. He didn't brush the hair away. He just looked for a long time. The hand that had rested on my shoulder yesterday stayed in his pocket today.
-@ja 彼は私の袖に触れなかった。髪を払いもしなかった。ただ長く見ていた。昨日私の肩に置かれていたその手は、今日はポケットの中にあった。
-char_graves (blank): 지하에 오래 있으면, 냄새가 배지. 퇴근하면 옷을 빨게. #id:d2p5_055
-@en Spend long enough down there and the smell gets into you. Wash your clothes when you get home.
-@ja 地下に長くいると、匂いが染みつく。帰ったら服を洗いたまえ。
-char_graves (blank): 그리고 오늘도, 로비의 잡상인은 상대하지 말게. #id:d2p5_056
-@en And today as well, have nothing to do with the hawker in the lobby.
-@ja それから今日も、ロビーの物売りには関わらないことだ。
+	유리 너머의 그가 부를 때와 같은 말인데, 소장의 입에서 나오니 아무 온도도 없었다. #id:d2p5_052
+	@en The same word he used behind the glass—yet from the director's mouth it had no warmth at all.
+	@ja ガラスの向こうの彼が呼ぶのと同じ言葉なのに、所長の口から出ると、まるで温度がなかった。
+	char_graves (blank): 이름보다 나은 손잡이일세. 이름은 한 번 주면 끝이지만, 그 말은 들을 때마다 새로 손에 쥐여지거든. #id:d2p5_053
+	@en A better handle than any name. A name is handed over once; that word is pressed into your palm afresh every time you hear it.
+	@ja 名前よりいい取っ手だ。名前は一度渡せば終わりだが、その言葉は聞くたびに新しく握らされるのだからな。
+소장은 소매에 손을 대지도, 머리카락을 털어 내지도 않고 그저 오래 들여다보았다. 어제는 내 어깨에 얹혔던 손이 오늘은 주머니 속에 있었다. #id:d2p5_054
+@en The director neither touched my sleeve nor brushed the hair off; he simply looked at it for a long time. The hand that had rested on my shoulder yesterday stayed in his pocket today.
+@ja 所長は袖に触れもせず、髪を払いもせず、ただ長いあいだ眺めていた。昨日は私の肩に置かれた手が、今日はポケットの中にあった。
+char_graves (blank): 지하에 오래 있으면 냄새가 배지. 퇴근하면 옷부터 빨게. #id:d2p5_055
+@en Spend too long down there and the smell gets into you. Wash your clothes as soon as you're home.
+@ja 地下に長くいると匂いが染みつく。帰ったら、まず服を洗いたまえ。
+char_graves (blank): 그리고 오늘도 로비의 잡상인은 상대하지 말게. #id:d2p5_056
+@en And again today—have nothing to do with the hawker in the lobby.
+@ja それから今日も、ロビーの物売りには関わらんことだ。
 leave char_graves [animation="fade out" length="0.4"]
-문이 닫혔다. 의자에는 아직 그의 온기가 남아 있었다. 나는 앉지 않고, 한동안 그 의자를 내려다보았다. #id:d2p5_057
-@en The door shut. The chair was still warm. I didn't sit. For a while I just looked down at it.
-@ja ドアが閉まった。椅子はまだ温かかった。座らずに、しばらくその椅子を見下ろしていた。
-이 건물에는 내 자리라고 불리는 의자가 두 개 있었다. 하나에는 소장이 앉아 있었고, 다른 하나의 팔걸이에는 손톱자국이 있었다. #id:d2p5_058
-@en There were two chairs in this building called mine. The director had been sitting in one. The other had claw marks on its armrest.
-@ja この建物には、私の席と呼ばれる椅子がふたつあった。ひとつには所長が座っていた。もうひとつの肘掛けには、爪の跡があった。
+문이 닫혔다. 의자에는 아직 그의 온기가 남아 있어서, 나는 앉지 못하고 한동안 그 자리를 내려다보기만 했다. #id:d2p5_057
+@en The door closed. The chair still held his warmth, so I didn't sit; for a while I only stood looking down at it.
+@ja ドアが閉まった。椅子にはまだ彼のぬくもりが残っていて、私は座れずに、しばらくその席を見下ろしていた。
+이 건물에는 내 자리라는 의자가 둘 있었다. 하나는 방금 소장이 데워 놓고 갔고, 다른 하나의 팔걸이에는 손톱자국이 나 있었다. #id:d2p5_058
+@en There were two chairs in this building that were meant to be mine. The director had just left one of them warm. The other had claw marks on its armrest.
+@ja この建物には、私の席だという椅子がふたつあった。ひとつはたった今、所長が温めていった。もうひとつの肘掛けには、爪の跡がついていた。
 char_warden: 담당 연구원의 내일 일정을 갱신했습니다. #id:d2p5_068
-@en The assigned researcher's schedule for tomorrow has been updated.
+@en Assigned researcher's schedule for tomorrow updated.
 @ja 担当研究員の明日の予定を更新しました。
 [i]10월 5일 — 09:00 정규직 심사 면담. 18:00 근무 종료. 02:00 표본 7호 정기 채혈(참관: 소장). 담당 연구원 참관: 불가 — 규칙 3.[/i] #id:d2p5_069
 @en [i]5 October — 09:00 permanent-staff review interview. 18:00 end of shift. 02:00 Specimen No. 7 scheduled blood draw (observer: director). Assigned researcher observing: not permitted — Rule 3.[/i]
 @ja [i]10月5日――09:00 正規職審査面談。18:00 勤務終了。02:00 標本七号定期採血（立会：所長）。担当研究員の立会：不可――規則3。[/i]
 if {d2.signed} == 1:
-	내가 없는 밤에, 내 이름이 적힌 종이를 따라 바늘이 움직일 것이다. #id:d2p5_070
-	@en On a night when I wasn't there, a needle would move according to a sheet of paper with my name on it.
-	@ja 私のいない夜に、私の名前が書かれた紙に従って、針が動くのだろう。
+	내가 없는 밤에, 내 이름이 적힌 종이 한 장을 따라 바늘이 움직이게 된다. #id:d2p5_070
+	@en On a night I wouldn't be there for, a needle would move on the strength of a sheet of paper with my name on it.
+	@ja 私のいない夜、私の名前が書かれた紙一枚に従って、針が動くことになる。
 else:
-	내가 서명하든 하지 않든, 바늘은 같은 시각에 움직일 것이다. #id:d2p5_071
-	@en Whether I signed or not, the needle would move at the same hour.
-	@ja 私が署名してもしなくても、針は同じ時刻に動くのだろう。
-“WARDEN. 표본은 이 일정을 알아?” #id:d2p5_072
-@en “WARDEN. Does the specimen know about this schedule?”
-@ja 「WARDEN。標本はこの予定を知ってるの？」
+	서명을 하든 안 하든, 바늘은 같은 시각에 움직일 것이다. #id:d2p5_071
+	@en Signed or not, the needle would move at the same hour.
+	@ja 署名してもしなくても、針は同じ時刻に動くのだろう。
+“WARDEN, 표본은 이 일정 알고 있어?” #id:d2p5_072
+@en “WARDEN, does the specimen know about this schedule?”
+@ja 「WARDEN、標本はこの予定を知ってるの？」
 char_warden: 표본에게는 일정을 통지하지 않습니다. #id:d2p5_073
 @en Schedules are not communicated to the specimen.
 @ja 標本には予定を通知しません。
-char_warden: 다만 표본은, 지난 석 달 동안 단 한 번도 채혈 시각에 놀란 적이 없습니다. #id:d2p5_074
-@en However, in the past three months the specimen has never once been surprised by the time of a draw.
+char_warden: 다만 표본은 지난 석 달 동안 채혈 시각에 놀란 적이 단 한 번도 없습니다. #id:d2p5_074
+@en However, in the past three months the specimen has not once been surprised by the time of a draw.
 @ja ただし標本は、この三か月、採血の時刻に驚いたことが一度もありません。
-창문을 열었다. 비가 씻고 간 공기가, 차갑게 들어왔다. #id:d2p5_059
-@en I opened the window. Air washed by the rain came in cold.
-@ja 窓を開けた。雨に洗われた空気が、冷たく入ってきた。
-그다음에야 의자에 앉았다. #id:d2p5_060
-@en Only then did I sit down.
-@ja それからようやく、椅子に座った。
+창문을 열자 비에 씻긴 차가운 공기가 밀려 들어왔다. 그걸 몇 번 들이마시고 나서야 의자에 앉을 수 있었다. #id:d2p5_059
+@en I opened the window and cold, rain-washed air rushed in. Only after a few lungfuls of it could I sit down.
+@ja 窓を開けると、雨に洗われた冷たい空気が流れ込んできた。それを何度か吸い込んで、ようやく椅子に座れた。

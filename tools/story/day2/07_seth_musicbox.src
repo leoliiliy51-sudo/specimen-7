@@ -1,265 +1,265 @@
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
-오후 여섯 시. 비는 그쳐 있었다. 로비 유리벽 너머로, 씻겨 나간 하늘이 차갑게 맑았다. #id:d2p7_001
-@en Six in the evening. The rain had stopped. Beyond the lobby’s glass walls, the rinsed sky was cold and clear.
-@ja 午後六時。雨は上がっていた。ロビーのガラス壁の向こうで、洗い流された空が冷たく澄んでいた。
-게이트에 출입증을 대자, 짧은 전자음과 함께 퇴근이 기록되었다. #id:d2p7_002
-@en I touched my pass to the gate. A short electronic tone, and my departure was recorded.
+저녁 여섯 시. 비가 그친 뒤라 로비 유리벽 너머의 하늘은 씻은 듯 차갑게 개어 있었다. #id:d2p7_001
+@en Six in the evening. With the rain over, the sky beyond the lobby's glass walls had cleared, cold and rinsed.
+@ja 夕方六時。雨上がりのロビーのガラス壁の向こうで、空は洗い流したように冷たく晴れていた。
+게이트에 출입증을 대자 짧은 전자음과 함께 퇴근이 찍혔다. #id:d2p7_002
+@en I touched my pass to the gate; a short beep, and my departure was logged.
 @ja ゲートに入館証をかざすと、短い電子音とともに退勤が記録された。
-일요일의 로비에는 경비원 한 사람과, 꺼진 안내 모니터뿐이었다. #id:d2p7_003
-@en On a Sunday the lobby held one guard and a dark information screen, nothing more.
-@ja 日曜日のロビーには、警備員がひとりと、消えた案内モニターがあるだけだった。
+일요일 저녁의 로비에는 경비원 한 사람과 꺼진 안내 모니터밖에 없었다. #id:d2p7_003
+@en On a Sunday evening the lobby held one guard and a dark information screen, and nothing else.
+@ja 日曜の夕方のロビーには、警備員がひとりと、消えた案内モニターがあるきりだった。
 if {seth_dinner} == 1:
-	회전문을 밀기도 전에, 유리 너머에서 누군가 모자를 들어 올리듯 뿔 끝에 손가락을 댔다. #id:d2p7_004
-	@en Before I could push the revolving door, someone on the far side of the glass touched a horn-tip with one finger, as if raising a hat.
-	@ja 回転ドアを押すより先に、ガラスの向こうで誰かが、帽子を持ち上げるように角の先に指を添えた。
+	회전문을 밀기도 전에, 유리 너머의 누군가가 모자챙이라도 들어 올리듯 뿔 끝에 손가락을 갖다 댔다. #id:d2p7_004
+	@en Before I'd even pushed the revolving door, someone on the far side of the glass touched a finger to the tip of a horn, as though tipping a hat.
+	@ja 回転ドアを押すより早く、ガラスの向こうの誰かが、帽子のつばでも上げるように角の先へ指を添えた。
 	join char_seth (grin) center [animation="fade in up" length="0.7"]
-	char_seth (grin): 약속대로 찾아왔어요, {mc_seth}. 저녁 식사, 기억하시죠? #id:d2p7_005
-	@en Here I am, as promised, {mc_seth}. Dinner. You remember?
-	@ja 約束どおりお迎えに上がりましたよ、{mc_seth}。夕食、覚えていらっしゃいますよね？
-	어디서 만날지는 정한 적이 없었다. 그는 정말로, 나를 찾아왔다. #id:d2p7_006
-	@en We had never settled where to meet. He really had come and found me.
-	@ja どこで会うかは決めていなかった。彼は本当に、私を見つけに来た。
-	char_seth (smile): 부두 끝에 작은 식당이 하나 있어요. 생선이 맛있고, 시계가 하나도 없는 곳이죠. #id:d2p7_007
-	@en There’s a little place at the end of the pier. Good fish, and not a single clock in it.
-	@ja 波止場の先に小さな食堂がありましてね。魚がおいしくて、時計がひとつもない店です。
+	char_seth (grin): 약속대로 모시러 왔어요, {mc_seth}. 저녁 식사, 잊지 않으셨죠? #id:d2p7_005
+	@en I've come to collect you, as promised, {mc_seth}. Dinner—you hadn't forgotten?
+	@ja お約束どおりお迎えに上がりましたよ、{mc_seth}。お食事、お忘れじゃありませんよね？
+	어디서 만나자고 정한 적도 없는데, 그는 정말로 나를 찾아왔다. #id:d2p7_006
+	@en We'd never agreed on where to meet, and yet he'd come and found me all the same.
+	@ja どこで会うかなんて決めてもいないのに、彼は本当に私を見つけに来た。
+	char_seth (smile): 부두 끝에 조그만 식당이 있거든요. 생선이 맛있고, 시계가 하나도 없는 집이죠. #id:d2p7_007
+	@en There's a tiny place at the end of the pier. Lovely fish, and not a single clock on the premises.
+	@ja 波止場の先にちっちゃな食堂がありましてね。魚が旨くて、時計がひとつもない店なんです。
 	[background arg="" fade="1.0" wait="true"]
-	식당은 정말로 부두 끝에 있었다. 창 셋, 탁자 넷. 젖은 밧줄 냄새와 버터 냄새가 섞여 있었다. #id:d2p7_008
-	@en The restaurant really was at the end of the pier. Three windows, four tables. The smell of wet rope mixed with butter.
-	@ja 食堂は本当に波止場の先にあった。窓が三つ、テーブルが四つ。濡れた縄の匂いとバターの匂いが混じっていた。
-	손님은 우리뿐이었다. 주인은 세스에게 인사도, 주문도 받지 않고 접시 두 개를 내왔다. #id:d2p7_009
-	@en We were the only customers. The owner neither greeted Seth nor took an order; he simply brought out two plates.
-	@ja 客は私たちだけだった。店主はセスに挨拶もせず、注文も取らずに、皿を二枚運んできた。
-	그는 포크를 들지 않았다. 내가 먹는 것을, 공연을 보는 사람처럼 즐겁게 바라볼 뿐이었다. #id:d2p7_010
-	@en He never picked up his fork. He only watched me eat, as pleased as someone at a show.
-	@ja 彼はフォークを手に取らなかった。私が食べるのを、芝居でも観るように楽しげに眺めているだけだった。
+	식당은 정말 부두 끝에 붙어 있었다. 창이 셋, 탁자가 넷인 가게 안에 젖은 밧줄 냄새와 버터 냄새가 뒤섞여 있었다. #id:d2p7_008
+	@en The restaurant really did cling to the end of the pier: three windows, four tables, and the smell of wet rope tangled up with butter.
+	@ja 食堂は本当に波止場の先にしがみつくように建っていた。窓が三つ、テーブルが四つの店内に、濡れた縄とバターの匂いが入り混じっていた。
+	손님은 우리 둘뿐이었다. 주인은 세스에게 인사도 하지 않고, 주문도 받지 않은 채 접시 두 개를 내려놓았다. #id:d2p7_009
+	@en We were the only customers. The owner set down two plates without greeting Seth or asking what we wanted.
+	@ja 客は私たちふたりだけだった。店主はセスに挨拶もせず、注文も取らないまま皿を二枚置いていった。
+	세스는 포크에 손도 대지 않고, 내가 먹는 모습을 공연이라도 보는 사람처럼 즐겁게 구경했다. #id:d2p7_010
+	@en Seth never touched his fork. He watched me eat with the delight of a man in the stalls.
+	@ja セスはフォークに手も触れず、私が食べるのを、芝居見物の客のように楽しそうに眺めていた。
 	“안 드세요?” #id:d2p7_011
-	@en “Aren’t you eating?”
+	@en “Aren't you having any?”
 	@ja 「食べないんですか？」
-	char_seth (smile): 저는 맛보다 값을 즐기는 쪽이라서요. 이 식사의 값은, 벌써 받았답니다. #id:d2p7_012
-	@en I enjoy the price more than the taste. And this meal has already been paid for.
-	@ja 僕は味より値段を楽しむたちでしてね。この食事のお代は、もういただいていますよ。
-	계산서는 끝내 나오지 않았다. 주인은 마지막까지 그와 눈을 마주치지 않았다. #id:d2p7_013
-	@en No bill ever came. The owner never once met his eyes.
-	@ja 勘定書きは最後まで出てこなかった。店主は一度も、彼と目を合わせなかった。
+	char_seth (smile): 저는 맛보다 값을 음미하는 쪽이라서요. 이 식사 값은 벌써 받았답니다. #id:d2p7_012
+	@en I savour the price rather than the taste. And this meal's been paid for already.
+	@ja 僕は味より値段を味わうたちでしてね。このお食事のお代は、もう頂戴していますよ。
+	계산서는 끝까지 나오지 않았고, 주인은 마지막까지 그와 눈 한 번 맞추지 않았다. #id:d2p7_013
+	@en No bill ever came, and to the very end the owner never once met his eye.
+	@ja 勘定書きは最後まで出てこず、店主は最後の最後まで一度も彼と目を合わせなかった。
 else:
-	회전문을 밀고 나가자, 젖은 계단 위 차양 아래에 그가 서 있었다. 비가 그쳤는데도, 우산을 펼쳐 든 채로. #id:d2p7_014
-	@en When I pushed through the revolving door, he was standing under the awning above the wet steps. The rain had stopped, yet he still held an open umbrella.
-	@ja 回転ドアを抜けると、濡れた階段の上、庇の下に彼が立っていた。雨は上がったというのに、傘を広げたまま。
+	회전문을 밀고 나가니, 젖은 계단 위 차양 밑에 그가 서 있었다. 비가 그쳤는데도 우산을 펼쳐 든 채였다. #id:d2p7_014
+	@en When I pushed out through the revolving door, there he was under the awning above the wet steps—umbrella still open, though the rain had stopped.
+	@ja 回転ドアを抜けると、濡れた階段の上の庇の下に彼が立っていた。雨はやんだというのに、傘を広げたまま。
 	join char_seth (smile) center [animation="fade in up" length="0.7"]
-	char_seth (smile): 식사는 거절하셨죠. 그러니 오늘은 짧게 할게요. 여기서, 딱 십 분만. #id:d2p7_015
-	@en You turned down dinner. So tonight I’ll keep it short. Right here, ten minutes only.
-	@ja お食事は断られましたからね。今夜は手短に。ここで、十分だけ。
-	차양 끝에서 떨어지는 물방울이 우산 위에서 째깍, 째깍 소리를 냈다. #id:d2p7_016
-	@en Drops falling from the edge of the awning ticked on his umbrella. Tick. Tick.
-	@ja 庇の端から落ちるしずくが、傘の上でカチ、カチと音を立てた。
+	char_seth (smile): 식사는 거절하셨잖아요. 그러니 오늘은 짧게 할게요. 여기서 딱 십 분만. #id:d2p7_015
+	@en You turned down dinner. So tonight I'll be brief. Ten minutes, right here.
+	@ja お食事は断られましたからね。今夜は手短にしましょう。ここで、ほんの十分だけ。
+	차양 끝에서 떨어진 물방울이 우산 위에서 째깍, 째깍 박자를 맞췄다. #id:d2p7_016
+	@en Drips from the edge of the awning kept time on his umbrella. Tick, tick.
+	@ja 庇の端から落ちるしずくが、傘の上でカチ、カチと拍子を刻んだ。
 	“거절했는데도 오셨네요.” #id:d2p7_017
 	@en “You came even though I said no.”
-	@ja 「断ったのに、来たんですね」
-	char_seth (grin): 거절은 거래의 시작이에요, {mc_seth}. 다들 처음엔 그렇게 말하거든요. #id:d2p7_018
-	@en A refusal is where a deal begins, {mc_seth}. Everyone says no at first.
-	@ja お断りは取引の始まりですよ、{mc_seth}。最初はみなさん、そうおっしゃる。
-char_seth (sly): 그나저나… 지하 냄새가 나네요. #id:d2p7_019
-@en By the way… you smell of the basement.
-@ja ところで……地下の匂いがしますね。
-그가 고개를 살짝 기울이며 숨을 들이쉬었다. 어젯밤, 유리 너머에서 누군가 똑같이 했었다. #id:d2p7_020
-@en He tilted his head a little and breathed in. Last night, someone behind the glass had done exactly the same.
-@ja 彼は少し首を傾け、息を吸い込んだ。昨夜、ガラスの向こうで誰かがまったく同じことをしていた。
+	@ja 「断ったのに、いらしたんですね」
+	char_seth (grin): 거절은 거래의 첫 단계예요, {mc_seth}. 처음엔 다들 그렇게 말하거든요. #id:d2p7_018
+	@en A refusal is the first step of any deal, {mc_seth}. Everyone says no to begin with.
+	@ja お断りは取引の第一歩ですよ、{mc_seth}。最初はみなさん、そうおっしゃるんです。
+char_seth (sly): 그건 그렇고… 지하 냄새가 나네요. #id:d2p7_019
+@en That aside… you smell of the basement.
+@ja それはさておき……地下の匂いがしますねえ。
+그가 고개를 살짝 기울이고 숨을 들이켰다. 어젯밤 유리 너머의 누군가도 꼭 저렇게 했었다. #id:d2p7_020
+@en He tilted his head a fraction and breathed in. Last night someone behind the glass had done exactly that.
+@ja 彼は小首をかしげ、すっと息を吸い込んだ。昨夜、ガラスの向こうの誰かもまったく同じことをしていた。
 if {d2.comb} == 1:
-	char_seth (sly): 소매에서도, 손끝에서도. 그 애 머리를 만졌군요. 얌전히 있던가요? #id:d2p7_021
-	@en On your sleeve, on your fingertips. You touched his hair. Did he sit still for you?
-	@ja 袖にも、指先にも。あの子の髪に触れたんですね。おとなしくしていましたか？
-	나는 대답하지 않았다. 그도 대답을 기다리지 않았다. #id:d2p7_022
-	@en I didn’t answer. He didn’t wait for one.
-	@ja 私は答えなかった。彼も答えを待たなかった。
+	char_seth (sly): 소매에서도 손끝에서도 나요. 그 애 머리를 만졌군요. 얌전히 굴던가요? #id:d2p7_021
+	@en It's on your sleeve, on your fingertips. You've touched his hair. Did he behave himself?
+	@ja 袖からも指先からも。あの子の髪に触れたんですね。おとなしくしていましたか？
+	대답하지 않았지만, 그도 대답을 바라고 물은 건 아닌 듯했다. #id:d2p7_022
+	@en I didn't answer, and he didn't seem to have asked for one.
+	@ja 答えなかったけれど、彼のほうも答えが欲しくて訊いたわけではなさそうだった。
 else:
-	char_seth (sly): 오늘은 꽤 가까이 갔었나 봐요. 유리 한 장을 사이에 두고. #id:d2p7_023
-	@en You got rather close today, it seems. With one pane of glass between you.
-	@ja 今日はずいぶん近くまで行ったようですね。ガラス一枚を挟んで。
-char_seth (smile): 걱정 마요. 그 애는 착한 아이예요. 자기 것을 아주, 아주 소중히 하죠. #id:d2p7_024
-@en Don’t worry. He’s a good boy. He takes very, very good care of what’s his.
-@ja ご心配なく。あの子はいい子ですよ。自分のものを、とても、とても大事にする。
-시계들은 앞으로만 걸었다. 거짓말이 아니었다. #id:d2p7_025
-@en The watches walked only forward. It wasn’t a lie.
-@ja 時計は前へ進むばかりだった。嘘ではなかった。
-그는 연미복 안쪽에서, 이번에는 유리병이 아닌 것을 꺼냈다. #id:d2p7_026
-@en From inside his tailcoat he drew something out, and this time it wasn’t a bottle.
-@ja 彼は燕尾服の内側から、今度は瓶ではないものを取り出した。
-손바닥만 한 놋쇠 상자. 모서리가 닳고, 뚜껑 한쪽이 찌그러져 있었다. 옆구리에 작은 태엽 손잡이가 달려 있었다. #id:d2p7_027
-@en A brass box the size of a palm. Its corners were worn smooth, one side of the lid dented. A tiny winding key stuck out of its side.
-@ja 手のひらほどの真鍮の箱。角はすり減り、蓋の片側がへこんでいた。脇に小さなぜんまいのつまみがついていた。
-char_seth (smile): 쇼에서 제일 오래된 소품이에요. 천막보다도 오래됐죠. #id:d2p7_028
-@en The oldest prop in the show. Older than the tent itself.
-@ja 一座でいちばん古い小道具です。天幕よりも古い。
-그가 태엽을 감았다. 뚜껑이 열리자, 귀에 익은 선율이 흘러나왔다. #id:d2p7_029
-@en He wound the key. The lid opened, and a familiar melody spilled out.
-@ja 彼がぜんまいを巻いた。蓋が開くと、聞き覚えのある旋律がこぼれ出た。
-석 달 전, 밤마다 창밖에서 들리던 노래. 여섯 개의 음이 하나씩 올라갔다. #id:d2p7_030
-@en The song I had heard outside my window every night three months ago. Six notes climbed, one by one.
-@ja 三か月前、毎晩窓の外から聞こえていた歌。六つの音が、ひとつずつ上っていった。
-그리고 여섯 번째 음에서, 처음으로 돌아갔다. 다시 하나, 둘, 셋. #id:d2p7_031
-@en And at the sixth note it went back to the start. One, two, three, again.
-@ja そして六つ目の音で、始めに戻った。また、ひとつ、ふたつ、みっつ。
-char_seth (smile): 이 오르골은 여기까지만 불러요. 몇 번을 고쳐도, 늘 여기까지. #id:d2p7_032
-@en This music box only sings this far. However many times I mend it, always this far.
-@ja このオルゴールは、ここまでしか歌わないんです。何度直しても、いつもここまで。
-char_seth (sly): 혹시, 끝을 아세요? #id:d2p7_033
-@en Do you happen to know how it ends?
-@ja ひょっとして、終わりをご存じですか？
-여섯 번째 음이 다시 올라왔다. 그다음 자리가, 비어 있었다. 입술이 먼저 그 자리를 알았다. #id:d2p7_034
-@en The sixth note came round again. The place after it was empty. My lips knew that place before I did.
-@ja 六つ目の音がまた上ってきた。その次の場所が、空いていた。唇のほうが先に、その場所を知っていた。
-숨을 들이쉬었을 때는, 이미 목에서 소리가 나오고 있었다. 여섯 개의 음. 그리고— #id:d2p7_035
-@en By the time I drew breath, the sound was already leaving my throat. Six notes. And then—
-@ja 息を吸ったときには、もう喉から声が出ていた。六つの音。そして——
-일곱 번째 음이, 반음 아래로 내려앉았다. #id:d2p7_036
+	char_seth (sly): 오늘은 꽤 가까이 갔었나 봐요. 유리 한 장만 사이에 두고. #id:d2p7_023
+	@en You got rather close today, I see. Just the one pane of glass between you.
+	@ja 今日はずいぶん近くまで行ったようですねえ。ガラス一枚きりを挟んで。
+char_seth (smile): 걱정 마세요. 그 애는 착한 아이예요. 자기 걸 아주, 아주 소중히 여기죠. #id:d2p7_024
+@en Don't worry. He's a good boy. He takes very, very good care of what's his.
+@ja ご心配なく。あの子はいい子ですよ。自分のものを、それはそれは大事にする。
+조끼에 매달린 시계들은 하나같이 앞으로만 째깍거렸다. 거짓말이 아니라는 뜻이었다. #id:d2p7_025
+@en Every watch on his waistcoat ticked steadily forward. So it wasn't a lie.
+@ja チョッキに下がった時計はどれも、前へ前へと時を刻んでいた。嘘ではないということだ。
+그가 연미복 안주머니에서 무언가를 꺼냈다. 이번에는 유리병이 아니었다. #id:d2p7_026
+@en He drew something from inside his tailcoat. This time it wasn't a bottle.
+@ja 彼が燕尾服の内ポケットから何かを取り出した。今度は瓶ではなかった。
+손바닥만 한 놋쇠 상자였다. 모서리는 닳아 반들거렸고, 뚜껑 한쪽은 찌그러졌고, 옆구리에는 작은 태엽 손잡이가 달려 있었다. #id:d2p7_027
+@en A brass box no bigger than a palm, its corners worn glossy, one side of the lid dented, a tiny winding key on its flank.
+@ja 手のひらほどの真鍮の箱だった。角はすり減って艶が出て、蓋の片側はへこみ、脇には小さなぜんまいのつまみがついている。
+char_seth (smile): 쇼에서 제일 오래된 소품이에요. 천막보다도 나이가 많죠. #id:d2p7_028
+@en The oldest prop in the show. Older than the tent, even.
+@ja 一座でいちばん古い小道具です。天幕より年寄りなんですよ。
+그가 태엽을 감고 뚜껑을 열자, 귀에 익은 선율이 흘러나왔다. #id:d2p7_029
+@en He wound the key and opened the lid, and a melody I knew came spilling out.
+@ja 彼がぜんまいを巻いて蓋を開けると、聞き覚えのある旋律がこぼれ出した。
+석 달 전, 밤마다 창밖에서 들려오던 그 노래였다. 여섯 개의 음이 계단을 밟듯 하나씩 올라가더니 #id:d2p7_030
+@en The song that had drifted in through my window every night three months ago. Six notes climbed one by one, like footsteps on a stair,
+@ja 三か月前、毎晩窓の外から流れてきたあの歌だった。六つの音が階段を踏むようにひとつずつ上っていって、
+여섯 번째 음에 닿자 아무 일 없었다는 듯 처음으로 돌아갔다. #id:d2p7_031
+@en and on reaching the sixth went back to the beginning as if nothing had happened.
+@ja 六つ目の音に着くと、何事もなかったように最初へ戻った。
+char_seth (smile): 이 오르골은 꼭 여기까지만 불러요. 몇 번을 고쳐도 늘 여기까지. #id:d2p7_032
+@en This music box only ever sings this far. However often I mend it, always just this far.
+@ja このオルゴールは、決まってここまでしか歌わないんです。何度直しても、いつもここまで。
+char_seth (sly): 혹시, 뒷부분 아세요? #id:d2p7_033
+@en You wouldn't happen to know how it goes on?
+@ja ひょっとして、続きをご存じだったりします？
+여섯 번째 음이 다시 올라오고, 그 뒤가 텅 비었다. 그 빈자리를 내 입술이 먼저 알아보았다. #id:d2p7_034
+@en The sixth note came round again, and after it, nothing. My lips recognised that empty place before I did.
+@ja 六つ目の音がまた上ってきて、その後ろがぽっかり空いた。その空白を、唇のほうが先に覚えていた。
+숨을 들이쉬었을 때는 이미 목에서 소리가 새어 나오고 있었다. 여섯 개의 음, 그리고— #id:d2p7_035
+@en By the time I'd drawn breath, the sound was already slipping from my throat. Six notes, and then—
+@ja 息を吸ったときには、もう喉から声が漏れていた。六つの音、それから――
+일곱 번째 음이 반음 아래로 내려앉았다. #id:d2p7_036
 @en The seventh note sank, half a step down.
 @ja 七つ目の音が、半音下へ沈んだ。
 do ScreenFX.glitch(0.4, 0.4)
-오르골이 멎었다. 태엽이 다 풀린 것도 아닌데. #id:d2p7_037
-@en The music box stopped. It hadn’t run down.
-@ja オルゴールが止まった。ぜんまいが切れたわけでもないのに。
-그리고 그의 조끼에서, 째깍거리던 소리 하나가 사라졌다. #id:d2p7_038
-@en And on his waistcoat, one of the ticking sounds went silent.
-@ja そして彼のチョッキから、時を刻む音がひとつ消えた。
-금빛 회중시계 하나. 초침이 숫자 7 위에서 그대로 멈춰 있었다. 뒤로도, 앞으로도 가지 않고. #id:d2p7_039
-@en One gold pocket watch. Its second hand had stopped dead over the seven. Not backwards. Not forwards.
-@ja 金色の懐中時計がひとつ。秒針が7の上で、そのまま止まっていた。後ろへも、前へも進まずに。
+태엽이 다 풀린 것도 아닌데 오르골이 뚝 멎었다. #id:d2p7_037
+@en The music box stopped dead, though it hadn't run down.
+@ja ぜんまいが切れたわけでもないのに、オルゴールがぴたりと止まった。
+동시에 그의 조끼에서, 째깍거리던 소리 하나가 사라졌다. #id:d2p7_038
+@en At the same moment, one of the ticks on his waistcoat fell silent.
+@ja 同時に、彼のチョッキから、時を刻む音がひとつ消えた。
+금빛 회중시계였다. 초침이 숫자 7 위에 박힌 듯 서 있었다. 뒤로 가지도, 앞으로 가지도 않고. #id:d2p7_039
+@en A gold pocket watch, its second hand standing on the seven as if nailed there—neither going back nor going on.
+@ja 金の懐中時計だった。秒針が7の上に打ちつけられたように立っていた。後ろへも、前へも進まずに。
 char_seth (blank): ……. #id:d2p7_040
 @en ……
 @ja ……
-세스는 멈춘 시계를 손가락 끝으로 들어 올려, 귀에 대 보았다. 한참 동안. #id:d2p7_041
-@en Seth lifted the stopped watch on a fingertip and held it to his ear. For a long time.
-@ja セスは止まった時計を指先で持ち上げ、耳に当てた。長いあいだ。
-char_seth (grin): 세상에. 이게 멈추는 건, 처음 봐요. #id:d2p7_042
-@en Good heavens. I’ve never seen this one stop.
-@ja なんとまあ。これが止まるのは、初めて見ました。
-그는 웃고 있었다. 그런데 시계를 쥔 손가락에는, 하얗게 질릴 만큼 힘이 들어가 있었다. #id:d2p7_043
-@en He was smiling. But the fingers around the watch were pressed white.
-@ja 彼は笑っていた。けれど時計を握る指には、白くなるほど力が込められていた。
+세스는 멈춘 시계를 손가락 끝에 걸어 들어 올려, 한참이나 귀에 대고 있었다. #id:d2p7_041
+@en Seth hooked the stopped watch on a fingertip, lifted it, and held it to his ear for a long while.
+@ja セスは止まった時計を指先に引っかけて持ち上げ、長いこと耳に当てていた。
+char_seth (grin): 세상에. 이 녀석이 멈추는 건 처음 보네요. #id:d2p7_042
+@en Good heavens. I've never once seen this fellow stop.
+@ja なんとまあ。こいつが止まるのは初めて見ましたよ。
+웃고는 있었지만, 시계를 쥔 손가락은 하얗게 질릴 만큼 힘이 들어가 있었다. #id:d2p7_043
+@en He was smiling, but the fingers round the watch had gone white with the grip.
+@ja 笑ってはいたけれど、時計を握る指は白くなるほど力がこもっていた。
 char_seth (sly): {mc_seth}. 그 음, 어디서 배웠어요? #id:d2p7_044
 @en {mc_Seth}. Where did you learn that note?
 @ja {mc_seth}。その音、どこで覚えたんです？
-“…모르겠어요. 그냥, 알고 있었어요.” #id:d2p7_045
-@en “…I don’t know. I just knew it.”
+“…모르겠어요. 그냥 알고 있었어요.” #id:d2p7_045
+@en “…I don't know. I just knew it.”
 @ja 「……わかりません。ただ、知っていたんです」
-char_seth (smile): 그렇겠죠. 그런 건 원래, 어디서 배웠는지 모르는 법이에요. #id:d2p7_046
-@en Of course. One never knows where one learned a thing like that.
-@ja でしょうね。そういうものは本来、どこで覚えたのかわからないものです。
-그는 멈춘 시계를 조끼 안쪽으로 밀어 넣었다. 그 옆에서, 뚜껑에 ‘R’이 새겨진 은시계 하나가 잠깐 반짝였다. #id:d2p7_047
-@en He tucked the stopped watch away inside his waistcoat. Beside it, a silver watch with an “R” engraved on the lid caught the light for a moment.
-@ja 彼は止まった時計をチョッキの内側へ押し込んだ。その隣で、蓋に「R」と彫られた銀時計がひとつ、一瞬きらりと光った。
-char_seth (smile): 사실 이 오르골은요, 원래 {mc_seth}의 노래를 담고 있었어요. #id:d2p7_048
-@en The truth is, this music box was holding your song all along, {mc_seth}.
-@ja 実はこのオルゴール、もともと{mc_seth}の歌を入れていたんですよ。
-농담처럼 가볍게 던진 말이었다. 나는 그의 조끼를 보았다. #id:d2p7_049
-@en He tossed it off lightly, like a joke. I looked at his waistcoat.
-@ja 冗談のように軽く放った言葉だった。私は彼のチョッキを見た。
-바늘들은 모두, 앞으로 걷고 있었다. #id:d2p7_050
-@en Every hand was walking forward.
-@ja 針はどれも、前へ歩いていた。
+char_seth (smile): 그렇겠죠. 그런 건 원래 어디서 배웠는지 모르는 법이니까요. #id:d2p7_046
+@en Naturally. That sort of thing, one never knows where one picked it up.
+@ja でしょうねえ。そういうものは、どこで覚えたかわからないのが相場ですから。
+그가 멈춘 시계를 조끼 안쪽으로 밀어 넣는 순간, 그 옆에서 뚜껑에 ‘R’이 새겨진 은시계가 언뜻 빛났다. #id:d2p7_047
+@en As he tucked the stopped watch away inside his waistcoat, a silver watch beside it—an “R” engraved on its lid—glinted for an instant.
+@ja 彼が止まった時計をチョッキの内側へ押し込んだとき、その隣で、蓋に「R」と彫られた銀時計がちらりと光った。
+char_seth (smile): 사실 이 오르골요, 원래는 {mc_seth}의 노래를 담고 있었어요. #id:d2p7_048
+@en Truth be told, this music box was holding your song all along, {mc_seth}.
+@ja 実はこのオルゴール、もとは{mc_seth}の歌を入れていたんですよ。
+농담하듯 가볍게 던진 말이었다. 나는 그의 조끼로 눈을 돌렸다. #id:d2p7_049
+@en He tossed it off lightly, like a joke. My eyes went to his waistcoat.
+@ja 冗談めかして軽く放られた言葉だった。私は彼のチョッキに目をやった。
+바늘은 하나도 뒤로 가지 않았다. #id:d2p7_050
+@en Not one hand went back.
+@ja 針は一本も、後ろへ戻らなかった。
 set {truth} += 1
 “제 노래라니, 무슨 뜻이에요?” #id:d2p7_051
 @en “My song? What do you mean?”
 @ja 「私の歌って、どういう意味ですか」
-char_seth (grin): 말 그대로요. 언젠가 받은 물건이거든요. 값으로. #id:d2p7_052
-@en Exactly what I said. It’s something I received once. As payment.
-@ja 言葉どおりですよ。いつだったか、いただいたものでしてね。お代として。
-째깍. 바늘은, 앞으로. #id:d2p7_053
-@en Tick. The hands went forward.
-@ja カチリ。針は、前へ。
-char_seth (smile): 가져가요. 원래 주인한테 돌아가는 것뿐이니까. #id:d2p7_054
-@en Take it. It’s only going back to its owner.
+char_seth (grin): 말 그대로예요. 언젠가 받은 물건이거든요. 값으로요. #id:d2p7_052
+@en Just what I said. It's something I was given once. As payment.
+@ja 言葉どおりですよ。いつだったか頂戴した品でしてね。お代として。
+째깍. 이번에도 바늘은 앞으로 갔다. #id:d2p7_053
+@en Tick. Once again, the hands went forward.
+@ja カチリ。今度も、針は前へ進んだ。
+char_seth (smile): 가져가세요. 원래 주인한테 돌아가는 것뿐이니까. #id:d2p7_054
+@en Take it. It's only going home to its owner.
 @ja お持ちなさい。もとの持ち主のところへ帰るだけですから。
-그가 오르골을 내 쪽으로 내밀었다. 뚜껑 틈에서, 방금 멎은 선율이 아직 떨리고 있는 것 같았다. #id:d2p7_055
-@en He held the music box out to me. In the gap under the lid, the melody that had just stopped still seemed to tremble.
-@ja 彼がオルゴールをこちらへ差し出した。蓋の隙間で、いま止んだ旋律がまだ震えているような気がした。
-어젯밤 유리 너머의 목소리가 떠올랐다. 누구든 무언가를 가져가려 하면, 되찾아 오겠다던 목소리. #id:d2p7_056
-@en Last night’s voice behind the glass came back to me. Whoever tries to take anything from you, I will take it back.
-@ja 昨夜のガラス越しの声が蘇った。誰であれ何かを奪おうとするなら取り戻す、と言った声。
-이건 가져가는 걸까. 돌려주는 걸까. #id:d2p7_057
-@en Was this a taking? Or a giving back?
-@ja これは奪うことなのか。返すことなのか。
+그가 오르골을 내 쪽으로 내밀었다. 뚜껑 틈새에서 방금 멎은 선율이 아직도 떨고 있는 것 같았다. #id:d2p7_055
+@en He held the music box out to me. In the gap beneath the lid, the melody that had just stopped still seemed to be trembling.
+@ja 彼がオルゴールをこちらへ差し出した。蓋の隙間で、いま止んだばかりの旋律がまだ震えているような気がした。
+어젯밤 유리 너머에서 들은 목소리가 떠올랐다. 누구든 내게서 무언가를 가져가려 하면 되찾아 오겠다던, 그 상냥한 목소리. #id:d2p7_056
+@en I remembered the voice behind the glass last night—so gentle—promising that if anyone took anything from me, he would take it back.
+@ja 昨夜ガラスの向こうで聞いた声が蘇った。誰であれ私から何かを奪おうとするなら取り戻す、と言った、あの優しい声。
+지금 이건 빼앗기는 걸까, 돌려받는 걸까. #id:d2p7_057
+@en Was this something being taken from me, or given back?
+@ja これは奪われることなのか、返してもらうことなのか。
 - 오르골을 손에 쥔다 #id:d2p7_c01
 @en Take the music box in my hand
 @ja オルゴールを手に取る
 	set {d2.box} = 1
 	set {seth_trust} += 2
 	set {truth} += 1
-	놋쇠는 차가울 줄 알았다. 손바닥에 닿은 오르골은, 사람의 살처럼 따뜻했다. #id:d2p7_058
-	@en I had expected the brass to be cold. Against my palm, the box was warm as skin.
-	@ja 真鍮は冷たいと思っていた。手のひらに触れたオルゴールは、人の肌のように温かかった。
-	왼손 흉터 위에서, 작은 맥박 같은 것이 뛰었다. 태엽이 도는 소리였을지도 모른다. #id:d2p7_059
-	@en Something like a tiny pulse beat against the scar on my left palm. It might have been the clockwork turning.
-	@ja 左手の傷痕の上で、小さな脈のようなものが打った。ぜんまいの回る音だったのかもしれない。
-	char_seth (smile): 값은 안 받아요. …오늘은. #id:d2p7_060
+	놋쇠라 차가울 줄 알았는데, 손바닥에 닿은 오르골은 사람 살갗처럼 따뜻했다. #id:d2p7_058
+	@en I'd expected brass to be cold, but the music box lay warm as skin in my palm.
+	@ja 真鍮だから冷たいと思っていたのに、手のひらに触れたオルゴールは人肌のように温かかった。
+	왼손 흉터 위에서 작은 맥박 같은 게 콩, 하고 뛰었다. 태엽 도는 소리였을지도 모르지만. #id:d2p7_059
+	@en Something like a tiny pulse knocked against the scar on my left palm. Perhaps it was only the clockwork turning.
+	@ja 左手の傷痕の上で、小さな脈のようなものがとくん、と打った。ぜんまいの回る音だったのかもしれないけれど。
+	char_seth (smile): 값은 안 받을게요. …오늘은. #id:d2p7_060
 	@en No charge. …Not today.
-	@ja お代はいただきません。……今日のところは。
-	그의 조끼 안에서, 멈춘 시계 하나만이 조용했다. #id:d2p7_061
-	@en Inside his waistcoat, only the one stopped watch was silent.
-	@ja 彼のチョッキの中で、止まった時計がひとつだけ、静かだった。
+	@ja お代はいただきませんよ。……今日のところはね。
+	조끼 안에서 멈춘 시계 하나만이 여전히 숨을 죽이고 있었다. #id:d2p7_061
+	@en Inside his waistcoat, the one stopped watch was still holding its breath.
+	@ja チョッキの中で、止まった時計だけがまだ息をひそめていた。
 - “받을 수 없어요.” 돌려준다 #id:d2p7_c02
-@en “I can’t accept this.” Give it back
+@en “I can't accept this.” Give it back
 @ja 「受け取れません」と返す
 	set {d2.box} = 0
 	set {suspicion} += 1
 	char_seth (blank): …그래요? #id:d2p7_062
 	@en …Is that so?
 	@ja ……そうですか。
-	char_seth (smile): 그럼 제가 맡아 둘게요. 언젠가는 찾으러 오시겠죠. 다들, 결국은 오거든요. #id:d2p7_063
-	@en Then I’ll keep it for you. You’ll come for it one day. Everyone does, in the end.
-	@ja では、僕がお預かりしておきましょう。いつか取りにいらっしゃるでしょう。みなさん、結局は来られますから。
-	오르골이 연미복 안으로 사라졌다. 그 안에서, 아무도 태엽을 감지 않았는데 음 하나가 작게 울렸다. #id:d2p7_064
-	@en The music box vanished into his tailcoat. From inside, though no one had wound it, a single note sounded faintly.
-	@ja オルゴールが燕尾服の内へ消えた。その中で、誰もぜんまいを巻いていないのに、音がひとつ小さく鳴った。
-char_seth (sly): 내일은 세 번째 날이죠. 전임자는, 세 번째 아침에 그만뒀다던데. #id:d2p7_065
-@en Tomorrow is the third day, isn’t it. I hear your predecessor quit on the third morning.
-@ja 明日は三日目でしたね。前任の方は、三日目の朝に辞めたそうで。
-char_seth (grin): 그 사람도 제 단골이었어요. 지금은 아무것도 기억 못 하지만. #id:d2p7_066
-@en He was one of my regulars too. Not that he remembers a thing now.
-@ja あの方もうちの常連でしてね。今は何ひとつ覚えていらっしゃいませんが。
-그의 손가락이, ‘R’이 새겨진 은시계의 뚜껑을 한 번 톡 두드렸다. #id:d2p7_067
-@en His finger tapped once on the lid of the silver watch engraved with “R”.
-@ja 彼の指が、「R」と彫られた銀時計の蓋を一度こつんと叩いた。
-char_seth (smile): 좋은 밤 되세요, {mc_seth}. 그 노래는, 끝까지 부르지 않는 편이 좋아요. 아직은. #id:d2p7_068
-@en Have a lovely night, {mc_seth}. Better not to sing that song to the end. Not yet.
+	char_seth (smile): 그럼 제가 맡아 두죠. 언젠가는 찾으러 오실 테니까. 다들 결국은 오거든요. #id:d2p7_063
+	@en Then I'll keep it safe for you. You'll come for it one day. They all do, in the end.
+	@ja では、僕がお預かりしておきましょう。いつか取りにいらっしゃるでしょうから。みなさん、結局はいらっしゃるんですよ。
+	오르골이 연미복 안으로 사라졌다. 아무도 태엽을 감지 않았는데, 그 안에서 음 하나가 작게 울렸다. #id:d2p7_064
+	@en The music box disappeared into his tailcoat. Nobody had wound it, yet from somewhere inside, a single note sounded softly.
+	@ja オルゴールが燕尾服の中へ消えた。誰もぜんまいを巻いていないのに、その奥で音がひとつ、小さく鳴った。
+char_seth (sly): 내일은 세 번째 날이죠. 전임자는 세 번째 아침에 그만뒀다던데. #id:d2p7_065
+@en Tomorrow's the third day, isn't it? I hear your predecessor quit on the third morning.
+@ja 明日は三日目でしたねえ。前任の方は、三日目の朝に辞めたそうで。
+char_seth (grin): 그 양반도 제 단골이었어요. 지금은 아무것도 기억 못 하지만요. #id:d2p7_066
+@en He was one of my regulars as well. Not that he remembers a thing now.
+@ja あの方もうちの常連でしてね。今じゃ何ひとつ覚えていらっしゃいませんけど。
+그의 손가락이 ‘R’이 새겨진 은시계 뚜껑을 톡, 한 번 두드렸다. #id:d2p7_067
+@en His finger gave the lid of the silver “R” watch a single tap.
+@ja 彼の指が、「R」と彫られた銀時計の蓋を、こつんと一度叩いた。
+char_seth (smile): 좋은 밤 보내세요, {mc_seth}. 그 노래는 끝까지 부르지 않는 게 좋아요. 아직은요. #id:d2p7_068
+@en Have a lovely night, {mc_seth}. Best not to sing that song all the way through. Not yet.
 @ja よい夜を、{mc_seth}。あの歌は、最後まで歌わないほうがいい。まだね。
-그 말에도, 바늘은 뒤로 가지 않았다. #id:d2p7_069
-@en Even at that, no hand stepped back.
+그 말에도 바늘은 뒤로 가지 않았다. #id:d2p7_069
+@en Not a single hand stepped back at that, either.
 @ja その言葉にも、針は後ろへ戻らなかった。
 leave --All-- [animation="fade out" length="0.5"]
 if {seth_dinner} == 1:
-	고개를 들었을 때, 맞은편 의자는 비어 있었다. 그의 접시는 손도 대지 않은 채 식어 있었다. #id:d2p7_070
-	@en When I looked up, the chair across from me was empty. His plate sat untouched, going cold.
-	@ja 顔を上げると、向かいの椅子は空だった。彼の皿は手つかずのまま冷めていた。
+	고개를 들어 보니 맞은편 의자는 비어 있었다. 손도 대지 않은 그의 접시만 식어 가고 있었다. #id:d2p7_070
+	@en When I looked up, the chair opposite was empty. Only his untouched plate was left, going cold.
+	@ja 顔を上げると、向かいの椅子は空っぽだった。手つかずの彼の皿だけが冷めていく。
 else:
-	우산이 접히는 소리가 났다. 돌아보았을 때, 차양 아래에는 동그란 빗물 자국만 남아 있었다. #id:d2p7_071
-	@en I heard an umbrella fold. When I turned, all that was left under the awning was a round ring of rainwater.
-	@ja 傘を閉じる音がした。振り返ると、庇の下には丸い雨の跡だけが残っていた。
+	우산 접히는 소리에 돌아보니, 차양 밑에는 동그란 빗물 자국 하나만 남아 있었다. #id:d2p7_071
+	@en At the sound of an umbrella folding I turned round. All that was left under the awning was a round ring of rainwater.
+	@ja 傘を閉じる音に振り返ると、庇の下には丸い雨の跡がひとつ残っているだけだった。
 [background arg="" fade="1.0" wait="true"]
-무인 트램 안에서는 비 냄새 대신, 젖은 쇠 냄새가 났다. 승객은 이번에도 나 하나였다. #id:d2p7_072
-@en The driverless tram smelled not of rain but of wet iron. Once again, I was the only passenger.
-@ja 無人トラムの中は、雨ではなく濡れた鉄の匂いがした。乗客は今度も私ひとりだった。
+무인 트램 안에서는 비 냄새 대신 젖은 쇠 냄새가 났다. 이번에도 승객은 나 혼자였다. #id:d2p7_072
+@en The driverless tram smelled of wet iron rather than rain. Once again I was its only passenger.
+@ja 無人トラムの中は、雨ではなく濡れた鉄の匂いがした。今度も乗客は私ひとりだった。
 if {d2.box} == 1:
-	무릎 위의 오르골은, 트램이 흔들릴 때마다 조금씩 더 따뜻해지는 것 같았다. #id:d2p7_073
-	@en Every time the tram swayed, the music box on my lap seemed to grow a little warmer.
-	@ja 膝の上のオルゴールは、トラムが揺れるたびに少しずつ温かくなっていくようだった。
-손목 단말기가 떨렸다. 발신자 B2-07. #id:d2p7_074
+	트램이 흔들릴 때마다 무릎 위의 오르골이 조금씩 더 따뜻해지는 것 같았다. #id:d2p7_073
+	@en Each time the tram swayed, the music box in my lap seemed a little warmer.
+	@ja トラムが揺れるたび、膝の上のオルゴールが少しずつ温かくなっていくようだった。
+손목 단말기가 떨렸다. 발신자는 B2-07. #id:d2p7_074
 @en My wrist terminal buzzed. Sender: B2-07.
-@ja 手首の端末が震えた。発信者、B2-07。
+@ja 手首の端末が震えた。発信者はB2-07。
 if {seth_dinner} == 1:
-	[i]B2-07: 퇴근 확인. 부두 끝 식당에서 두 시간 십일 분. 오래 계셨군요.[/i] #id:d2p7_075
-	@en [i]B2-07: Departure confirmed. Two hours eleven minutes at the restaurant at the end of the pier. You stayed a long time.[/i]
-	@ja [i]B2-07：退勤を確認。波止場の先の食堂で二時間十一分。長くいらっしゃいましたね。[/i]
+	[i]B2-07: 퇴근 확인했어요. 부두 끝 식당에서 두 시간 십일 분. 오래 계셨네요.[/i] #id:d2p7_075
+	@en [i]B2-07: I saw you leave. Two hours eleven minutes at the restaurant at the end of the pier. You stayed a long time.[/i]
+	@ja [i]B2-07：退勤、確認しました。波止場の先の食堂で二時間十一分。ずいぶん長くいらしたんですね。[/i]
 else:
-	[i]B2-07: 퇴근 확인. 차양 아래에서 십사 분. 그 사람과요.[/i] #id:d2p7_076
-	@en [i]B2-07: Departure confirmed. Fourteen minutes under the awning. With him.[/i]
-	@ja [i]B2-07：退勤を確認。庇の下で十四分。あの人と。[/i]
-몇 초 뒤, 메시지가 하나 더 왔다. #id:d2p7_077
-@en A few seconds later, another message came.
-@ja 数秒後、もう一通届いた。
-[i]B2-07: 손을 씻어 주십시오. 그 사람 냄새가, 싫습니다.[/i] #id:d2p7_078
-@en [i]B2-07: Please wash your hands. I do not like his smell on you.[/i]
-@ja [i]B2-07：手を洗ってください。あの人の匂いが、嫌です。[/i]
-트램 창에 비친 내 얼굴 옆자리는 비어 있었다. 나는 그 빈자리를 한참 보았다. #id:d2p7_079
-@en In the tram window, the seat beside my reflection was empty. I looked at that empty seat for a long time.
-@ja トラムの窓に映る私の顔の隣の席は、空いていた。私はその空席をしばらく見ていた。
+	[i]B2-07: 퇴근 확인했어요. 차양 밑에서 십사 분. 그 사람이랑요.[/i] #id:d2p7_076
+	@en [i]B2-07: I saw you leave. Fourteen minutes under the awning. With him.[/i]
+	@ja [i]B2-07：退勤、確認しました。庇の下で十四分。あの人と。[/i]
+몇 초 지나지 않아 메시지가 하나 더 왔다. #id:d2p7_077
+@en Only seconds later, another message arrived.
+@ja 数秒もしないうちに、もう一通届いた。
+[i]B2-07: 집에 가면 손부터 씻어 주세요. 그 사람 냄새는, 싫어요.[/i] #id:d2p7_078
+@en [i]B2-07: When you get home, wash your hands first, please. I don't like his smell on you.[/i]
+@ja [i]B2-07：お帰りになったら、まず手を洗ってくださいね。あの人の匂いは、嫌なんです。[/i]
+트램 창에 비친 내 얼굴 옆은 빈자리였다. 나는 한참 동안 그 빈자리에서 눈을 떼지 못했다. #id:d2p7_079
+@en In the tram window, the seat beside my reflection was empty. For a long while I couldn't take my eyes off it.
+@ja トラムの窓に映る私の顔の隣は、空席だった。私は長いあいだ、その空席から目を離せなかった。

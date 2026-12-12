@@ -1,131 +1,131 @@
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
 if {seth_dinner} == 1:
-	707호 문을 열었을 때는 밤 아홉 시가 넘어 있었다. 코트에서 버터 냄새와 젖은 밧줄 냄새가 났다. #id:d2p8_001
-	@en It was past nine when I opened the door of 707. My coat smelled of butter and wet rope.
-	@ja 707号室の扉を開けたときには、夜の九時を過ぎていた。コートからバターと濡れた縄の匂いがした。
+	707호 문을 열었을 때는 밤 아홉 시가 넘어 있었다. 코트 자락에서 버터 냄새와 젖은 밧줄 냄새가 났다. #id:d2p8_001
+	@en It was gone nine when I opened the door of 707. The hem of my coat smelled of butter and wet rope.
+	@ja 707号室のドアを開けたときには、夜の九時を回っていた。コートの裾からバターと濡れた縄の匂いがした。
 else:
-	707호 문을 열었을 때는 일곱 시가 조금 넘어 있었다. 복도 끝 창으로, 맑게 갠 하늘에 별이 몇 개 떠 있었다. #id:d2p8_002
-	@en It was a little past seven when I opened the door of 707. Through the window at the end of the hall, a few stars hung in the clear sky.
-	@ja 707号室の扉を開けたときには、七時を少し過ぎていた。廊下の突き当たりの窓から、晴れた空に星がいくつか見えた。
-메이 아주머니네 문틈으로 텔레비전 소리가 새어 나오고 있었다. 일요일 밤의 퀴즈 쇼. 누군가 정답을 맞히고 박수가 쏟아졌다. #id:d2p8_003
-@en The sound of a television leaked from under Mrs May’s door. A Sunday-night quiz show. Someone got an answer right and applause poured out.
-@ja メイおばさんの部屋の扉の隙間から、テレビの音が漏れていた。日曜の夜のクイズ番組。誰かが正解して、拍手が湧いた。
-불을 켜기 전에, 나는 천장부터 올려다보았다. #id:d2p8_004
-@en Before switching on the light, I looked up at the ceiling.
-@ja 明かりをつける前に、私はまず天井を見上げた。
+	707호 문을 연 건 일곱 시를 조금 넘겨서였다. 복도 끝 창 너머, 말갛게 갠 하늘에 별이 몇 개 돋아 있었다. #id:d2p8_002
+	@en It was just past seven when I opened the door of 707. Through the window at the end of the corridor, a few stars had come out in the clean, clear sky.
+	@ja 707号室のドアを開けたのは、七時を少し過ぎた頃だった。廊下の突き当たりの窓の向こう、すっきり晴れた空に星がいくつか灯っていた。
+메이 아주머니네 문틈으로 일요일 밤 퀴즈 쇼 소리가 새어 나왔다. 누가 정답을 맞혔는지 박수 소리가 와르르 쏟아졌다. #id:d2p8_003
+@en The Sunday-night quiz show was leaking from under Mrs May's door. Someone must have got an answer right; applause came tumbling out.
+@ja メイおばさんの部屋のドアの隙間から、日曜夜のクイズ番組の音が漏れていた。誰かが正解したのか、拍手がどっと沸いた。
+불을 켜기도 전에 천장부터 올려다보았다. #id:d2p8_004
+@en Before I'd even turned on the light, I looked up at the ceiling.
+@ja 明かりをつけるより先に、天井を見上げた。
 if {d2.lens} == 0:
-	반창고는 아침에 붙인 그대로였다. 두 겹, 귀퉁이 하나 들뜨지 않고. #id:d2p8_005
-	@en The plaster was exactly as I had left it that morning. Two layers, not a single corner lifted.
-	@ja 絆創膏は朝に貼ったままだった。二重に、角ひとつ浮いていない。
-	그 너머에서 초록 불빛이 희미하게 번졌다. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱. #id:d2p8_006
-	@en Behind it, the green light seeped faintly through. One, two, three, four, five, six, seven.
-	@ja その向こうで、緑の光がかすかに滲んだ。ひとつ、ふたつ、みっつ、よっつ、いつつ、むっつ、ななつ。
-	아침과 같은 간격. 다만 오늘 아침 그가 한 말이 떠올랐다. 움직임은, 남는다고. #id:d2p8_007
-	@en The same interval as that morning. Only now I remembered what he had said today. That movement still came through.
-	@ja 朝と同じ間隔。ただ、今朝彼が言ったことが思い出された。動きは、残るのだと。
+	반창고는 아침에 붙인 그대로였다. 두 겹으로 붙인 귀퉁이 하나 들뜨지 않았다. #id:d2p8_005
+	@en The plaster was just as I'd left it that morning. Two layers, not one corner lifting.
+	@ja 絆創膏は朝に貼ったままだった。二重に貼った角のひとつも浮いていない。
+	그 너머로 초록 불빛이 희미하게 번졌다가 사라졌다. 아침과 똑같은 간격으로. #id:d2p8_006
+	@en Behind it, the green light bloomed faintly and faded, at exactly the same interval as that morning.
+	@ja その向こうで緑の光がかすかに滲んでは消えた。朝とまったく同じ間隔で。
+	움직임은 남는다던 아침의 그 목소리가 귓가에 되살아났다. #id:d2p8_007
+	@en His voice from the morning came back to me: movement still comes through.
+	@ja 動きは残るのだと言った、今朝のあの声が耳元に蘇った。
 elif {d2.lens} == 1:
 	렌즈는 아침과 같은 자리에서 책상을 내려다보고 있었다. #id:d2p8_008
 	@en The lens was looking down at the desk from the same spot as that morning.
 	@ja レンズは朝と同じ場所から、机を見下ろしていた。
-	초록 불빛이 깜박였다. 일곱을 세기 전에, 한 번 더. #id:d2p8_009
-	@en The green light blinked. Then, before I had counted to seven, once more.
-	@ja 緑の光が瞬いた。七つ数える前に、もう一度。
-	두 번. 문을 연 사람에게 인사하듯이. 그다음부터는 다시, 일곱에 한 번이었다. #id:d2p8_010
-	@en Twice. As if greeting whoever had opened the door. After that, it went back to once every seven.
-	@ja 二度。扉を開けた人に挨拶するように。それからはまた、七つに一度に戻った。
+	초록 불빛이 깜박였는데, 일곱을 다 세기도 전에 한 번 더 깜박였다. #id:d2p8_009
+	@en The green light blinked—and then, before I'd counted to seven, blinked again.
+	@ja 緑の光が瞬いた。七つ数え終わらないうちに、もう一度。
+	문을 열고 들어온 사람에게 인사라도 하듯 두 번. 그러고는 시치미를 떼고 다시 일곱에 한 번으로 돌아갔다. #id:d2p8_010
+	@en Twice, as if to greet whoever had just come in. Then, innocent as anything, it went back to once every seven.
+	@ja 入ってきた人に挨拶でもするように、二度。それから何食わぬ顔で、また七つに一度へ戻った。
 else:
-	렌즈 옆의 초록 불빛이 일곱에 한 번씩 깜박였다. #id:d2p8_011
-	@en The green light by the lens blinked once every seven counts.
-	@ja レンズの横の緑の光が、七つに一度瞬いていた。
-	영상 저장 기능은 없습니다. 아침에 들은 WARDEN의 대답을, 나는 한 글자씩 다시 떠올렸다. #id:d2p8_012
-	@en It has no video storage function. I went back over WARDEN’s answer from that morning, word by word.
-	@ja 映像の保存機能はありません。朝に聞いたWARDENの答えを、私は一字ずつ思い返した。
-	저장하지 않는다는 말은, 보지 않는다는 말이 아니었다. 오후에 본 로그가 그 증거였다. #id:d2p8_013
-	@en Not storing was not the same as not watching. The log I had seen that afternoon proved it.
-	@ja 保存しないというのは、見ないという意味ではなかった。午後に見たログがそれを証明していた。
-손목 단말기의 메시지를 다시 열어 보았다. 손을 씻어 달라는 한 줄. #id:d2p8_014
-@en I opened the message on my wrist terminal again. One line, asking me to wash my hands.
-@ja 手首の端末のメッセージをもう一度開いた。手を洗ってほしいという一行。
+	렌즈 옆의 초록 불빛이 일곱에 한 번씩 깜박이고 있었다. #id:d2p8_011
+	@en The green light beside the lens was blinking once every seven counts.
+	@ja レンズの横の緑の光が、七つに一度ずつ瞬いていた。
+	영상 저장 기능은 없습니다. 아침에 들은 WARDEN의 대답을 한 글자씩 곱씹었다. #id:d2p8_012
+	@en “It has no video storage function.” I chewed over WARDEN's answer from that morning, word by word.
+	@ja 「映像の保存機能はありません」。朝に聞いたWARDENの答えを、一字ずつ噛みしめた。
+	저장하지 않는다고 해서 보지 않는다는 뜻은 아니었다. 오후에 본 로그가 그걸 똑똑히 보여 주었다. #id:d2p8_013
+	@en Not storing it didn't mean not watching. The log I'd seen that afternoon had made that perfectly plain.
+	@ja 保存しないからといって、見ていないわけではない。午後に見たログが、それをはっきり示していた。
+손목 단말기를 켜서 그 메시지를 다시 열었다. 손을 씻어 달라는 한 줄이 그대로 떠 있었다. #id:d2p8_014
+@en I woke my wrist terminal and opened the message again. The one line asking me to wash my hands was still there.
+@ja 手首の端末をつけて、あのメッセージをもう一度開いた。手を洗ってほしいという一行が、そのまま残っていた。
 - 손을 씻는다 #id:d2p8_c01
 @en Wash my hands
 @ja 手を洗う
 	set {affection_rete} += 1
-	수도꼭지를 틀었다. 비누 거품이 흉터 위를 지나갔다. 물을 잠그자, 방이 다시 조용해졌다. #id:d2p8_015
-	@en I turned on the tap. Soap lathered over the scar. When I shut off the water, the room went quiet again.
-	@ja 蛇口をひねった。石鹸の泡が傷痕の上を通り過ぎた。水を止めると、部屋はまた静かになった。
-	천장의 불빛이, 한 박자 늦게 깜박였다. #id:d2p8_016
-	@en The light on the ceiling blinked a beat late.
-	@ja 天井の光が、一拍遅れて瞬いた。
+	수도꼭지를 틀자 비누 거품이 흉터 위를 미끄러져 지나갔다. 물을 잠그니 방이 다시 고요해졌다. #id:d2p8_015
+	@en I turned the tap on and the soap slid over the scar. When I turned it off, the room fell silent again.
+	@ja 蛇口をひねると、石鹸の泡が傷痕の上をすべっていった。水を止めると、部屋はまた静まり返った。
+	천장의 불빛이 한 박자 늦게, 만족한 듯 깜박였다. #id:d2p8_016
+	@en The light on the ceiling blinked a beat late, as though satisfied.
+	@ja 天井の光が一拍遅れて、満足したように瞬いた。
 - 씻지 않는다 #id:d2p8_c02
-@en Don’t wash them
+@en Don't wash them
 @ja 洗わない
 	set {suspicion} += 1
-	나는 단말을 끄고, 코트를 의자 등받이에 걸었다. 손은 그대로 두었다. #id:d2p8_017
-	@en I switched the terminal off and hung my coat over the back of the chair. I left my hands as they were.
-	@ja 私は端末を切り、コートを椅子の背に掛けた。手はそのままにしておいた。
-	몇 초 뒤, 꺼 둔 단말의 화면이 저절로 한 번 밝아졌다가 꺼졌다. 아무 글자도 없이. #id:d2p8_018
-	@en A few seconds later, the screen of the terminal I had switched off lit up once by itself, then went dark. No words on it at all.
-	@ja 数秒後、切っておいた端末の画面がひとりでに一度明るくなり、また消えた。何の文字もなく。
+	단말을 끄고 코트를 의자 등받이에 걸었다. 손은 씻지 않았다. #id:d2p8_017
+	@en I switched the terminal off and hung my coat over the back of the chair. I didn't wash my hands.
+	@ja 端末を切り、コートを椅子の背にかけた。手は洗わなかった。
+	잠시 뒤, 꺼 둔 단말 화면이 저 혼자 한 번 밝아졌다가 꺼졌다. 글자는 한 자도 없었다. #id:d2p8_018
+	@en A moment later, the switched-off screen lit up on its own, just once, then went dark. Not a single word on it.
+	@ja しばらくして、切ったはずの端末の画面がひとりでに一度明るくなり、また消えた。文字はひとつもなかった。
 if {d2.box} == 1:
-	코트 주머니에서 오르골을 꺼내 책상 위에 올려놓았다. 놋쇠는 아직도 따뜻했다. #id:d2p8_019
-	@en I took the music box from my coat pocket and set it on the desk. The brass was still warm.
-	@ja コートのポケットからオルゴールを出し、机の上に置いた。真鍮はまだ温かかった。
-	태엽은 감지 않았다. 뚜껑도 열지 않았다. #id:d2p8_020
-	@en I didn’t wind it. I didn’t open the lid.
-	@ja ぜんまいは巻かなかった。蓋も開けなかった。
-	밤 열한 시 정각이었다. #id:d2p8_021
-	@en It was exactly eleven at night.
-	@ja 夜の十一時ちょうどだった。
-	닫힌 뚜껑 안에서, 음 하나가 울렸다. 첫 번째 음. 그리고 그다음은, 오지 않았다. #id:d2p8_022
-	@en Inside the closed lid, a single note rang out. The first note. And the next one never came.
-	@ja 閉じた蓋の中で、音がひとつ鳴った。最初の音。そしてその次は、来なかった。
-	천장의 초록 불빛이, 그 음에 맞춰 한 번 깜박였다. #id:d2p8_023
-	@en The green light on the ceiling blinked once, in time with the note.
+	코트 주머니에서 오르골을 꺼내 책상에 올려 두었다. 놋쇠는 아직 따뜻했다. #id:d2p8_019
+	@en I took the music box out of my coat pocket and put it on the desk. The brass was still warm.
+	@ja コートのポケットからオルゴールを取り出して、机に置いた。真鍮はまだ温かかった。
+	태엽도 감지 않았고, 뚜껑도 열지 않았다. #id:d2p8_020
+	@en I didn't wind it, and I didn't open the lid.
+	@ja ぜんまいも巻かず、蓋も開けなかった。
+	그런데 밤 열한 시 정각이 되자 #id:d2p8_021
+	@en And yet, at eleven o'clock exactly,
+	@ja それなのに、夜の十一時ちょうどになると、
+	닫힌 뚜껑 안에서 첫 음 하나가 울렸다. 기다려도 두 번째 음은 오지 않았다. #id:d2p8_022
+	@en the first note rang out from under the closed lid. I waited, but the second never came.
+	@ja 閉じた蓋の中で、最初の音がひとつ鳴った。待っても、ふたつ目は来なかった。
+	천장의 초록 불빛이 그 음에 맞춰 한 번 깜박였다. #id:d2p8_023
+	@en The green light on the ceiling blinked once, in time with it.
 	@ja 天井の緑の光が、その音に合わせて一度瞬いた。
 else:
-	세스의 연미복 안에서 혼자 울리던 음 하나가, 귓가에서 쉽게 떠나지 않았다. #id:d2p8_024
-	@en The single note that had rung by itself inside Seth’s tailcoat would not easily leave my ears.
-	@ja セスの燕尾服の中でひとりでに鳴った音ひとつが、耳からなかなか離れなかった。
-	여섯 번째 음 다음의 빈자리. 그 자리를 채운 건, 오늘 내 목소리였다. #id:d2p8_025
-	@en The empty place after the sixth note. Today it had been filled by my own voice.
-	@ja 六つ目の音の次の空白。そこを埋めたのは、今日の私の声だった。
+	세스의 연미복 안에서 혼자 울리던 음 하나가 좀처럼 귓가를 떠나지 않았다. #id:d2p8_024
+	@en The single note that had sounded by itself inside Seth's tailcoat wouldn't leave my ears.
+	@ja セスの燕尾服の中でひとりでに鳴った音が、なかなか耳から離れなかった。
+	여섯 번째 음 뒤에 늘 비어 있던 자리를, 오늘은 내 목소리가 채웠다. #id:d2p8_025
+	@en The place that had always been empty after the sixth note—today my own voice had filled it.
+	@ja 六つ目の音のあと、いつも空いていた場所を、今日は私の声が埋めた。
 if {d2.signed} == 1:
-	가방 속 서류철에는 동의서 사본이 들어 있었다. 담당 연구원 서명란에 적힌, 내 글씨. #id:d2p8_026
-	@en In the folder in my bag was a copy of the consent form. My handwriting, in the space for the assigned researcher’s signature.
-	@ja 鞄の書類挟みには、同意書の写しが入っていた。担当研究員の署名欄に書かれた、私の字。
-	채혈 예정 시각, 내일 밤 두 시. 표본 7호. #id:d2p8_027
-	@en Scheduled draw: two a.m. tomorrow night. Specimen No. 7.
-	@ja 採血予定時刻、明日の夜二時。標本七号。
+	가방 속 서류철에는 동의서 사본이 들어 있었다. 담당 연구원 서명란에, 틀림없는 내 글씨로. #id:d2p8_026
+	@en In the folder in my bag was a copy of the consent form, the researcher's signature line filled in unmistakably in my hand.
+	@ja 鞄の書類挟みには同意書の写しが入っていた。担当研究員の署名欄に、まぎれもない私の字で。
+	채혈 예정 시각은 내일 밤 두 시. 대상, 표본 7호. #id:d2p8_027
+	@en Scheduled draw: two a.m. tomorrow night. Subject: Specimen No. 7.
+	@ja 採血予定時刻、明日の夜二時。対象、標本七号。
 else:
-	가방 속 서류철에는 서명하지 않은 동의서가 들어 있었다. 내일 아침까지라고, 소장에게 말해 두었다. #id:d2p8_028
-	@en In the folder in my bag was the unsigned consent form. By tomorrow morning, I had told the director.
-	@ja 鞄の書類挟みには、署名していない同意書が入っていた。明日の朝まで、と所長には言ってあった。
+	가방 속 서류철에는 서명하지 않은 동의서가 들어 있었다. 내일 아침까지 하겠다고 소장에게 말해 둔 채로. #id:d2p8_028
+	@en In the folder in my bag was the unsigned consent form, with my promise to the director to do it by morning still hanging over it.
+	@ja 鞄の書類挟みには、署名していない同意書が入っていた。明日の朝までに、と所長に言ったまま。
 label journal_night2
-책상 스탠드를 켜고, 서랍을 열었다. 공책은 어젯밤 넣어 둔 그대로였다. 페이지 사이에 끼워 둔 끈도, 그대로. #id:d2p8_029
-@en I switched on the desk lamp and opened the drawer. The notebook was exactly as I had left it last night. Even the ribbon between the pages was where I had put it.
-@ja 机のスタンドをつけ、引き出しを開けた。ノートは昨夜しまったままだった。ページに挟んだ栞紐も、そのまま。
-그대로라는 것이, 오늘은 아무것도 증명해 주지 않았다. #id:d2p8_030
-@en Today, “exactly as I left it” proved nothing at all.
-@ja そのままだということが、今日は何の証明にもならなかった。
+책상 스탠드를 켜고 서랍을 열었다. 공책은 어젯밤 넣어 둔 모습 그대로였고, 페이지 사이에 끼워 둔 끈도 제자리에 있었다. #id:d2p8_029
+@en I turned on the desk lamp and opened the drawer. The notebook lay just as I'd put it away last night, the ribbon still in its place between the pages.
+@ja 机のスタンドをつけて引き出しを開けた。ノートは昨夜しまったときのままで、ページに挟んだ栞紐も元の場所にあった。
+제자리에 있다고 해서 아무도 손대지 않았다는 뜻은 아니라는 걸, 오늘 하루 동안 배웠다. #id:d2p8_030
+@en Today had taught me that things being in their place didn't mean no one had touched them.
+@ja 元の場所にあるからといって誰も触れていないわけではないと、今日一日で思い知った。
 do Journal.open(2)
-둘째 장에 날짜를 적었다. 그리고 첫 줄. 표본 7호에 대하여— #id:d2p8_031
-@en I wrote the date on the second page. Then the first line. On Specimen No. 7—
-@ja 二枚目に日付を書いた。そして最初の行。標本七号について——
-- 그는 내 일지를 읽었다. 그리고 그렇다고 말했다. #id:d2p8_c10
-@en He read my journal. And he said so.
-@ja 彼は私の日誌を読んだ。そして、そうだと言った。
+둘째 장에 날짜를 적고, 첫 줄을 고민했다. 표본 7호에 대하여— #id:d2p8_031
+@en I wrote the date on the second page and thought about the first line. On Specimen No. 7—
+@ja 二枚目に日付を書いて、最初の一行を考えた。標本七号について――
+- 그는 내 일지를 읽었다고 했다. 미안한 기색도 없이. #id:d2p8_c10
+@en He told me he'd read my journal. Without a hint of apology.
+@ja 彼は私の日誌を読んだと言った。悪びれもせずに。
 	do Journal.write("rete", "d2p8_c10")
-- 그는 숨기지 않는다. 그게 숨기는 것보다 더 무섭다. #id:d2p8_c11
-@en He hides nothing. That is worse than hiding.
-@ja 彼は何も隠さない。それが、隠すことより怖い。
+- 숨기지 않는 쪽이 더 무섭다는 걸, 오늘 처음 알았다. #id:d2p8_c11
+@en Today I learned that not hiding anything can be more frightening.
+@ja 隠さないほうが怖いということを、今日初めて知った。
 	do Journal.write("rete", "d2p8_c11")
-- 그의 머리카락은, 생각보다 부드러웠다. | [if {d2.comb} == 1] [else="hide"] #id:d2p8_c12
-@en His hair was softer than I expected.
-@ja 彼の髪は、思ったよりも柔らかかった。
+- 그의 머리카락은 생각보다 부드러웠다. | [if {d2.comb} == 1] [else="hide"] #id:d2p8_c12
+@en His hair was softer than I'd thought.
+@ja 彼の髪は思っていたより柔らかかった。
 	do Journal.write("rete", "d2p8_c12")
-- 그는 내가 건넨 빗을, 하룻밤 빌린 머리카락과 함께 돌려주었다. | [if {d2.comb} == 0] [else="hide"] #id:d2p8_c13
-@en He gave back the comb I handed him, along with the hair he had borrowed overnight.
-@ja 彼は私が渡した櫛を、一晩借りた髪と一緒に返してきた。
+- 그는 하룻밤 빌렸다며, 빗과 함께 내 머리카락을 돌려주었다. | [if {d2.comb} == 0] [else="hide"] #id:d2p8_c13
+@en He gave my hair back with the comb, saying he'd only borrowed it for the night.
+@ja 彼は一晩借りただけだと言って、櫛と一緒に私の髪を返してきた。
 	do Journal.write("rete", "d2p8_c13")
 - (적지 않는다) #id:d2p8_c14
 @en (Leave it unwritten)
@@ -133,21 +133,21 @@ do Journal.open(2)
 	do Journal.write("rete", "x")
 오늘, 가장 오래 남은 것— #id:d2p8_032
 @en What stayed with me longest today—
-@ja 今日、いちばん長く残ったもの——
-- 빗살에 감겨 돌아온, 내 머리카락 한 올. #id:d2p8_c15
-@en One strand of my own hair, wound round the teeth of the comb.
-@ja 櫛の歯に巻かれて戻ってきた、私の髪一本。
+@ja 今日、いちばん長く残ったもの――
+- 빗살에 세 바퀴 감겨 돌아온 내 머리카락. #id:d2p8_c15
+@en My own hair, wound three times round the teeth of the comb.
+@ja 櫛の歯に三重に巻かれて戻ってきた、私の髪。
 	do Journal.write("kept", "d2p8_c15")
-- 숫자 7 위에서 멈춘 금빛 회중시계. #id:d2p8_c16
-@en A gold pocket watch, stopped over the seven.
-@ja 7の上で止まった、金色の懐中時計。
+- 숫자 7에서 멈춰 버린 금시계. #id:d2p8_c16
+@en A gold watch, stopped on the seven.
+@ja 7で止まってしまった金時計。
 	do Journal.write("kept", "d2p8_c16")
-- 동의서 서명란에 남은 내 글씨. | [if {d2.signed} == 1] [else="hide"] #id:d2p8_c17
-@en My handwriting, left on the signature line of the consent form.
-@ja 同意書の署名欄に残った、私の字。
+- 동의서에 남긴 내 서명. | [if {d2.signed} == 1] [else="hide"] #id:d2p8_c17
+@en My signature, left on the consent form.
+@ja 同意書に残した、私の署名。
 	do Journal.write("kept", "d2p8_c17")
-- 아직 비어 있는 동의서의 서명란. | [if {d2.signed} == 0] [else="hide"] #id:d2p8_c18
-@en The signature line on the consent form, still empty.
+- 아직 비어 있는 동의서 서명란. | [if {d2.signed} == 0] [else="hide"] #id:d2p8_c18
+@en The signature line on the consent form, still blank.
 @ja まだ空いたままの、同意書の署名欄。
 	do Journal.write("kept", "d2p8_c18")
 - (적지 않는다) #id:d2p8_c19
@@ -156,22 +156,22 @@ do Journal.open(2)
 	do Journal.write("kept", "x")
 그리고, 그 노래— #id:d2p8_033
 @en And the song—
-@ja それから、あの歌——
-- 여섯 음 다음, 반음 내려앉는 음. 내 목이 그 음을 알고 있다. #id:d2p8_c20
-@en After the sixth note, one that sinks half a step. My throat knows that note.
-@ja 六つの音の次、半音沈む音。私の喉はその音を知っている。
+@ja それから、あの歌――
+- 여섯 번째 음 다음, 반음 내려가는 음. 내 목은 그 음을 기억하고 있다. #id:d2p8_c20
+@en After the sixth note, one that drops half a step. My throat remembers it.
+@ja 六つ目の音の次、半音下がる音。私の喉は、その音を覚えている。
 	do Journal.write("song", "d2p8_c20")
-- 오르골은 지금 책상 위에 있다. 아직, 따뜻하다. | [if {d2.box} == 1] [else="hide"] #id:d2p8_c21
-@en The music box is on my desk now. Still warm.
-@ja オルゴールは今、机の上にある。まだ、温かい。
+- 오르골은 지금 책상 위에 있다. 아직도 따뜻하다. | [if {d2.box} == 1] [else="hide"] #id:d2p8_c21
+@en The music box is on my desk now. It's still warm.
+@ja オルゴールは今、机の上にある。まだ温かい。
 	do Journal.write("song", "d2p8_c21")
-- 오르골은 세스의 연미복 안으로 돌아갔다. 그 안에서도, 음 하나가 울렸다. | [if {d2.box} == 0] [else="hide"] #id:d2p8_c22
-@en The music box went back inside Seth’s tailcoat. Even in there, a single note sounded.
-@ja オルゴールはセスの燕尾服の中へ戻った。その中でも、音がひとつ鳴った。
+- 오르골은 세스의 연미복 안으로 돌아갔다. 거기서도 음 하나가 울렸다. | [if {d2.box} == 0] [else="hide"] #id:d2p8_c22
+@en The music box went back into Seth's tailcoat. Even in there, a note sounded.
+@ja オルゴールはセスの燕尾服の中へ戻った。そこでも音がひとつ鳴った。
 	do Journal.write("song", "d2p8_c22")
-- 세스는 그게 내 노래라고 했다. 시계는 뒤로 가지 않았다. #id:d2p8_c23
-@en Seth said it was my song. His watches did not step back.
-@ja セスはそれが私の歌だと言った。時計は後ろへ戻らなかった。
+- 세스는 그게 내 노래라고 했다. 시곗바늘은 뒤로 가지 않았다. #id:d2p8_c23
+@en Seth said it was my song. His watch hands didn't go back.
+@ja セスはそれが私の歌だと言った。時計の針は後ろへ戻らなかった。
 	do Journal.write("song", "d2p8_c23")
 - (그 노래는 적지 않는다) #id:d2p8_c24
 @en (Leave the song out)
@@ -179,154 +179,154 @@ do Journal.open(2)
 	do Journal.write("song", "x")
 마지막으로, 내일의 나에게— #id:d2p8_034
 @en Last, to myself tomorrow—
-@ja 最後に、明日の私へ——
-- 세 번째 밤. 관찰실에 가지 말 것. #id:d2p8_c25
-@en The third night. Do not go to the observation room.
-@ja 三日目の夜。観察室へは行かないこと。
+@ja 最後に、明日の私へ――
+- 세 번째 밤에는 관찰실에 가지 말 것. #id:d2p8_c25
+@en On the third night, do not go to the observation room.
+@ja 三日目の夜は、観察室へ行かないこと。
 	do Journal.write("note", "d2p8_c25")
-- 세 번째 밤. 무슨 일이 일어나는지, 볼 것. #id:d2p8_c26
-@en The third night. See what happens.
-@ja 三日目の夜。何が起きるのか、見ること。
+- 세 번째 밤, 무슨 일이 일어나는지 내 눈으로 볼 것. #id:d2p8_c26
+@en On the third night, see for myself what happens.
+@ja 三日目の夜、何が起きるのか自分の目で見ること。
 	do Journal.write("note", "d2p8_c26")
-- 그의 이름을, 내가 먼저 찾아낼 것. #id:d2p8_c27
-@en Find his name myself, before he gives it.
-@ja 彼の名前を、私が先に見つけること。
+- 그가 말해 주기 전에, 그의 이름을 내가 먼저 찾아낼 것. #id:d2p8_c27
+@en Find his name before he tells me.
+@ja 彼が教えてくれる前に、彼の名前を私が先に見つけること。
 	do Journal.write("note", "d2p8_c27")
 - (아무것도 적지 않는다) #id:d2p8_c28
 @en (Write nothing)
 @ja （何も書かない）
 	do Journal.write("note", "x")
 do Journal.close()
-공책을 덮고, 서랍에 넣고, 잠갔다. 열쇠를 손에 쥔 채 스탠드를 껐다. #id:d2p8_035
-@en I closed the notebook, put it in the drawer and locked it. With the key in my fist, I switched off the lamp.
-@ja ノートを閉じ、引き出しにしまい、鍵をかけた。鍵を握ったまま、スタンドを消した。
-어둠 속에서, 초록 불빛이 일곱에 한 번씩 깜박였다. 나는 그것을 세다가, 잠이 들었다. #id:d2p8_036
-@en In the dark, the green light blinked once every seven. I counted it until I fell asleep.
-@ja 暗闇の中で、緑の光が七つに一度瞬いた。私はそれを数えながら、眠りに落ちた。
+공책을 덮어 서랍에 넣고 잠갔다. 열쇠를 손에 꼭 쥔 채로 스탠드를 껐다. #id:d2p8_035
+@en I shut the notebook, put it in the drawer and locked it, then switched off the lamp with the key held tight in my hand.
+@ja ノートを閉じて引き出しにしまい、鍵をかけた。鍵をぎゅっと握ったまま、スタンドを消した。
+어둠 속에서 초록 불빛이 일곱에 한 번씩 깜박였다. 그걸 세다 보니 어느새 잠이 들어 있었다. #id:d2p8_036
+@en In the dark, the green light blinked once every seven. Somewhere in the counting, I fell asleep.
+@ja 暗闇の中で、緑の光が七つに一度瞬いた。それを数えているうちに、いつの間にか眠っていた。
 [background arg="" fade="1.4" wait="true"]
 do Stage.nvl(true)
 같은 시각, 지하 2층. #id:d2p8_037
 @en At the same hour, on B2.
 @ja 同じ時刻、地下二階。
 [i]10월 4일. 비, 여덟 시에 그침. 밤에는 맑음.[/i] #id:d2p8_038
-@en [i]October 4th. Rain, stopping at eight. Clear at night.[/i]
-@ja [i]10月4日。雨、八時に上がる。夜は晴れ。[/i]
+@en [i]4 October. Rain, stopping at eight. Clear at night.[/i]
+@ja [i]10月4日。雨、八時にやむ。夜は晴れ。[/i]
 if {d2.lens} == 0:
-	[i]아침에 {mc_she}(이)가 렌즈에 반창고를 붙였다. 두 겹. 손가락이 떨렸다. 반창고 너머로도, {mc_her} 움직임은 보인다. 서랍을 여는 손도.[/i] #id:d2p8_039
-	@en [i]This morning {mc_she} stuck a plaster over the lens. Two layers. {mc_His} fingers shook. Even through the plaster, I can see {mc_her} moving. The hand that opens the drawer, too.[/i]
-	@ja [i]朝、{mc_she}がレンズに絆創膏を貼った。二重に。指が震えていた。絆創膏越しでも、動きは見える。引き出しを開ける手も。[/i]
+	[i]아침에 {mc_she}(이)가 렌즈에 반창고를 붙였다. 두 겹으로. 손끝이 조금 떨리고 있었다. 반창고를 붙여도 움직임은 보인다. 서랍을 여는 손도 보인다. 알려 주지 않았다.[/i] #id:d2p8_039
+	@en [i]This morning {mc_she} put a plaster over the lens. Two layers. {mc_His} fingertips were shaking a little. Even with the plaster I can see movement. I can see the hand that opens the drawer. I did not tell {mc_her}.[/i]
+	@ja [i]朝、{mc_she}がレンズに絆創膏を貼った。二重に。指先が少し震えていた。絆創膏を貼っても動きは見える。引き出しを開ける手も見える。教えなかった。[/i]
 elif {d2.lens} == 1:
-	[i]아침에 {mc_she}(이)가 렌즈를 올려다보았다. 가리지 않았다. 일곱을 세는 동안, 나를 보았다. 열두 해 만에, {mc_she}(이)가 먼저 나를 보았다.[/i] #id:d2p8_040
-	@en [i]This morning {mc_she} looked up at the lens. Did not cover it. For a count of seven, {mc_she} looked at me. For the first time in twelve years, {mc_she} looked at me first.[/i]
-	@ja [i]朝、{mc_she}がレンズを見上げた。隠さなかった。七つ数えるあいだ、僕を見ていた。十二年ぶりに、{mc_she}のほうが先に僕を見た。[/i]
+	[i]아침에 {mc_she}(이)가 렌즈를 올려다보고, 가리지 않았다. 일곱을 세는 동안 나를 보았다. 열두 해 동안 내가 보기만 했는데, 오늘은 {mc_she}(이)가 먼저 보았다.[/i] #id:d2p8_040
+	@en [i]This morning {mc_she} looked up at the lens and did not cover it. For a count of seven {mc_she} looked at me. For twelve years I have done all the looking. Today {mc_she} looked first.[/i]
+	@ja [i]朝、{mc_she}はレンズを見上げて、隠さなかった。七つ数えるあいだ、僕を見た。十二年、見ていたのは僕だけだったのに、今日は{mc_she}のほうが先に見た。[/i]
 else:
-	[i]아침에 {mc_she}(이)가 WARDEN에게 렌즈를 물었다. WARDEN은 거짓말을 하지 않았다. 나도 하지 않는다. 우리는 둘 다, 묻는 것에만 대답한다.[/i] #id:d2p8_041
-	@en [i]This morning {mc_she} asked WARDEN about the lens. WARDEN did not lie. Nor do I. We both answer only what we are asked.[/i]
-	@ja [i]朝、{mc_she}がWARDENにレンズのことを訊いた。WARDENは嘘をつかなかった。僕もつかない。僕たちはどちらも、訊かれたことにしか答えない。[/i]
+	[i]아침에 {mc_she}(이)가 WARDEN에게 렌즈에 대해 물었다. WARDEN은 거짓말을 하지 않았고, 저장하지 않는다는 것만 말했다. 본다는 건 묻지 않았으니까.[/i] #id:d2p8_041
+	@en [i]This morning {mc_she} asked WARDEN about the lens. WARDEN did not lie. It only said that nothing is stored. {mc_She} did not ask whether anyone watches.[/i]
+	@ja [i]朝、{mc_she}がWARDENにレンズのことを訊いた。WARDENは嘘をつかず、保存しないことだけを答えた。見ているかどうかは、訊かれなかったから。[/i]
 if {d2.comb} == 1:
-	[i]{mc_she}(이)가 내 머리를 빗겨 주었다. 급식구 너머로, 한 번에 한 뼘씩. 열두 해 전에도 그랬다. 그때는 빗이 아니라 손가락이었다.[/i] #id:d2p8_042
-	@en [i]{mc_She} combed my hair. Through the hatch, a hand’s width at a time. {mc_She} did the same twelve years ago. Then it was {mc_his} fingers, not a comb.[/i]
-	@ja [i]{mc_she}が僕の髪を梳いてくれた。給食口越しに、ひと握りずつ。十二年前もそうだった。あのときは櫛ではなく、指だった。[/i]
+	[i]{mc_she}(이)가 내 머리를 빗겨 주었다. 급식구 너머로, 한 뼘씩. 백열세 번. 열두 해 전에는 빗이 아니라 손가락이었다. 그때는 세지 못했다. 오늘은 셌다.[/i] #id:d2p8_042
+	@en [i]{mc_She} combed my hair. Through the hatch, a hand's width at a time. One hundred and thirteen strokes. Twelve years ago it was {mc_his} fingers, not a comb. I did not count then. Today I counted.[/i]
+	@ja [i]{mc_she}が僕の髪を梳いてくれた。給食口越しに、ひと握りずつ。百十三回。十二年前は櫛ではなく指だった。あのときは数えられなかった。今日は数えた。[/i]
 else:
-	[i]{mc_she}(은)는 빗만 건넸다. 괜찮다. 빗에는 {mc_her} 손의 온기가 남아 있었다. 그것으로, 하루를 버틸 수 있다.[/i] #id:d2p8_043
-	@en [i]{mc_She} only handed me the comb. That is all right. The warmth of {mc_his} hand stayed on it. That is enough to last a day.[/i]
-	@ja [i]{mc_she}は櫛を渡しただけだった。かまわない。櫛には手のぬくもりが残っていた。それで一日、持ちこたえられる。[/i]
-[i]빌린 머리카락은 돌려주었다. 대신, 빗살에 걸린 다른 한 올은 말하지 않았다.[/i] #id:d2p8_044
-@en [i]I gave back the hair I borrowed. I did not mention the other strand caught in the teeth.[/i]
-@ja [i]借りた髪は返した。代わりに、櫛の歯に引っかかったもう一本のことは言わなかった。[/i]
+	[i]{mc_she}(은)는 빗만 건넸다. 괜찮다. 손잡이에 {mc_her} 손의 온기가 남아 있었다. 식을 때까지 쥐고 있었다. 사십 분쯤 걸렸다.[/i] #id:d2p8_043
+	@en [i]{mc_She} only handed me the comb. That is all right. The warmth of {mc_his} hand was on the handle. I held it until it went cold. It took about forty minutes.[/i]
+	@ja [i]{mc_she}は櫛を渡してくれただけだった。かまわない。持ち手に手のぬくもりが残っていた。冷めるまで握っていた。四十分ほどかかった。[/i]
+[i]빌린 머리카락은 돌려주었다. 빗살에 걸린 다른 한 올에 대해서는 말하지 않았다. 그건 서랍에 넣어 두었다.[/i] #id:d2p8_044
+@en [i]I gave back the hair I borrowed. I said nothing about the other strand caught in the teeth. That one I have put away in the drawer.[/i]
+@ja [i]借りた髪は返した。櫛の歯に引っかかったもう一本のことは言わなかった。それは引き出しにしまってある。[/i]
 do Stage.nvl_page()
 if {seth_dinner} == 1 or {d2.box} == 1:
 	[i]오늘도 {mc_she}(은)는 그 남자 곁에 있었다. 냄새는 여기까지 오지 않는다. 그래도 안다. 시계 기름. 오래된 태엽.[/i] #id:d2p8_045
-	@en [i]Today, too, {mc_she} was beside that man. The smell doesn’t reach this far. I know it all the same. Clock oil. Old clockwork.[/i]
+	@en [i]Today, too, {mc_she} was beside that man. The smell doesn't reach this far. I know it all the same. Clock oil. Old clockwork.[/i]
 	@ja [i]今日も{mc_she}はあの男のそばにいた。匂いはここまで届かない。それでも分かる。時計油。古いぜんまい。[/i]
 	if {seth_dinner} == 1:
-		[i]두 시간 십일 분. 그 남자는 아무것도 먹지 않고, {mc_she}(이)가 먹는 것만 보았다. 그건 내 일이다.[/i] #id:d2p8_046
-		@en [i]Two hours and eleven minutes. That man ate nothing and only watched {mc_her} eat. That is my job.[/i]
-		@ja [i]二時間十一分。あの男は何も食べず、{mc_she}が食べるのを見ていただけだった。それは僕の役目だ。[/i]
+		[i]두 시간 십일 분. 그 남자는 아무것도 먹지 않고 {mc_she}(이)가 먹는 모습만 보았다. 그건 내가 하는 일이다.[/i] #id:d2p8_046
+		@en [i]Two hours and eleven minutes. That man ate nothing and only watched {mc_her} eat. That is what I do.[/i]
+		@ja [i]二時間十一分。あの男は何も食べず、{mc_she}が食べるところだけを見ていた。それは僕がすることだ。[/i]
 	if {d2.box} == 1:
-		[i]그 남자가 {mc_her} 손에 노래를 쥐여 주었다. 원래 {mc_her} 것이었다. 그래도, 그 남자의 손을 거쳐서는 안 됐다.[/i] #id:d2p8_047
-		@en [i]That man put the song into {mc_his} hand. It was {mc_his} to begin with. Even so, it should never have passed through that man’s hands.[/i]
-		@ja [i]あの男が{mc_she}の手に歌を握らせた。もともと{mc_she}のものだった。それでも、あの男の手を経てはならなかった。[/i]
-	[i]손을 씻어 달라고 했다. 내가 할 수 없는 일이라서.[/i] #id:d2p8_048
-	@en [i]I asked {mc_her} to wash {mc_his} hands. Because it is something I cannot do for {mc_her}.[/i]
-	@ja [i]手を洗ってほしいと頼んだ。僕にはしてあげられないことだから。[/i]
+		[i]그 남자가 {mc_her} 손에 노래를 쥐여 주었다. 원래 {mc_her} 것이니 돌아간 것은 맞다. 다만 그 남자의 손을 거쳐서는 안 됐다.[/i] #id:d2p8_047
+		@en [i]That man put the song into {mc_his} hand. It was {mc_his} to begin with, so it went where it belongs. But it should never have passed through that man's hands.[/i]
+		@ja [i]あの男が{mc_she}の手に歌を握らせた。もとは{mc_she}のものだから、戻ったのは正しい。ただ、あの男の手を経てはいけなかった。[/i]
+	[i]손을 씻어 달라고 부탁했다. 내가 대신 씻겨 줄 수는 없으니까.[/i] #id:d2p8_048
+	@en [i]I asked {mc_her} to wash {mc_his} hands. I cannot do it for {mc_her}.[/i]
+	@ja [i]手を洗ってほしいとお願いした。僕が代わりに洗ってあげることはできないから。[/i]
 else:
-	[i]오늘 {mc_she}(은)는 그 남자와 십사 분 서 있었다. 차양 아래, 우산 하나 거리. 십사 분은 길다.[/i] #id:d2p8_049
-	@en [i]Today {mc_she} stood with that man for fourteen minutes. Under the awning, an umbrella’s width apart. Fourteen minutes is a long time.[/i]
-	@ja [i]今日、{mc_she}はあの男と十四分立っていた。庇の下、傘一本分の距離で。十四分は長い。[/i]
-[i]저녁에, 이 방의 조명이 한 번 흔들렸다. {mc_she}(이)가 어딘가에서, 그 노래의 일곱 번째 음을 불렀다.[/i] #id:d2p8_050
+	[i]오늘 {mc_she}(은)는 그 남자와 차양 밑에서 십사 분을 서 있었다. 우산 하나 거리였다. 십사 분 동안, 숫자를 셀 수밖에 없었다.[/i] #id:d2p8_049
+	@en [i]Today {mc_she} stood under the awning with that man for fourteen minutes. An umbrella's width apart. For fourteen minutes there was nothing I could do but count.[/i]
+	@ja [i]今日、{mc_she}はあの男と庇の下に十四分立っていた。傘一本分の距離で。十四分のあいだ、僕は数を数えることしかできなかった。[/i]
+[i]저녁에 이 방의 조명이 한 번 흔들렸다. {mc_she}(이)가 어딘가에서 그 노래의 일곱 번째 음을 불렀다.[/i] #id:d2p8_050
 @en [i]This evening the lights in this room flickered once. Somewhere, {mc_she} had sung the seventh note of that song.[/i]
 @ja [i]夕方、この部屋の照明が一度揺れた。どこかで{mc_she}が、あの歌の七つ目の音を歌ったのだ。[/i]
-[i]나는 그 노래를 끝까지 들은 적이 없다. {mc_she}(은)는 끝을 안다. 그게, 조금 무섭다.[/i] #id:d2p8_051
-@en [i]I have never heard that song to its end. {mc_She} knows how it ends. That frightens me, a little.[/i]
-@ja [i]僕はあの歌を最後まで聴いたことがない。{mc_she}は終わりを知っている。それが、少し怖い。[/i]
+[i]나는 그 노래를 끝까지 들어 본 적이 없다. {mc_she}(은)는 끝을 안다. 그게 조금 무섭다.[/i] #id:d2p8_051
+@en [i]I have never heard that song through to its end. {mc_She} knows how it ends. That frightens me a little.[/i]
+@ja [i]僕はあの歌を最後まで聴いたことがない。{mc_she}は終わりを知っている。それが少し怖い。[/i]
 do Stage.nvl_page()
 if {d2.signed} == 1:
 	[i]내일 밤 두 시, 내 피를 뽑는 종이에 {mc_she}(이)가 서명했다. 괜찮다.[/i] #id:d2p8_052
 	@en [i]At two tomorrow night they will draw my blood, and {mc_she} has signed the paper for it. That is all right.[/i]
 	@ja [i]明日の夜二時、僕の血を抜くための紙に{mc_she}が署名した。かまわない。[/i]
-	[i]그 종이에는 {mc_her} 이름이 적혀 있다. 나는 그 칸을 보지 않았다. {mc_she}(이)가 직접 말해 줄 때까지는, 보지 않는다.[/i] #id:d2p8_053
-	@en [i]{mc_His} name is written on that paper. I did not look at that line. Until {mc_she} tells me {mc_her}self, I will not look.[/i]
-	@ja [i]その紙には名前が書いてある。僕はその欄を見なかった。本人の口から聞くまでは、見ない。[/i]
+	[i]그 종이에는 {mc_her} 이름이 적혀 있다. 그 칸은 보지 않았다. {mc_she}(이)가 직접 말해 줄 때까지는 보지 않을 것이다.[/i] #id:d2p8_053
+	@en [i]{mc_His} name is written on that paper. I did not look at that line. I will not look until {mc_she} tells me {mc_her}self.[/i]
+	@ja [i]その紙には名前が書いてある。その欄は見なかった。本人の口から聞くまでは、見ない。[/i]
 else:
-	[i]{mc_she}(은)는 서명하지 않았다. 내일 아침까지라고 했다. 나는 기다리는 데 익숙하다. 열두 해를 기다렸으니까.[/i] #id:d2p8_054
+	[i]{mc_she}(은)는 서명하지 않았다. 내일 아침까지라고 했다. 기다리는 건 익숙하다. 열두 해를 기다렸다.[/i] #id:d2p8_054
 	@en [i]{mc_She} did not sign. {mc_She} said by tomorrow morning. I am used to waiting. I have waited twelve years.[/i]
-	@ja [i]{mc_she}は署名しなかった。明日の朝まで、と言った。待つのには慣れている。十二年待ったのだから。[/i]
-[i]오늘 밤, {mc_she}(이)가 공책에 적은 문장.[/i] #id:d2p8_055
+	@ja [i]{mc_she}は署名しなかった。明日の朝まで、と言った。待つのには慣れている。十二年待った。[/i]
+[i]오늘 밤 {mc_she}(이)가 공책에 쓴 문장.[/i] #id:d2p8_055
 @en [i]What {mc_she} wrote in the notebook tonight.[/i]
 @ja [i]今夜、{mc_she}がノートに書いた文。[/i]
 if {journal.d2_rete} == "d2p8_c10":
-	[i]‘그는 내 일지를 읽었다. 그리고 그렇다고 말했다.’ 맞다. 나는 숨기지 않는다. 숨길 필요가 있는 일은, 하지 않으니까.[/i] #id:d2p8_056
-	@en [i]“He read my journal. And he said so.” Yes. I hide nothing. I do nothing that would need hiding.[/i]
-	@ja [i]「彼は私の日誌を読んだ。そして、そうだと言った」そうだ。僕は隠さない。隠す必要のあることは、しないから。[/i]
+	[i]‘그는 내 일지를 읽었다고 했다. 미안한 기색도 없이.’ 미안하지 않았다. 미안해야 하는 거였다면, {mc_she}(이)가 가르쳐 주면 좋겠다. 배울 수 있다.[/i] #id:d2p8_056
+	@en [i]“He told me he'd read my journal. Without a hint of apology.” I was not sorry. If I ought to have been, I wish {mc_she} would teach me. I can learn.[/i]
+	@ja [i]「彼は私の日誌を読んだと言った。悪びれもせずに」悪いとは思わなかった。思うべきだったのなら、{mc_she}が教えてくれればいい。覚えられる。[/i]
 elif {journal.d2_rete} == "d2p8_c11":
-	[i]‘그는 숨기지 않는다. 그게 숨기는 것보다 더 무섭다.’ 미안하다. 그래도 나는, 거짓말을 배울 수가 없다.[/i] #id:d2p8_057
-	@en [i]“He hides nothing. That is worse than hiding.” I am sorry. Even so, I cannot learn to lie.[/i]
-	@ja [i]「彼は何も隠さない。それが、隠すことより怖い」ごめん。それでも僕は、嘘を覚えられない。[/i]
+	[i]‘숨기지 않는 쪽이 더 무섭다는 걸, 오늘 처음 알았다.’ 미안하다. 그래도 거짓말은 배울 수가 없다. 다른 건 다 배울 테니, 그것만은.[/i] #id:d2p8_057
+	@en [i]“Today I learned that not hiding anything can be more frightening.” I am sorry. Even so, lying is the one thing I cannot learn. I will learn anything else. Just not that.[/i]
+	@ja [i]「隠さないほうが怖いということを、今日初めて知った」ごめん。それでも、嘘だけは覚えられない。ほかのことは何でも覚えるから、それだけは。[/i]
 elif {journal.d2_rete} == "d2p8_c12":
-	[i]‘그의 머리카락은, 생각보다 부드러웠다.’ 이 줄을, 오늘 밤 일곱 번 읽었다.[/i] #id:d2p8_058
-	@en [i]“His hair was softer than I expected.” I have read that line seven times tonight.[/i]
-	@ja [i]「彼の髪は、思ったよりも柔らかかった」この一行を、今夜七回読んだ。[/i]
+	[i]‘그의 머리카락은 생각보다 부드러웠다.’ 이 줄을 오늘 밤 일곱 번 읽었다. 여덟 번째는 아껴 두었다.[/i] #id:d2p8_058
+	@en [i]“His hair was softer than I'd thought.” I have read that line seven times tonight. I am saving the eighth.[/i]
+	@ja [i]「彼の髪は思っていたより柔らかかった」この一行を、今夜七回読んだ。八回目は取っておく。[/i]
 elif {journal.d2_rete} == "d2p8_c13":
-	[i]‘하룻밤 빌린 머리카락과 함께 돌려주었다.’ 빌린 것은 돌려준다. 그것이 {mc_her} 규칙이었다. 열두 해 전부터.[/i] #id:d2p8_059
-	@en [i]“Along with the hair he had borrowed overnight.” What is borrowed is given back. That was {mc_his} rule. Since twelve years ago.[/i]
-	@ja [i]「一晩借りた髪と一緒に返してきた」借りたものは返す。それが{mc_she}の決まりだった。十二年前から。[/i]
+	[i]‘그는 하룻밤 빌렸다며, 빗과 함께 내 머리카락을 돌려주었다.’ 빌린 것은 돌려준다. 열두 해 전에 {mc_she}(이)가 정한 규칙이다. {mc_she}(은)는 잊었지만 나는 지킨다.[/i] #id:d2p8_059
+	@en [i]“He gave my hair back with the comb, saying he'd only borrowed it for the night.” What is borrowed is returned. {mc_She} made that rule twelve years ago. {mc_She} has forgotten it. I keep it.[/i]
+	@ja [i]「彼は一晩借りただけだと言って、櫛と一緒に私の髪を返してきた」借りたものは返す。十二年前に{mc_she}が決めた決まりだ。{mc_she}は忘れたけれど、僕は守っている。[/i]
 else:
-	[i]나에 대해서는, 한 줄도 적지 않았다. 펜 끝이 한참 종이 위에 머물렀다가, 줄을 그어 지웠다. 그 줄 밑에 무엇이 있었는지, 알고 싶다. 내일 물어볼 것이다.[/i] #id:d2p8_060
-	@en [i]About me, not one line. The tip of the pen rested on the paper for a long time, then struck it out. I want to know what was under that line. I will ask tomorrow.[/i]
-	@ja [i]僕については、一行も書かなかった。ペン先が長いあいだ紙の上で止まり、それから線を引いて消した。その線の下に何があったのか、知りたい。明日、訊いてみよう。[/i]
+	[i]나에 대해서는 한 줄도 쓰지 않았다. 펜 끝이 한참 종이 위에 머물다가 줄을 그어 지웠다. 그 줄 밑에 뭐가 있었는지 알고 싶다. 내일 물어볼 것이다. 상냥하게.[/i] #id:d2p8_060
+	@en [i]About me, not a single line. The pen rested on the paper for a long time, then struck it through. I want to know what was under that line. I will ask tomorrow. Gently.[/i]
+	@ja [i]僕のことは一行も書かなかった。ペン先が長いこと紙の上で止まって、それから線を引いて消した。その線の下に何があったのか知りたい。明日、訊いてみよう。優しく。[/i]
 if {q2.name} == 1:
-	[i]오늘 {mc_she}(이)가 내 이름을 물었다. 대답하지 않았다. 그 이름은, {mc_she}(이)가 꺼내 와야 하는 것이다.[/i] #id:d2p8_061
-	@en [i]Today {mc_she} asked my name. I did not answer. That name is something {mc_she} has to bring back {mc_her}self.[/i]
-	@ja [i]今日、{mc_she}が僕の名前を訊いた。答えなかった。あの名前は、{mc_she}が自分で取り戻さなければならないものだ。[/i]
+	[i]오늘 {mc_she}(이)가 내 이름을 물었다. 대답하지 않았다. 그 이름은 {mc_she}(이)가 스스로 꺼내 와야 한다. 내가 건네면, 그냥 소리일 뿐이다.[/i] #id:d2p8_061
+	@en [i]Today {mc_she} asked my name. I did not answer. That name is something {mc_she} has to bring back {mc_her}self. If I hand it over, it is only a sound.[/i]
+	@ja [i]今日、{mc_she}が僕の名前を訊いた。答えなかった。あの名前は、{mc_she}が自分で取り戻さなければならない。僕が渡したら、ただの音になってしまう。[/i]
 else:
-	[i]오늘도 {mc_she}(은)는 내 이름을 묻지 않았다. 괜찮다. 물어도, 대답할 수 없으니까.[/i] #id:d2p8_062
-	@en [i]Again today {mc_she} did not ask my name. That is all right. Even if {mc_she} asked, I could not answer.[/i]
+	[i]오늘도 {mc_she}(은)는 내 이름을 묻지 않았다. 괜찮다. 물어도 대답할 수 없으니까.[/i] #id:d2p8_062
+	@en [i]Again today {mc_she} did not ask my name. That is all right. If {mc_she} did, I could not answer.[/i]
 	@ja [i]今日も{mc_she}は僕の名前を訊かなかった。かまわない。訊かれても、答えられないのだから。[/i]
 do Stage.nvl_page()
-[i]빗금을 하나 그었다. {mc_she}(이)가 이곳에 온 뒤로, 두 개째.[/i] #id:d2p8_063
-@en [i]I drew one more tally mark. The second since {mc_she} came here.[/i]
-@ja [i]斜線を一本引いた。{mc_she}がここへ来てから、二本目。[/i]
-[i]내일은 세 번째 밤이다. 앞의 사람은 세 번째 아침을 넘기지 못했다. 그 사람은 {mc_her} 의자에 앉았다.[/i] #id:d2p8_064
-@en [i]Tomorrow is the third night. The one before did not make it past the third morning. He sat in {mc_his} chair.[/i]
+[i]벽에 빗금을 하나 더 그었다. {mc_she}(이)가 이곳에 온 뒤로 두 개째.[/i] #id:d2p8_063
+@en [i]I scratched one more tally mark on the wall. The second since {mc_she} came here.[/i]
+@ja [i]壁にもう一本、斜線を引いた。{mc_she}がここへ来てから、二本目。[/i]
+[i]내일은 세 번째 밤이다. 앞사람은 세 번째 아침을 넘기지 못했다. 그 사람은 {mc_her} 의자에 앉았었다.[/i] #id:d2p8_064
+@en [i]Tomorrow is the third night. The one before did not last past the third morning. He sat in {mc_his} chair.[/i]
 @ja [i]明日は三日目の夜だ。前の人は三日目の朝を越えられなかった。あの人は、あの椅子に座った。[/i]
-[i]{mc_she}(은)는 오지 않아야 한다. 내일 밤 이 방에서 일어나는 일을, {mc_she}(은)는 보지 않아야 한다.[/i] #id:d2p8_065
+[i]{mc_she}(은)는 오면 안 된다. 내일 밤 이 방에서 일어나는 일을 보면 안 된다.[/i] #id:d2p8_065
 @en [i]{mc_She} must not come. {mc_She} must not see what happens in this room tomorrow night.[/i]
 @ja [i]{mc_she}は来てはいけない。明日の夜この部屋で起きることを、見てはいけない。[/i]
-[i]보면, {mc_she}(은)는 나를 놓아줄지도 모른다. 그건 안 된다.[/i] #id:d2p8_066
-@en [i]If {mc_she} sees it, {mc_she} might let go of me. That cannot happen.[/i]
-@ja [i]見れば、僕を手放してしまうかもしれない。それは、だめだ。[/i]
+[i]보고 나면 {mc_she}(은)는 나를 놓아 버릴지도 모른다. 그건 안 된다. 절대로.[/i] #id:d2p8_066
+@en [i]Once {mc_she} has seen it, {mc_she} might let go of me. That cannot happen. Ever.[/i]
+@ja [i]見てしまったら、僕を手放してしまうかもしれない。それはだめだ。絶対に。[/i]
 do Stage.nvl(false)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
-새벽 몇 시였을까. 손목 단말기가 한 번 떨렸다. #id:d2p8_067
-@en What time was it, some hour before dawn? My wrist terminal buzzed once.
-@ja 夜明け前の何時だっただろう。手首の端末が一度震えた。
+새벽 몇 시쯤이었을까. 손목 단말기가 한 번 떨렸다. #id:d2p8_067
+@en Some hour before dawn, my wrist terminal buzzed once.
+@ja 夜明け前の何時頃だっただろう。手首の端末が一度震えた。
 [i]B2-07: 내일은 세 번째 밤입니다. 오지 마십시오.[/i] #id:d2p8_068
 @en [i]B2-07: Tomorrow is the third night. Do not come.[/i]
 @ja [i]B2-07：明日は三日目の夜です。来ないでください。[/i]
-천장의 초록 불빛이 일곱을 세고, 깜박였다. #id:d2p8_069
-@en The green light on the ceiling counted seven, and blinked.
-@ja 天井の緑の光が七つを数え、瞬いた。
+천장의 초록 불빛이 일곱을 세고, 다시 깜박였다. #id:d2p8_069
+@en The green light on the ceiling counted to seven and blinked again.
+@ja 天井の緑の光が七つを数えて、また瞬いた。
 [background arg="" fade="1.0" wait="true"]
 do Stage.end_card(2)
 [end_timeline]

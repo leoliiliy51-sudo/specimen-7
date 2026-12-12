@@ -243,3 +243,9 @@ other gendered words for the MC (woman, ma'am, 여자 연구원…).
 - Rete knows through WARDEN's staff-housing sensor in 707 (author's choice): movement/light, not stored video, not sound. Log: B2-07 requests at 06:30 and 22:00 daily since move-in (30 Sept) + 04:02 on Day 2.
 - Day 1 → Day 2 is one continuous play: day1 ends with `jump day2/`.
 - Day 2 ends with B2-07: "내일은 세 번째 밤입니다. 오지 마십시오." (Day 3 hook: the 02:00 machine blood draw; consent signed or postponed = d2.signed).
+
+## REVISION 6 — prose style (2026-12-12)
+All Day 1–2 prose rewritten to tools/story/STYLE.md ("as if a seasoned otome writer wrote it").
+Rete speaks SOFTLY to the MC: gentle 해요체 by default; 합쇼체 only for solemn confession/promise/threat.
+Cold and short with everyone else ("방해하지 마, WARDEN"). New prose must follow STYLE.md and pass
+tools/story/check_rewrite.py.

@@ -1,80 +1,80 @@
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
-애쉬포드 생명과학연구소. 지하 2층 관찰 병동의 출입 권한은, 오늘부터 나 하나뿐이다. #id:d1o008
-@en The Ashford Institute of Life Sciences. As of today, I am the only one cleared for the B2 observation ward.
-@ja アッシュフォード生命科学研究所。地下二階の観察病棟に入れるのは、今日から私ひとりだけだ。
-회전문을 밀고 들어서자 바깥의 소음이 뚝 끊겼다. 로비는 소리를 삼키도록 지어진 것 같았다. #id:d1p3_001
-@en The moment I pushed through the revolving door, the noise outside cut out. The lobby seemed built to swallow sound.
-@ja 回転ドアを押して入ると、外の喧騒がふっと途切れた。このロビーは、音を飲み込むように造られているらしい。
-천장까지 이어진 유리벽, 하얀 바닥, 하얀 기둥. 어디에도 그림자가 고일 구석이 없었다. #id:d1p3_002
-@en Glass walls up to the ceiling, white floors, white pillars. Not a single corner where a shadow could gather.
-@ja 天井まで続くガラスの壁、白い床、白い柱。影が溜まる隅など、どこにもなかった。
-출근하는 직원들이 보안 게이트를 지날 때마다, 짧고 맑은 전자음이 울렸다. #id:d1p3_003
-@en Each time an employee passed through the security gates, a short, clear chime rang out.
-@ja 出勤する職員がセキュリティゲートを通るたび、短く澄んだ電子音が鳴った。
-로비 한쪽 벽의 대형 화면에 아침 뉴스가 떠 있었다. 소리 없이, 자막만 흘렀다. #id:d1p3_101
-@en On one wall of the lobby, a huge screen was playing the morning news. The sound was off; only subtitles scrolled past.
-@ja ロビーの壁の一面で、大型スクリーンが朝のニュースを流していた。音は消され、字幕だけが流れていく。
+애쉬포드 생명과학연구소. 오늘부터 지하 2층 관찰 병동에 들어갈 수 있는 사람은 나 하나뿐이다. #id:d1o008
+@en The Ashford Institute of Life Sciences. From today, I am the only person allowed into the B2 observation ward.
+@ja アッシュフォード生命科学研究所。今日から地下二階の観察病棟に入れるのは、私ひとりだけだ。
+회전문을 밀고 들어서자 바깥 소음이 뚝 끊겼다. 소리를 삼키려고 지은 로비 같았다. #id:d1p3_001
+@en The moment I pushed through the revolving door, the street noise cut out. The lobby might have been built to swallow sound.
+@ja 回転ドアを押して入ると、外の喧騒がふっと途切れた。音を飲み込むために造ったようなロビーだった。
+천장까지 닿는 유리벽에 하얀 바닥과 하얀 기둥. 그림자가 고일 구석은 어디에도 없었다. #id:d1p3_002
+@en Glass walls to the ceiling, white floors, white pillars. There wasn’t a corner anywhere for a shadow to gather in.
+@ja 天井まで届くガラスの壁に、白い床と白い柱。影の溜まる隅は、どこにもなかった。
+출근하는 직원들이 보안 게이트를 지날 때마다 맑은 전자음이 짧게 울렸다. #id:d1p3_003
+@en Each time someone on the morning shift passed the security gates, a clear chime rang out.
+@ja 出勤する職員がセキュリティゲートを通るたび、澄んだ電子音が短く鳴った。
+한쪽 벽의 대형 화면에서는 소리를 끈 아침 뉴스가 자막만 흘려보내고 있었다. #id:d1p3_101
+@en On one wall, a huge screen ran the morning news with the sound off, subtitles scrolling past.
+@ja 壁の一面の大型スクリーンでは、音を消した朝のニュースが字幕だけを流していた。
 [i]애쉬포드 시, ‘쇼의 열병’ 아동 환자 312명으로 늘어. 원인 여전히 불명.[/i] #id:d1p3_102
 @en [i]Ashford: ‘Show Fever’ cases among children rise to 312. Cause still unknown.[/i]
 @ja [i]アッシュフォード市、「一座の熱病」の児童患者312人に増加。原因はいまだ不明。[/i]
-화면이 바뀌고, 석 달 전 부두 공터를 찍은 흐릿한 영상이 나왔다. 보랏빛 천막. 줄을 선 사람들. #id:d1p3_103
-@en The picture changed to blurry footage of the dockside lot three months ago. The violet tent. People standing in line.
-@ja 画面が切り替わり、三か月前の埠頭の空き地を映したぼやけた映像が流れた。紫色の天幕。列をなす人々。
-무대 위에 누군가 서 있었다. 얼굴은 번져 알아볼 수 없었다. 가슴께에서만 금빛 점들이 여러 개 반짝였다. #id:d1p3_104
-@en Someone stood on the stage. His face was smeared beyond recognition, but several gold things glinted at his chest.
-@ja 舞台の上に誰かが立っていた。顔はにじんで見えなかったが、胸元で金色の何かがいくつもきらめいていた。
+화면이 바뀌더니 석 달 전 부두 공터를 찍은 흐릿한 영상이 나왔다. 보랏빛 천막 앞으로 사람들이 길게 줄을 서 있었다. #id:d1p3_103
+@en The picture changed to blurry footage of the dockside lot three months ago: a violet tent, and a long queue of people in front of it.
+@ja 画面が切り替わり、三か月前の埠頭の空き地を映したぼやけた映像が流れた。紫色の天幕の前に、人々が長い列を作っている。
+무대 위에 누군가 서 있었다. 얼굴은 번져서 알아볼 수 없는데, 가슴께에서 금빛이 여러 개 반짝였다. #id:d1p3_104
+@en Someone stood on the stage. His face was a smear, but several points of gold glinted at his chest.
+@ja 舞台の上に誰かが立っていた。顔はにじんで判別できないのに、胸元で金色がいくつもきらめいていた。
 [i]공연단은 이미 도시를 떠났으며, 행방은 확인되지 않고 있습니다.[/i] #id:d1p3_105
 @en [i]The troupe has already left the city, and its whereabouts remain unconfirmed.[/i]
 @ja [i]一座はすでに街を去っており、行方は確認されていません。[/i]
-지나가던 직원 둘이 화면을 힐끗 보더니, 목소리를 낮췄다. #id:d1p3_106
-@en Two passing employees glanced at the screen and lowered their voices.
-@ja 通りがかった職員二人が画面をちらりと見て、声をひそめた。
-[i]“…지하 7호 담당, 오늘 새로 온대.”[/i] [i]“또? 이번엔 며칠 갈까.”[/i] #id:d1p3_107
-@en [i]“…The new one for No. 7 in the basement starts today.”[/i] [i]“Again? How many days this time?”[/i]
+지나가던 직원 둘이 화면을 힐끗 보고는 목소리를 낮췄다. #id:d1p3_106
+@en Two passing employees glanced at the screen and dropped their voices.
+@ja 通りがかった職員二人が、画面をちらりと見て声をひそめた。
+[i]“…지하 7호 담당, 오늘 새로 온대.”[/i] [i]“또? 이번엔 며칠이나 가려나.”[/i] #id:d1p3_107
+@en [i]“…The new one for No. 7 downstairs starts today.”[/i] [i]“Again? Wonder how many days this one lasts.”[/i]
 @ja [i]「……地下の七号の担当、今日新しい人が来るんだって」[/i][i]「また？今度は何日もつかな」[/i]
-그들은 나를 보지 못했다. 아니, 보았는데 모르는 척했는지도 모른다. #id:d1p3_108
-@en They didn't see me. Or perhaps they did, and pretended not to.
-@ja 彼らは私に気づかなかった。いや、気づいていて知らないふりをしたのかもしれない。
-경비원은 내 얼굴을 한 번 보고는, 벽에 박힌 등록 단말기를 턱으로 가리켰다. #id:d1p3_004
-@en The guard looked at my face once, then jerked his chin toward a registration terminal set into the wall.
-@ja 警備員は私の顔を一度見ると、壁に埋め込まれた登録端末を顎で示した。
-단말기 화면에 손바닥을 대자, 초록빛 선이 손금을 따라 천천히 훑고 지나갔다. #id:d1p3_005
-@en When I pressed my palm to the screen, a line of green light crawled slowly along the creases of my hand.
-@ja 端末の画面に手のひらを当てると、緑色の光の線が掌の皺をなぞるように、ゆっくりと走っていった。
-선이 왼손 엄지 아래, 오래된 흉터 위에서 멈칫했다. 다시 움직이기까지 한 박자가 걸렸다. #id:d1p3_006
-@en The line hesitated below my left thumb, over an old scar. It took a beat before it moved on.
-@ja 光の線は左手の親指の下、古い傷痕の上でためらった。再び動き出すまで、一拍かかった。
+그들은 나를 못 본 것 같았다. 어쩌면 보고도 모르는 척한 건지도 모르고. #id:d1p3_108
+@en They didn’t seem to see me. Or perhaps they did, and chose not to.
+@ja 二人は私に気づかなかったようだった。気づいていて、知らないふりをしたのかもしれない。
+경비원은 내 얼굴을 한 번 훑더니 벽에 박힌 등록 단말기를 턱짓으로 가리켰다. #id:d1p3_004
+@en The guard ran his eyes over my face once, then nodded toward a registration terminal set into the wall.
+@ja 警備員は私の顔をひと通り眺めると、壁に埋め込まれた登録端末を顎で示した。
+화면에 손바닥을 대자 초록빛 선이 손금을 따라 느릿하게 훑어 내려갔다. #id:d1p3_005
+@en When I pressed my palm to the screen, a line of green light crept down along the creases of my hand.
+@ja 画面に手のひらを当てると、緑色の光の線が掌の皺をなぞって、のろのろと下りていった。
+왼손 엄지 아래 오래된 흉터 위에서 선이 한 박자 머뭇거리다가 다시 움직였다. #id:d1p3_006
+@en Over the old scar below my left thumb, the line faltered for a beat before moving on.
+@ja 左手の親指の下、古い傷痕の上で、光の線は一拍ためらってから、また動き出した。
 char_warden: 생체 정보를 확인했습니다. 신규 직원 등록을 시작합니다. #id:d1p3_007
 @en Biometric data confirmed. Beginning new staff registration.
 @ja 生体情報を確認しました。新規職員の登録を開始します。
-목소리는 단말기가 아니라, 로비 전체에서 들려왔다. 천장에서, 기둥에서, 바닥 아래에서. #id:d1p3_008
-@en The voice came not from the terminal but from the whole lobby. From the ceiling, the pillars, from under the floor.
-@ja 声は端末からではなく、ロビー全体から聞こえてきた。天井から、柱から、床の下から。
+목소리는 단말기가 아니라 로비 전체에서 울렸다. 천장에서도, 기둥에서도, 발밑에서도. #id:d1p3_008
+@en The voice didn’t come from the terminal. It came from the whole lobby: the ceiling, the pillars, the floor beneath my feet.
+@ja 声は端末からではなく、ロビー全体から響いてきた。天井からも、柱からも、足元からも。
 char_warden: 저는 B2 관찰 병동 관리 시스템, WARDEN입니다. 앞으로 연구원님의 모든 관찰에 동행합니다. #id:d1p3_009
 @en I am WARDEN, the management system of the B2 Observation Ward. From now on, I will accompany you in every observation.
 @ja 私はB2観察病棟管理システム、WARDENです。今後、研究員様のすべての観察に同行いたします。
-“동행이라니, 감시한다는 뜻인가요?” #id:d1p3_010
+“동행이요? 감시한다는 뜻인가요?” #id:d1p3_010
 @en “Accompany? You mean watch me?”
-@ja 「同行というのは、監視するという意味ですか？」
-char_warden: 기록한다는 뜻입니다. 이 건물에서 일어나는 일은, 전부 기록됩니다. #id:d1p3_011
+@ja 「同行？監視するってことですか？」
+char_warden: 기록한다는 뜻입니다. 이 건물에서 일어나는 일은 모두 기록됩니다. #id:d1p3_011
 @en It means I record. Everything that happens in this building is recorded.
 @ja 記録するという意味です。この建物で起きることは、すべて記録されます。
-WARDEN은 그 이상 덧붙이지 않았다. #id:d1p3_012
+WARDEN은 더는 덧붙이지 않았다. #id:d1p3_012
 @en WARDEN added nothing more.
 @ja WARDENはそれ以上、何も付け加えなかった。
-등 뒤에서 구두 소리가 다가왔다. 서두르지도, 망설이지도 않는 걸음이었다. #id:d1p3_013
-@en Footsteps approached behind me. A stride that neither hurried nor hesitated.
+등 뒤에서 구두 소리가 다가왔다. 서두르지도 망설이지도 않는 걸음이었다. #id:d1p3_013
+@en Footsteps came up behind me, neither hurried nor hesitant.
 @ja 背後から革靴の音が近づいてきた。急ぎもせず、ためらいもしない足取りだった。
 join char_graves (blank) center [animation="fade in up" length="0.6"]
-회색 머리를 단정히 빗어 넘긴 남자였다. 그가 지나는 곳마다, 직원들의 걸음이 비켜섰다. #id:d1p3_014
-@en A man with grey hair combed neatly back. Wherever he passed, the staff stepped out of his way.
-@ja 灰色の髪をきちんと撫でつけた男だった。彼が通るところでは、職員たちの足が道を空けた。
-그레이브스 소장. 연구소 홈페이지의 사진으로만 본 얼굴이었다. #id:d1p3_015
+회색 머리를 단정하게 빗어 넘긴 남자였다. 그가 지나가는 자리마다 직원들이 알아서 길을 비켰다. #id:d1p3_014
+@en A man with grey hair combed neatly back. Wherever he walked, the staff made way without being asked.
+@ja 灰色の髪をきちんと撫でつけた男だった。彼の行く先々で、職員たちが自然と道を空けた。
+그레이브스 소장. 연구소 홈페이지 사진으로만 보던 얼굴이었다. #id:d1p3_015
 @en Director Graves. I had only ever seen his face in a photo on the institute’s website.
 @ja グレイブス所長。研究所のホームページの写真でしか見たことのない顔だった。
-그는 인사도 없이 단말기 화면을 내려다보았다. 공란으로 남은 칸이 하나 있었다. #id:d1p3_016
-@en He looked down at the terminal without a greeting. One field was still blank.
-@ja 彼は挨拶もなく端末の画面を見下ろした。空欄がひとつ残っていた。
+그는 인사 한마디 없이 단말기 화면부터 내려다보았다. 빈칸이 하나 남아 있었다. #id:d1p3_016
+@en Without a word of greeting, he looked down at the terminal. One field was still empty.
+@ja 彼は挨拶のひとつもなく、まず端末の画面を見下ろした。空欄がひとつ残っていた。
 char_graves: 이름은. #id:d1o009
 @en Name.
 @ja 名前は。
@@ -82,25 +82,25 @@ do ScreenFX.ask_name()
 char_warden: {mc_name} 연구원. 등록되었습니다. B2 출입 권한을 부여합니다. #id:d1p3_017
 @en Researcher {mc_name}. Registration complete. Granting B2 access.
 @ja {mc_name}研究員。登録が完了しました。B2への入室権限を付与します。
-단말기 아래에서 얇은 카드 한 장이 밀려 나왔다. 아직 따뜻했다. 뒷면에는 붉은 글씨로 [i]B2 · CELL 07[/i]이라고 찍혀 있었다. #id:d1p3_018
-@en A thin card slid out from beneath the terminal, still warm. On the back, printed in red: [i]B2 · CELL 07[/i].
-@ja 端末の下から薄いカードが一枚押し出されてきた。まだ温かい。裏には赤い文字で[i]B2 · CELL 07[/i]と刻まれていた。
+단말기 아래로 얇은 카드가 밀려 나왔다. 아직 온기가 남은 카드 뒷면에 붉은 글씨로 [i]B2 · CELL 07[/i]이 찍혀 있었다. #id:d1p3_018
+@en A thin card slid out from beneath the terminal. It was still warm, and on the back, in red: [i]B2 · CELL 07[/i].
+@ja 端末の下から薄いカードが押し出されてきた。まだぬくもりの残るその裏には、赤い文字で[i]B2 · CELL 07[/i]と刻まれていた。
 char_graves: 따라오게. #id:d1p3_019
 @en Follow me.
 @ja ついて来たまえ。
-소장실은 로비 위층, 사방이 유리로 된 방이었다. 발아래로 로비를 오가는 사람들이 작은 표본처럼 내려다보였다. #id:d1p3_020
-@en The director's office was one floor up, a room walled entirely in glass. Below our feet, the people crossing the lobby looked like small specimens.
-@ja 所長室はロビーの上の階、四方がガラス張りの部屋だった。足元のロビーを行き交う人々が、小さな標本のように見下ろせた。
-책상 위에는 서류 한 장 없었다. 단말기 하나, 그리고 물이 반쯤 든 유리잔 하나. #id:d1p3_021
-@en There wasn't a single paper on his desk. One terminal, and a glass half full of water.
-@ja 机の上には書類一枚なかった。端末がひとつと、水が半分ほど入ったグラスがひとつ。
-그가 태블릿을 내 쪽으로 밀었다. 계약서였다. 조항은 길었고, 글씨는 작았다. #id:d1p3_022
-@en He slid a tablet toward me. The contract. The clauses were long, and the print was small.
+소장실은 로비 바로 위층, 사방이 유리로 된 방이었다. 내려다보니 로비를 오가는 사람들이 작은 표본처럼 보였다. #id:d1p3_020
+@en The director’s office was one floor up, a room walled entirely in glass. Looking down, the people crossing the lobby looked like small specimens.
+@ja 所長室はロビーのすぐ上の階、四方がガラス張りの部屋だった。見下ろすと、ロビーを行き交う人々が小さな標本のように見えた。
+책상 위에는 종이 한 장 없이 단말기 하나와 물이 반쯤 남은 유리잔뿐이었다. #id:d1p3_021
+@en There wasn’t a sheet of paper on his desk. Just a terminal, and a glass half full of water.
+@ja 机の上には紙一枚なく、端末がひとつと、水が半分残ったグラスがあるだけだった。
+그가 태블릿을 내 쪽으로 밀어 주었다. 계약서였다. 조항은 길었고 글씨는 작았다. #id:d1p3_022
+@en He slid a tablet across to me. The contract. The clauses were long and the print was small.
 @ja 彼がタブレットをこちらへ滑らせた。契約書だった。条項は長く、文字は小さかった。
 [i]연구원은 표본과의 접촉으로 발생한 신체적, 정신적 손상에 대해 연구소에 책임을 묻지 않는다.[/i] #id:d1p3_023
 @en [i]The researcher shall not hold the Institute liable for any physical or psychological harm arising from contact with the specimen.[/i]
 @ja [i]研究員は、標本との接触により生じた身体的・精神的損傷について、研究所の責任を問わないものとする。[/i]
-그리고 맨 아래, 내가 이 자리에 앉은 단 하나의 이유가 적혀 있었다. #id:d1p3_024
+그리고 맨 아래에, 내가 이 의자에 앉은 단 하나의 이유가 적혀 있었다. #id:d1p3_024
 @en And at the very bottom was the one reason I was sitting in that chair at all.
 @ja そして一番下に、私がこの椅子に座っている、たったひとつの理由が書かれていた。
 [i]근무 3일을 넘긴 연구원은 정규직으로 전환되며, 표본 7호에 관한 모든 기록의 열람 권한을 부여받는다.[/i] #id:d1p3_025
@@ -109,107 +109,107 @@ char_graves: 따라오게. #id:d1p3_019
 char_graves: 지원 동기란에는 ‘연구와 보수’라고 적었더군. #id:d1p3_026
 @en Under motive for applying, you wrote ‘research and pay’.
 @ja 志望動機の欄には「研究と報酬」と書いていたな。
-char_graves: 좋은 대답일세. 이 층에서 그 이상을 바라는 사람은 오래 못 버티지. #id:d1p3_027
-@en A good answer. People who want more than that from this floor don't last long.
-@ja いい答えだ。この階でそれ以上を望む者は、長くはもたん。
-char_graves (blank): 그 이상의 이유는, 없나. #id:d1p3_126
-@en There's no reason beyond that?
-@ja それ以上の理由は、ないのかね。
+char_graves: 좋은 대답일세. 이 층에서 그 이상을 바라는 사람은 오래 버티지 못하거든. #id:d1p3_027
+@en A good answer. People who want more than that from this floor don’t last.
+@ja いい答えだ。この階でそれ以上を望む者は、長くはもたんからな。
+char_graves (blank): 그 이상의 이유는 없나? #id:d1p3_126
+@en Nothing beyond that?
+@ja それ以上の理由はないのかね。
 “…….” #id:d1p3_127
 @en “……”
 @ja 「……」
-공고에 실린 흐릿한 사진 한 장. 그 손의 엄지 아래에, 내 왼손과 똑같은 흉터가 있었다. #id:d1p3_201
-@en The one blurred photo in the job notice. Under the thumb of that hand was a scar exactly like the one on my left hand.
-@ja 募集に載っていた、ぼやけた写真が一枚。その手の親指の下に、私の左手と同じ傷痕があった。
-char_graves (blank): 그렇군. 사흘을 넘기면, 7호에 관한 건 전부 보여 주지. 자네가 보고 싶은 것까지. #id:d1p3_128
-@en I see. Last three days, and I’ll show you everything about No. 7. Even what you want to see.
-@ja そうか。三日を越えたら、七号のことはすべて見せてやろう。君が見たいものまでな。
-조건이었다. 그리고 소장은, 내가 무엇을 보고 싶어 하는지 이미 아는 사람처럼 말했다. #id:d1p3_129
-@en It was a condition. And the director spoke as if he already knew what I wanted to see.
-@ja 条件だった。そして所長は、私が何を見たがっているのかすでに知っている人のように言った。
+공고에 실려 있던 흐릿한 사진 한 장. 그 손의 엄지 아래에는 내 왼손과 똑같은 흉터가 있었다. #id:d1p3_201
+@en The one blurred photo in the job notice. Under the thumb of that hand was a scar exactly like the one on my left.
+@ja 募集に載っていた、ぼやけた写真が一枚。その手の親指の下には、私の左手とそっくりな傷痕があった。
+char_graves (blank): 그렇군. 사흘만 버티면 7호에 관한 건 전부 보여 주지. 자네가 보고 싶어 하는 것까지. #id:d1p3_128
+@en I see. Get through three days and I’ll show you everything about No. 7. Even the thing you want to see.
+@ja そうか。三日もてば、七号のことはすべて見せてやろう。君が見たがっているものまでな。
+조건이었다. 소장은 내가 무엇을 보고 싶어 하는지 이미 다 안다는 투였다. #id:d1p3_129
+@en It was a condition. And the director said it as if he already knew exactly what I wanted to see.
+@ja 条件だった。所長の口ぶりは、私が何を見たがっているのか、とうに承知しているようだった。
 나는 서명란에 손가락을 댔다. #id:d1p3_028
 @en I touched my finger to the signature field.
 @ja 私は署名欄に指を当てた。
-char_graves (blank): 솔직히 말하지. 자네 경력으로는 원래 이 자리에 앉을 수 없었네. 지원자는 마흔 명이 넘었어. #id:d1p3_109
-@en I'll be frank. With your record, you wouldn't normally be sitting in this chair. There were over forty applicants.
-@ja 率直に言おう。君の経歴なら、本来この席には座れなかった。応募者は四十人を超えていたよ。
+char_graves (blank): 솔직히 말하지. 자네 경력이면 원래 이 자리에 앉지 못했네. 지원자가 마흔 명이 넘었으니까. #id:d1p3_109
+@en I’ll be frank. On your record, you wouldn’t normally be sitting there. There were over forty applicants.
+@ja 率直に言おう。君の経歴なら、本来この席には座れなかった。応募者は四十人を超えていたからな。
 “그럼, 왜 저를…” #id:d1p3_110
-@en “Then why did you choose…”
+@en “Then why me…”
 @ja 「では、どうして私を……」
 char_graves (displeased): 운이 좋았다고 해 두지. #id:d1p3_111
-@en Let's say you were lucky.
+@en Let’s say you were lucky.
 @ja 運が良かった、ということにしておこう。
-대답하기 직전, 그의 시선이 한순간 바닥으로 떨어졌다. 그 아래, 지하 어딘가를 내려다보듯이. #id:d1p3_112
-@en Just before he answered, his eyes dropped to the floor for a moment. As if looking at something far beneath it, deep underground.
-@ja 答える直前、彼の視線がほんの一瞬床に落ちた。その下の、地下のどこかを見下ろすように。
+대답하기 직전, 그의 시선이 잠깐 바닥으로 떨어졌다. 그보다 더 아래, 지하 어딘가를 내려다보듯이. #id:d1p3_112
+@en Just before he answered, his eyes dropped to the floor for a moment, as though looking somewhere far below it, deep underground.
+@ja 答える直前、彼の視線が一瞬床に落ちた。そのさらに下、地下のどこかを見下ろすように。
 char_graves: {mc_name}. 자네의 담당은 지하의 표본 7호일세. 전임자는 사흘 만에 그만뒀지. #id:d1o010
 @en {mc_name}. You are assigned to Specimen No. 7 in the basement. Your predecessor quit after three days.
 @ja {mc_name}。君の担当は地下の標本七号だ。前任者は三日で辞めたよ。
-“사흘이요? 무슨 일이 있었나요?” #id:d1p3_029
+“사흘이요? 무슨 일이 있었는데요?” #id:d1p3_029
 @en “Three days? What happened?”
 @ja 「三日、ですか？何があったんです？」
-char_graves (displeased): 아무 일도. 표본은 그 사람에게 손가락 하나 대지 않았네. 유리 너머에서 말이야. #id:d1p3_030
-@en Nothing. The specimen never laid a finger on him. Not from behind the glass.
-@ja 何も。標本はその男に指一本触れていない。ガラスの向こうからではな。
-char_graves (blank): 그런데도 사흘째 아침, 그는 사직서를 내고 이 도시를 떠났네. 이유는 적혀 있지 않았지. #id:d1p3_031
-@en And still, on the third morning, he handed in his resignation and left the city. No reason given.
-@ja それでも三日目の朝、彼は辞表を出してこの街を去った。理由は書いていなかったよ。
-그는 더 말할 생각이 없어 보였다. 유리잔의 물이 공조기 바람에 가늘게 떨렸다. #id:d1p3_032
-@en He clearly meant to say no more. The water in the glass trembled, just slightly, in the draught from the vents.
-@ja 彼にそれ以上話すつもりはないようだった。グラスの水が、空調の風にほんの少し揺れた。
-char_graves: 표본 7호는 이 연구소에서 가장 값비싼 자산일세. 죽지 않는 생명체. 세상에 하나뿐이지. #id:d1p3_033
-@en Specimen No. 7 is the most valuable asset this institute owns. A living thing that does not die. The only one in the world.
-@ja 標本七号は、この研究所で最も高価な資産だ。死なない生命体。世界にひとつしかない。
-“어떻게 여기로 오게 된 거죠? 잡혀 온 건가요?” #id:d1p3_034
-@en “How did it end up here? Was it captured?”
-@ja 「どうやってここに来たんですか？捕まったんですか？」
+char_graves (displeased): 아무 일도. 표본은 유리 너머에서 그에게 손가락 하나 대지 않았지. #id:d1p3_030
+@en Nothing. From behind the glass, the specimen never laid a finger on him.
+@ja 何も。標本はガラスの向こうから、あの男に指一本触れておらんよ。
+char_graves (blank): 그런데도 사흘째 아침, 사직서를 내고 이 도시를 떠났네. 사유란은 비어 있었고. #id:d1p3_031
+@en And still, on the third morning, he handed in his resignation and left the city. The reason field was blank.
+@ja それでも三日目の朝、辞表を出してこの街を去った。理由の欄は空白だったよ。
+더 말할 생각은 없어 보였다. 공조기 바람에 유리잔의 물이 가늘게 떨렸다. #id:d1p3_032
+@en He clearly meant to say no more. In the draught from the vents, the water in his glass trembled.
+@ja それ以上話すつもりはないらしかった。空調の風に、グラスの水がかすかに震えた。
+char_graves: 표본 7호는 이 연구소에서 가장 값비싼 자산일세. 죽지 않는 생명체는 세상에 그것 하나뿐이니까. #id:d1p3_033
+@en Specimen No. 7 is the most valuable asset this institute owns. It is the only living thing in the world that does not die.
+@ja 標本七号は、この研究所で最も高価な資産だ。死なない生命体など、世界にあれひとつしかないのだからな。
+“어떻게 여기 오게 된 거죠? 잡아 온 건가요?” #id:d1p3_034
+@en “How did it end up here? Was it caught?”
+@ja 「どうやってここに来たんですか？捕まえたんですか？」
 char_graves (blank): 걸어 들어왔네. 제 발로. #id:d1p3_035
 @en It walked in. On its own two feet.
 @ja 歩いて入ってきた。自分の足でな。
-char_graves (blank): 석 달 전 비 오는 밤, 저 회전문으로 들어와서 접수대 앞에 섰지. 자기를 팔겠다고. #id:d1p3_036
-@en Three months ago, on a rainy night, it came in through that revolving door and stood at the front desk. It said it wanted to sell itself.
-@ja 三か月前の雨の夜、あの回転ドアから入ってきて、受付の前に立った。自分を売りたい、とな。
-char_graves (displeased): 계약서에 서명까지 했어. 대가로 요구한 건… 자네가 알 필요는 없네. #id:d1p3_037
-@en It even signed a contract. What it asked for in return… you have no need to know.
+char_graves (blank): 석 달 전 비 오던 밤에 저 회전문으로 들어와서는, 접수대 앞에 서서 자기를 팔겠다고 하더군. #id:d1p3_036
+@en Three months ago, on a rainy night, it came in through that revolving door, stood at the front desk and said it wanted to sell itself.
+@ja 三か月前の雨の夜、あの回転ドアから入ってきて、受付の前に立ち、自分を売りたいと言った。
+char_graves (displeased): 계약서에 서명까지 했지. 대가로 요구한 건… 자네가 알 필요 없네. #id:d1p3_037
+@en It even signed a contract. What it asked for in return… is no concern of yours.
 @ja 契約書に署名までしたよ。見返りに求めたのは……君が知る必要はない。
-석 달 전. 비 오는 밤. 쇼가 이 도시에 온 것도, 꼭 그 무렵이었다. #id:d1p3_038
-@en Three months ago. A rainy night. That was exactly when the show had come to this city, too.
-@ja 三か月前。雨の夜。ショーがこの街に来たのも、ちょうどその頃だった。
-그 우연을 입 밖에 내기 전에, 소장이 손가락 세 개를 펴 보였다. #id:d1p3_039
-@en Before I could say the coincidence out loud, the director held up three fingers.
-@ja その偶然を口に出す前に、所長が指を三本立ててみせた。
+석 달 전, 비 오는 밤. 쇼가 이 도시에 온 것도 꼭 그 무렵이었다. #id:d1p3_038
+@en Three months ago, on a rainy night. That was just when the show had come to this city, too.
+@ja 三か月前、雨の夜。ショーがこの街に来たのも、ちょうどその頃だった。
+그 우연을 입에 올리기도 전에, 소장이 손가락 세 개를 펴 보였다. #id:d1p3_039
+@en Before I could mention the coincidence, the director held up three fingers.
+@ja その偶然を口にする前に、所長が指を三本立ててみせた。
 char_graves (displeased): 규칙은 세 가지. 표본에게 자네 이름을 알려 주지 말 것. 질문은 하루 세 개까지. 밤에는 관찰실에 들어가지 말 것. #id:d1o011
 @en Three rules. Do not tell the specimen your name. No more than three questions a day. Never enter the observation room at night.
 @ja 規則は三つ。標本に君の名前を教えないこと。質問は一日三つまで。夜は観察室に入らないこと。
 - “이름을 알려 주면 안 되는 이유가 있나요?” #id:d1c003
-@en “Is there a reason I mustn't tell it my name?”
-@ja 「名前を教えてはいけない理由があるんですか？」
+@en “Is there a reason I mustn’t tell it my name?”
+@ja 「名前を教えちゃいけない理由があるんですか？」
 	char_graves: 이유를 묻는 연구원은 오래 못 가더군. 표본은 표본으로만 보게. #id:d1o012
-	@en Researchers who ask why don't last long. See the specimen as a specimen, nothing more.
-	@ja 理由を聞く研究員は長く続かない。標本は標本としてだけ見たまえ。
-	char_graves (blank): 이름은 손잡이 같은 거야. 한번 쥐여 주면, 그쪽에서 문을 열 수 있게 되지. #id:d1p3_040
-	@en A name is like a handle. Once you put it in its hand, it can open the door from its side.
-	@ja 名前は取っ手のようなものだ。一度握らせれば、向こう側から扉を開けられるようになる。
-	비유인지 사실인지 알 수 없는 말이었다. 소장은 설명을 덧붙이지 않았다. #id:d1p3_041
-	@en I couldn't tell whether he meant it as a metaphor or as fact. He offered no explanation.
-	@ja 比喩なのか事実なのか、わからない言葉だった。所長は説明を付け加えなかった。
+	@en Researchers who ask why never last. See the specimen as a specimen and nothing more.
+	@ja 理由を訊く研究員は長続きせん。標本は標本としてだけ見たまえ。
+	char_graves (blank): 이름은 손잡이 같은 거야. 한번 쥐여 주면, 그쪽에서도 문을 열 수 있게 되지. #id:d1p3_040
+	@en A name is like a handle. Put it in its hand once, and it can open the door from its side as well.
+	@ja 名前は取っ手のようなものだ。一度握らせれば、向こう側からも扉を開けられるようになる。
+	비유인지 사실인지 알 수 없는 말이었다. 소장은 설명하지 않았다. #id:d1p3_041
+	@en I couldn’t tell if he meant it as a figure of speech or as fact. He didn’t explain.
+	@ja 比喩なのか事実なのか、わからなかった。所長は説明しなかった。
 	set {suspicion} += 1
 - “알겠습니다. 규칙은 지키겠습니다.” #id:d1c004
-@en “Understood. I'll keep to the rules.”
+@en “Understood. I’ll keep to the rules.”
 @ja 「わかりました。規則は守ります」
-	char_graves: 좋아. 그 말을, 사흘 뒤에도 할 수 있기를 바라네. #id:d1o013
+	char_graves: 좋아. 사흘 뒤에도 그 말을 할 수 있기를 바라네. #id:d1o013
 	@en Good. I hope you can still say that in three days.
-	@ja よろしい。その言葉を、三日後にも言えることを願うよ。
+	@ja よろしい。三日後にも同じことが言えるよう願っているよ。
 	set {research} += 1
 char_graves (blank): 그리고 하나 더. 이건 규칙이 아니라 조언일세. #id:d1p3_042
-@en And one more thing. This isn't a rule. It's advice.
+@en And one more thing. This isn’t a rule. It’s advice.
 @ja それから、もうひとつ。これは規則ではなく助言だ。
 char_graves (displeased): 표본이 하는 말을 믿지 말게. 그것이 무슨 말을 하든. #id:d1p3_043
-@en Don't believe what the specimen tells you. Whatever it says.
+@en Don’t believe what the specimen tells you. Whatever it says.
 @ja 標本の言うことを信じるな。何を言われてもだ。
-믿지 말라는 말을, 소장은 날씨 이야기처럼 했다. #id:d1p3_130
-@en The director told me not to believe it the way someone mentions the weather.
-@ja 信じるなという言葉を、所長は天気の話のように口にした。
+소장은 그 말을 날씨 이야기하듯 가볍게 했다. #id:d1p3_130
+@en The director said it as lightly as if he were talking about the weather.
+@ja 所長はそれを、天気の話でもするように軽く口にした。
 char_warden: 덧붙여, 관찰 프로토콜을 안내합니다. #id:d1p3_044
 @en In addition, I will outline the observation protocol.
 @ja 補足として、観察プロトコルをご案内します。
@@ -221,111 +221,111 @@ char_warden: 모든 관찰은 여섯 대의 카메라로 녹화되며, 연구원
 @ja すべての観察は六台のカメラで録画され、研究員様の音声と生体信号もあわせて記録されます。
 “제 생체 신호까지요?” #id:d1p3_047
 @en “My vital signs too?”
-@ja 「私の生体信号まで、ですか？」
-char_graves (blank): 관찰하는 쪽도 관찰당하는 법이지. 여기서는 그게 공평한 거야. #id:d1p3_048
-@en The observer is observed as well. Here, that is what counts as fair.
-@ja 観察する側も観察される。ここではそれが公平というものだ。
-그가 처음으로 웃은 것 같았다. 입꼬리가 아니라, 눈가의 주름 하나만 움직였다. #id:d1p3_049
-@en For the first time he seemed to smile. Not with his mouth. Only one line at the corner of his eye moved.
-@ja 彼が初めて笑ったような気がした。口元ではなく、目尻の皺がひとつ動いただけだった。
+@ja 「私の生体信号まで？」
+char_graves (blank): 관찰하는 쪽도 관찰당하는 법이지. 여기선 그게 공평한 거라네. #id:d1p3_048
+@en The observer is observed as well. Down here, that is what passes for fair.
+@ja 観察する側も観察されるものだ。ここではそれが公平というものだよ。
+그가 처음으로 웃은 것 같았다. 입가는 그대로인 채 눈가의 주름 하나만 움직였다. #id:d1p3_049
+@en For the first time, he seemed to smile. His mouth didn’t move; only one line at the corner of his eye did.
+@ja 彼が初めて笑ったような気がした。口元はそのままで、目尻の皺がひとつ動いただけだった。
 leave --All-- [animation="fade out" length="0.4"]
-엘리베이터에는 층 버튼이 없었다. 출입 카드를 대자, 문이 저 혼자 닫혔다. #id:d1p3_050
-@en The lift had no floor buttons. When I touched my card to the reader, the doors closed on their own.
+엘리베이터에는 층 버튼이 없었다. 카드를 대자 문이 저절로 닫혔다. #id:d1p3_050
+@en The lift had no floor buttons. When I touched my card to the reader, the doors closed by themselves.
 @ja エレベーターには階数ボタンがなかった。カードをかざすと、扉がひとりでに閉まった。
-숫자가 줄어들었다. 1, B1. 그리고 B2 앞에서, 한 번 멈칫했다. #id:d1p3_051
-@en The numbers counted down. 1, B1. And just before B2, it hesitated for the briefest moment.
-@ja 数字が減っていく。1、B1。そしてB2の手前で、ほんの一瞬ためらった。
-“WARDEN. 전임자는 왜 그만뒀어요? 당신은 다 기록했다면서요.” #id:d1p3_113
-@en “WARDEN. Why did my predecessor quit? You said you record everything.”
-@ja 「WARDEN。前任者はどうして辞めたんですか？すべて記録しているんでしょう？」
-char_warden: 해당 기간의 관찰 기록은, 소장 권한으로 봉인되어 있습니다. #id:d1p3_114
-@en The observation records for that period are sealed under the director's authority.
+숫자가 1에서 B1으로 내려가다가, B2 앞에서 한 번 멈칫했다. #id:d1p3_051
+@en The numbers went from 1 to B1, and just before B2, it hesitated.
+@ja 数字が1からB1へと下がり、B2の手前で一度ためらった。
+“WARDEN, 전임자는 왜 그만둔 거예요? 전부 기록한다면서요.” #id:d1p3_113
+@en “WARDEN, why did my predecessor quit? You said you record everything.”
+@ja 「WARDEN、前任者はどうして辞めたんですか？全部記録してるんですよね」
+char_warden: 해당 기간의 관찰 기록은 소장 권한으로 봉인되어 있습니다. #id:d1p3_114
+@en The observation records for that period are sealed under the director’s authority.
 @ja 該当期間の観察記録は、所長の権限で封印されています。
 char_warden: 공개 가능한 정보는 한 가지입니다. 사흘째 새벽 2시 14분, 전임자는 관찰실에 출입했습니다. #id:d1p3_115
 @en There is one piece of information I may disclose. At 2:14 a.m. on the third night, your predecessor entered the observation room.
 @ja 開示できる情報はひとつです。三日目の午前2時14分、前任者は観察室に入室しました。
-“밤에는 들어가면 안 된다고…” #id:d1p3_116
-@en “But you're not allowed in at night…”
-@ja 「夜は入ってはいけないって……」
+“밤에는 들어가면 안 된다면서요…” #id:d1p3_116
+@en “But you’re not allowed in at night…”
+@ja 「夜は入っちゃいけないって……」
 char_warden: 네. 그래서 규칙이 되었습니다. #id:d1p3_117
-@en Yes. That is why it became a rule.
-@ja はい。ですから、規則になりました。
+@en Correct. That is why it became a rule.
+@ja はい。それゆえ、規則となりました。
 환기구에서 찬 바람이 한 줄기 내려왔다. #id:d1p3_118
 @en A thread of cold air came down from the vent.
 @ja 換気口から、冷たい風がひと筋降りてきた。
 char_warden: 도착 전에, 표본 7호에 관한 기본 정보를 전달합니다. #id:d1p3_052
 @en Before we arrive, I will relay the basic information on Specimen No. 7.
 @ja 到着前に、標本七号に関する基本情報をお伝えします。
-char_warden: 체온은 평균 34.8도. 맥박은 분당 40회 전후. 지난 석 달간, 수면 기록은 없습니다. #id:d1p3_053
-@en Average body temperature: 34.8 degrees. Pulse: around forty per minute. No sleep has been recorded in the past three months.
-@ja 平均体温、34.8度。脈拍、毎分四十回前後。この三か月間、睡眠の記録はありません。
-“한 번도 자지 않았다고요?” #id:d1p3_054
-@en “It hasn't slept even once?”
-@ja 「一度も眠っていない、ということですか？」
-char_warden: 눈을 감은 적은 있습니다. 다만 뇌파는, 한 번도 수면 상태로 내려가지 않았습니다. #id:d1p3_055
-@en It has closed its eyes. But its brainwaves have never once dropped into a sleep state.
-@ja 目を閉じたことはあります。ただ、脳波が睡眠状態に下がったことは、一度もありません。
+char_warden: 체온은 평균 34.8도. 맥박은 분당 40회 전후. 지난 석 달간 수면 기록은 없습니다. #id:d1p3_053
+@en Average body temperature: 34.8 degrees. Pulse: around forty per minute. No sleep recorded in the past three months.
+@ja 平均体温、34.8度。脈拍、毎分四十回前後。過去三か月間、睡眠の記録はありません。
+“한 번도 안 잤다고요?” #id:d1p3_054
+@en “It hasn’t slept at all?”
+@ja 「一度も眠ってないってことですか？」
+char_warden: 눈을 감은 적은 있습니다. 다만 뇌파가 수면 상태로 내려간 적은 없습니다. #id:d1p3_055
+@en It has closed its eyes. Its brainwaves, however, have never dropped into a sleep state.
+@ja 目を閉じたことはあります。ただし、脳波が睡眠状態に下がったことはありません。
 char_warden: 그리고 오늘 오전 6시 정각부터, 표본은 같은 자세로 관찰실 문 쪽을 향해 앉아 있습니다. #id:d1p3_056
-@en And since six o'clock sharp this morning, the specimen has been sitting in the same position, facing the observation room door.
+@en And since six o’clock sharp this morning, the specimen has been sitting in the same position, facing the observation room door.
 @ja それから本日午前6時ちょうどより、標本は同じ姿勢のまま、観察室の扉のほうを向いて座っています。
-“6시 정각이면… 제가 눈을 뜬 시간이네요.” #id:d1p3_057
-@en “Six sharp… That's when I woke up.”
-@ja 「6時ちょうどって……私が目を覚ました時間です」
-char_warden: 확인했습니다. 연관성은, 현재 데이터로는 판단할 수 없습니다. #id:d1p3_058
+“6시 정각이면… 제가 일어난 시간인데요.” #id:d1p3_057
+@en “Six sharp… that’s when I woke up.”
+@ja 「6時ちょうどって……私が起きた時間なんですけど」
+char_warden: 확인했습니다. 연관성은 현재 데이터로는 판단할 수 없습니다. #id:d1p3_058
 @en Noted. Correlation cannot be determined from current data.
 @ja 確認しました。関連性は、現在のデータでは判断できません。
-6시 정각. 나는 출입 카드를 내려다보았다. #id:d1p3_059
-@en Six o’clock exactly. I looked down at my access card.
-@ja 六時ちょうど。私は入館カードを見下ろした。
+나는 말없이 손에 쥔 출입 카드를 내려다보았다. #id:d1p3_059
+@en Without a word, I looked down at the access card in my hand.
+@ja 私は黙って、手の中の入館カードを見下ろした。
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
-엘리베이터가 지하 2층에 멈추자 공기가 차가워졌다. 벽을 따라 수조가 늘어서 있었고, 그 안에서 이름 모를 것들이 웅크리고 있었다. #id:d1o014
-@en The air turned cold as the lift stopped at B2. Tanks lined the walls, and inside them nameless things lay curled.
-@ja エレベーターが地下二階で止まると、空気が冷たくなった。壁に沿って水槽が並び、その中で名も知らぬものたちがうずくまっていた。
-하얀 복도였다. 수조마다 푸른 조명이 깔려 있었고, 물속의 것들은 조명이 닿지 않는 쪽으로만 몸을 돌리고 있었다. #id:d1p3_060
-@en A white corridor. Every tank was lit from below in blue, and the things inside kept their bodies turned toward wherever the light didn't reach.
-@ja 白い廊下だった。どの水槽にも底から青い照明が当てられ、水の中のものたちは、光の届かない側へと身を向けていた。
-접힌 날개. 비늘 대신 털이 난 물고기. 사람의 손가락을 닮은 무언가. 수조 앞의 명판에는 번호만 적혀 있었다. #id:d1p3_061
-@en Folded wings. A fish with fur instead of scales. Something that looked like a human finger. The plates on the tanks bore only numbers.
-@ja 畳まれた翼。鱗の代わりに毛の生えた魚。人の指に似た何か。水槽の銘板には、番号しか書かれていなかった。
-1호, 2호, 3호… 6호. 그다음 명판은 수조가 아니라, 복도 끝의 두꺼운 문에 붙어 있었다. #id:d1p3_062
-@en No. 1, No. 2, No. 3… No. 6. The next plate wasn't on a tank. It was fixed to the heavy door at the end of the corridor.
+엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 벽을 따라 늘어선 수조 속에서 이름 모를 것들이 웅크리고 있었다. #id:d1o014
+@en The air turned cold as the lift stopped at B2. Tanks lined the walls, and in them, nameless things lay curled.
+@ja エレベーターが地下二階で止まると、空気がひやりとした。壁沿いに並ぶ水槽の中で、名も知らぬものたちがうずくまっていた。
+하얀 복도였다. 수조마다 바닥에서 푸른 조명이 올라오는데, 물속의 것들은 하나같이 빛이 닿지 않는 쪽으로 몸을 돌리고 있었다. #id:d1p3_060
+@en A white corridor. Blue light rose from the base of every tank, and every one of the things inside had turned its body toward wherever the light didn’t reach.
+@ja 白い廊下だった。どの水槽も底から青い光に照らされているのに、水の中のものたちは揃って、光の届かない側へ身を向けていた。
+접힌 날개, 비늘 대신 털이 난 물고기, 사람 손가락을 닮은 무언가. 수조 앞 명판에는 번호만 적혀 있었다. #id:d1p3_061
+@en Folded wings. A fish with fur instead of scales. Something that looked like a human finger. The plates on the tanks gave only numbers.
+@ja 畳まれた翼、鱗の代わりに毛の生えた魚、人の指に似た何か。水槽の銘板には番号しか書かれていなかった。
+1호, 2호, 3호… 6호. 그다음 명판은 수조가 아니라 복도 끝 두꺼운 문에 붙어 있었다. #id:d1p3_062
+@en No. 1, No. 2, No. 3… No. 6. The next plate wasn’t on a tank. It was fixed to the heavy door at the end of the corridor.
 @ja 一号、二号、三号……六号。その次の銘板は水槽ではなく、廊下の突き当たりの分厚い扉に掛かっていた。
-6호 수조 앞을 지날 때, 물속의 것이 처음으로 몸을 돌렸다. 빛 쪽으로. 내 쪽으로. #id:d1p3_119
+6호 수조 앞을 지날 때, 물속의 것이 처음으로 몸을 돌렸다. 빛 쪽으로, 내 쪽으로. #id:d1p3_119
 @en As I passed the No. 6 tank, the thing inside turned for the first time. Toward the light. Toward me.
-@ja 六号の水槽の前を通ったとき、水の中のものが初めて身を翻した。光のほうへ。私のほうへ。
-아니, 나를 본 게 아니었다. 그것은 내 어깨 너머, 복도 끝의 문을 보고 있었다. #id:d1p3_120
-@en No, it wasn't looking at me. It was looking past my shoulder, at the door at the end of the corridor.
-@ja いや、私を見たのではなかった。それは私の肩越しに、廊下の突き当たりの扉を見ていた。
-char_warden: 1호부터 6호까지의 표본은, 석 달 전부터 활동량이 크게 줄었습니다. #id:d1p3_121
+@ja 六号の水槽の前を通ったとき、水の中のものが初めて身を翻した。光のほうへ、私のほうへ。
+아니, 나를 보는 게 아니었다. 그것은 내 어깨 너머로 복도 끝의 문을 보고 있었다. #id:d1p3_120
+@en No. It wasn’t looking at me. It was looking past my shoulder, at the door at the end of the corridor.
+@ja いや、私を見ていたのではなかった。それは私の肩越しに、廊下の突き当たりの扉を見ていた。
+char_warden: 1호부터 6호까지의 표본은 석 달 전부터 활동량이 크게 줄었습니다. #id:d1p3_121
 @en Specimens No. 1 through No. 6 have shown a sharp drop in activity over the past three months.
 @ja 一号から六号までの標本は、三か月前から活動量が大きく減少しています。
 char_warden: 7호가 입소한 날부터입니다. 원인은 특정되지 않았습니다. #id:d1p3_122
 @en Since the day No. 7 was admitted. The cause has not been identified.
 @ja 七号が入所した日からです。原因は特定されていません。
-“겁을 먹은 건가요?” #id:d1p3_123
+“겁먹은 건가요?” #id:d1p3_123
 @en “Are they frightened?”
-@ja 「怯えているんでしょうか？」
+@ja 「怯えてるんでしょうか？」
 char_warden: 저는 공포를 측정하지 못합니다. 다만, 동물이 몸을 숨길 곳을 찾을 때의 패턴과 일치합니다. #id:d1p3_124
-@en I cannot measure fear. However, it matches the pattern of animals seeking a place to hide.
+@en I cannot measure fear. However, it matches the pattern of animals looking for somewhere to hide.
 @ja 私は恐怖を測定できません。ただ、動物が身を隠す場所を探すときのパターンと一致します。
-수조 속의 것은 다시 어둠 쪽으로 몸을 말았다. 나는 그 앞을, 조금 빠른 걸음으로 지나갔다. #id:d1p3_125
-@en The thing in the tank curled back toward the dark. I walked past it a little faster.
-@ja 水槽の中のものは、また暗がりのほうへ身を丸めた。私はその前を、少し早足で通り過ぎた。
+수조 속의 것이 다시 어둠 쪽으로 몸을 말았다. 나는 걸음을 조금 서둘러 그 앞을 지나갔다. #id:d1p3_125
+@en The thing in the tank curled back toward the dark. I quickened my step a little as I passed.
+@ja 水槽の中のものが、また暗がりのほうへ身を丸めた。私は少し足を速めて、その前を通り過ぎた。
 [i]CELL 07[/i]. #id:d1p3_063
 @en [i]CELL 07[/i].
 @ja [i]CELL 07[/i]。
-char_warden: 이 앞부터는 연구원님 혼자 들어가셔야 합니다. 저는 안에서도 계속 지켜보겠습니다. #id:d1p3_064
+char_warden: 여기서부터는 혼자 들어가셔야 합니다. 안에서도 계속 지켜보겠습니다. #id:d1p3_064
 @en From here, you go in alone. I will be watching inside as well.
-@ja ここから先は、研究員様おひとりでお入りください。私は中でも見守り続けます。
-문 앞에 서자, 어디선가 희미한 소리가 들린 것 같았다. #id:d1p3_065
-@en Standing at the door, I thought I heard a very faint sound from somewhere.
-@ja 扉の前に立つと、どこかでごくかすかな音が聞こえた気がした。
-선율이었다. 오르골 같은. 석 달 전 밤마다 항구에서 들려오던, 그리고 언제나 여섯 번째 음 다음에서 막히던 그 노래. #id:d1p3_066
-@en A melody. Like a music box. The song that had drifted in from the harbour every night three months ago, the one that always broke off after the sixth note.
-@ja 旋律だった。オルゴールのような。三か月前、毎晩港から聞こえていた、そしていつも六つ目の音のあとで途切れてしまう、あの歌。
-귀를 기울이자 소리는 사라졌다. 남은 건 공조기의 낮은 숨소리뿐이었다. #id:d1p3_067
-@en When I strained to listen, it was gone. Only the low breathing of the air vents remained.
-@ja 耳を澄ますと、音は消えた。残ったのは空調の低い息遣いだけだった。
-나는 카드를 리더기에 댔다. 붉은 불이, 초록으로 바뀌었다. #id:d1p3_068
-@en I touched my card to the reader. The red light turned green.
-@ja 私はカードをリーダーにかざした。赤いランプが、緑に変わった。
+@ja ここから先は、おひとりでお入りください。中でも引き続き見守ります。
+문 앞에 서자 어디선가 희미한 소리가 들려온 것 같았다. #id:d1p3_065
+@en Standing at the door, I thought I caught a faint sound from somewhere.
+@ja 扉の前に立つと、どこかからかすかな音が聞こえた気がした。
+오르골 같은 선율이었다. 석 달 전 밤마다 항구에서 흘러오다가, 언제나 여섯 번째 음 다음에서 끊기던 그 노래. #id:d1p3_066
+@en A melody, like a music box. The song that had drifted in from the harbour every night three months ago, and always broke off after the sixth note.
+@ja オルゴールのような旋律だった。三か月前、毎晩港から流れてきては、いつも六つ目の音のあとで途切れていた、あの歌。
+귀를 기울이자 소리는 사라지고 공조기의 낮은 숨소리만 남았다. #id:d1p3_067
+@en When I strained to listen, it was gone, and only the low breathing of the air vents remained.
+@ja 耳を澄ますと音は消え、空調の低い息遣いだけが残った。
+카드를 리더기에 대자 붉은 불이 초록으로 바뀌었다. #id:d1p3_068
+@en I touched my card to the reader, and the red light turned green.
+@ja カードをリーダーにかざすと、赤いランプが緑に変わった。
