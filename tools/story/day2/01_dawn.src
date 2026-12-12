@@ -1,0 +1,265 @@
+# Day 2 — 이름. Source of truth for Korean; generated from story/day2/*.src.
+# Parts: 01 dawn in 707 → 02 morning at the glass → 03 the comb → 04 questions →
+# 05 Graves and the consent form → 06 the WARDEN log → 07 Seth's music box → 08 night.
+set {asked} = 0
+set {q2.name} = 0
+set {q2.note} = 0
+set {q2.six} = 0
+set {q2.pred} = 0
+set {q2.pen} = 0
+set {q2.why} = 0
+set {d2.lens} = 1
+set {d2.comb} = 0
+set {d2.signed} = 0
+set {d2.box} = 0
+[background arg="" fade="0.0"]
+do Stage.nvl(true)
+[wait time="0.6"]
+사각, 사각. #id:d2p1_001
+@en Scratch, scratch.
+@ja カリ、カリ。
+어둠 속에서 펜이 종이를 긁는다. 연필이 아니다. 어제까지와는 다른 소리. #id:d2p1_002
+@en In the dark, a pen scratches at paper. Not a pencil. A different sound from yesterday's.
+@ja 暗闇の中で、ペンが紙を引っ掻く。鉛筆ではない。昨日までとは違う音。
+[i]2XXX년 10월 4일. 비.[/i] #id:d2p1_003
+@en [i]October 4th, 2XXX. Rain.[/i]
+@ja [i]2XXX年10月4日。雨。[/i]
+[i]4,384일째. 네 시 이 분.[/i] #id:d2p1_004
+@en [i]Day 4,384. Two minutes past four.[/i]
+@ja [i]4,384日目。四時二分。[/i]
+[i]{mc_she}(이)가 서랍을 당겼다. 잠겨 있었다. 열쇠는 {mc_his} 손안에 있다.[/i] #id:d2p1_005
+@en [i]{mc_She} pulled at the drawer. It was locked. The key is in {mc_his} hand.[/i]
+@ja [i]{mc_she}が引き出しを引いた。鍵はかかっていた。鍵は{mc_she}の手の中にある。[/i]
+[i]다행이다. 그걸로 {mc_she}(이)가 잠들 수 있다면, 열쇠는 하나뿐이어도 좋다.[/i] #id:d2p1_006
+@en [i]Good. If that lets {mc_her} sleep, one key is enough.[/i]
+@ja [i]よかった。それで{mc_she}が眠れるのなら、鍵はひとつきりでいい。[/i]
+[i]나에게는, 열쇠가 필요 없으니까.[/i] #id:d2p1_007
+@en [i]I have no need of a key.[/i]
+@ja [i]僕には、鍵など要らないのだから。[/i]
+사각. 펜이 멈춘다. 끝이 조금 눌린 펜이. #id:d2p1_008
+@en Scratch. The pen stops. A pen with a slightly dented end.
+@ja カリ。ペンが止まる。端が少しへこんだペンが。
+do ScreenFX.glitch(0.5, 0.4)
+do Stage.nvl_page()
+do Stage.nvl(false)
+do Stage.day_card(2)
+[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+잠은 오지 않았다. #id:d2p1_009
+@en Sleep did not come.
+@ja 眠りは来なかった。
+빗소리가 창을 두드렸다. 손목 단말기의 메시지는 그대로 떠 있었다. [i]열쇠는 하나뿐이지요.[/i] #id:d2p1_010
+@en Rain tapped at the window. The message on my wrist terminal was still there. [i]There’s only one key, isn’t there.[/i]
+@ja 雨音が窓を叩いていた。手首の端末のメッセージは、そのまま残っていた。[i]鍵はひとつきりでしょう。[/i]
+나는 불을 켰다. 그리고 방을 처음부터 다시 보았다. #id:d2p1_011
+@en I turned on the light. Then I looked at the room again, from the beginning.
+@ja 私は明かりを点けた。そして部屋を、最初から見直した。
+현관. 신발장. 벽 한쪽의 부엌. 책상과 서랍. 침대. 회청색 커튼. 이사 온 지 닷새째인 방에는, 숨길 곳이 별로 없었다. #id:d2p1_012
+@en The entrance. The shoe rack. The kitchen along one wall. The desk and its drawer. The bed. The blue-grey curtains. A room I had lived in for five days did not have many places to hide anything.
+@ja 玄関。靴箱。壁際の台所。机と引き出し。ベッド。青灰色のカーテン。越してきて五日目の部屋に、隠れられる場所はあまりなかった。
+창틀을 손끝으로 훑었다. 커튼 봉 위를 더듬었다. 콘센트 덮개를 하나씩 열어 보았다. 아무것도 없었다. #id:d2p1_013
+@en I ran my fingertips along the window frame. Felt along the top of the curtain rail. Opened the socket covers one by one. Nothing.
+@ja 窓枠を指先でなぞった。カーテンレールの上を探った。コンセントのカバーをひとつずつ開けた。何もなかった。
+책상 의자에 올라섰을 때였다. #id:d2p1_014
+@en It was when I stood on the desk chair.
+@ja 机の椅子に乗ったときだった。
+천장 한가운데, 손바닥만 한 흰 단말이 붙어 있었다. 연기 감지기라고 생각하고 한 번도 올려다본 적 없는 것. #id:d2p1_015
+@en In the middle of the ceiling, a white unit the size of a palm. I had taken it for a smoke detector and never once looked up at it.
+@ja 天井の真ん中に、手のひらほどの白い端末が取り付けられていた。煙感知器だと思って、一度も見上げたことのなかったもの。
+표면에 작은 글씨가 찍혀 있었다. 애쉬포드 생명과학연구소 · 사택 관리 단말 · 707. #id:d2p1_016
+@en Small letters were printed on its face. Ashford Institute of Life Sciences · Housing Management Unit · 707.
+@ja 表面に小さな文字が刻まれていた。アシュフォード生命科学研究所・社宅管理端末・707。
+그 옆에, 바늘로 찌른 것만 한 구멍이 하나. #id:d2p1_017
+@en Beside them, a hole no bigger than a pinprick.
+@ja その横に、針で突いたほどの穴がひとつ。
+구멍 옆의 작은 등이 초록색으로 한 번 깜박였다. 나는 숫자를 셌다. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱. #id:d2p1_018
+@en The tiny light beside the hole blinked green, once. I counted. One, two, three, four, five, six, seven.
+@ja 穴の横の小さな灯りが、緑色に一度瞬いた。私は数を数えた。ひとつ、ふたつ、みっつ、よっつ、いつつ、むっつ、ななつ。
+다시 깜박였다. #id:d2p1_019
+@en It blinked again.
+@ja また瞬いた。
+일곱을 셀 때마다, 어김없이. 렌즈는 정확히 책상을 내려다보고 있었다. #id:d2p1_020
+@en Steadily, on every seventh count. The lens was looking straight down at the desk.
+@ja 七つ目の数に合わせて、規則正しく。レンズは、真っ直ぐ机を見下ろしていた。
+어젯밤 나는 저 책상에서 스탠드를 켜고, 공책을 펼쳤다. 한 줄씩 적고, 서랍에 넣고, 잠갔다. #id:d2p1_021
+@en Last night I had switched on the lamp at that desk and opened the notebook. Written it line by line, put it in the drawer and locked it.
+@ja 昨夜、私はあの机でスタンドを点け、ノートを開いた。一行ずつ書き、引き出しにしまい、鍵をかけた。
+- 반창고로 렌즈를 가린다 #id:d2p1_c01
+@en Cover the lens with a plaster
+@ja 絆創膏でレンズを塞ぐ
+	set {d2.lens} = 0
+	set {suspicion} += 1
+	서랍에서 반창고를 꺼내, 두 겹으로 구멍 위에 붙였다. 초록 불빛은 반창고 너머에서 희미하게 비쳤다. #id:d2p1_022
+	@en I took a plaster from the drawer and stuck it over the hole, two layers thick. The green light still showed faintly through it.
+	@ja 引き出しから絆創膏を出し、二重にして穴の上に貼った。緑の光は、絆創膏越しにかすかに透けていた。
+	일곱을 세었다. 깜박임은 멈추지 않았다. 다만 이제는, 보이지 않을 뿐이었다. #id:d2p1_023
+	@en I counted to seven. The blinking did not stop. It simply could no longer be seen.
+	@ja 七つ数えた。瞬きは止まらなかった。ただ、もう見えなくなっただけだった。
+- 그대로 둔다 #id:d2p1_c02
+@en Leave it
+@ja そのままにする
+	set {d2.lens} = 1
+	나는 의자에서 내려왔다. 렌즈는 그 자리에 있었다. 어젯밤에도, 그 전날 밤에도, 그 자리에 있었을 것이다. #id:d2p1_024
+	@en I climbed down from the chair. The lens stayed where it was. It would have been there last night, and the night before.
+	@ja 私は椅子から降りた。レンズはそこにあった。昨夜も、その前の夜も、そこにあったのだろう。
+	책상 위의 스탠드를 끄자, 방 안에서 깜박이는 것은 그것 하나만 남았다. #id:d2p1_025
+	@en When I switched off the desk lamp, it was the only thing in the room still blinking.
+	@ja 机のスタンドを消すと、部屋の中で瞬いているのはそれひとつだけになった。
+- WARDEN에게 묻는다 #id:d2p1_c03
+@en Ask WARDEN
+@ja WARDENに訊く
+	set {d2.lens} = 2
+	set {research} += 1
+	손목 단말기를 들어 올렸다. 연구소 바깥에서도, 이 방은 연구소의 건물이었다. #id:d2p1_026
+	@en I raised my wrist terminal. Even outside the institute, this room was one of the institute's buildings.
+	@ja 手首の端末を持ち上げた。研究所の外でも、この部屋は研究所の建物だった。
+	“WARDEN. 707호 천장의 단말, 뭐 하는 거야?” #id:d2p1_027
+	@en “WARDEN. The unit on the ceiling of 707. What does it do?”
+	@ja 「WARDEN。707号室の天井の端末、何をしてるの？」
+	char_warden: 사택 관리 단말은 화재 및 환경 감지용입니다. 온도, 습도, 연기, 조도, 움직임. #id:d2p1_028
+	@en The housing management unit is for fire and environmental detection. Temperature, humidity, smoke, light level, movement.
+	@ja 社宅管理端末は、火災および環境の検知用です。温度、湿度、煙、照度、動作。
+	char_warden: 영상 저장 기능은 없습니다. #id:d2p1_029
+	@en It has no video storage function.
+	@ja 映像の保存機能はありません。
+	저장 기능이 없다. 보는 기능이 없다고는, 말하지 않았다. #id:d2p1_030
+	@en No storage function. It had not said there was no function for watching.
+	@ja 保存機能はない。見る機能がないとは、言わなかった。
+	“그럼, 누가 볼 수 있어?” #id:d2p1_031
+	@en “Then who can see it?”
+	@ja 「じゃあ、誰が見られるの？」
+	char_warden: 해당 질문에 대한 답변은, 담당 연구원님의 권한 밖입니다. #id:d2p1_032
+	@en The answer to that question is outside your clearance as the assigned researcher.
+	@ja その質問への回答は、担当研究員の権限外です。
+	초록 불빛이 깜박였다. 일곱에 한 번. #id:d2p1_033
+	@en The green light blinked. On the seventh count.
+	@ja 緑の光が瞬いた。七つ目の数に合わせて。
+불을 끄고 다시 누웠다. 천장을 보지 않으려고, 벽 쪽으로 몸을 돌렸다. #id:d2p1_034
+@en I turned off the light and lay down again. I turned towards the wall so as not to look at the ceiling.
+@ja 明かりを消して、また横になった。天井を見ないように、壁のほうへ体を向けた。
+빗소리를 세다가, 어느 순간 숫자를 잃어버렸다. #id:d2p1_035
+@en I counted the rain until, at some point, I lost the count.
+@ja 雨音を数えているうちに、いつの間にか数を見失った。
+[background arg="" fade="0.6" wait="true"]
+[wait time="0.8"]
+[background arg="res://assets/bg/bg_lodging.webp" fade="1.0" wait="true"]
+손목 단말기가 떨렸다. 여섯 시 삼십 분. #id:d2p1_036
+@en My wrist terminal buzzed. Six thirty.
+@ja 手首の端末が震えた。六時三十分。
+알람이 아니었다. 알람은 여섯 시에 맞춰 두었고, 나는 그 알람을 듣지 못했다. #id:d2p1_037
+@en It wasn’t the alarm. The alarm was set for six, and I hadn’t heard it.
+@ja アラームではなかった。アラームは六時に合わせてあって、私はそれを聞いていなかった。
+[i]B2-07: 좋은 아침입니다, {mc_ad}. 비는 여덟 시에 그칩니다.[/i] #id:d2p1_038
+@en [i]B2-07: Good morning, {mc_ad}. The rain will stop at eight.[/i]
+@ja [i]B2-07：おはようございます、{mc_ad}。雨は八時に止みます。[/i]
+[i]B2-07: 우산은 신발장 위 두 번째 칸에 있습니다.[/i] #id:d2p1_039
+@en [i]B2-07: Your umbrella is on the second shelf above the shoe rack.[/i]
+@ja [i]B2-07：傘は靴箱の上の、二段目にあります。[/i]
+신발장 위 두 번째 칸. 이사 온 날, 상자에서 꺼내 아무렇게나 올려 둔 자리였다. #id:d2p1_040
+@en The second shelf above the shoe rack. Where I had shoved it, any old how, the day I unpacked.
+@ja 靴箱の上の二段目。越してきた日、箱から出して適当に置いた場所だった。
+나는 그 사실을, 아무에게도 말한 적이 없었다. #id:d2p1_041
+@en I had never told anyone that.
+@ja そのことを、私は誰にも話したことがなかった。
+if {d2.lens} == 0:
+	천장을 올려다보았다. 반창고는 그대로 붙어 있었다. 그 너머에서 초록빛이, 일곱 번째마다. #id:d2p1_042
+	@en I looked up at the ceiling. The plaster was still in place. Beyond it, the green light, on every seventh count.
+	@ja 天井を見上げた。絆創膏はそのまま貼られていた。その向こうで緑の光が、七つ目ごとに。
+	그는 우산 자리를, 내가 렌즈를 가리기 훨씬 전부터 알고 있었을 것이다. #id:d2p1_043
+	@en He would have known where the umbrella was long before I covered the lens.
+	@ja 傘の場所は、レンズを塞ぐよりずっと前から知っていたのだろう。
+토스트는 굽지 않았다. 식은 물 한 컵을 마시고, 코트를 입었다. #id:d2p1_044
+@en I didn’t make toast. I drank a glass of cold water and put on my coat.
+@ja トーストは焼かなかった。冷たい水を一杯飲み、コートを着た。
+머리핀을 꽂았다. 은빛 물방울 뒤의 일곱 줄 긁힌 자국이, 엄지 끝에 걸렸다. #id:d2p1_045
+@en I put in the hairpin. The seven scratched strokes on the back of the silver teardrop caught on the tip of my thumb.
+@ja 髪留めを挿した。銀の雫の裏の七本の引っ掻き傷が、親指の先に引っかかった。
+우산은, 신발장 위 두 번째 칸에 있었다. #id:d2p1_046
+@en The umbrella was on the second shelf above the shoe rack.
+@ja 傘は、靴箱の上の二段目にあった。
+[background arg="" fade="0.8" wait="true"]
+복도로 나서자 708호 문이 열렸다. 메이 아주머니가 장바구니와 우산을 들고 서 있었다. #id:d2p1_047
+@en When I stepped into the corridor, the door of 708 opened. Mrs May stood there with a shopping bag and an umbrella.
+@ja 廊下に出ると、708号室の扉が開いた。メイおばさんが、買い物袋と傘を手に立っていた。
+“일요일에도 나가요? 연구소는 쉬는 날도 없나.” #id:d2p1_048
+@en “Out on a Sunday as well? Doesn’t that institute ever close?”
+@ja 「日曜日も出かけるの？　あの研究所には休みもないのかしら」
+“지하는, 매일 봐야 하는 곳이라서요.” #id:d2p1_049
+@en “The basement is somewhere that has to be watched every day.”
+@ja 「地下は、毎日見ていないといけない場所なので」
+아주머니는 내 얼굴을 한참 들여다보았다. 간호사였던 사람의 눈으로. #id:d2p1_050
+@en She studied my face for a long moment. With a nurse’s eyes.
+@ja おばさんは、私の顔をしばらく覗き込んだ。看護師だった人の目で。
+“눈 밑이 까매. 잠 못 잤지?” #id:d2p1_051
+@en “It’s dark under your eyes. You didn’t sleep, did you?”
+@ja 「目の下が黒いわよ。眠れなかったんでしょう」
+- “방에 뭐가 있는 것 같아서요.” #id:d2p1_c04
+@en “I think there’s something in my room.”
+@ja 「部屋に、何かいる気がして」
+	“뭐가? 쥐?” 아주머니가 눈을 둥글게 떴다. “관리실에 말해. 이 건물은 다 연구소 거라, 부르면 바로 와.” #id:d2p1_052
+	@en “Something? Mice?” Her eyes went round. “Tell the management office. This whole building belongs to the institute; they come straight away if you call.”
+	@ja 「何が？　ネズミ？」おばさんは目を丸くした。「管理室に言いなさい。この建物は全部研究所のものだから、呼べばすぐ来るわよ」
+	연구소 것. 부르지 않아도, 이미 와 있었다. #id:d2p1_053
+	@en The institute’s. It was already here, without being called.
+	@ja 研究所のもの。呼ばなくても、もう来ていた。
+- “빗소리 때문에요.” #id:d2p1_c05
+@en “It was the rain.”
+@ja 「雨の音のせいです」
+	“비는 여덟 시면 그친대. 라디오에서 그러더라.” #id:d2p1_054
+	@en “They say it’ll stop by eight. It said so on the radio.”
+	@ja 「雨は八時には止むって。ラジオで言ってたわよ」
+	같은 시각이었다. 라디오와, B2-07이. #id:d2p1_055
+	@en The same hour. The radio, and B2-07.
+	@ja 同じ時刻だった。ラジオと、B2-07が。
+아주머니는 장바구니에서 귤 두 개를 꺼내 내 코트 주머니에 하나씩 넣었다. #id:d2p1_056
+@en She took two tangerines from her shopping bag and put one in each of my coat pockets.
+@ja おばさんは買い物袋からみかんを二つ取り出して、私のコートのポケットにひとつずつ入れた。
+“점심은 꼭 먹고. 지하에 있으면 해가 떴는지도 모르잖아.” #id:d2p1_057
+@en “Make sure you eat lunch. Down there you can’t even tell whether the sun’s up.”
+@ja 「お昼はちゃんと食べるのよ。地下にいたら、日が出てるかどうかもわからないでしょう」
+[background arg="" fade="0.6" wait="true"]
+트램은 젖은 선로 위를 천천히 달렸다. 일요일 아침의 3번 선에는, 나 말고 두 사람이 타고 있었다. #id:d2p1_058
+@en The tram ran slowly along the wet rails. On the Sunday-morning No. 3 line there were two people besides me.
+@ja トラムは濡れた線路の上をゆっくりと走った。日曜の朝の三番線には、私のほかに二人が乗っていた。
+청소 작업복을 입은 남자, 그리고 열에 들떠 잠든 아이를 담요로 감싼 할머니. #id:d2p1_059
+@en A man in cleaner’s overalls, and an old woman holding a child wrapped in a blanket, asleep and flushed with fever.
+@ja 清掃の作業着を着た男と、熱に浮かされて眠る子どもを毛布にくるんだ老婆。
+아이는 흥얼거리고 있었다. 여섯 음이 올라가고, 처음으로 돌아가는 노래. #id:d2p1_060
+@en The child was humming. A song of six rising notes that went back to the start.
+@ja 子どもは鼻歌を歌っていた。六つの音が上がり、また最初に戻る歌。
+여섯 번째 음 다음에서, 내 입술이 저절로 움직였다. 소리는 나오지 않았다. #id:d2p1_061
+@en After the sixth note, my lips moved, very slightly. No sound came out.
+@ja 六つ目の音のあとで、私の唇がほんのわずかに動いた。声は出なかった。
+창밖의 시계탑이 여덟 시를 쳤다. 빗줄기가 가늘어지더니, 마지막 종소리와 함께 멎었다. #id:d2p1_062
+@en Outside the window, the clock tower struck eight. The rain thinned, and stopped with the last chime.
+@ja 窓の外の時計塔が八時を打った。雨脚が細くなり、最後の鐘の音とともに止んだ。
+[background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
+일요일의 로비는 비어 있었다. 젖은 우산 자국만 바닥에 줄지어 마르고 있었다. #id:d2p1_063
+@en On Sunday the lobby was empty. Only the prints of wet umbrellas, drying in a row across the floor.
+@ja 日曜のロビーは空っぽだった。濡れた傘の跡だけが、床に列をなして乾きかけていた。
+정문 앞의 부모들은 오늘도 와 있었다. 어제보다 몇 명 더. 그들이 든 사진 속의 아이들도. #id:d2p1_064
+@en The parents were at the main gate again today. A few more than yesterday. And so were the children in the photographs.
+@ja 正門前の親たちは、今日も来ていた。昨日より何人か多かった。写真の中の子どもたちも。
+엘리베이터에 출입 카드를 대자, 문이 저 혼자 닫혔다. #id:d2p1_065
+@en I touched my access card to the lift, and the doors closed on their own.
+@ja エレベーターに入館証をかざすと、扉がひとりでに閉まった。
+char_warden: 좋은 아침입니다, 연구원님. B2 관찰 병동, 2일 차 관찰을 시작합니다. #id:d2p1_066
+@en Good morning, Researcher. B2 Observation Ward. Beginning day two of observation.
+@ja おはようございます、研究員。B2観察病棟、二日目の観察を開始します。
+“WARDEN. 너는, 7호의 부탁을 들어줘?” #id:d2p1_067
+@en “WARDEN. Do you do what No. 7 asks?”
+@ja 「WARDEN。あなたは、7号の頼みを聞くの？」
+char_warden: 표본 7호의 요청은, 관찰 프로토콜에 따라 검토됩니다. #id:d2p1_068
+@en Requests from Specimen No. 7 are reviewed in accordance with the observation protocol.
+@ja 標本七号からの要請は、観察プロトコルに従って審査されます。
+“그리고?” #id:d2p1_069
+@en “And?”
+@ja 「それで？」
+char_warden: 지금까지 거부된 요청은, 없습니다. #id:d2p1_070
+@en To date, no request has been refused.
+@ja これまでに却下された要請は、ありません。
+엘리베이터가 지하 2층에서 한 번 멈칫했다. 어제와 같은 자리에서. #id:d2p1_071
+@en The lift faltered once at B2. In the same place as yesterday.
+@ja エレベーターが地下二階で一度ためらった。昨日と同じところで。
+그는 오늘도, 그 소리를 들었을 것이다. #id:d2p1_072
+@en He would have heard that sound today, too.
+@ja 彼は今日も、その音を聞いたのだろう。

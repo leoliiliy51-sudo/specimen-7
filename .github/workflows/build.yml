@@ -45,7 +45,7 @@ jobs:
           set -e
           for C in 0 1; do
             echo "::group::locale=${{ matrix.locale }} choice=$C"
-            timeout 600 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C | tee run.log
+            timeout 1200 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C | tee run.log
             grep -q "\[autoplay\] END" run.log
             grep -q "\[fontcheck\] enabled" run.log
             if grep "SCRIPT ERROR" run.log; then echo "::error::script error"; exit 1; fi

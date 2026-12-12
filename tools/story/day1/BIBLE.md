@@ -238,3 +238,8 @@ other gendered words for the MC (woman, ma'am, 여자 연구원…).
 - Smell: at night Rete smells Seth's clock oil and Graves's cologne (Graves put a hand on her left shoulder in Part 6, ~4 s). Smile drops; promise: whoever takes anything from her, he takes it back — "as I did with No. 6". (He has now admitted No. 6.)
 - Leaving (end of Part 5): "If you don't come back — I will come and find you." He hasn't left the cell in three months, and he can't lie.
 - Day 1 ending: B2-07 messages her terminal after she locks the journal: "You put it in the drawer. There's only one key, isn't there." The drawer is still locked; the key is in her hand. (How he knows: open for Day 2+.)
+
+## DAY 2 (written 2026-12-12) — canon in tools/story/day2/PLAN.md
+- Rete knows through WARDEN's staff-housing sensor in 707 (author's choice): movement/light, not stored video, not sound. Log: B2-07 requests at 06:30 and 22:00 daily since move-in (30 Sept) + 04:02 on Day 2.
+- Day 1 → Day 2 is one continuous play: day1 ends with `jump day2/`.
+- Day 2 ends with B2-07: "내일은 세 번째 밤입니다. 오지 마십시오." (Day 3 hook: the 02:00 machine blood draw; consent signed or postponed = d2.signed).

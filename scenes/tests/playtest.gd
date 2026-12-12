@@ -43,7 +43,7 @@ func _ready() -> void:
 	Dialogic.Choices.question_shown.connect(_on_question)
 	Dialogic.timeline_ended.connect(_finish)
 	Dialogic.Backgrounds.background_changed.connect(func(_i: Dictionary) -> void: _bg_changed = true)
-	Dialogic.start("day1")
+	Dialogic.start(OS.get_environment("PT_TIMELINE") if OS.has_environment("PT_TIMELINE") else "day1")
 	Dialogic.Inputs.auto_skip.enabled = true
 	get_tree().create_timer(1500.0).timeout.connect(func() -> void:
 		print("[pt] TIMEOUT")

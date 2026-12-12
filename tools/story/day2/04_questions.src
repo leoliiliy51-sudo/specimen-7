@@ -1,0 +1,264 @@
+set {asked} = 0
+set {q2.name} = 0
+set {q2.note} = 0
+set {q2.six} = 0
+set {q2.why} = 0
+set {q2.pen} = 0
+set {q2.pred} = 0
+set {q2.night} = 0
+인터폰 버튼에 엄지를 올렸다. 초록 불이 들어오자, 그가 어제처럼 눈을 반쯤 감았다. #id:d2p4_001
+@en I put my thumb on the intercom button. When the green light came on, he narrowed his eyes the way he had yesterday.
+@ja インターホンのボタンに親指を載せた。緑のランプが灯ると、彼は昨日と同じように目を細めた。
+char_warden: 질문 세션을 시작합니다. 모든 대화는 기록됩니다. #id:d2p4_002
+@en Beginning question session. All conversation will be recorded.
+@ja 質問セッションを開始します。すべての会話は記録されます。
+모든 대화는 기록된다. 어제는 그 말이 규칙으로 들렸다. 오늘은 누가 그 기록을 읽는지부터 떠올랐다. #id:d2p4_003
+@en All conversation will be recorded. Yesterday that had sounded like a rule. Today, the first thing that came to mind was who read the records.
+@ja すべての会話は記録される。昨日は規則に聞こえた。今日は、誰がその記録を読むのかがまず頭に浮かんだ。
+char_rete (smile): 오늘도 세 개입니까. #id:d2p4_004
+@en Three again today?
+@ja 今日も三つですか。
+char_rete (smile): 어제보다 하나라도 많았으면 좋겠지만, 소장님이 정하신 숫자니까요. 세 개를 고르시는 동안, 저는 {mc_ad}의 얼굴을 보겠습니다. #id:d2p4_005
+@en I'd like it to be even one more than yesterday, but it's the director's number. While you choose your three, I'll look at your face, {mc_ad}.
+@ja 昨日よりひとつでも多ければいいのですが、所長がお決めになった数ですから。三つをお選びになるあいだ、僕は{mc_ad}のお顔を見ています。
+label questions2
+if {asked} >= 3:
+	jump after_questions2
+- “이름이 뭐예요?” | [if {q2.name} == 0] [else="hide"] #id:d2p4_c01
+@en “What's your name?”
+@ja 「名前は何ていうの？」
+	set {q2.name} = 1
+	set {asked} += 1
+	set {truth} += 1
+	char_rete (blank): 저는 표본 7호입니다. 이 건물 안에서는. #id:d2p4_010
+	@en I am Specimen No. 7. Inside this building.
+	@ja 僕は標本七号です。この建物の中では。
+	“이 건물 밖에서는요?” #id:d2p4_011
+	@en “And outside it?”
+	@ja 「建物の外では？」
+	그는 대답 대신, 유리 쪽으로 반 걸음 다가왔다. 스스로 그어 둔 선 바로 앞까지. #id:d2p4_012
+	@en Instead of answering, he took half a step toward the glass. Right up to the line he'd drawn for himself.
+	@ja 彼は答える代わりに、ガラスのほうへ半歩近づいた。自分で引いた線のすぐ手前まで。
+	char_rete (smile): 이름은 있습니다. 딱 하나. 누군가 지어 준 것이. #id:d2p4_013
+	@en I have a name. Just one. Someone gave it to me.
+	@ja 名前はあります。ひとつだけ。ある方がつけてくださったものが。
+	char_rete (sad): 하지만 {mc_ad}께서 지어 주셨던 이름은, {mc_ad}께서 기억해 내셔야 의미가 있습니다. #id:d2p4_014
+	@en But the name you gave me, {mc_ad}, only means something if you remember it yourself.
+	@ja ですが、{mc_ad}がつけてくださった名前は、{mc_ad}がご自分で思い出してくださらなければ、意味がありません。
+	내가, 지어 주었다. #id:d2p4_015
+	@en I had given it.
+	@ja 私が、つけた。
+	머리핀 뒷면의 일곱 획이 떠올랐다. 손톱으로 몇 번이나 쓸어 본, 글자가 되다 만 자국. #id:d2p4_016
+	@en I thought of the seven strokes on the back of the hairpin. A scratch that had never quite become letters, which I'd traced with my nail more times than I could count.
+	@ja 髪留めの裏の七つの線が浮かんだ。爪で何度もなぞった、文字になりきれなかった跡。
+	char_rete (smile): 제가 먼저 말해 버리면, 그건 그냥 소리가 됩니다. 저는 그 이름이, 다시 {mc_ad}의 것이 되기를 기다리고 있습니다. #id:d2p4_017
+	@en If I say it first, it becomes just a sound. I'm waiting for that name to be yours again, {mc_ad}.
+	@ja 僕が先に言ってしまえば、それはただの音になります。僕はその名前が、もう一度{mc_ad}のものになるのを待っています。
+	char_rete (eerie): 열두 해를 기다렸으니, 조금 더 기다리는 건 어렵지 않습니다. 어디에 계시든. #id:d2p4_018
+	@en I've waited twelve years. Waiting a little longer isn't hard. Wherever you are.
+	@ja 十二年待ちましたから、もう少し待つのは難しくありません。どこにいらしても。
+	jump questions2
+- “그 노래의 끝을 알아요?” | [if {q2.note} == 0] [else="hide"] #id:d2p4_c02
+@en “Do you know how that song ends?”
+@ja 「あの歌の終わりを知ってる？」
+	set {q2.note} = 1
+	set {asked} += 1
+	set {truth} += 1
+	char_rete (sad): 모릅니다. 어제 말씀드린 대로, 저는 여섯 번째 음까지만 압니다. #id:d2p4_020
+	@en I don't. As I told you yesterday, I only know it up to the sixth note.
+	@ja 知りません。昨日申し上げたとおり、僕は六つ目の音までしか知りません。
+	char_rete (smile): 불러 주시겠습니까. 아는 데까지만. #id:d2p4_021
+	@en Would you sing it for me? Only as far as you know it.
+	@ja 歌ってくださいますか。ご存じのところまで。
+	버튼을 누른 채, 흥얼거렸다. 낮게, 오르는 음 하나. 또 하나. #id:d2p4_022
+	@en Holding the button down, I hummed. Low, one rising note. Then another.
+	@ja ボタンを押したまま、口ずさんだ。低く、上がっていく音をひとつ。もうひとつ。
+	그가 눈을 감았다. 음이 하나 오를 때마다, 그의 입술도 같은 모양으로 움직였다. 소리는 내지 않고. #id:d2p4_023
+	@en He closed his eyes. Each time a note rose, his lips shaped it too. Without a sound.
+	@ja 彼が目を閉じた。音がひとつ上がるたびに、彼の唇も同じ形に動いた。声は出さずに。
+	넷. 다섯. 여섯. #id:d2p4_024
+	@en Four. Five. Six.
+	@ja 四つ。五つ。六つ。
+	여섯 번째 음 다음에서, 숨이 걸렸다. 혀끝에 음 하나가 걸려 있었다. 올라가지 않고, 반음 아래로 가라앉는 음. #id:d2p4_025
+	@en After the sixth note, my breath caught. There was something on the tip of my tongue. A note that didn't rise, but sank half a step.
+	@ja 六つ目の音のあとで、息が引っかかった。舌の先に何かがあった。上がらずに、半音下へ沈んでいく音。
+	입술 사이로 그 음이 반쯤 새어 나왔다. #id:d2p4_026
+	@en Half of that note slipped out between my lips.
+	@ja 唇のあいだから、その音が半分だけこぼれた。
+	do ScreenFX.flash("ffffff", 0.35, 0.2)
+	관찰실의 조명이 한 번 깜박였다. 천장의 형광등 전부가, 동시에. #id:d2p4_027
+	@en The lights in the observation room flickered once. Every fluorescent tube on the ceiling, all at once.
+	@ja 観察室の照明が一度瞬いた。天井の蛍光灯がすべて、同時に。
+	char_warden: 표본 심박 148. 경고 기준을 초과했습니다. 전력 계통 이상 없음. #id:d2p4_028
+	@en Specimen heart rate 148. Warning threshold exceeded. No fault in the power supply.
+	@ja 標本の心拍、148。警告基準を超過しました。電力系統に異常なし。
+	그는 유리 앞에서 한쪽 무릎을 꿇고 있었다. 눈을 뜬 채로. 자홍색 눈이 나를 똑바로 보고 있었다. #id:d2p4_029
+	@en He was down on one knee before the glass. Eyes open. The magenta eyes were looking straight at me.
+	@ja 彼はガラスの前で片膝をついていた。目を開けたまま。赤紫の目が、まっすぐ私を見ていた。
+	char_rete (eerie): 아직은, 안 됩니다. #id:d2p4_030
+	@en Not yet. You mustn't.
+	@ja まだ、いけません。
+	“…뭐가요?” #id:d2p4_031
+	@en “…Mustn't what?”
+	@ja 「……何が？」
+	char_rete (sad): 그 음은, 여기서 부르시면 안 됩니다. 이 방에서는, 너무 잘 들리니까요. #id:d2p4_032
+	@en You mustn't sing that note here. In this room, it carries too well.
+	@ja その音は、ここで歌ってはいけません。この部屋では、よく聞こえすぎますから。
+	char_rete (smile): 처음 듣는 음이었습니다. 열두 해 만에. …아니, 처음입니다. 열두 해 전에는, 끝까지 듣지 못했으니까요. #id:d2p4_033
+	@en It was a note I'd never heard. In twelve years. …No. It's the first time ever. Twelve years ago, I never heard it to the end.
+	@ja 初めて聞く音でした。十二年ぶりに。……いいえ、初めてです。十二年前には、最後まで聞けませんでしたから。
+	누가 이 방에서 그 음을 듣는다는 걸까. 관찰실에는 그와 나, 그리고 기록하는 기계뿐이었다. #id:d2p4_034
+	@en Who in this room would hear it? There was only him, me, and the machine that recorded everything.
+	@ja この部屋で、誰がその音を聞くというのだろう。観察室には彼と私、そして記録する機械しかいなかった。
+	jump questions2
+- “6호는… 정말 당신이 그랬어요?” | [if {q2.six} == 0] [else="hide"] #id:d2p4_c03
+@en “No. 6… was it really you?”
+@ja 「六号は……本当にあなたが？」
+	set {q2.six} = 1
+	set {asked} += 1
+	set {suspicion} += 1
+	char_rete (blank): 네. #id:d2p4_040
+	@en Yes.
+	@ja はい。
+	망설임은 없었다. 비 냄새를 말하던 것과 같은 목소리였다. #id:d2p4_041
+	@en No hesitation. The same voice he'd used to talk about the smell of rain.
+	@ja ためらいはなかった。雨の匂いを話していたときと同じ声だった。
+	char_rete (blank): 어제 아침, 6호는 {mc_ad}(을)를 보았습니다. 빛 쪽으로, {mc_ad} 쪽으로 몸을 돌려서. 너무 오래. #id:d2p4_042
+	@en Yesterday morning, No. 6 looked at you, {mc_ad}. It turned toward the light, toward you. For too long.
+	@ja 昨日の朝、六号は{mc_ad}を見ました。光のほうへ、{mc_ad}のほうへ体を向けて。長すぎるほど。
+	char_rete (blank): 그래서 {mc_ad}께서 점심을 드시는 동안, 저는 6호 쪽 벽에 손바닥을 댔습니다. 십 분쯤. 그것이 멈출 때까지. #id:d2p4_043
+	@en So while you were at lunch, I laid my palm on the wall on No. 6's side. For about ten minutes. Until it stopped.
+	@ja ですから{mc_ad}が昼食を召し上がっているあいだ、僕は六号側の壁に手のひらを当てました。十分ほど。あれが止まるまで。
+	“벽에… 손만 댔다고요?” #id:d2p4_044
+	@en “You only… touched the wall?”
+	@ja 「壁に……手を当てただけ？」
+	char_rete (smile): 저는 죽지 않는 몸입니다, {mc_ad}. 이 방의 공기에는 제 피가 배어 있습니다. 벽 하나쯤은, 얇습니다. #id:d2p4_045
+	@en I have a body that doesn't die, {mc_ad}. My blood has soaked into the air of this room. A single wall is thin.
+	@ja 僕は死なない体です、{mc_ad}。この部屋の空気には僕の血が染みています。壁の一枚くらい、薄いものです。
+	char_rete (sad): 아프지는 않았을 겁니다. 저는 아팠지만요. #id:d2p4_046
+	@en It won't have hurt. It hurt me, though.
+	@ja 痛くはなかったはずです。僕は痛かったですが。
+	char_rete (smile): 무서우십니까. …대답하지 않으셔도 됩니다. 숨소리로 들리니까요. #id:d2p4_047
+	@en Are you afraid? …You needn't answer. I can hear it in your breathing.
+	@ja 怖いですか。……お答えにならなくてかまいません。息の音で聞こえますから。
+	나는 인터폰 버튼에서 엄지를 떼었다. 초록 불이 꺼졌다. 그래도 그는 고개를 끄덕였다. 들은 것처럼. #id:d2p4_048
+	@en I took my thumb off the intercom button. The green light went out. He nodded anyway. As if he'd heard.
+	@ja 私はインターホンのボタンから親指を離した。緑のランプが消えた。それでも彼はうなずいた。聞こえたかのように。
+	jump questions2
+- “왜 나예요?” | [if {q2.why} == 0] [else="hide"] #id:d2p4_c04
+@en “Why me?”
+@ja 「どうして私なの？」
+	set {q2.why} = 1
+	set {asked} += 1
+	set {truth} += 1
+	set {affection_rete} += 1
+	char_rete (smile): 열두 해 전에, {mc_ad}께서 먼저 저를 고르셨으니까요. #id:d2p4_050
+	@en Because twelve years ago, you chose me first, {mc_ad}.
+	@ja 十二年前に、{mc_ad}が先に僕を選んでくださったからです。
+	char_rete (blank): 다른 아이들은 돌을 골랐습니다. {mc_ad}께서는, 레몬 사탕을 고르셨지요. #id:d2p4_051
+	@en The other children chose stones. You chose a lemon sweet, {mc_ad}.
+	@ja ほかの子どもたちは石を選びました。{mc_ad}は、レモン飴をお選びになりましたね。
+	레몬 사탕. 어젯밤 꿈의 끝에서, 혀끝에 남아 있던 맛. #id:d2p4_052
+	@en A lemon sweet. The taste left on my tongue at the end of last night's dream.
+	@ja レモン飴。昨夜の夢の終わりに、舌の先に残っていた味。
+	char_rete (smile): 고르신 건 {mc_ad}입니다. 저는 그 뒤로, 다른 걸 고른 적이 없습니다. 한 번도. #id:d2p4_053
+	@en You were the one who chose, {mc_ad}. Since then, I've never chosen anything else. Not once.
+	@ja 選んだのは{mc_ad}です。僕はそれから、ほかのものを選んだことがありません。一度も。
+	char_rete (eerie): 그러니 이제 와서 다른 사람을 고르시는 건, 조금 곤란합니다. #id:d2p4_054
+	@en So it would be a little difficult if you chose someone else now.
+	@ja ですから今になってほかの誰かをお選びになるのは、少し困ります。
+	jump questions2
+- “내 볼펜, 돌려줘요.” | [if {q2.pen} == 0] [else="hide"] #id:d2p4_c05
+@en “Give me back my pen.”
+@ja 「私のボールペン、返して」
+	set {q2.pen} = 1
+	set {asked} += 1
+	char_rete (smile): 어제 여쭤보았지요. 하나쯤은, 돌려드리지 않아도 되겠느냐고. #id:d2p4_060
+	@en I asked you yesterday. Whether I might keep just one thing.
+	@ja 昨日お伺いしましたね。ひとつくらいはお返ししなくてもよろしいか、と。
+	char_rete (smile): 어제 대답하지 않으셨지요. 대답하지 않으신 건, 허락으로 알겠습니다. #id:d2p4_061
+	@en You didn't answer yesterday. I'll take not answering as permission.
+	@ja 昨日はお答えになりませんでしたね。お答えにならなかったことは、お許しと受け取ります。
+	그가 구속복 소매 안에서 종이 한 장을 꺼내, 유리에 댔다. 볼펜으로 쓴 글씨가 빼곡했다. #id:d2p4_062
+	@en From inside the sleeve of his restraint jacket he drew out a sheet of paper and held it to the glass. It was crowded with writing in ballpoint pen.
+	@ja 彼は拘束衣の袖の中から紙を一枚取り出し、ガラスに当てた。ボールペンの字がびっしりと並んでいた。
+	{mc_ad}. {mc_ad}. {mc_ad}. 같은 말이 줄을 바꿔 가며, 종이 끝까지 이어져 있었다. #id:d2p4_063
+	@en {mc_Ad}. {mc_Ad}. {mc_Ad}. The same word, line after line, all the way to the bottom of the page.
+	@ja {mc_ad}。{mc_ad}。{mc_ad}。同じ言葉が行を変えながら、紙の端まで続いていた。
+	char_rete (blush): 이름을 모르니, 이것밖에 쓸 게 없었습니다. 규칙은 지키셨지요. 첫 번째 규칙. #id:d2p4_064
+	@en I don't know your name, so this was all I had to write. You kept the rule. The first one.
+	@ja お名前を存じませんので、これしか書くものがありませんでした。規則はお守りになりましたね。一つ目の規則を。
+	char_rete (smile): 잉크가 반쯤 남았습니다. 아껴 쓰겠습니다. #id:d2p4_065
+	@en There's about half the ink left. I'll use it sparingly.
+	@ja インクが半分ほど残っています。大切に使います。
+	볼펜 끝이 보였다. 어제보다 더 깊게, 이로 문 자국이 나 있었다. #id:d2p4_066
+	@en I could see the end of the pen. The bite marks were deeper than yesterday.
+	@ja ボールペンの端が見えた。昨日よりも深く、歯で噛んだ跡がついていた。
+	jump questions2
+- “전임자의 기록, 본 적 있어요?” | [if {q2.pred} == 0] [else="hide"] #id:d2p4_c06
+@en “Have you ever seen my predecessor's records?”
+@ja 「前任者の記録、見たことある？」
+	set {q2.pred} = 1
+	set {asked} += 1
+	set {research} += 1
+	char_rete (blank): 봉인된 기록은 저도 볼 수 없습니다. WARDEN도, 그것만은 보여 주지 않습니다. #id:d2p4_070
+	@en I can't see sealed records either. That's the one thing WARDEN won't show me.
+	@ja 封印された記録は、僕にも見られません。WARDENも、それだけは見せてくれません。
+	그것만은. 그러니까 그 밖의 것은, 보여 준다는 뜻이었다. #id:d2p4_071
+	@en That one thing. Which meant it showed him everything else.
+	@ja それだけは。つまりそれ以外のものは、見せてくれるということだった。
+	char_rete (blank): 하지만 그분이 마지막으로 쓴 줄은 압니다. 제 앞에서 쓰셨으니까요. 셋째 날 새벽, 그 의자에 앉아서. #id:d2p4_072
+	@en But I know the last line he wrote. He wrote it in front of me. Before dawn on the third day, sitting in that chair.
+	@ja ですが、あの方が最後に書かれた一行は知っています。僕の前で書かれましたから。三日目の明け方、あの椅子に座って。
+	char_rete (blank): “7호는 기다리고 있다. 내가 아닌 누군가를.” #id:d2p4_073
+	@en “No. 7 is waiting. For someone who isn't me.”
+	@ja 「七号は待っている。私ではない誰かを」
+	char_rete (smile): 그분은 틀리지 않았습니다. 저는 그분을 미워하지 않았습니다. 그냥, 그 의자에 앉아 계신 게 싫었을 뿐입니다. #id:d2p4_074
+	@en He wasn't wrong. I didn't hate him. I simply didn't like him sitting in that chair.
+	@ja あの方は間違っていませんでした。僕はあの方を憎んではいませんでした。ただ、あの椅子に座っていらっしゃるのが嫌だっただけです。
+	의자 팔걸이의 긁힌 자국에, 내 장갑 낀 손가락이 닿아 있었다. #id:d2p4_075
+	@en My gloved fingers were resting on the scratches on the armrest.
+	@ja 椅子の肘掛けの引っかき傷に、手袋をはめた指が触れていた。
+	jump questions2
+- “밤에는 뭐 해요?” | [if {q2.night} == 0] [else="hide"] #id:d2p4_c07
+@en “What do you do at night?”
+@ja 「夜は何してるの？」
+	set {q2.night} = 1
+	set {asked} += 1
+	set {suspicion} += 1
+	char_rete (smile): {mc_ad}께서 주무시는 걸, 셉니다. #id:d2p4_080
+	@en I count you sleeping, {mc_ad}.
+	@ja {mc_ad}がお眠りになるのを、数えています。
+	char_rete (smile): 평소라면 일곱 시간 십이 분. {mc_ad}께서 불을 끄신 뒤로, 알람이 두 번째로 울릴 때까지. #id:d2p4_081
+	@en Usually seven hours and twelve minutes. From when you turn out the light, {mc_ad}, until the alarm goes off the second time.
+	@ja いつもなら七時間十二分。{mc_ad}が明かりを消されてから、アラームが二度目に鳴るまで。
+	“…평소라면?” #id:d2p4_082
+	@en “…Usually?”
+	@ja 「……いつもなら？」
+	char_rete (sad): 어젯밤에는 세 시간 사 분이었습니다. 거의 주무시지 않았지요. 서랍을 두 번 당겨 보셨고. #id:d2p4_083
+	@en Last night it was three hours and four minutes. You hardly slept. You tried the drawer twice.
+	@ja 昨夜は三時間四分でした。ほとんどお休みになりませんでしたね。引き出しを二度引いてごらんになって。
+	char_rete (smile): 오늘 밤에는 잘 주무세요. 제가 세고 있을 테니까요. #id:d2p4_084
+	@en Please sleep well tonight. I'll be counting.
+	@ja 今夜はよくお休みください。僕が数えていますから。
+	잘 주무시라는 말과 세고 있겠다는 말이, 한 문장 안에 아무렇지 않게 붙어 있었다. #id:d2p4_085
+	@en Sleep well and I'll be counting sat side by side in one sentence, as if nothing were strange about it.
+	@ja よくお休みくださいという言葉と、数えていますという言葉が、ひとつの文の中で何事もなく並んでいた。
+	jump questions2
+label after_questions2
+char_warden: 질문 세션 종료. 다음 일정: 오후 한 시, 소장실 면담. #id:d2p4_090
+@en Question session ended. Next on the schedule: 1 p.m., meeting in the director's office.
+@ja 質問セッション終了。次の日程：午後一時、所長室にて面談。
+소장. 그 단어에 그의 눈이 아주 조금 가늘어졌다. 어젯밤, 내 왼쪽 어깨의 냄새를 말할 때와 같은 눈. #id:d2p4_091
+@en The director. At the word, his eyes narrowed a fraction. The same eyes as last night, when he'd spoken of the smell on my left shoulder.
+@ja 所長。その言葉に、彼の目がわずかに細くなった。昨夜、私の左肩の匂いを口にしたときと同じ目。
+char_rete (smile): 점심은 꼭 드세요. 오늘은, 남기지 않으시는 걸 보고 싶습니다. #id:d2p4_092
+@en Please do eat lunch. Today, I'd like to see you finish it.
+@ja 昼食は必ず召し上がってください。今日は、残さずにお食べになるところを見たいのです。
+보고 싶다고 했다. 식당은 지상 1층이었다. 그는 그곳도 볼 수 있다는 듯이 말했다. #id:d2p4_093
+@en He said he’d like to see it. The canteen was on the ground floor. He said it as though he could see that too.
+@ja 見てみたい、と言った。食堂は地上一階だった。彼は、そこも見えるかのような口ぶりだった。
+char_rete (eerie): 그리고 소장님과는, 문 가까이에 서 계세요. 사 초보다 짧게. #id:d2p4_094
+@en And with the director, stand near the door. Shorter than four seconds.
+@ja それから所長とは、扉の近くにお立ちください。四秒より短く。
+leave char_rete [animation="fade out" length="0.5"]

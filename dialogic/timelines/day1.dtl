@@ -1127,4 +1127,4 @@ do Journal.close()
 일어나 서랍을 당겨 보았다. 잠겨 있었다. 열쇠는, 내 손안에 있었다. #id:d1p8_323
 [background arg="" fade="1.0" wait="true"]
 do Stage.end_card(1)
-[end_timeline]
+jump day2/

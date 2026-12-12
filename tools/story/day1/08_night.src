@@ -490,4 +490,4 @@ do Journal.close()
 @ja 起き上がって引き出しを引いてみた。鍵はかかっていた。鍵は、私の手の中にあった。
 [background arg="" fade="1.0" wait="true"]
 do Stage.end_card(1)
-[end_timeline]
+jump day2/

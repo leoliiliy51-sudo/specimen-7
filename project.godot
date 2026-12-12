@@ -46,7 +46,8 @@ directories/dch_directory={
 "char_warden": "res://dialogic/characters/char_warden.dch"
 }
 directories/dtl_directory={
-"day1": "res://dialogic/timelines/day1.dtl"
+"day1": "res://dialogic/timelines/day1.dtl",
+"day2": "res://dialogic/timelines/day2.dtl"
 }
 variables={
 "affection_rete": 0,
@@ -58,6 +59,12 @@ variables={
 "care_blanket": 0,
 "care_touch": 0,
 "current_minute": 0,
+"d2": {
+"box": 0,
+"comb": 0,
+"lens": 0,
+"signed": 0
+},
 "debug_ending": 0,
 "debug_route": 0,
 "encroachment": 0,
@@ -73,7 +80,11 @@ variables={
 "d1_dream": "",
 "d1_kept": "",
 "d1_note": "",
-"d1_rete": ""
+"d1_rete": "",
+"d2_kept": "",
+"d2_note": "",
+"d2_rete": "",
+"d2_song": ""
 },
 "mc_gender": 0,
 "mc_name": "엘리노어",
@@ -86,6 +97,15 @@ variables={
 "sleep": 0,
 "song": 0,
 "stare": 0
+},
+"q2": {
+"name": 0,
+"night": 0,
+"note": 0,
+"pen": 0,
+"pred": 0,
+"six": 0,
+"why": 0
 },
 "reality_anchor": 0,
 "reported_cure": 0,

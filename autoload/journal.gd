@@ -17,6 +17,7 @@ const SKIP := "x"
 ## day -> fields, in the order they are written on the page
 const DAYS := {
 	1: ["rete", "kept", "dream", "note"],
+	2: ["rete", "kept", "song", "note"],
 }
 
 var active := false
@@ -59,10 +60,7 @@ func open(day: int) -> void:
 
 
 func write(field: String, id: String) -> void:
-	var day := 1
-	for d in DAYS:
-		if field in DAYS[d]:
-			day = d
+	var day := _current_day()
 	var dlg := get_node_or_null(^"/root/Dialogic")
 	if dlg:
 		dlg.VAR.set_variable(var_name(day, field), id)
@@ -70,6 +68,18 @@ func write(field: String, id: String) -> void:
 		_show(day)
 	await _page.ink(field, id, _fast())
 	await get_tree().create_timer(0.05 if _fast() else 0.35).timeout
+
+
+## The day being written: the open page's, else the running timeline's (dayN).
+func _current_day() -> int:
+	if _page:
+		return _page.day
+	var d := get_node_or_null(^"/root/Dialogic")
+	if d and d.current_timeline:
+		var m := RegEx.create_from_string("day(\\d+)").search(d.current_timeline.resource_path)
+		if m:
+			return int(m.get_string(1))
+	return 1
 
 
 func close() -> void:
