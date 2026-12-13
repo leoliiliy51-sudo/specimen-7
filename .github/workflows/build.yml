@@ -75,8 +75,22 @@ jobs:
       # Tracks whose licence forbids redistributing the file (DOVA-SYNDROME) live in the
       # private leoliiliy51-sudo/amor-hotel-audio repo, folder specimen-7/. Without the
       # AUDIO_REPO_TOKEN secret the build still works: Sound.FALLBACK plays public tracks.
-      - name: Fetch private audio (skipped until AUDIO_REPO_TOKEN is set)
+      - name: Check AUDIO_REPO_TOKEN (never prints the value)
+        id: audiotoken
         if: env.AUDIO_TOKEN != ''
+        continue-on-error: true
+        run: |
+          t="$AUDIO_TOKEN"
+          trimmed="$(printf '%s' "$t" | tr -d '[:space:]')"
+          [ "$t" != "$trimmed" ] && echo "::warning::AUDIO_REPO_TOKEN contains spaces or line breaks"
+          user=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $trimmed" https://api.github.com/user)
+          repo=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $trimmed" https://api.github.com/repos/leoliiliy51-sudo/amor-hotel-audio)
+          echo "GitHub /user -> $user, /repos/amor-hotel-audio -> $repo"
+          case "$user" in 200) ;; 401) echo "::error::AUDIO_REPO_TOKEN is not a valid token (expired, revoked or mis-pasted)"; exit 1;; esac
+          [ "$repo" = "200" ] || { echo "::error::the token is valid but cannot see leoliiliy51-sudo/amor-hotel-audio: give it that repo with Contents: Read-only"; exit 1; }
+      - name: Fetch private audio (skipped until AUDIO_REPO_TOKEN is set)
+        if: env.AUDIO_TOKEN != '' && steps.audiotoken.outcome == 'success'
+        continue-on-error: true   # without it the game falls back to public tracks (Sound.FALLBACK)
         uses: actions/checkout@v4
         with:
           repository: leoliiliy51-sudo/amor-hotel-audio
@@ -85,7 +99,7 @@ jobs:
           path: _private_audio
           sparse-checkout: specimen-7
       - name: Copy private audio into the project
-        if: env.AUDIO_TOKEN != ''
+        if: env.AUDIO_TOKEN != '' && hashFiles('_private_audio/specimen-7/*.ogg') != ''
         run: |
           cp _private_audio/specimen-7/*.ogg assets/audio/
           rm -rf _private_audio
