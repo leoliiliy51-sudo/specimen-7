@@ -13,6 +13,7 @@ if {seth_dinner} == 1:
 	@en Before I'd even pushed the revolving door, someone on the far side of the glass touched a finger to the tip of a horn, as though tipping a hat.
 	@ja 回転ドアを押すより早く、ガラスの向こうの誰かが、帽子のつばでも上げるように角の先へ指を添えた。
 	join char_seth (grin) center [animation="fade in up" length="0.7"]
+	do Sound.bgm("harbour")
 	char_seth (grin): 약속대로 모시러 왔어요, {mc_seth}. 저녁 식사, 잊지 않으셨죠? #id:d2p7_005
 	@en I've come to collect you, as promised, {mc_seth}. Dinner—you hadn't forgotten?
 	@ja お約束どおりお迎えに上がりましたよ、{mc_seth}。お食事、お忘れじゃありませんよね？
@@ -46,6 +47,7 @@ else:
 	@en When I pushed out through the revolving door, there he was under the awning above the wet steps—umbrella still open, though the rain had stopped.
 	@ja 回転ドアを抜けると、濡れた階段の上の庇の下に彼が立っていた。雨はやんだというのに、傘を広げたまま。
 	join char_seth (smile) center [animation="fade in up" length="0.7"]
+	do Sound.bgm("seth")
 	char_seth (smile): 식사는 거절하셨잖아요. 그러니 오늘은 짧게 할게요. 여기서 딱 십 분만. #id:d2p7_015
 	@en You turned down dinner. So tonight I'll be brief. Ten minutes, right here.
 	@ja お食事は断られましたからね。今夜は手短にしましょう。ここで、ほんの十分だけ。
@@ -236,6 +238,7 @@ else:
 	@en At the sound of an umbrella folding I turned round. All that was left under the awning was a round ring of rainwater.
 	@ja 傘を閉じる音に振り返ると、庇の下には丸い雨の跡がひとつ残っているだけだった。
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 무인 트램 안에서는 비 냄새 대신 젖은 쇠 냄새가 났다. 이번에도 승객은 나 혼자였다. #id:d2p7_072
 @en The driverless tram smelled of wet iron rather than rain. Once again I was its only passenger.
 @ja 無人トラムの中は、雨ではなく濡れた鉄の匂いがした。今度も乗客は私ひとりだった。

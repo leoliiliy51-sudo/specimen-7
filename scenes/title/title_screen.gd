@@ -28,7 +28,7 @@ const EMBLEM_PATH := "res://assets/ui/title_emblem.webp"
 const SHOW_EMBLEM := false
 const SAVE_SERVICE_PATH := "res://scenes/ui/menus/save_service.gd"
 const FIRST_TIMELINE := "day1"
-const VERSION := "v0.3 · vertical slice"
+const VERSION := "v0.3 · vertical slice   ·   music: Kevin MacLeod (incompetech.com), CC BY 4.0"
 
 const STAGE := Vector2(1920, 1080)
 const LOGO_X := 150.0
@@ -187,7 +187,7 @@ func _build() -> void:
 
 	var footer_font := UI.spaced(UI.mono_font(), 1)
 	_footer = UI.label(VERSION, footer_font, 18, Color(UI.MUTED, 0.75), false)
-	_footer.position = Vector2(STAGE.x - 700, STAGE.y - 46)
+	_footer.position = Vector2(STAGE.x - 1240, STAGE.y - 46)
 	_stage.add_child(_footer)
 
 	_dust = CPUParticles2D.new()

@@ -12,6 +12,6 @@ Thumbs.db
 __pycache__/
 content_manifest.cfg
 
-# Music/SFX are licensed for use in the game only (OpenTracks): they live in the
-# private leoliiliy51-sudo/amor-hotel-audio repo and are checked out here at build time.
-assets/audio/
+# Music lives in assets/audio/ and IS committed: every track may be redistributed
+# (Kevin MacLeod, CC BY 4.0, and our own synthesized lullaby). See CREDITS.md.
+# Never add OpenTracks/DOVA files here: their licence forbids redistributing the files.

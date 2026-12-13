@@ -13,6 +13,7 @@ set {d2.comb} = 0
 set {d2.signed} = 0
 set {d2.box} = 0
 [background arg="" fade="0.0"]
+do Sound.bgm("title")
 do Stage.nvl(true)
 [wait time="0.6"]
 사각, 사각. #id:d2p1_001
@@ -28,6 +29,7 @@ do Stage.nvl_page()
 do Stage.nvl(false)
 do Stage.day_card(2)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("dread")
 잠이 오지 않았다. #id:d2p1_009
 창을 두드리는 빗소리 속에서, 손목 단말기에는 아까 그 메시지가 그대로 떠 있었다. [i]열쇠는 하나뿐이죠?[/i] #id:d2p1_010
 불을 켜고, 방을 처음부터 다시 둘러보았다. #id:d2p1_011
@@ -66,6 +68,7 @@ do Stage.day_card(2)
 [background arg="" fade="0.6" wait="true"]
 [wait time="0.8"]
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.0" wait="true"]
+do Sound.bgm("lullaby")
 손목 단말기가 떨렸다. 여섯 시 삼십 분이었다. #id:d2p1_036
 알람은 아니었다. 여섯 시에 맞춰 둔 알람은 들은 기억조차 없었다. #id:d2p1_037
 [i]B2-07: 좋은 아침이에요, {mc_ad}. 비는 여덟 시에 그칠 거예요.[/i] #id:d2p1_038
@@ -99,6 +102,7 @@ if {d2.lens} == 0:
 여섯 번째 음이 끝나자 내 입술이 저절로 움직였다. 소리는 나오지 않았다. #id:d2p1_061
 창밖의 시계탑이 여덟 시를 쳤다. 빗줄기가 가늘어지는가 싶더니 마지막 종소리와 함께 뚝 그쳤다. #id:d2p1_062
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
+do Sound.bgm("lab")
 일요일 로비는 텅 비어 있었다. 바닥에는 젖은 우산 자국만 줄지어 말라 가고 있었다. #id:d2p1_063
 정문 앞에는 오늘도 부모들이 와 있었다. 어제보다 몇 사람 늘었고, 그들이 든 사진 속 아이들도 그만큼 늘어 있었다. #id:d2p1_064
 출입증을 대자 엘리베이터 문이 저 혼자 스르륵 닫혔다. #id:d2p1_065
@@ -110,6 +114,7 @@ char_warden: 지금까지 거부된 요청은 없습니다. #id:d2p1_070
 엘리베이터가 지하 2층에 닿기 직전 한 번 덜컹했다. 어제와 같은 곳에서였다. #id:d2p1_071
 그는 오늘도 그 소리를 들었겠지. #id:d2p1_072
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.2" wait="true"]
+do Sound.bgm("title")
 문이 열렸다. 관찰실은 어제처럼 하얗고 조용했다. #id:d2p2_001
 join char_rete (smile) center [animation="fade in" length="0.9"]
 그는 벌써 유리 앞에 서 있었다. 내가 설 자리를 정면으로 마주 보고. #id:d2p2_002
@@ -405,6 +410,7 @@ char_rete (eerie): 그리고 소장님하고는 문 가까이에 서 계세요. 
 leave char_rete [animation="fade out" length="0.5"]
 # Day 2 · Part 5 — Graves and the consent form (~13:00–14:10).
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
+do Sound.bgm("dread")
 열두 시 사십 분, 일요일의 1층은 텅 비어 있었다. 접수대의 불은 꺼졌고, 회전문만 저 혼자 느릿느릿 돌고 있었다. #id:d2p5_001
 식당 자판기에서 샌드위치를 하나 뽑았더니, 포장지에 찍힌 날짜가 어제였다. #id:d2p5_002
 창가 자리에 앉았다. 비는 그쳤는데 유리에는 아직 빗자국이 줄줄이 남아 있었다. #id:d2p5_003
@@ -626,6 +632,7 @@ char_warden: 17시 50분입니다. 담당 연구원의 근무 종료까지 10분
 if {seth_dinner} == 1:
 	회전문을 밀기도 전에, 유리 너머의 누군가가 모자챙이라도 들어 올리듯 뿔 끝에 손가락을 갖다 댔다. #id:d2p7_004
 	join char_seth (grin) center [animation="fade in up" length="0.7"]
+	do Sound.bgm("harbour")
 	char_seth (grin): 약속대로 모시러 왔어요, {mc_seth}. 저녁 식사, 잊지 않으셨죠? #id:d2p7_005
 	어디서 만나자고 정한 적도 없는데, 그는 정말로 나를 찾아왔다. #id:d2p7_006
 	char_seth (smile): 부두 끝에 조그만 식당이 있거든요. 생선이 맛있고, 시계가 하나도 없는 집이죠. #id:d2p7_007
@@ -639,6 +646,7 @@ if {seth_dinner} == 1:
 else:
 	회전문을 밀고 나가니, 젖은 계단 위 차양 밑에 그가 서 있었다. 비가 그쳤는데도 우산을 펼쳐 든 채였다. #id:d2p7_014
 	join char_seth (smile) center [animation="fade in up" length="0.7"]
+	do Sound.bgm("seth")
 	char_seth (smile): 식사는 거절하셨잖아요. 그러니 오늘은 짧게 할게요. 여기서 딱 십 분만. #id:d2p7_015
 	차양 끝에서 떨어진 물방울이 우산 위에서 째깍, 째깍 박자를 맞췄다. #id:d2p7_016
 	“거절했는데도 오셨네요.” #id:d2p7_017
@@ -711,6 +719,7 @@ if {seth_dinner} == 1:
 else:
 	우산 접히는 소리에 돌아보니, 차양 밑에는 동그란 빗물 자국 하나만 남아 있었다. #id:d2p7_071
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 무인 트램 안에서는 비 냄새 대신 젖은 쇠 냄새가 났다. 이번에도 승객은 나 혼자였다. #id:d2p7_072
 if {d2.box} == 1:
 	트램이 흔들릴 때마다 무릎 위의 오르골이 조금씩 더 따뜻해지는 것 같았다. #id:d2p7_073
@@ -723,6 +732,7 @@ else:
 [i]B2-07: 집에 가면 손부터 씻어 주세요. 그 사람 냄새는, 싫어요.[/i] #id:d2p7_078
 트램 창에 비친 내 얼굴 옆은 빈자리였다. 나는 한참 동안 그 빈자리에서 눈을 떼지 못했다. #id:d2p7_079
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 if {seth_dinner} == 1:
 	707호 문을 열었을 때는 밤 아홉 시가 넘어 있었다. 코트 자락에서 버터 냄새와 젖은 밧줄 냄새가 났다. #id:d2p8_001
 else:
@@ -815,6 +825,7 @@ do Journal.close()
 어둠 속에서 초록 불빛이 일곱에 한 번씩 깜박였다. 그걸 세다 보니 어느새 잠이 들어 있었다. #id:d2p8_036
 [background arg="" fade="1.4" wait="true"]
 do Stage.nvl(true)
+do Sound.bgm("title")
 같은 시각, 지하 2층. #id:d2p8_037
 [i]10월 4일. 비, 여덟 시에 그침. 밤에는 맑음.[/i] #id:d2p8_038
 if {d2.lens} == 0:
@@ -868,6 +879,7 @@ do Stage.nvl_page()
 [i]보고 나면 {mc_she}(은)는 나를 놓아 버릴지도 모른다. 그건 안 된다. 절대로.[/i] #id:d2p8_066
 do Stage.nvl(false)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 새벽 몇 시쯤이었을까. 손목 단말기가 한 번 떨렸다. #id:d2p8_067
 [i]B2-07: 내일은 세 번째 밤입니다. 오지 마십시오.[/i] #id:d2p8_068
 천장의 초록 불빛이 일곱을 세고, 다시 깜박였다. #id:d2p8_069
@@ -909,5 +921,6 @@ leave char_rete [animation="fade out" length="0.8"]
 문이 닫히는 소리는 끝내 나지 않았다. 베개 위에 끝이 분홍빛인 흰 머리카락 한 올이 남아 있었다. #id:d2p8_424
 [i]WARDEN · 03:41 · 표본 7호 귀실 확인. 외출 기록: 1건.[/i] #id:d2p8_425
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 do Stage.end_card(2)
 [end_timeline]

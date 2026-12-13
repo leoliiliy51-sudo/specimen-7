@@ -273,6 +273,7 @@ char_warden: 질문 세션 종료. 다음 일정은 오후 두 시, 생체 측�
 @ja 質問セッション終了。次の予定は午後二時、生体測定です。
 leave char_rete [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
+do Sound.bgm("lab")
 점심은 매점 샌드위치로 때웠다. 엘리베이터를 기다리는 동안, 그의 대답들을 머릿속에서 몇 번이고 되감았다. #id:d1p5_035
 @en Lunch was a sandwich from the kiosk. Waiting for the lift, I ran his answers back in my head again and again.
 @ja 昼食は売店のサンドイッチで済ませた。エレベーターを待つ間、彼の答えを頭の中で何度も巻き戻した。
@@ -307,6 +308,7 @@ char_warden: 마지막 기록 영상에서 6호는, 7호 격리실 쪽 벽에 �
 @en In its final recorded footage, No. 6 was pressed against the wall nearest No. 7’s cell.
 @ja 最後の記録映像で、六号は七号の隔離室側の壁に身を寄せていました。
 [background arg="res://assets/bg/bg_lab_day.webp" fade="0.8" wait="true"]
+do Sound.bgm("title")
 오후 두 시. 지하 2층은 여전히 차갑고 밝았다. 시간이 흐른다는 걸 알려 주는 건, 단말기의 숫자뿐이었다. #id:d1p5_037
 @en Two p.m. B2 was as cold and bright as before. Only the numbers on my terminal said that time had passed.
 @ja 午後二時。地下二階は相変わらず冷たく、明るかった。時間が流れていると教えてくれるのは、端末の数字だけだった。

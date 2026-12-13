@@ -1,4 +1,5 @@
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 막차 트램을 삼십 분이나 기다려 연구소 앞 정류장에 내리자, 빗줄기가 한층 굵어져 있었다. #id:d1p8_001
 @en I waited half an hour for the last tram, and by the time I stepped off in front of the institute the rain had thickened.
 @ja 終電のトラムを三十分も待って研究所前で降りると、雨脚はいっそう強くなっていた。
@@ -45,6 +46,7 @@ char_warden: 판단은 연구원의 권한입니다. 저는 기록할 뿐입니�
 @en When the doors opened, red light poured in.
 @ja 扉が開くと、赤い光がなだれ込んできた。
 [background arg="res://assets/bg/bg_lab_night.webp" fade="1.6" wait="true"]
+do Sound.bgm("dread")
 비상등만 켜진 복도 끝, 관찰실에는 천장 조명 하나만 남아 유리벽 위로 창백한 빛기둥을 드리우고 있었다. 그 너머의 침대는 비어 있었다. #id:d1o052
 @en At the end of the corridor, lit only by emergency lights, the observation room had a single ceiling lamp left on, casting a pale cone of light down the glass. The bed beyond it was empty.
 @ja 非常灯だけが点いた廊下の突き当たり、観察室には天井の照明がひとつだけ残り、ガラスの壁に青白い光の柱を落としていた。その向こうのベッドは空だった。
@@ -102,6 +104,7 @@ char_warden: 필기입니다. 카메라 각도상 내용은 판독할 수 없었
 	@en It landed open, of course.
 	@ja よりによって、開いたままだった。
 do Stage.nvl(true)
+do Sound.bgm("title")
 연필로 꾹꾹 눌러 쓴 글씨였다. 첫 장의 날짜는 열두 해 전이었다. #id:d1n010
 @en The writing was pencil, pressed hard into the paper. The first date was twelve years ago.
 @ja 鉛筆で強く押しつけるように書かれた字だった。最初のページの日付は、十二年前。
@@ -369,6 +372,7 @@ char_warden: 표본 7호는, 여전히 같은 자리에 서 있습니다. #id:d1
 @en I opened my left hand in the rain. Water pooled over the old scar, and the sourness of a lemon sweet spread over my tongue.
 @ja 雨の中で左手を開いた。古い傷痕に雨水がたまり、舌先にレモン飴の酸っぱさが広がった。
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 집에 돌아오니 새벽 한 시가 넘어 있었다. 젖은 코트도 벗지 못하고 그대로 침대에 쓰러졌다. #id:d1p8_086
 @en It was past one in the morning when I got home. I didn’t even take off my wet coat before I collapsed onto the bed.
 @ja 家に帰ると、午前一時を回っていた。濡れたコートも脱がずに、そのままベッドに倒れ込んだ。
@@ -486,5 +490,6 @@ do Journal.close()
 @en I got up and tugged at the drawer. It was locked. The key was in my hand.
 @ja 起き上がって引き出しを引いてみた。鍵はかかっていた。鍵は、私の手の中にあった。
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 do Stage.end_card(1)
 jump day2/

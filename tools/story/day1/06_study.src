@@ -1,6 +1,7 @@
 set {reported_cure} = 0
 set {asked_predecessor} = 0
 [background arg="res://assets/bg/bg_study.webp" fade="1.2" wait="true"]
+do Sound.bgm("dread")
 3층 복도는 지하와 딴 건물 같았다. 사람들 말소리와 프린터 돌아가는 소리, 누군가 데워 온 커피 냄새가 뒤섞여 있었다. 그런데 내가 지나가면 그 소리들이 한 박자씩 늦게 잦아들었다. #id:d1p6_101
 @en The third-floor corridor might have been another building entirely. Voices, the whirr of printers, the smell of someone's reheated coffee. But wherever I passed, the noise died down a beat too late.
 @ja 三階の廊下は、地下とはまるで別の建物だった。話し声とプリンターの音、誰かが温め直したコーヒーの匂いが混ざり合っている。けれど私が通りかかると、そのざわめきが一拍遅れて静まった。

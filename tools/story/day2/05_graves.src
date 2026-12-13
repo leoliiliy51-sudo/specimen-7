@@ -1,5 +1,6 @@
 # Day 2 · Part 5 — Graves and the consent form (~13:00–14:10).
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
+do Sound.bgm("dread")
 열두 시 사십 분, 일요일의 1층은 텅 비어 있었다. 접수대의 불은 꺼졌고, 회전문만 저 혼자 느릿느릿 돌고 있었다. #id:d2p5_001
 @en Twelve forty, and on a Sunday the ground floor was deserted. The reception lights were off; only the revolving door kept turning by itself, unhurried.
 @ja 十二時四十分、日曜の一階はがらんとしていた。受付の明かりは落ち、回転ドアだけがひとりでのろのろと回っていた。

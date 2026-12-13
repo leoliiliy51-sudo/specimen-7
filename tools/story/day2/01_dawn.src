@@ -13,6 +13,7 @@ set {d2.comb} = 0
 set {d2.signed} = 0
 set {d2.box} = 0
 [background arg="" fade="0.0"]
+do Sound.bgm("title")
 do Stage.nvl(true)
 [wait time="0.6"]
 사각, 사각. #id:d2p1_001
@@ -44,6 +45,7 @@ do Stage.nvl_page()
 do Stage.nvl(false)
 do Stage.day_card(2)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("dread")
 잠이 오지 않았다. #id:d2p1_009
 @en Sleep wouldn’t come.
 @ja 眠れなかった。
@@ -142,6 +144,7 @@ do Stage.day_card(2)
 [background arg="" fade="0.6" wait="true"]
 [wait time="0.8"]
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.0" wait="true"]
+do Sound.bgm("lullaby")
 손목 단말기가 떨렸다. 여섯 시 삼십 분이었다. #id:d2p1_036
 @en My wrist terminal buzzed. Six thirty.
 @ja 手首の端末が震えた。六時三十分だった。
@@ -233,6 +236,7 @@ if {d2.lens} == 0:
 @en Outside, the clock tower struck eight. The rain thinned, then stopped dead on the final chime.
 @ja 窓の外で時計塔が八時を打った。雨脚が細くなったかと思うと、最後の鐘と一緒にぴたりと止んだ。
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
+do Sound.bgm("lab")
 일요일 로비는 텅 비어 있었다. 바닥에는 젖은 우산 자국만 줄지어 말라 가고 있었다. #id:d2p1_063
 @en The Sunday lobby was deserted, nothing on the floor but a line of wet umbrella marks slowly drying.
 @ja 日曜のロビーはがらんとしていた。床には濡れた傘の跡が、列になって乾きかけているだけだった。

@@ -9,6 +9,7 @@ set {q.alive} = 0
 set {q.fever} = 0
 set {seth_dinner} = 0
 [background arg="" fade="0.0"]
+do Sound.bgm("title")
 char_warden: 신규 담당 연구원을 등록합니다. 기록에 사용할 지칭을 선택해 주십시오. #id:d1p0_001
 @en Registering new researcher. Please select how the records should refer to you.
 @ja 新規担当研究員を登録します。記録で用いる呼称を選択してください。
@@ -79,6 +80,7 @@ do Stage.nvl_page()
 do ScreenFX.glitch(0.5, 0.4)
 do Stage.nvl_page()
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.6" wait="true"]
+do Sound.bgm("seth")
 석 달 전, 안개 자욱한 항구 도시 애쉬포드에 떠돌이 공연단이 들어왔다. #id:d1n005
 @en Three months ago, a travelling troupe rolled into Ashford, a harbour town forever wrapped in fog.
 @ja 三か月前、霧深い港町アッシュフォードに、流れの一座がやって来た。
@@ -251,6 +253,7 @@ do Stage.nvl_page()
 @ja だから私は行く。死なない男に会いに。私が失くした三日間を探しに。
 do Stage.nvl_page()
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 사각, 사각. #id:d1p1_060
 @en Scritch, scritch.
 @ja カリ、カリ。

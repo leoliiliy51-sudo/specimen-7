@@ -1,4 +1,5 @@
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 아침. 연구소 사택 7층의 좁은 원룸. #id:d1o001
 @en Morning. A cramped studio on the seventh floor of the institute's staff housing.
 @ja 朝。研究所の社宅、七階の狭いワンルーム。

@@ -1,4 +1,5 @@
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 if {seth_dinner} == 1:
 	707호 문을 열었을 때는 밤 아홉 시가 넘어 있었다. 코트 자락에서 버터 냄새와 젖은 밧줄 냄새가 났다. #id:d2p8_001
 	@en It was gone nine when I opened the door of 707. The hem of my coat smelled of butter and wet rope.
@@ -205,6 +206,7 @@ do Journal.close()
 @ja 暗闇の中で、緑の光が七つに一度瞬いた。それを数えているうちに、いつの間にか眠っていた。
 [background arg="" fade="1.4" wait="true"]
 do Stage.nvl(true)
+do Sound.bgm("title")
 같은 시각, 지하 2층. #id:d2p8_037
 @en At the same hour, on B2.
 @ja 同じ時刻、地下二階。
@@ -318,6 +320,7 @@ do Stage.nvl_page()
 @ja [i]見てしまったら、僕を手放してしまうかもしれない。それはだめだ。絶対に。[/i]
 do Stage.nvl(false)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 새벽 몇 시쯤이었을까. 손목 단말기가 한 번 떨렸다. #id:d2p8_067
 @en Some hour before dawn, my wrist terminal buzzed once.
 @ja 夜明け前の何時頃だっただろう。手首の端末が一度震えた。
@@ -425,5 +428,6 @@ leave char_rete [animation="fade out" length="0.8"]
 @en [i]WARDEN · 03:41 · Specimen No. 7 return to cell confirmed. Exits logged: 1.[/i]
 @ja [i]WARDEN・03:41・標本七号、帰室を確認。外出記録：1件。[/i]
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 do Stage.end_card(2)
 [end_timeline]

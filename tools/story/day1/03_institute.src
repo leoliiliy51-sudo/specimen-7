@@ -1,4 +1,5 @@
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
+do Sound.bgm("lab")
 애쉬포드 생명과학연구소. 오늘부터 지하 2층 관찰 병동에 들어갈 수 있는 사람은 나 하나뿐이다. #id:d1o008
 @en The Ashford Institute of Life Sciences. From today, I am the only person allowed into the B2 observation ward.
 @ja アッシュフォード生命科学研究所。今日から地下二階の観察病棟に入れるのは、私ひとりだけだ。

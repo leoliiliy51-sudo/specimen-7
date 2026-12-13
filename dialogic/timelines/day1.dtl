@@ -9,6 +9,7 @@ set {q.alive} = 0
 set {q.fever} = 0
 set {seth_dinner} = 0
 [background arg="" fade="0.0"]
+do Sound.bgm("title")
 char_warden: 신규 담당 연구원을 등록합니다. 기록에 사용할 지칭을 선택해 주십시오. #id:d1p0_001
 - 그녀 #id:d1p0_c01
 	set {mc_gender} = 0
@@ -39,6 +40,7 @@ do Stage.nvl_page()
 do ScreenFX.glitch(0.5, 0.4)
 do Stage.nvl_page()
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.6" wait="true"]
+do Sound.bgm("seth")
 석 달 전, 안개 자욱한 항구 도시 애쉬포드에 떠돌이 공연단이 들어왔다. #id:d1n005
 유리병을 잔뜩 실은 낡은 트레일러와 보랏빛 천막, 그리고 무엇이든 낫게 한다는 “기적의 비약”. 처방전도 인증 마크도 없는 그 약을 사람들은 앞다투어 사 갔다. #id:d1n006
 천막은 문 닫은 옛 부두 앞 공터에 세워졌다. 허가를 내준 사람도 없었는데, 그걸 이상하게 여기는 사람 역시 없었다. #id:d1p1_007
@@ -105,6 +107,7 @@ do Stage.nvl_page()
 그래서 나는 간다. 죽지 않는 남자를 만나러, 내가 잃어버린 사흘을 찾으러. #id:d1p1_220
 do Stage.nvl_page()
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 사각, 사각. #id:d1p1_060
 [i]여섯 시. 지금쯤 {mc_she}(은)는 일어났을 것이다. 두 번째 알람이 울리기 전에.[/i] #id:d1p1_061
 [i]오늘도 그 꿈을 꾸었겠지. 비와 강, 그리고 이름을 부르는 목소리.[/i] #id:d1p1_221
@@ -115,6 +118,7 @@ do Stage.nvl_page()
 do Stage.nvl(false)
 do Stage.day_card(1)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 아침. 연구소 사택 7층의 좁은 원룸. #id:d1o001
 여섯 시를 알리며 손목 단말기가 짧게 떨렸다. 두 번째 알람이 울리기 전에 나는 눈을 떴다. #id:d1p2_001
 눈을 뜨기 직전까지도 나는 또 그 강가에 있었다. #id:d1p2_201
@@ -209,6 +213,7 @@ do Stage.day_card(1)
 그날 아침 내내, 나는 누군가에게 보여지고 있었다. #id:d1p2_091
 그 시선은 지하로 내려간 뒤에도 끝나지 않았다. #id:d1p2_092
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
+do Sound.bgm("lab")
 애쉬포드 생명과학연구소. 오늘부터 지하 2층 관찰 병동에 들어갈 수 있는 사람은 나 하나뿐이다. #id:d1o008
 회전문을 밀고 들어서자 바깥 소음이 뚝 끊겼다. 소리를 삼키려고 지은 로비 같았다. #id:d1p3_001
 천장까지 닿는 유리벽에 하얀 바닥과 하얀 기둥. 그림자가 고일 구석은 어디에도 없었다. #id:d1p3_002
@@ -324,6 +329,7 @@ char_warden: 여기서부터는 혼자 들어가셔야 합니다. 안에서도 �
 오르골 같은 선율이었다. 석 달 전 밤마다 항구에서 흘러오다가, 언제나 여섯 번째 음 다음에서 끊기던 그 노래. #id:d1p3_066
 귀를 기울이자 소리는 사라지고 공조기의 낮은 숨소리만 남았다. #id:d1p3_067
 카드를 리더기에 대자 붉은 불이 초록으로 바뀌었다. #id:d1p3_068
+do Sound.bgm("title")
 문이 소리 없이 미끄러져 열렸다. 관찰실은 복도보다 더 하얗고 조용했다. #id:d1p4_001
 내 쪽에는 의자 하나와 관찰 콘솔이 있었고, 천장까지 닿는 유리벽이 방을 정확히 반으로 가르고 있었다. #id:d1p4_002
 그 유리벽 너머, 방 한가운데에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓은 채로. #id:d1o015
@@ -564,6 +570,7 @@ label after_questions
 char_warden: 질문 세션 종료. 다음 일정은 오후 두 시, 생체 측정입니다. #id:d1p5_034
 leave char_rete [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
+do Sound.bgm("lab")
 점심은 매점 샌드위치로 때웠다. 엘리베이터를 기다리는 동안, 그의 대답들을 머릿속에서 몇 번이고 되감았다. #id:d1p5_035
 그는 한 번도 머뭇거리지 않았다. 대답하지 않을 때조차, 대답하지 않겠다고 분명히 말했다. #id:d1p5_036
 매점 앞 테이블에서는 다른 층 연구원 둘이 커피를 마시고 있었다. 내 출입증의 B2 표시를 보자, 둘의 대화가 뚝 끊겼다. #id:d1p5_114
@@ -576,6 +583,7 @@ leave char_rete [animation="fade out" length="0.5"]
 char_warden: 6호 표본은 정오 무렵 생체 활동이 정지되었습니다. 외상은 없습니다. #id:d1p5_140
 char_warden: 마지막 기록 영상에서 6호는, 7호 격리실 쪽 벽에 몸을 붙이고 있었습니다. #id:d1p5_141
 [background arg="res://assets/bg/bg_lab_day.webp" fade="0.8" wait="true"]
+do Sound.bgm("title")
 오후 두 시. 지하 2층은 여전히 차갑고 밝았다. 시간이 흐른다는 걸 알려 주는 건, 단말기의 숫자뿐이었다. #id:d1p5_037
 join char_rete (smile) center [animation="fade in" length="0.6"]
 그는 아침과 똑같은 자리에 똑같은 자세로 앉아 있다가, 내가 유리 앞에 서자 그제야 고개를 들었다. #id:d1p5_038
@@ -671,6 +679,7 @@ leave --All-- [animation="fade out" length="0.4"]
 set {reported_cure} = 0
 set {asked_predecessor} = 0
 [background arg="res://assets/bg/bg_study.webp" fade="1.2" wait="true"]
+do Sound.bgm("dread")
 3층 복도는 지하와 딴 건물 같았다. 사람들 말소리와 프린터 돌아가는 소리, 누군가 데워 온 커피 냄새가 뒤섞여 있었다. 그런데 내가 지나가면 그 소리들이 한 박자씩 늦게 잦아들었다. #id:d1p6_101
 B2 출입증은 생각보다 눈에 띄었다. 문틈으로 흘끔거리는 시선이 등에 닿았다가 슬그머니 떨어져 나갔다. #id:d1p6_102
 지하에서 받던 시선과는 결이 달랐다. 이 사람들은 내가 아니라 목에 걸린 출입증을 보고 있었다. #id:d1p6_103
@@ -805,6 +814,7 @@ char_warden: 변동은 모두, 담당 연구원이 말을 건넨 직후에 발�
 단말기를 끄고 코트를 걸쳤다. 뭔가 하나 빠뜨린 것 같았지만, 그게 뭔지까지는 떠오르지 않았다. #id:d1p6_079
 로비로 내려가는 엘리베이터 거울 속 얼굴이 남의 것 같았다. 하루 종일 누군가의 시선을 받아 낸 얼굴이었다. #id:d1p6_080
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
+do Sound.bgm("seth")
 저녁 여섯 시. 로비 유리벽을 타고 빗물이 길게 흘러내렸다. #id:d1p7_001
 퇴근하는 연구원들이 차례로 게이트에 출입증을 찍고 나갔다. 삑, 삑, 하는 소리가 일정하게 이어졌다. #id:d1p7_002
 나도 줄에 섰지만 머릿속은 아직 지하 2층에 남아 있었다. #id:d1p7_003
@@ -884,6 +894,7 @@ leave --All-- [animation="fade out" length="0.5"]
 경비원은 모니터에서 눈을 떼더니 이상하다는 얼굴로 나를 보았다. #id:d1p7_048
 “아까부터 혼자 서 계시던데요, 연구원님.” #id:d1p7_049
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 무인 트램은 빗속을 미끄러지듯 달렸다. 승객은 나 하나였다. #id:d1p7_050
 창밖으로 정류장 벽의 공연 포스터가 스쳐 지나갔다. 비에 젖어 반쯤 벗겨진 보랏빛 천막 그림이었다. #id:d1p7_051
 [i]기적의 비약쇼 — 무엇이든, 낫게 해 드립니다.[/i] #id:d1p7_052
@@ -896,6 +907,7 @@ leave --All-- [animation="fade out" length="0.5"]
 창에 비친 내 얼굴 너머로 문득 다른 얼굴이 겹쳐 보였다. 깜박이지 않는 자홍색 눈이었다. #id:d1p7_056
 고개를 돌려 보았지만 트램 안에는 역시 아무도 없었다. #id:d1p7_057
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 불 꺼진 원룸은 아침에 나설 때와 한 치도 다르지 않았다. 혼자 사는 방이 다 그렇듯이. #id:d1o048
 코트를 벗기도 전에 초인종이 울렸다. 문을 열자 메이 아주머니가 냄비를 안고 서 있었다. #id:d1p7_058
 “또 굶었죠? 얼굴이 아주 종잇장이네.” #id:d1p7_203
@@ -937,6 +949,7 @@ leave --All-- [animation="fade out" length="0.5"]
 현관에 서서, 버릇처럼 빈 방에 대고 말했다. “다녀올게.” 대답은 없었다. #id:d1p7_083
 문을 닫기 전에 창밖을 보았다. 빗줄기 너머, 연구소의 불빛 하나가 아직 꺼지지 않고 있었다. #id:d1p7_084
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 막차 트램을 삼십 분이나 기다려 연구소 앞 정류장에 내리자, 빗줄기가 한층 굵어져 있었다. #id:d1p8_001
 정문은 닫혀 있었고, 건물 옆 직원 통용문에서만 작은 초록 불빛이 깜박였다. #id:d1p8_002
 출입증을 대자 머리 위 스피커가 낮게 울렸다. #id:d1p8_003
@@ -953,6 +966,7 @@ char_warden: 판단은 연구원의 권한입니다. 저는 기록할 뿐입니�
 층수 표시는 한참 동안 B1에 머물러 있었다. #id:d1p8_014
 문이 열리자 붉은 빛이 쏟아져 들어왔다. #id:d1p8_015
 [background arg="res://assets/bg/bg_lab_night.webp" fade="1.6" wait="true"]
+do Sound.bgm("dread")
 비상등만 켜진 복도 끝, 관찰실에는 천장 조명 하나만 남아 유리벽 위로 창백한 빛기둥을 드리우고 있었다. 그 너머의 침대는 비어 있었다. #id:d1o052
 낮에는 하얗던 복도가 지금은 핏줄 속처럼 붉었고, 양옆 수조 안에서 무언가가 느리게 몸을 뒤척였다. #id:d1p8_016
 WARDEN 말대로라면 그는 유리벽 앞에 서 있어야 했다. 그런데 유리 너머에는 어둠밖에 없었다. #id:d1p8_017
@@ -974,6 +988,7 @@ char_warden: 필기입니다. 카메라 각도상 내용은 판독할 수 없었
 	태블릿을 집어 드는 순간, 손등에 걸린 공책이 바닥으로 떨어졌다. #id:d1p8_022
 	하필이면 펼쳐진 채였다. #id:d1p8_023
 do Stage.nvl(true)
+do Sound.bgm("title")
 연필로 꾹꾹 눌러 쓴 글씨였다. 첫 장의 날짜는 열두 해 전이었다. #id:d1n010
 [i]2XXX년 9월. 비. 쇼가 묵어 간 작은 마을에서, 우산도 없이 서 있는 {mc_child}를 봤다.[/i] #id:d1n011
 do GameState.unlock_keepsake("rete_1")
@@ -1075,6 +1090,7 @@ char_warden: 퇴실을 기록했습니다. 안녕히 가십시오, {mc_name} 연
 char_warden: 표본 7호는, 여전히 같은 자리에 서 있습니다. #id:d1p8_063
 빗속에서 왼손을 펼쳤다. 오래된 흉터 위로 빗물이 고이고, 혀끝에 레몬 사탕의 신맛이 돌았다. #id:d1p8_064
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 집에 돌아오니 새벽 한 시가 넘어 있었다. 젖은 코트도 벗지 못하고 그대로 침대에 쓰러졌다. #id:d1p8_086
 그리고 꿈을 꾸었다. 늘 꾸던 꿈이었다. 비와 강, 그리고 이름을 부르는 소년의 목소리. #id:d1p8_087
 그런데 오늘 밤에는 꿈이 한 걸음 더 나아갔다. #id:d1p8_088
@@ -1126,5 +1142,6 @@ do Journal.close()
 [i]B2-07: 서랍에 넣으셨네요. 열쇠는 하나뿐이죠? 잘 자요, {mc_ad}.[/i] #id:d1p8_322
 일어나서 서랍을 당겨 보았다. 잠겨 있었다. 열쇠는 내 손에 있었다. #id:d1p8_323
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 do Stage.end_card(1)
 jump day2/

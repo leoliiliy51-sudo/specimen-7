@@ -1,4 +1,5 @@
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
+do Sound.bgm("seth")
 저녁 여섯 시. 로비 유리벽을 타고 빗물이 길게 흘러내렸다. #id:d1p7_001
 @en Six o'clock. Rain ran in long streaks down the lobby glass.
 @ja 夕方六時。ロビーのガラス壁を、雨が長い筋になって伝い落ちていた。
@@ -218,6 +219,7 @@ leave --All-- [animation="fade out" length="0.5"]
 @en “You've been standing there on your own the whole time, Researcher.”
 @ja 「さっきからずっとお一人で立ってらっしゃいましたよ、研究員さん」
 [background arg="" fade="1.0" wait="true"]
+do Sound.bgm("", 2.0)
 무인 트램은 빗속을 미끄러지듯 달렸다. 승객은 나 하나였다. #id:d1p7_050
 @en The driverless tram glided through the rain. I was the only passenger.
 @ja 無人トラムは雨の中を滑るように走った。乗客は私ひとりだった。
@@ -252,6 +254,7 @@ leave --All-- [animation="fade out" length="0.5"]
 @en I turned my head, but of course the tram was empty.
 @ja 振り向いてみたが、トラムの中にはやはり誰もいなかった。
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+do Sound.bgm("lullaby")
 불 꺼진 원룸은 아침에 나설 때와 한 치도 다르지 않았다. 혼자 사는 방이 다 그렇듯이. #id:d1o048
 @en The dark studio was exactly as I'd left it that morning, the way a room you live in alone always is.
 @ja 明かりの消えたワンルームは、朝出たときと寸分違わなかった。ひとりで暮らす部屋は、どこもそういうものだ。
