@@ -9,7 +9,7 @@ set {q.alive} = 0
 set {q.fever} = 0
 set {seth_dinner} = 0
 [background arg="" fade="0.0"]
-do Sound.bgm("rete")
+do Sound.bgm("machine", 0.8)
 char_warden: 신규 담당 연구원을 등록합니다. 기록에 사용할 지칭을 선택해 주십시오. #id:d1p0_001
 - 그녀 #id:d1p0_c01
 	set {mc_gender} = 0
@@ -19,6 +19,7 @@ char_warden: 신규 담당 연구원을 등록합니다. 기록에 사용할 지
 	set {mc_gender} = 2
 char_warden: 등록했습니다. 지금부터 {mc_she}의 모든 것이 기록됩니다. #id:d1p0_002
 do Stage.nvl(true)
+do Sound.bgm("rete", 2.5)
 [wait time="0.6"]
 사각, 사각. #id:d1n001
 어둠 속에서 연필이 종이를 긁는다. 한 글자도 틀리면 안 된다는 듯 느릿느릿. #id:d1n002

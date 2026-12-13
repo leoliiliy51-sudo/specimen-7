@@ -25,6 +25,7 @@ trailing silence trimmed); the music itself is unchanged.
 
 Original to this game, synthesized with no third-party audio:
 - bgm_lullaby: tools/asset_pipeline/make_lullaby.py
+- bgm_machine (WARDEN's registration terminal at the start): tools/asset_pipeline/make_machine.py
 - bgm_title (patient monitor at 41 bpm, ventilator, operating lights, a faint six-note tune):
   tools/asset_pipeline/make_operating_room.py
 
