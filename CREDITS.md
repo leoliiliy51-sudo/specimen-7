@@ -20,9 +20,9 @@ Kevin MacLeod (incompetech.com)
 Licensed under Creative Commons: By Attribution 4.0 License
 http://creativecommons.org/licenses/by/4.0/
 
-| bgm_flutter.ogg (not in this repository) | "Flutter" (DOVA-SYNDROME) | Meeting No. 7 at the glass |
+| bgm_flutter.ogg (not in this repository) | "Flutter" by かずち (Kazuchi), OpenTracks (formerly DOVA-SYNDROME), https://opentracks.com/ko/bgm/detail/1548 | Meeting No. 7 at the glass |
 
-"Flutter" is used under DOVA-SYNDROME's terms, which allow use inside a work but not
+"Flutter" is used under OpenTracks' terms, which allow use inside a work but not
 redistribution of the file, so it lives in a private repository and is added at build
 time; without it the game plays "Darkest Child" in its place.
 
