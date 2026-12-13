@@ -15,3 +15,7 @@ content_manifest.cfg
 # Music lives in assets/audio/ and IS committed: every track may be redistributed
 # (Kevin MacLeod, CC BY 4.0, and our own synthesized lullaby). See CREDITS.md.
 # Never add OpenTracks/DOVA files here: their licence forbids redistributing the files.
+# Those live in the private leoliiliy51-sudo/amor-hotel-audio repo (folder specimen-7/)
+# and are copied in at build time (see .github/workflows/build.yml):
+assets/audio/bgm_flutter.ogg
+assets/audio/bgm_flutter.ogg.import

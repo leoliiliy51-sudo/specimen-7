@@ -338,7 +338,7 @@ char_warden: 여기서부터는 혼자 들어가셔야 합니다. 안에서도 �
 귀를 기울이자 소리는 사라지고 공조기의 낮은 숨소리만 남았다. #id:d1p3_067
 카드를 리더기에 대자 붉은 불이 초록으로 바뀌었다. #id:d1p3_068
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.2" wait="true"]
-do Sound.bgm("rete")
+do Sound.bgm("flutter")
 문이 소리 없이 미끄러져 열렸다. 관찰실은 복도보다 더 하얗고 조용했다. #id:d1p4_001
 내 쪽에는 의자 하나와 관찰 콘솔이 있었고, 천장까지 닿는 유리벽이 방을 정확히 반으로 가르고 있었다. #id:d1p4_002
 그 유리벽 너머, 방 한가운데에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓은 채로. #id:d1o015
@@ -593,7 +593,7 @@ do Sound.bgm("lab")
 char_warden: 6호 표본은 정오 무렵 생체 활동이 정지되었습니다. 외상은 없습니다. #id:d1p5_140
 char_warden: 마지막 기록 영상에서 6호는, 7호 격리실 쪽 벽에 몸을 붙이고 있었습니다. #id:d1p5_141
 [background arg="res://assets/bg/bg_lab_day.webp" fade="0.8" wait="true"]
-do Sound.bgm("rete")
+do Sound.bgm("flutter")
 오후 두 시. 지하 2층은 여전히 차갑고 밝았다. 시간이 흐른다는 걸 알려 주는 건, 단말기의 숫자뿐이었다. #id:d1p5_037
 join char_rete (smile) center [animation="fade in" length="0.6"]
 그는 아침과 똑같은 자리에 똑같은 자세로 앉아 있다가, 내가 유리 앞에 서자 그제야 고개를 들었다. #id:d1p5_038

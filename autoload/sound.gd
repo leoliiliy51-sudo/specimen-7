@@ -20,6 +20,9 @@ const EXTS := ["ogg", "mp3", "wav"]
 const BGM_DB := -6.0
 const AMB_DB := -14.0
 const SFX_POOL := 8
+## Tracks that live in the private audio repo: if a build was made without it,
+## play this public track instead of silence.
+const FALLBACK := {"flutter": "rete"}
 
 var current_bgm := ""
 var current_amb := ""
@@ -75,6 +78,8 @@ func bgm(name: String, fade := 1.2) -> void:
 	current_bgm = name
 	_mirror(&"audio_bgm", name)
 	var stream: AudioStream = _load("bgm_" + name, true) if name != "" else null
+	if stream == null and FALLBACK.has(name):
+		stream = _load("bgm_" + FALLBACK[name], true)
 	var old := _bgm_players[_bgm_active]
 	if _bgm_tween:
 		_bgm_tween.kill()

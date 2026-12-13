@@ -68,8 +68,28 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      AUDIO_TOKEN: ${{ secrets.AUDIO_REPO_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+      # Tracks whose licence forbids redistributing the file (DOVA-SYNDROME) live in the
+      # private leoliiliy51-sudo/amor-hotel-audio repo, folder specimen-7/. Without the
+      # AUDIO_REPO_TOKEN secret the build still works: Sound.FALLBACK plays public tracks.
+      - name: Fetch private audio (skipped until AUDIO_REPO_TOKEN is set)
+        if: env.AUDIO_TOKEN != ''
+        uses: actions/checkout@v4
+        with:
+          repository: leoliiliy51-sudo/amor-hotel-audio
+          ref: main
+          token: ${{ secrets.AUDIO_REPO_TOKEN }}
+          path: _private_audio
+          sparse-checkout: specimen-7
+      - name: Copy private audio into the project
+        if: env.AUDIO_TOKEN != ''
+        run: |
+          cp _private_audio/specimen-7/*.ogg assets/audio/
+          rm -rf _private_audio
+          ls assets/audio | grep -c ogg
       - name: Install Godot + export templates
         run: |
           curl -sSL -o godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"

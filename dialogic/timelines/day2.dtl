@@ -117,7 +117,7 @@ char_warden: 지금까지 거부된 요청은 없습니다. #id:d2p1_070
 엘리베이터가 지하 2층에 닿기 직전 한 번 덜컹했다. 어제와 같은 곳에서였다. #id:d2p1_071
 그는 오늘도 그 소리를 들었겠지. #id:d2p1_072
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.2" wait="true"]
-do Sound.bgm("rete")
+do Sound.bgm("flutter")
 문이 열렸다. 관찰실은 어제처럼 하얗고 조용했다. #id:d2p2_001
 join char_rete (smile) center [animation="fade in" length="0.9"]
 그는 벌써 유리 앞에 서 있었다. 내가 설 자리를 정면으로 마주 보고. #id:d2p2_002
