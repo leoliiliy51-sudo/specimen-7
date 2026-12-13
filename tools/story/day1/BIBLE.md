@@ -250,3 +250,9 @@ All Day 1–2 prose rewritten to tools/story/STYLE.md ("as if a seasoned otome w
 Rete speaks SOFTLY to the MC: gentle 해요체 by default; 합쇼체 only for solemn confession/promise/threat.
 Cold and short with everyone else ("방해하지 마, WARDEN"). New prose must follow STYLE.md and pass
 tools/story/check_rewrite.py.
+
+## Revision 7 — Day 2 night visit (canon)
+- 03:00–03:41, Day 2 night: Rete really enters 707 (WARDEN opens the staff-housing door). First time he leaves B2.
+- The B2 glass door was never locked; he stayed because "that was where you would come".
+- Flutter, no sexual content. He asks before touching; choice sets `d2.hand` (1 = held hands, scars met).
+- He returns the dented pen; a pink-tipped white hair stays on the pillow. WARDEN log: 03:41 return confirmed, exits logged 1.

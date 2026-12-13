@@ -1580,3 +1580,33 @@ Text/d2p8_066/text,[i]보고 나면 {mc_she}(은)는 나를 놓아 버릴지도 
 Text/d2p8_067/text,새벽 몇 시쯤이었을까. 손목 단말기가 한 번 떨렸다.,"Some hour before dawn, my wrist terminal buzzed once.",夜明け前の何時頃だっただろう。手首の端末が一度震えた。
 Text/d2p8_068/text,[i]B2-07: 내일은 세 번째 밤입니다. 오지 마십시오.[/i],[i]B2-07: Tomorrow is the third night. Do not come.[/i],[i]B2-07：明日は三日目の夜です。来ないでください。[/i]
 Text/d2p8_069/text,"천장의 초록 불빛이 일곱을 세고, 다시 깜박였다.",The green light on the ceiling counted to seven and blinked again.,天井の緑の光が七つを数えて、また瞬いた。
+Text/d2p8_401/text,단말기를 엎어 두고 다시 눈을 감았다. 빗소리가 그친 밤은 이상할 만큼 조용했다.,"I turned the terminal face down and closed my eyes again. Without the rain, the night was strangely quiet.",端末を伏せて、もう一度目を閉じた。雨の止んだ夜は、妙なほど静かだった。
+Text/d2p8_402/text,얼마나 지났을까. 이불깃 위로 누군가의 숨이 아주 가까이 닿았다.,"I don’t know how long it was before someone’s breath brushed the edge of my blanket, very close.",どれくらい経ったのか。布団の縁に、誰かの息がすぐ近くで触れた。
+Text/d2p8_403/text,"눈을 뜨자 창으로 든 가로등 불빛 속에 흰 머리카락이 보였다. 침대 맡에 무릎을 꿇은 사람이, 내 눈높이에서 나를 보고 있었다.","When I opened my eyes, white hair caught the streetlight from the window. Someone was kneeling by the bed, watching me at eye level.",目を開けると、窓から差し込む街灯の光の中に白い髪が見えた。ベッドの脇に膝をついた人が、私と同じ目の高さでこちらを見ていた。
+Text/d2p8_404/text,"…깨우고 싶지 않았는데. 숨소리가 바뀌는 걸, 놓쳤네요.",…I didn’t want to wake you. I missed the moment your breathing changed.,……起こしたくなかったんです。寝息が変わるのを、見逃してしまいました。
+Choice/d2p8_c40/text,“…어떻게 들어왔어요?”,“…How did you get in?”,「……どうやって入ったの？」
+Text/d2p8_405/text,WARDEN이 열어 줬어요. 여긴 연구소 건물이니까요. 오늘 아침에 말씀드렸죠?,"WARDEN let me in. This is an institute building, after all. I told you this morning, didn’t I?",WARDENが開けてくれました。ここは研究所の建物ですから。今朝、お話ししましたよね？
+Choice/d2p8_c41/text,이불을 턱 밑까지 끌어당긴다,Pull the blanket up to my chin,布団を顎の下まで引き寄せる
+Text/d2p8_406/text,"괜찮아요. 아무것도 안 할게요. …아, 이건 정말이에요. 저는 거짓말을 못 하니까.","It’s all right. I won’t do anything. …Ah, I mean that. I can’t lie, remember.",大丈夫です。何もしません。……あ、これは本当ですよ。僕は嘘がつけませんから。
+Choice/d2p8_c42/text,말없이 그를 올려다본다,Look up at him without a word,黙って彼を見上げる
+Text/d2p8_407/text,"그렇게 보시면… 곤란해요. 유리가 없으니까, 숨을 데가 없잖아요.","If you look at me like that… it’s difficult. There’s no glass, so I’ve nowhere to hide.",そんなふうに見られると……困ります。ガラスがないから、隠れる場所がないじゃないですか。
+Text/d2p8_408/text,"유리 없이 보는 그는 생각보다 가까웠고, 생각보다 따뜻해 보였다. 구속복의 긴 소매가 이불 끝에 닿아 있었다.","Without the glass he was closer than I’d imagined, and looked warmer. The long sleeve of his restraint jacket rested on the edge of my blanket.",ガラスのない彼は、思っていたよりずっと近く、思っていたより温かそうに見えた。拘束衣の長い袖が、布団の端に触れていた。
+Text/d2p8_409/text,"“그 방, 나올 수 있었어요?”",“You could leave that room?”,「あの部屋、出られたの？」
+Text/d2p8_410/text,유리문은 처음부터 잠겨 있지 않았어요. 제가 나오지 않았을 뿐이에요.,The glass door was never locked. I just never came out.,ガラスの扉は、最初から鍵なんてかかっていませんでした。僕が出なかっただけです。
+Text/d2p8_411/text,"{mc_ad}께서 오시는 곳이 거기였으니까. 기다리는 사람은, 자리를 비우면 안 되잖아요.","Because that was where you would come, {mc_ad}. Someone who’s waiting mustn’t leave their place.",{mc_ad}が来てくださる場所が、そこでしたから。待つ人は、席を空けてはいけないでしょう？
+Text/d2p8_412/text,"그런데 오늘 밤은, 제가 오지 말라고 했으니까요. 그럼 제가 와야죠.",But tonight I told you not to come. So I had to come to you.,でも今夜は、僕が来ないでと言いましたから。だったら、僕が行かないと。
+Text/d2p8_413/text,그가 소매 안에서 무언가를 꺼내 책상 위에 가만히 내려놓았다. 끝이 조금 눌린 내 볼펜이었다.,"From inside his sleeve he took something and set it quietly on the desk. My pen, its end slightly dented.",彼は袖の中から何かを取り出し、机の上にそっと置いた。端が少しへこんだ、私のボールペンだった。
+Text/d2p8_414/text,빌린 건 돌려드려야죠. 열두 해 전에 {mc_ad}께서 정한 규칙이에요.,"What’s borrowed should be returned. That’s a rule you made twelve years ago, {mc_ad}.",借りたものは返さないと。十二年前に{mc_ad}が決めた約束です。
+Text/d2p8_415/text,"그는 잠깐 망설이다가, 이불 위에 놓인 내 손 가까이 자기 손을 내려놓았다. 닿지는 않을 만큼만.","He hesitated, then rested his hand near mine on the blanket. Not quite touching.",彼は少しためらってから、布団の上の私の手のそばに、自分の手を置いた。触れない程度に。
+Text/d2p8_416/text,"한 번만… 잡아 봐도 될까요? 싫으시면, 이대로 갈게요.","Just once… may I hold it? If you’d rather I didn’t, I’ll go just like this.",一度だけ……握ってもいいですか？ 嫌なら、このまま帰ります。
+Choice/d2p8_c43/text,손을 내민다,Hold out my hand,手を差し出す
+Text/d2p8_417/text,"그의 손가락이 아주 천천히 내 손을 감쌌다. 엄지 아래, 같은 자리의 흉터끼리 맞닿았다.","His fingers closed around my hand very slowly. Beneath our thumbs, the two scars in the same place met.",彼の指が、ひどくゆっくりと私の手を包んだ。親指の下、同じ場所の傷痕どうしが重なった。
+Text/d2p8_418/text,"…따뜻하네요. 열두 해 동안, 이게 어떤 온도였는지 잊어버리면 어쩌나 했어요.",…You’re warm. For twelve years I worried I’d forget what this felt like.,……温かいですね。十二年のあいだ、この温度を忘れてしまったらどうしようって思っていました。
+Text/d2p8_419/text,"이제 안 잊어요. 오늘 밤 걸로, 앞으로 열두 해는 더 버틸 수 있어요.",I won’t forget now. Tonight will see me through another twelve years.,もう忘れません。今夜のぶんで、この先十二年だって持ちこたえられます。
+Choice/d2p8_c44/text,“…안 돼요.”,“…No.”,「……だめ。」
+Text/d2p8_420/text,그는 순순히 손을 거두었다. 그런데도 웃고 있었다.,He drew his hand back without protest. And still he was smiling.,彼は素直に手を引っ込めた。それでも、笑っていた。
+Text/d2p8_421/text,"네. 그럼 오늘은 여기까지. {mc_ad}께서 안 된다고 하신 건, 제가 지켜야 하는 첫 번째 거니까요.","All right. Then that’s all for tonight. When you say no, {mc_ad}, that’s the first thing I have to keep.",はい。では、今夜はここまで。{mc_ad}がだめだと言ったことは、僕がいちばん最初に守るべきことですから。
+Text/d2p8_422/text,"그가 일어섰다. 이불깃을 한 번 고쳐 덮어 주고는, 소리도 없이 현관 쪽으로 걸어갔다.","He stood. He straightened the edge of my blanket once, then walked soundlessly towards the door.",彼が立ち上がった。布団の縁を一度だけ直してくれると、音もなく玄関のほうへ歩いていった。
+Text/d2p8_423/text,"잘 자요, {mc_ad}. 내일 밤에는 오지 마세요. …그 대신, 꼭 살아서 아침에 와 주세요.","Sleep well, {mc_ad}. Don’t come tomorrow night. …But come in the morning. Please.",おやすみなさい、{mc_ad}。明日の夜は来ないでください。……その代わり、朝には必ず来てください。
+Text/d2p8_424/text,문이 닫히는 소리는 끝내 나지 않았다. 베개 위에 끝이 분홍빛인 흰 머리카락 한 올이 남아 있었다.,"I never heard the door close. On the pillow lay a single white hair, pink at the tip.",扉の閉まる音は、とうとう聞こえなかった。枕の上に、先が桃色の白い髪が一本残っていた。
+Text/d2p8_425/text,[i]WARDEN · 03:41 · 표본 7호 귀실 확인. 외출 기록: 1건.[/i],[i]WARDEN · 03:41 · Specimen No. 7 return to cell confirmed. Exits logged: 1.[/i],[i]WARDEN・03:41・標本七号、帰室を確認。外出記録：1件。[/i]
