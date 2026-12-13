@@ -11,6 +11,10 @@ extends DialogicPortrait
 ##   elsewhere. The portrait blinks on its own and flaps its mouth while its
 ##   line is being revealed.
 ## - Reacts on its own to GameState (affection up → small hop + heart cue).
+## - Living sprite (shaders/living_portrait.gdshader): the untouched illustration
+##   breathes, looks around, nods when it starts to speak and picks up the
+##   room's light and rim light. Motion follows each character's temperament
+##   (PROFILES) and scales with Settings.screen_effects (0 = still).
 
 @export_group("Main")
 @export_file("*.png", "*.webp") var image := ""
@@ -25,6 +29,27 @@ extends DialogicPortrait
 @export var talk_pos := Vector2(-1, -1)
 ## Move played when this expression appears: "", "hop", "shake", "drop", "flash", "lean"
 @export var reaction := ""
+
+const LIVING_SHADER := preload("res://shaders/living_portrait.gdshader")
+
+## Per character: pivots in sprite pixels (1152×1536 art) and temperament.
+## breath: px lift; period: s; look: max head turn (px) / roll (deg);
+## look_every: s between new gaze targets; glance: chance of a quick glance;
+## follow: spring stiffness of the head (lower = lazier).
+const PROFILES := {
+	"char_rete": {"neck": Vector2(576, 440), "shoulder_y": 560.0, "waist_y": 1180.0, "head_r": 170.0,
+		"breath": 4.0, "period": 4.6, "look_px": 7.0, "roll_deg": 1.6, "look_every": Vector2(3.0, 6.5),
+		"glance": 0.12, "follow": 3.2, "tilt_bias": 0.5},   # slow, a little too still; tilts his head
+	"char_graves": {"neck": Vector2(588, 390), "shoulder_y": 450.0, "waist_y": 1150.0, "head_r": 150.0,
+		"breath": 2.6, "period": 4.2, "look_px": 4.0, "roll_deg": 0.7, "look_every": Vector2(3.5, 7.0),
+		"glance": 0.3, "follow": 5.0, "tilt_bias": 0.0},    # contained; quick sideways glances
+	"char_seth": {"neck": Vector2(531, 430), "shoulder_y": 470.0, "waist_y": 1150.0, "head_r": 150.0,
+		"breath": 3.6, "period": 3.8, "look_px": 9.0, "roll_deg": 2.2, "look_every": Vector2(2.2, 4.5),
+		"glance": 0.2, "follow": 4.2, "tilt_bias": -0.6},   # showman: bigger, livelier
+}
+const DEFAULT_PROFILE := {"neck": Vector2(576, 430), "shoulder_y": 520.0, "waist_y": 1150.0, "head_r": 160.0,
+	"breath": 3.0, "period": 4.2, "look_px": 5.0, "roll_deg": 1.0, "look_every": Vector2(3.0, 6.0),
+	"glance": 0.15, "follow": 4.0, "tilt_bias": 0.0}
 
 const FADE_TIME := 0.22
 const DIM_COLOR := Color(0.52, 0.5, 0.6, 1.0)
@@ -77,6 +102,8 @@ func _update_portrait(passed_character: DialogicCharacter, passed_portrait: Stri
 	apply_character_and_portrait(passed_character, passed_portrait)
 	if _base == null:
 		_ready_nodes()
+	_setup_living()
+	_apply_profile()
 	var new_tex: Texture2D = _load_tex(image)
 	var new_patch: Texture2D = _load_tex(patch_image)
 	if changed and _base.texture != null and not Engine.is_editor_hint() \
@@ -196,6 +223,7 @@ func play_reaction(kind: String) -> void:
 func _process(delta: float) -> void:
 	if Engine.is_editor_hint() or _blink == null:
 		return
+	_live(delta)
 	if _blink.texture:
 		_blink_timer -= delta
 		if _blink_timer <= 0.0:
@@ -257,6 +285,16 @@ func _tween_dim(color: Color, scale_to: Vector2) -> void:
 func _on_text_started(info: Dictionary) -> void:
 	_talking = info.get("character") == character and character != null
 	_talk_timer = 0.0
+	if _talking:
+		_nod = 1.0                       # small nod as the line begins
+		_beat_timer = randf_range(0.35, 0.75)
+		var fx := get_node_or_null(^"/root/ScreenFX")
+		if fx and fx.has_method(&"set_mood"):
+			fx.set_mood(portrait)
+		# the camera leans a little towards whoever speaks
+		var vw: float = get_viewport().get_visible_rect().size.x
+		if vw > 0.0 and _rig:
+			LivingBackground.focus_x = clampf((_rig.global_position.x - vw * 0.5) / (vw * 0.5), -1.0, 1.0)
 
 
 func _on_text_finished(_info: Dictionary) -> void:
@@ -270,6 +308,104 @@ func _on_affection_changed(character_id: StringName, _value: int, delta: int) ->
 		return
 	if character.get_identifier() == String(character_id):
 		play_reaction("hop")
+
+
+#region living sprite
+var _mat: ShaderMaterial
+var _prof: Dictionary = DEFAULT_PROFILE
+var _t := 0.0
+var _phase := 0.0
+var _look := Vector2.ZERO          # current (x: turn px, y: roll deg)
+var _look_v := Vector2.ZERO
+var _look_target := Vector2.ZERO
+var _look_timer := 0.0
+var _nod := 0.0                     # 1 → 0 decaying nod impulse
+var _nod_y := 0.0
+var _nod_v := 0.0
+var _beat_timer := 0.0
+var _light := {"tint": Color.WHITE, "tint_amount": 0.0, "rim": Color.WHITE, "rim_amount": 0.0, "rim_dir": Vector2(-0.7, -0.7)}
+
+
+func _setup_living() -> void:
+	if _mat != null:
+		return
+	_mat = ShaderMaterial.new()
+	_mat.shader = LIVING_SHADER
+	for sp in [_base, _prev]:
+		sp.material = _mat
+	_phase = randf() * TAU
+	_look_timer = randf_range(0.5, 2.0)
+
+
+func _apply_profile() -> void:
+	var id := character.get_identifier() if character else ""
+	_prof = PROFILES.get(id, DEFAULT_PROFILE)
+	if _mat:
+		_mat.set_shader_parameter("neck", _prof.neck)
+		_mat.set_shader_parameter("shoulder_y", _prof.shoulder_y)
+		_mat.set_shader_parameter("waist_y", _prof.waist_y)
+		_mat.set_shader_parameter("head_r", _prof.head_r)
+
+
+func _motion_scale() -> float:
+	var settings := get_node_or_null(^"/root/Settings")
+	return clampf(float(settings.get(&"screen_effects")), 0.0, 1.0) if settings else 1.0
+
+
+func _live(delta: float) -> void:
+	if _mat == null:
+		return
+	var k := _motion_scale()
+	_t += delta
+	# breathing: in 40 % of the period, out 60 %, smooth
+	var period: float = _prof.period
+	var ph := fmod(_t + _phase, period) / period
+	var b := sin(ph / 0.4 * PI * 0.5) if ph < 0.4 else cos((ph - 0.4) / 0.6 * PI * 0.5)
+	b = b * b
+	# looking around: new targets now and then, sometimes a quick glance; the
+	# head follows on a spring so it never moves in lockstep with the body
+	_look_timer -= delta
+	if _look_timer <= 0.0:
+		var glance: bool = randf() < float(_prof.glance)
+		var lx: float = _prof.look_px * randf_range(-1.0, 1.0)
+		var roll: float = _prof.roll_deg * (randf_range(-1.0, 1.0) * 0.6 + float(_prof.tilt_bias) * 0.4)
+		_look_target = Vector2(lx, roll)
+		var every: Vector2 = _prof.look_every
+		_look_timer = randf_range(0.5, 1.0) if glance else randf_range(every.x, every.y)
+		if glance:
+			_look_target.x = signf(lx) * float(_prof.look_px)
+	var stiff: float = _prof.follow
+	_look_v += (_look_target - _look) * stiff * stiff * delta
+	_look_v *= exp(-2.0 * stiff * delta)
+	_look += _look_v * delta
+	# nod: when speaking starts, then small beats while the line is revealed
+	if _talking:
+		_beat_timer -= delta
+		if _beat_timer <= 0.0:
+			_nod = maxf(_nod, 0.35)
+			_beat_timer = randf_range(0.35, 0.75)
+	var nod_target := _nod * 5.0
+	_nod = move_toward(_nod, 0.0, delta * 5.0)
+	_nod_v += (nod_target - _nod_y) * 180.0 * delta
+	_nod_v *= exp(-16.0 * delta)
+	_nod_y += _nod_v * delta
+	_mat.set_shader_parameter("breath", b * float(_prof.breath) * k)
+	_mat.set_shader_parameter("head_roll", deg_to_rad(_look.y) * k)
+	_mat.set_shader_parameter("head_shift", Vector2(_look.x, _nod_y + b * float(_prof.breath) * 0.15) * k)
+	# the room's light (set by the living background)
+	var bg_light: Dictionary = LivingBackground.current_light if LivingBackground.current_light else {}
+	for key in _light:
+		if bg_light.has(key):
+			var want = bg_light[key]
+			var cur = _light[key]
+			var a := clampf(delta * 2.0, 0.0, 1.0)
+			_light[key] = lerp(cur, want, a)
+	_mat.set_shader_parameter("light_tint", _light.tint)
+	_mat.set_shader_parameter("light_tint_amount", _light.tint_amount)
+	_mat.set_shader_parameter("rim_color", _light.rim)
+	_mat.set_shader_parameter("rim_amount", _light.rim_amount)
+	_mat.set_shader_parameter("rim_dir", _light.rim_dir)
+#endregion
 
 
 func _ready_nodes() -> void:

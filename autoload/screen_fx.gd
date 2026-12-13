@@ -36,7 +36,27 @@ var _overlay_layer: CanvasLayer
 var _glitch := 0.0
 var _pulse := 0.0
 var _hud_visible := false
-var _p := {"vignette": 0.22, "aberration": 0.0, "grain": 0.025, "tint_amount": 0.0, "saturation": 1.0}
+var _p := {"vignette": 0.22, "aberration": 0.0, "grain": 0.025, "tint_amount": 0.0, "saturation": 1.0,
+	"mood_amount": 0.0, "mood_vignette": 0.0}
+
+## Speaker expression → colour of the scene (held until the next expression or
+## picture). After "web-visual-novel / engine: 감정 연출" (kosj/sklls). With
+## screen effects off the colour still changes, only more gently.
+const MOODS := {
+	"eerie": {"tint": Color(0.95, 0.4, 0.85), "amount": 0.16, "vig": Color(0.22, 0.0, 0.16), "vig_amount": 0.16, "sat": 0.88},
+	"sad": {"tint": Color(0.55, 0.72, 1.0), "amount": 0.14, "vig": Color(0.0, 0.03, 0.1), "vig_amount": 0.12, "sat": 0.78},
+	"blush": {"tint": Color(1.0, 0.72, 0.8), "amount": 0.12, "vig": Color(0.18, 0.02, 0.08), "vig_amount": 0.04, "sat": 1.05},
+	"displeased": {"tint": Color(0.72, 0.82, 0.92), "amount": 0.10, "vig": Color(0.0, 0.02, 0.05), "vig_amount": 0.08, "sat": 0.82},
+	"sly": {"tint": Color(1.0, 0.85, 0.55), "amount": 0.08, "vig": Color(0.1, 0.05, 0.0), "vig_amount": 0.06, "sat": 0.95},
+	"grin": {"tint": Color(1.0, 0.85, 0.55), "amount": 0.06, "vig": Color(0.1, 0.05, 0.0), "vig_amount": 0.04, "sat": 1.0},
+}
+var _mood: Dictionary = {}
+var _mood_tint := Color.WHITE
+var _mood_vig_col := Color(0.03, 0.0, 0.05)
+
+
+func set_mood(expression: String) -> void:
+	_mood = MOODS.get(expression, {})
 
 
 func _ready() -> void:
@@ -114,10 +134,13 @@ const SCENE_CHANGE_HIDES_TEXTBOX := 0.6   # seconds of fade at which the textbox
 func _setup_scene_changes() -> void:
 	var bgs = Dialogic.Backgrounds   # untyped: the autoload has no static type during import
 	bgs.default_transition = SCENE_CHANGE_TRANSITION
+	# every picture is shown through the living background (camera drift, room light)
+	bgs.default_background_scene = load("res://scenes/stage/living_background.tscn")
 	bgs.background_changed.connect(_on_background_changed)
 
 
 func _on_background_changed(info: Dictionary) -> void:
+	set_mood("")
 	if info.get("same_scene", false) or float(info.get("fade_time", 0.0)) < SCENE_CHANGE_HIDES_TEXTBOX:
 		return
 	if Dialogic.current_timeline != null and Dialogic.has_subsystem("Text"):
@@ -240,10 +263,17 @@ func _process(delta: float) -> void:
 		"aberration": enc * 0.07,
 		"grain": 0.022 + enc * 0.0007,
 		"tint_amount": 0.14 if gs.is_wonderland else 0.0,
-		"saturation": 1.0 - enc * 0.0025,
+		"saturation": (1.0 - enc * 0.0025) * float(_mood.get("sat", 1.0)),
+		"mood_amount": float(_mood.get("amount", 0.0)),
+		"mood_vignette": float(_mood.get("vig_amount", 0.0)),
 	}
+	var a := clampf(delta * 1.6, 0.0, 1.0)
+	_mood_tint = _mood_tint.lerp(_mood.get("tint", Color.WHITE), a)
+	_mood_vig_col = _mood_vig_col.lerp(_mood.get("vig", Color(0.03, 0.0, 0.05)), a)
+	_post_mat.set_shader_parameter("mood_tint", _mood_tint)
+	_post_mat.set_shader_parameter("mood_vignette_color", _mood_vig_col)
 	for k in target:
-		_p[k] = lerpf(_p[k], target[k], clampf(delta * 2.5, 0.0, 1.0))
+		_p[k] = lerpf(_p[k], target[k], clampf(delta * (1.6 if k.begins_with("mood") else 2.5), 0.0, 1.0))
 		_post_mat.set_shader_parameter(k, _p[k])
 	var danger: float = _clock.danger
 	_pulse = _clock._heartbeat() * danger * 0.55 if danger > 0.0 else 0.0

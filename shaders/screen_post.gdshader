@@ -14,6 +14,11 @@ uniform float tint_amount = 0.0;
 uniform float saturation = 1.0;
 uniform float pulse = 0.0;           // 0..1 crimson heartbeat at the edges
 uniform float glitch = 0.0;          // 0..1 horizontal slice jitter
+// mood of the current speaker's expression (ScreenFX.set_mood)
+uniform vec4 mood_tint : source_color = vec4(1.0);
+uniform float mood_amount = 0.0;
+uniform vec4 mood_vignette_color : source_color = vec4(0.03, 0.0, 0.05, 1.0);
+uniform float mood_vignette = 0.0;
 
 float hash(vec2 p) {
 	return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453);
@@ -49,10 +54,13 @@ void fragment() {
 	float lum = dot(col, vec3(0.299, 0.587, 0.114));
 	col = mix(vec3(lum), col, saturation);
 	col = mix(col, col * tint.rgb * 1.45, tint_amount);
+	// mood: a colour cast that leaves the brightest parts (text, highlights) almost alone
+	col = mix(col, col * mood_tint.rgb * 1.25, mood_amount * (1.0 - smoothstep(0.55, 0.95, lum)));
 
 	float v = smoothstep(0.78 - vignette_softness, 0.92, dist) * vignette;
-	vec3 vcol = mix(vignette_color.rgb, vec3(0.42, 0.0, 0.06), pulse);
-	float edge = clamp(v + pulse * smoothstep(0.3, 0.9, dist) * 0.55, 0.0, 1.0);
+	float mv = smoothstep(0.78 - vignette_softness, 0.95, dist) * mood_vignette;
+	vec3 vcol = mix(mix(vignette_color.rgb, mood_vignette_color.rgb, clamp(mood_vignette * 4.0, 0.0, 1.0)), vec3(0.42, 0.0, 0.06), pulse);
+	float edge = clamp(v + mv + pulse * smoothstep(0.3, 0.9, dist) * 0.55, 0.0, 1.0);
 	col = mix(col, vcol, edge);
 
 	col += (hash(uv * 977.0 + fract(TIME * 13.0)) - 0.5) * grain;
