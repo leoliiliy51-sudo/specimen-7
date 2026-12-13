@@ -150,6 +150,10 @@ func _build() -> void:
 	_role_label.position = Vector2(PANEL_MARGIN + 524, 40)
 	_role_label.add_theme_color_override(&"font_color", Color(AMBER, 0.85))
 	_role_label.add_theme_font_size_override(&"font_size", 22)
+	# never run under the quick menu on the right
+	_role_label.size = Vector2(700, 32)
+	_role_label.clip_text = true
+	_role_label.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	_role_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_band.add_child(_role_label)
 
@@ -516,8 +520,13 @@ func _estimate_height(t: String) -> float:
 	return sz.y + (lines - 1.0) * 14.0
 
 
-## In the dialogue box, a line too long for two rows is set a little smaller
-## (down to 80 %) instead of running out of the panel.
+## Height the dialogue text may use: three rows end above the footer readout
+## (SUBJECT-07 · B2 WARD / NEXT) instead of running over it.
+const ADV_TEXT_FIT_HEIGHT := 128.0
+
+## In the dialogue box, a line too long for the box is set a little smaller
+## (down to 62 %) instead of running out of the panel. The estimate is then
+## checked against the real layout one frame later.
 func _fit_adv_text(t: String) -> void:
 	var locale := get_node_or_null(^"/root/Locale")
 	if locale == null:
@@ -527,12 +536,31 @@ func _fit_adv_text(t: String) -> void:
 	if not _nvl:
 		var plain := RegEx.create_from_string("\\[[^\\]]*\\]").sub(t, "", true)
 		var font: Font = locale.body_font
-		var width := _text.size.x - 8.0
-		while size > int(base * 0.72):
+		var width := _text.size.x - 40.0   # a little narrower than the box: real wrapping breaks earlier
+		while size > int(base * 0.62):
 			var sz := font.get_multiline_string_size(plain, HORIZONTAL_ALIGNMENT_LEFT, width, size)
 			var lines: float = round(sz.y / font.get_height(size))
-			if sz.y + (lines - 1.0) * 12.0 <= _text.size.y:
+			if (sz.y + (lines - 1.0) * 12.0) * 1.04 <= ADV_TEXT_FIT_HEIGHT:
 				break
 			size -= 1
+	_set_text_size(size)
+	if not _nvl:
+		_verify_fit.call_deferred(base)
+
+
+func _set_text_size(size: int) -> void:
 	for item in [&"normal_font_size", &"italics_font_size", &"bold_font_size", &"bold_italics_font_size"]:
 		_text.add_theme_font_size_override(item, size)
+
+
+## The real layout can wrap differently from the estimate (italics, quotes):
+## shrink a step at a time until the laid-out text fits.
+func _verify_fit(base: int) -> void:
+	for i in 12:
+		await get_tree().process_frame
+		if _nvl or not is_instance_valid(_text):
+			return
+		var size: int = _text.get_theme_font_size(&"normal_font_size")
+		if _text.get_content_height() <= ADV_TEXT_FIT_HEIGHT + 2.0 or size <= int(base * 0.62):
+			return
+		_set_text_size(size - 1)

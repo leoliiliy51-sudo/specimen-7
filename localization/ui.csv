@@ -7,7 +7,7 @@ ui/content_failed,연결이 불안정해요. 다시 시도하는 중…,Connecti
 ui/name_prompt,연구원 명부에 이름을 적어 주세요.,Write your name in the researchers' register.,研究員名簿に名前を記入してください。
 ui/name_hint,Enter로 확인 · 비워 두면 기본 이름,Enter to confirm · leave blank for the default name,Enterで決定　·　空欄なら既定の名前
 ui/name_default,엘리노어,Eleanor,エレノア
-ui/role/char_rete,연구소 지하의 표본 7호,Specimen No. 7 of the institute's basement,研究所地下の標本七号
+ui/role/char_rete,연구소 지하의 표본 7호,Kept in the institute's basement,研究所地下の標本七号
 ui/role/char_seth,기적의 비약 쇼 단장,Master of the Miracle Elixir Show,奇跡の霊薬ショーの座長
 ui/role/char_graves,생명과학연구소 소장,"Director, Institute of Life Sciences",生命科学研究所の所長
 ui/role/char_warden,B2 관찰 병동 관리 AI,B2 Observation Ward AI,B2観察病棟管理AI

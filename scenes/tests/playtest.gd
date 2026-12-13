@@ -66,7 +66,7 @@ func _on_text_finished(info: Dictionary) -> void:
 			var box: Control = _layer.get("_nvl_box")
 			overflow = box.position.y + t.position.y + t.get_content_height() > 760.0
 		else:
-			overflow = t.get_content_height() > t.size.y + 2.0
+			overflow = t.get_content_height() > _layer.ADV_TEXT_FIT_HEIGHT + 2.0
 	var joined := true
 	if ch and not ch.portraits.is_empty():
 		joined = Dialogic.Portraits.is_character_joined(ch)
