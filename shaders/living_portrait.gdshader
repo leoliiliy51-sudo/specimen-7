@@ -1,22 +1,19 @@
 shader_type canvas_item;
-// Makes a single, untouched character illustration breathe and move its head.
+// Makes a single, untouched character illustration breathe.
 //
 // No pixels are painted or replaced: every output pixel samples the original
 // sprite a few pixels away (an inverse warp), so the art itself is unchanged.
 // After "web-visual-novel / living-stage" (kosj/sklls): breathing lifts only the
-// shoulders and chest (the waist stays put), the head turns about the neck and
-// lags behind its own target, and a rim of scene light runs along the outline.
+// shoulders and chest (the waist stays put; the face rides along without bending),
+// and a rim of scene light runs along the outline. The face itself never moves
+// on its own (author's request).
 //
 // All positions are in sprite pixels. Motion values come from amour_portrait.gd.
 
-uniform vec2 neck = vec2(576.0, 470.0);     // pivot of the head
 uniform float shoulder_y = 560.0;            // breathing is strongest here ...
 uniform float waist_y = 1150.0;              // ... and zero here
-uniform float head_r = 170.0;                // head radius (for the small sideways turn)
 
 uniform float breath = 0.0;                  // px the shoulders are lifted (+ = up)
-uniform float head_roll = 0.0;               // radians
-uniform vec2 head_shift = vec2(0.0);         // px; x: turning, y: nodding (+ = down)
 
 uniform vec4 light_tint : source_color = vec4(1.0);
 uniform float light_tint_amount = 0.0;
@@ -34,17 +31,6 @@ void vertex() {
 vec2 warp(vec2 p) {
 	// where the pixel shown at p comes from
 	vec2 src = p;
-	// head: rotate and shift everything above the neck, fading out below it
-	float hw = 1.0 - smoothstep(neck.y - 70.0, neck.y + 50.0, p.y);
-	if (hw > 0.0) {
-		vec2 d = p - neck;
-		float a = -head_roll * hw;
-		vec2 r = vec2(d.x * cos(a) - d.y * sin(a), d.x * sin(a) + d.y * cos(a));
-		src = neck + r;
-		// turning: the face moves more than the back of the head
-		float face = exp(-dot(p - (neck - vec2(0.0, head_r * 1.1)), p - (neck - vec2(0.0, head_r * 1.1))) / (head_r * head_r * 1.6));
-		src -= vec2(head_shift.x * (0.5 + 0.5 * face), head_shift.y) * hw;
-	}
 	// breathing: lift shoulders + everything above, fading to nothing at the waist
 	float bw = 1.0 - smoothstep(shoulder_y, waist_y, p.y);
 	src.y += breath * bw;
