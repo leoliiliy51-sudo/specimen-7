@@ -9,7 +9,7 @@ set {q.alive} = 0
 set {q.fever} = 0
 set {seth_dinner} = 0
 [background arg="" fade="0.0"]
-do Sound.bgm("title")
+do Sound.bgm("rete")
 char_warden: 신규 담당 연구원을 등록합니다. 기록에 사용할 지칭을 선택해 주십시오. #id:d1p0_001
 @en Registering new researcher. Please select how the records should refer to you.
 @ja 新規担当研究員を登録します。記録で用いる呼称を選択してください。

@@ -13,7 +13,7 @@ set {d2.comb} = 0
 set {d2.signed} = 0
 set {d2.box} = 0
 [background arg="" fade="0.0"]
-do Sound.bgm("title")
+do Sound.bgm("rete")
 do Stage.nvl(true)
 [wait time="0.6"]
 사각, 사각. #id:d2p1_001
@@ -69,6 +69,7 @@ do Sound.bgm("dread")
 [wait time="0.8"]
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.0" wait="true"]
 do Sound.bgm("lullaby")
+do Sound.sfx("terminal")
 손목 단말기가 떨렸다. 여섯 시 삼십 분이었다. #id:d2p1_036
 알람은 아니었다. 여섯 시에 맞춰 둔 알람은 들은 기억조차 없었다. #id:d2p1_037
 [i]B2-07: 좋은 아침이에요, {mc_ad}. 비는 여덟 시에 그칠 거예요.[/i] #id:d2p1_038
@@ -105,6 +106,7 @@ if {d2.lens} == 0:
 do Sound.bgm("lab")
 일요일 로비는 텅 비어 있었다. 바닥에는 젖은 우산 자국만 줄지어 말라 가고 있었다. #id:d2p1_063
 정문 앞에는 오늘도 부모들이 와 있었다. 어제보다 몇 사람 늘었고, 그들이 든 사진 속 아이들도 그만큼 늘어 있었다. #id:d2p1_064
+do Sound.sfx("gate")
 출입증을 대자 엘리베이터 문이 저 혼자 스르륵 닫혔다. #id:d2p1_065
 char_warden: 좋은 아침입니다, 연구원님. B2 관찰 병동, 2일 차 관찰을 시작합니다. #id:d2p1_066
 “WARDEN. 너, 7호가 부탁하면 들어줘?” #id:d2p1_067
@@ -114,7 +116,7 @@ char_warden: 지금까지 거부된 요청은 없습니다. #id:d2p1_070
 엘리베이터가 지하 2층에 닿기 직전 한 번 덜컹했다. 어제와 같은 곳에서였다. #id:d2p1_071
 그는 오늘도 그 소리를 들었겠지. #id:d2p1_072
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.2" wait="true"]
-do Sound.bgm("title")
+do Sound.bgm("rete")
 문이 열렸다. 관찰실은 어제처럼 하얗고 조용했다. #id:d2p2_001
 join char_rete (smile) center [animation="fade in" length="0.9"]
 그는 벌써 유리 앞에 서 있었다. 내가 설 자리를 정면으로 마주 보고. #id:d2p2_002
@@ -627,6 +629,7 @@ char_warden: 17시 50분입니다. 담당 연구원의 근무 종료까지 10분
 아직 열 시가 아니었으니까. #id:d2p6_078
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
 저녁 여섯 시. 비가 그친 뒤라 로비 유리벽 너머의 하늘은 씻은 듯 차갑게 개어 있었다. #id:d2p7_001
+do Sound.sfx("gate")
 게이트에 출입증을 대자 짧은 전자음과 함께 퇴근이 찍혔다. #id:d2p7_002
 일요일 저녁의 로비에는 경비원 한 사람과 꺼진 안내 모니터밖에 없었다. #id:d2p7_003
 if {seth_dinner} == 1:
@@ -663,6 +666,9 @@ char_seth (smile): 걱정 마세요. 그 애는 착한 아이예요. 자기 걸 
 그가 연미복 안주머니에서 무언가를 꺼냈다. 이번에는 유리병이 아니었다. #id:d2p7_026
 손바닥만 한 놋쇠 상자였다. 모서리는 닳아 반들거렸고, 뚜껑 한쪽은 찌그러졌고, 옆구리에는 작은 태엽 손잡이가 달려 있었다. #id:d2p7_027
 char_seth (smile): 쇼에서 제일 오래된 소품이에요. 천막보다도 나이가 많죠. #id:d2p7_028
+do Sound.bgm("", 1.0)
+do Sound.sfx("windup")
+do Sound.amb("musicbox", 0.3, -4.0)
 그가 태엽을 감고 뚜껑을 열자, 귀에 익은 선율이 흘러나왔다. #id:d2p7_029
 석 달 전, 밤마다 창밖에서 들려오던 그 노래였다. 여섯 개의 음이 계단을 밟듯 하나씩 올라가더니 #id:d2p7_030
 여섯 번째 음에 닿자 아무 일 없었다는 듯 처음으로 돌아갔다. #id:d2p7_031
@@ -672,6 +678,7 @@ char_seth (sly): 혹시, 뒷부분 아세요? #id:d2p7_033
 숨을 들이쉬었을 때는 이미 목에서 소리가 새어 나오고 있었다. 여섯 개의 음, 그리고— #id:d2p7_035
 일곱 번째 음이 반음 아래로 내려앉았다. #id:d2p7_036
 do ScreenFX.glitch(0.4, 0.4)
+do Sound.amb("", 0.05)
 태엽이 다 풀린 것도 아닌데 오르골이 뚝 멎었다. #id:d2p7_037
 동시에 그의 조끼에서, 째깍거리던 소리 하나가 사라졌다. #id:d2p7_038
 금빛 회중시계였다. 초침이 숫자 7 위에 박힌 듯 서 있었다. 뒤로 가지도, 앞으로 가지도 않고. #id:d2p7_039
@@ -689,8 +696,13 @@ char_seth (smile): 사실 이 오르골요, 원래는 {mc_seth}의 노래를 담
 set {truth} += 1
 “제 노래라니, 무슨 뜻이에요?” #id:d2p7_051
 char_seth (grin): 말 그대로예요. 언젠가 받은 물건이거든요. 값으로요. #id:d2p7_052
+do Sound.sfx("tick")
 째깍. 이번에도 바늘은 앞으로 갔다. #id:d2p7_053
 char_seth (smile): 가져가세요. 원래 주인한테 돌아가는 것뿐이니까. #id:d2p7_054
+if {seth_dinner} == 1:
+	do Sound.bgm("harbour", 2.0)
+else:
+	do Sound.bgm("seth", 2.0)
 그가 오르골을 내 쪽으로 내밀었다. 뚜껑 틈새에서 방금 멎은 선율이 아직도 떨고 있는 것 같았다. #id:d2p7_055
 어젯밤 유리 너머에서 들은 목소리가 떠올랐다. 누구든 내게서 무언가를 가져가려 하면 되찾아 오겠다던, 그 상냥한 목소리. #id:d2p7_056
 지금 이건 빼앗기는 걸까, 돌려받는 걸까. #id:d2p7_057
@@ -723,6 +735,7 @@ do Sound.bgm("", 2.0)
 무인 트램 안에서는 비 냄새 대신 젖은 쇠 냄새가 났다. 이번에도 승객은 나 혼자였다. #id:d2p7_072
 if {d2.box} == 1:
 	트램이 흔들릴 때마다 무릎 위의 오르골이 조금씩 더 따뜻해지는 것 같았다. #id:d2p7_073
+do Sound.sfx("terminal")
 손목 단말기가 떨렸다. 발신자는 B2-07. #id:d2p7_074
 if {seth_dinner} == 1:
 	[i]B2-07: 퇴근 확인했어요. 부두 끝 식당에서 두 시간 십일 분. 오래 계셨네요.[/i] #id:d2p7_075
@@ -825,7 +838,7 @@ do Journal.close()
 어둠 속에서 초록 불빛이 일곱에 한 번씩 깜박였다. 그걸 세다 보니 어느새 잠이 들어 있었다. #id:d2p8_036
 [background arg="" fade="1.4" wait="true"]
 do Stage.nvl(true)
-do Sound.bgm("title")
+do Sound.bgm("rete")
 같은 시각, 지하 2층. #id:d2p8_037
 [i]10월 4일. 비, 여덟 시에 그침. 밤에는 맑음.[/i] #id:d2p8_038
 if {d2.lens} == 0:
@@ -880,6 +893,7 @@ do Stage.nvl_page()
 do Stage.nvl(false)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
+do Sound.sfx("terminal")
 새벽 몇 시쯤이었을까. 손목 단말기가 한 번 떨렸다. #id:d2p8_067
 [i]B2-07: 내일은 세 번째 밤입니다. 오지 마십시오.[/i] #id:d2p8_068
 천장의 초록 불빛이 일곱을 세고, 다시 깜박였다. #id:d2p8_069

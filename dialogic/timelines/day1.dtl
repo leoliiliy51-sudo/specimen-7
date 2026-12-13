@@ -9,7 +9,7 @@ set {q.alive} = 0
 set {q.fever} = 0
 set {seth_dinner} = 0
 [background arg="" fade="0.0"]
-do Sound.bgm("title")
+do Sound.bgm("rete")
 char_warden: 신규 담당 연구원을 등록합니다. 기록에 사용할 지칭을 선택해 주십시오. #id:d1p0_001
 - 그녀 #id:d1p0_c01
 	set {mc_gender} = 0
@@ -120,6 +120,7 @@ do Stage.day_card(1)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
 아침. 연구소 사택 7층의 좁은 원룸. #id:d1o001
+do Sound.sfx("terminal")
 여섯 시를 알리며 손목 단말기가 짧게 떨렸다. 두 번째 알람이 울리기 전에 나는 눈을 떴다. #id:d1p2_001
 눈을 뜨기 직전까지도 나는 또 그 강가에 있었다. #id:d1p2_201
 발목까지 차오른 빗물 속에서 누군가 내 손을 잡고 있었다. 이상할 만큼 차갑고 젖은 손이었다. #id:d1p2_202
@@ -193,6 +194,7 @@ do Sound.bgm("lullaby")
 [i]“다음 정류장은 애쉬포드 생명과학연구소 앞입니다.”[/i] #id:d1p2_071
 안개 위로 하얀 건물이 솟아 있었다. 위층은 유리로 반짝이는데, 아래쪽 몇 층에는 창문이 하나도 없었다. #id:d1p2_072
 건물 발치의 환기구가 흰 김을 느릿하게 들이마셨다가 내뱉었다. 땅 밑에 숨 쉬는 무언가가 있기라도 한 듯이. #id:d1p2_073
+do Sound.sfx("terminal")
 손목 단말기가 짧게 떨렸다. 처음 보는 발신자의 메시지가 화면에 떠 있었다. #id:d1p2_074
 [i]B2-07: 출근을 확인했습니다. 좋은 아침입니다.[/i] #id:d1p2_075
 나는 아직 건물 안에 한 발짝도 들이지 않았다. #id:d1p2_076
@@ -312,6 +314,7 @@ char_warden: 그리고 오늘 오전 6시 정각부터, 표본은 같은 자세�
 char_warden: 확인했습니다. 연관성은 현재 데이터로는 판단할 수 없습니다. #id:d1p3_058
 나는 말없이 손에 쥔 출입 카드를 내려다보았다. #id:d1p3_059
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
+do Sound.sfx("elevator")
 엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 벽을 따라 늘어선 수조 속에서 이름 모를 것들이 웅크리고 있었다. #id:d1o014
 하얀 복도였다. 수조마다 바닥에서 푸른 조명이 올라오는데, 물속의 것들은 하나같이 빛이 닿지 않는 쪽으로 몸을 돌리고 있었다. #id:d1p3_060
 접힌 날개, 비늘 대신 털이 난 물고기, 사람 손가락을 닮은 무언가. 수조 앞 명판에는 번호만 적혀 있었다. #id:d1p3_061
@@ -329,7 +332,7 @@ char_warden: 여기서부터는 혼자 들어가셔야 합니다. 안에서도 �
 오르골 같은 선율이었다. 석 달 전 밤마다 항구에서 흘러오다가, 언제나 여섯 번째 음 다음에서 끊기던 그 노래. #id:d1p3_066
 귀를 기울이자 소리는 사라지고 공조기의 낮은 숨소리만 남았다. #id:d1p3_067
 카드를 리더기에 대자 붉은 불이 초록으로 바뀌었다. #id:d1p3_068
-do Sound.bgm("title")
+do Sound.bgm("rete")
 문이 소리 없이 미끄러져 열렸다. 관찰실은 복도보다 더 하얗고 조용했다. #id:d1p4_001
 내 쪽에는 의자 하나와 관찰 콘솔이 있었고, 천장까지 닿는 유리벽이 방을 정확히 반으로 가르고 있었다. #id:d1p4_002
 그 유리벽 너머, 방 한가운데에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓은 채로. #id:d1o015
@@ -583,7 +586,7 @@ do Sound.bgm("lab")
 char_warden: 6호 표본은 정오 무렵 생체 활동이 정지되었습니다. 외상은 없습니다. #id:d1p5_140
 char_warden: 마지막 기록 영상에서 6호는, 7호 격리실 쪽 벽에 몸을 붙이고 있었습니다. #id:d1p5_141
 [background arg="res://assets/bg/bg_lab_day.webp" fade="0.8" wait="true"]
-do Sound.bgm("title")
+do Sound.bgm("rete")
 오후 두 시. 지하 2층은 여전히 차갑고 밝았다. 시간이 흐른다는 걸 알려 주는 건, 단말기의 숫자뿐이었다. #id:d1p5_037
 join char_rete (smile) center [animation="fade in" length="0.6"]
 그는 아침과 똑같은 자리에 똑같은 자세로 앉아 있다가, 내가 유리 앞에 서자 그제야 고개를 들었다. #id:d1p5_038
@@ -674,6 +677,7 @@ char_rete (eerie): 안 돌아오시면… 제가 찾으러 갈게요. 어디에 
 char_warden: 참고 정보입니다. 오늘 표본이 발화한 단어는 214개입니다. #id:d1p5_133
 “…그게 왜요?” #id:d1p5_134
 char_warden: 석 달 동안의 합계는, 열한 개였습니다. 전부 입소하던 밤, 접수대 앞에서 한 말입니다. #id:d1p5_135
+do Sound.sfx("elevator")
 엘리베이터가 덜컹 움직이기 시작했다. 그제야 참고 있던 숨이 새어 나왔다. #id:d1p5_136
 leave --All-- [animation="fade out" length="0.4"]
 set {reported_cure} = 0
@@ -816,6 +820,7 @@ char_warden: 변동은 모두, 담당 연구원이 말을 건넨 직후에 발�
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
 do Sound.bgm("seth")
 저녁 여섯 시. 로비 유리벽을 타고 빗물이 길게 흘러내렸다. #id:d1p7_001
+do Sound.sfx("gate")
 퇴근하는 연구원들이 차례로 게이트에 출입증을 찍고 나갔다. 삑, 삑, 하는 소리가 일정하게 이어졌다. #id:d1p7_002
 나도 줄에 섰지만 머릿속은 아직 지하 2층에 남아 있었다. #id:d1p7_003
 깜박이지 않던 눈이며 내가 말할 때만 빨라지던 심박, 유리에 닿을 듯 다가오던 얼굴이 자꾸만 떠올랐다. #id:d1p7_004
@@ -841,6 +846,7 @@ char_seth (smile): 손님 얼굴이랑 이름은 잊지 않아요. 장사꾼의 
 char_seth (sly): 잃어버린 사흘, 궁금하지 않아요? 원하신다면 돌려드릴 수도 있는데. #id:d1p7_201
 char_seth (grin): 값이요? 아주 작은 거예요. 정말로, 아주 작은 거. #id:d1p7_202
 char_seth (smile): 걱정 마세요. 전 거짓말을 못 하는 사람이거든요. #id:d1o043
+do Sound.sfx("tick_back")
 째깍. 조끼에 매달린 회중시계 하나가 거꾸로 한 칸 돌아갔다. #id:d1o044
 do GameState.unlock_keepsake("seth_1")
 잘못 봤나 싶어 다시 보았을 때, 초침은 아무 일도 없었다는 듯 앞으로 걷고 있었다. #id:d1p7_018
@@ -875,6 +881,7 @@ char_seth (sly): 그 애가 무슨 말을 하든 너무 믿지는 마세요. 정
 char_seth (smile): {mc_seth}. 이 세상의 모든 것에는 값이 있어요. 약에도, 시간에도, 사랑에도. #id:d1p7_087
 char_seth (smile): 정직한 사람은 값을 깎아 주는 법이 없죠. 그게 곤란한 점이에요. #id:d1p7_088
 char_seth (grin): 저 같은 장사꾼은요, 적어도 흥정은 해 드리거든요. #id:d1p7_089
+do Sound.sfx("ticks")
 그가 웃자 조끼의 시계들이 한꺼번에 째깍거렸다. 수십 개의 심장이 동시에 뛰는 소리 같았다. #id:d1p7_090
 char_seth (grin): 저녁 식사라도 어때요? 아직 시간은 넉넉한데. #id:d1o045
 - 초대에 응한다 #id:d1c013
@@ -945,6 +952,7 @@ do Sound.bgm("lullaby")
 - 아침까지 기다려 보려 한다 #id:d1p7_c06
 	set {suspicion} += 1
 	침대에 누워 눈을 감았다. 내일 아침, 소장보다 먼저 가면 된다. #id:d1p7_081
+	do Sound.sfx("terminal")
 	눈을 감고 있는데 손목 단말기가 짧게 떨렸다. [i]B2-07 관찰실: 미회수 장비 1건. 담당 연구원 확인 요망.[/i] 나는 코트를 집어 들었다. #id:d1p7_082
 현관에 서서, 버릇처럼 빈 방에 대고 말했다. “다녀올게.” 대답은 없었다. #id:d1p7_083
 문을 닫기 전에 창밖을 보았다. 빗줄기 너머, 연구소의 불빛 하나가 아직 꺼지지 않고 있었다. #id:d1p7_084
@@ -988,7 +996,7 @@ char_warden: 필기입니다. 카메라 각도상 내용은 판독할 수 없었
 	태블릿을 집어 드는 순간, 손등에 걸린 공책이 바닥으로 떨어졌다. #id:d1p8_022
 	하필이면 펼쳐진 채였다. #id:d1p8_023
 do Stage.nvl(true)
-do Sound.bgm("title")
+do Sound.bgm("rete")
 연필로 꾹꾹 눌러 쓴 글씨였다. 첫 장의 날짜는 열두 해 전이었다. #id:d1n010
 [i]2XXX년 9월. 비. 쇼가 묵어 간 작은 마을에서, 우산도 없이 서 있는 {mc_child}를 봤다.[/i] #id:d1n011
 do GameState.unlock_keepsake("rete_1")
@@ -1138,6 +1146,7 @@ do Journal.open(1)
 do Journal.close()
 펜을 내려놓을 즈음, 창밖이 희미하게 밝아 오고 있었다. #id:d1p8_306
 공책을 서랍에 넣고 잠갔다. 열쇠는 하나뿐이었다. 적어도 나는 그렇게 믿고 있었다. #id:d1p8_307
+do Sound.sfx("terminal")
 불을 끄고 눕자 손목 단말기가 한 번 떨렸다. #id:d1p8_321
 [i]B2-07: 서랍에 넣으셨네요. 열쇠는 하나뿐이죠? 잘 자요, {mc_ad}.[/i] #id:d1p8_322
 일어나서 서랍을 당겨 보았다. 잠겨 있었다. 열쇠는 내 손에 있었다. #id:d1p8_323

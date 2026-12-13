@@ -206,7 +206,7 @@ do Journal.close()
 @ja 暗闇の中で、緑の光が七つに一度瞬いた。それを数えているうちに、いつの間にか眠っていた。
 [background arg="" fade="1.4" wait="true"]
 do Stage.nvl(true)
-do Sound.bgm("title")
+do Sound.bgm("rete")
 같은 시각, 지하 2층. #id:d2p8_037
 @en At the same hour, on B2.
 @ja 同じ時刻、地下二階。
@@ -321,6 +321,7 @@ do Stage.nvl_page()
 do Stage.nvl(false)
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
+do Sound.sfx("terminal")
 새벽 몇 시쯤이었을까. 손목 단말기가 한 번 떨렸다. #id:d2p8_067
 @en Some hour before dawn, my wrist terminal buzzed once.
 @ja 夜明け前の何時頃だっただろう。手首の端末が一度震えた。

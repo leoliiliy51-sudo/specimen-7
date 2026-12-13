@@ -13,7 +13,7 @@ set {d2.comb} = 0
 set {d2.signed} = 0
 set {d2.box} = 0
 [background arg="" fade="0.0"]
-do Sound.bgm("title")
+do Sound.bgm("rete")
 do Stage.nvl(true)
 [wait time="0.6"]
 사각, 사각. #id:d2p1_001
@@ -145,6 +145,7 @@ do Sound.bgm("dread")
 [wait time="0.8"]
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.0" wait="true"]
 do Sound.bgm("lullaby")
+do Sound.sfx("terminal")
 손목 단말기가 떨렸다. 여섯 시 삼십 분이었다. #id:d2p1_036
 @en My wrist terminal buzzed. Six thirty.
 @ja 手首の端末が震えた。六時三十分だった。
@@ -243,6 +244,7 @@ do Sound.bgm("lab")
 정문 앞에는 오늘도 부모들이 와 있었다. 어제보다 몇 사람 늘었고, 그들이 든 사진 속 아이들도 그만큼 늘어 있었다. #id:d2p1_064
 @en The parents were at the main gate again. A few more than yesterday, and as many more children in the photographs they held.
 @ja 正門の前には今日も親たちが来ていた。昨日より何人か増えていて、彼らの掲げる写真の子どもたちも、そのぶん増えていた。
+do Sound.sfx("gate")
 출입증을 대자 엘리베이터 문이 저 혼자 스르륵 닫혔다. #id:d2p1_065
 @en I touched my pass to the reader, and the lift doors slid shut by themselves.
 @ja 入館証をかざすと、エレベーターの扉がひとりでにすっと閉まった。

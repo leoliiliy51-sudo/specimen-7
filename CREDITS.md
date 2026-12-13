@@ -7,12 +7,13 @@ leoliiliy51-sudo
 
 | In game (assets/audio/) | Track | Used for |
 | --- | --- | --- |
-| bgm_title.ogg | "Darkest Child" | Title screen, No. 7's scenes, his diary |
+| bgm_title.ogg | Operating room (original) | Title screen |
+| bgm_rete.ogg | "Darkest Child" | No. 7's scenes, his diary |
 | bgm_lab.ogg | "Ossuary 6 - Air" | The institute, B2 by day |
 | bgm_dread.ogg | "Oppressive Gloom" | Night ward, the study, Graves, the camera in 707 |
 | bgm_seth.ogg | "Folk Round" | Seth, the Miracle Elixir Show |
 | bgm_harbour.ogg | "Duet Musette" | Dinner with Seth at the harbour |
-| bgm_lullaby.ogg | Six-note music box lullaby | Room 707, the night visit |
+| bgm_lullaby.ogg | Six-note music box lullaby (original) | Room 707, the night visit |
 
 "Darkest Child", "Ossuary 6 - Air", "Oppressive Gloom", "Folk Round", "Duet Musette"
 Kevin MacLeod (incompetech.com)
@@ -22,8 +23,16 @@ http://creativecommons.org/licenses/by/4.0/
 The game copies are re-encoded (Ogg Vorbis q5, loudness-levelled to -16 LUFS, leading and
 trailing silence trimmed); the music itself is unchanged.
 
-The six-note music box lullaby is original to this game, synthesized by
-tools/asset_pipeline/make_lullaby.py (no third-party audio).
+Original to this game, synthesized with no third-party audio:
+- bgm_lullaby: tools/asset_pipeline/make_lullaby.py
+- bgm_title (patient monitor at 41 bpm, ventilator, operating lights, a faint six-note tune):
+  tools/asset_pipeline/make_operating_room.py
+
+## Sound effects
+All original, synthesized by tools/asset_pipeline/make_sfx.py: interface clicks (ui_*),
+wrist terminal, security gate, lift, Seth's watches (single tick, tick backwards, a
+waistcoat full, looping), music box winding and Seth's music box (the six-note tune),
+journal page and pen, heartbeat, glitch.
 
 ## Fonts
 Nanum Myeongjo, Shippori Mincho, Cormorant Garamond, DM Sans, Anonymous Pro: SIL Open Font

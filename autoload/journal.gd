@@ -51,6 +51,8 @@ func written_days() -> Array:
 func open(day: int) -> void:
 	_show(day)
 	var fast := _fast()
+	if not fast:
+		Sound.sfx("page", -4.0)
 	_page.modulate.a = 0.0
 	_page.position.y += 40.0
 	var t := create_tween().set_parallel(true)
@@ -66,6 +68,8 @@ func write(field: String, id: String) -> void:
 		dlg.VAR.set_variable(var_name(day, field), id)
 	if _page == null:   # e.g. a save loaded in the middle of the journal
 		_show(day)
+	if not _fast():
+		Sound.sfx("pen", -6.0, randf_range(0.96, 1.04))
 	await _page.ink(field, id, _fast())
 	await get_tree().create_timer(0.05 if _fast() else 0.35).timeout
 

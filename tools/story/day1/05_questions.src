@@ -308,7 +308,7 @@ char_warden: 마지막 기록 영상에서 6호는, 7호 격리실 쪽 벽에 �
 @en In its final recorded footage, No. 6 was pressed against the wall nearest No. 7’s cell.
 @ja 最後の記録映像で、六号は七号の隔離室側の壁に身を寄せていました。
 [background arg="res://assets/bg/bg_lab_day.webp" fade="0.8" wait="true"]
-do Sound.bgm("title")
+do Sound.bgm("rete")
 오후 두 시. 지하 2층은 여전히 차갑고 밝았다. 시간이 흐른다는 걸 알려 주는 건, 단말기의 숫자뿐이었다. #id:d1p5_037
 @en Two p.m. B2 was as cold and bright as before. Only the numbers on my terminal said that time had passed.
 @ja 午後二時。地下二階は相変わらず冷たく、明るかった。時間が流れていると教えてくれるのは、端末の数字だけだった。
@@ -553,6 +553,7 @@ char_warden: 참고 정보입니다. 오늘 표본이 발화한 단어는 214개
 char_warden: 석 달 동안의 합계는, 열한 개였습니다. 전부 입소하던 밤, 접수대 앞에서 한 말입니다. #id:d1p5_135
 @en The total for the previous three months was eleven. All of them spoken at the reception desk, the night he arrived.
 @ja 過去三か月の合計は、十一語でした。すべて、入所した夜に受付の前で発せられたものです。
+do Sound.sfx("elevator")
 엘리베이터가 덜컹 움직이기 시작했다. 그제야 참고 있던 숨이 새어 나왔다. #id:d1p5_136
 @en The lift lurched into motion. Only then did the breath I’d been holding slip out.
 @ja エレベーターががたんと動き出した。そこでようやく、止めていた息が漏れた。

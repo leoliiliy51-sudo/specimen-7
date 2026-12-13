@@ -282,6 +282,7 @@ char_warden: 확인했습니다. 연관성은 현재 데이터로는 판단할 �
 @en Without a word, I looked down at the access card in my hand.
 @ja 私は黙って、手の中の入館カードを見下ろした。
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
+do Sound.sfx("elevator")
 엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 벽을 따라 늘어선 수조 속에서 이름 모를 것들이 웅크리고 있었다. #id:d1o014
 @en The air turned cold as the lift stopped at B2. Tanks lined the walls, and in them, nameless things lay curled.
 @ja エレベーターが地下二階で止まると、空気がひやりとした。壁沿いに並ぶ水槽の中で、名も知らぬものたちがうずくまっていた。

@@ -3,6 +3,7 @@ do Sound.bgm("lullaby")
 아침. 연구소 사택 7층의 좁은 원룸. #id:d1o001
 @en Morning. A cramped studio on the seventh floor of the institute's staff housing.
 @ja 朝。研究所の社宅、七階の狭いワンルーム。
+do Sound.sfx("terminal")
 여섯 시를 알리며 손목 단말기가 짧게 떨렸다. 두 번째 알람이 울리기 전에 나는 눈을 떴다. #id:d1p2_001
 @en My wrist terminal gave a short buzz for six o'clock. I opened my eyes before it could go off a second time.
 @ja 六時を知らせて、手首の端末が短く震えた。二度目が鳴る前に、私は目を開けた。
@@ -216,6 +217,7 @@ do Sound.bgm("lullaby")
 건물 발치의 환기구가 흰 김을 느릿하게 들이마셨다가 내뱉었다. 땅 밑에 숨 쉬는 무언가가 있기라도 한 듯이. #id:d1p2_073
 @en At the foot of the building, the vents drew in white steam and breathed it out again, slowly, as though something under the ground were breathing.
 @ja 建物の足元の換気口が、白い湯気をゆっくり吸い込んでは吐き出していた。地面の下で、何かが息をしているかのように。
+do Sound.sfx("terminal")
 손목 단말기가 짧게 떨렸다. 처음 보는 발신자의 메시지가 화면에 떠 있었다. #id:d1p2_074
 @en My wrist terminal buzzed. On the screen was a message from a sender I'd never seen.
 @ja 手首の端末が短く震えた。画面に、見覚えのない送信者からのメッセージが浮かんでいた。

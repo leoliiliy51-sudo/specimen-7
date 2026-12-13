@@ -104,7 +104,7 @@ char_warden: 필기입니다. 카메라 각도상 내용은 판독할 수 없었
 	@en It landed open, of course.
 	@ja よりによって、開いたままだった。
 do Stage.nvl(true)
-do Sound.bgm("title")
+do Sound.bgm("rete")
 연필로 꾹꾹 눌러 쓴 글씨였다. 첫 장의 날짜는 열두 해 전이었다. #id:d1n010
 @en The writing was pencil, pressed hard into the paper. The first date was twelve years ago.
 @ja 鉛筆で強く押しつけるように書かれた字だった。最初のページの日付は、十二年前。
@@ -480,6 +480,7 @@ do Journal.close()
 공책을 서랍에 넣고 잠갔다. 열쇠는 하나뿐이었다. 적어도 나는 그렇게 믿고 있었다. #id:d1p8_307
 @en I put the notebook in the drawer and locked it. There was only one key. Or so I believed.
 @ja ノートを引き出しにしまい、鍵をかけた。鍵はひとつきりだった。少なくとも、私はそう信じていた。
+do Sound.sfx("terminal")
 불을 끄고 눕자 손목 단말기가 한 번 떨렸다. #id:d1p8_321
 @en I turned out the light and lay down, and my wrist terminal buzzed once.
 @ja 明かりを消して横になると、手首の端末が一度震えた。

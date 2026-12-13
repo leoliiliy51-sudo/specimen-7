@@ -2,6 +2,7 @@
 저녁 여섯 시. 비가 그친 뒤라 로비 유리벽 너머의 하늘은 씻은 듯 차갑게 개어 있었다. #id:d2p7_001
 @en Six in the evening. With the rain over, the sky beyond the lobby's glass walls had cleared, cold and rinsed.
 @ja 夕方六時。雨上がりのロビーのガラス壁の向こうで、空は洗い流したように冷たく晴れていた。
+do Sound.sfx("gate")
 게이트에 출입증을 대자 짧은 전자음과 함께 퇴근이 찍혔다. #id:d2p7_002
 @en I touched my pass to the gate; a short beep, and my departure was logged.
 @ja ゲートに入館証をかざすと、短い電子音とともに退勤が記録された。
@@ -92,6 +93,9 @@ char_seth (smile): 걱정 마세요. 그 애는 착한 아이예요. 자기 걸 
 char_seth (smile): 쇼에서 제일 오래된 소품이에요. 천막보다도 나이가 많죠. #id:d2p7_028
 @en The oldest prop in the show. Older than the tent, even.
 @ja 一座でいちばん古い小道具です。天幕より年寄りなんですよ。
+do Sound.bgm("", 1.0)
+do Sound.sfx("windup")
+do Sound.amb("musicbox", 0.3, -4.0)
 그가 태엽을 감고 뚜껑을 열자, 귀에 익은 선율이 흘러나왔다. #id:d2p7_029
 @en He wound the key and opened the lid, and a melody I knew came spilling out.
 @ja 彼がぜんまいを巻いて蓋を開けると、聞き覚えのある旋律がこぼれ出した。
@@ -117,6 +121,7 @@ char_seth (sly): 혹시, 뒷부분 아세요? #id:d2p7_033
 @en The seventh note sank, half a step down.
 @ja 七つ目の音が、半音下へ沈んだ。
 do ScreenFX.glitch(0.4, 0.4)
+do Sound.amb("", 0.05)
 태엽이 다 풀린 것도 아닌데 오르골이 뚝 멎었다. #id:d2p7_037
 @en The music box stopped dead, though it hadn't run down.
 @ja ぜんまいが切れたわけでもないのに、オルゴールがぴたりと止まった。
@@ -166,12 +171,17 @@ set {truth} += 1
 char_seth (grin): 말 그대로예요. 언젠가 받은 물건이거든요. 값으로요. #id:d2p7_052
 @en Just what I said. It's something I was given once. As payment.
 @ja 言葉どおりですよ。いつだったか頂戴した品でしてね。お代として。
+do Sound.sfx("tick")
 째깍. 이번에도 바늘은 앞으로 갔다. #id:d2p7_053
 @en Tick. Once again, the hands went forward.
 @ja カチリ。今度も、針は前へ進んだ。
 char_seth (smile): 가져가세요. 원래 주인한테 돌아가는 것뿐이니까. #id:d2p7_054
 @en Take it. It's only going home to its owner.
 @ja お持ちなさい。もとの持ち主のところへ帰るだけですから。
+if {seth_dinner} == 1:
+	do Sound.bgm("harbour", 2.0)
+else:
+	do Sound.bgm("seth", 2.0)
 그가 오르골을 내 쪽으로 내밀었다. 뚜껑 틈새에서 방금 멎은 선율이 아직도 떨고 있는 것 같았다. #id:d2p7_055
 @en He held the music box out to me. In the gap beneath the lid, the melody that had just stopped still seemed to be trembling.
 @ja 彼がオルゴールをこちらへ差し出した。蓋の隙間で、いま止んだばかりの旋律がまだ震えているような気がした。
@@ -246,6 +256,7 @@ if {d2.box} == 1:
 	트램이 흔들릴 때마다 무릎 위의 오르골이 조금씩 더 따뜻해지는 것 같았다. #id:d2p7_073
 	@en Each time the tram swayed, the music box in my lap seemed a little warmer.
 	@ja トラムが揺れるたび、膝の上のオルゴールが少しずつ温かくなっていくようだった。
+do Sound.sfx("terminal")
 손목 단말기가 떨렸다. 발신자는 B2-07. #id:d2p7_074
 @en My wrist terminal buzzed. Sender: B2-07.
 @ja 手首の端末が震えた。発信者はB2-07。

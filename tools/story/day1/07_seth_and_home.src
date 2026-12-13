@@ -3,6 +3,7 @@ do Sound.bgm("seth")
 저녁 여섯 시. 로비 유리벽을 타고 빗물이 길게 흘러내렸다. #id:d1p7_001
 @en Six o'clock. Rain ran in long streaks down the lobby glass.
 @ja 夕方六時。ロビーのガラス壁を、雨が長い筋になって伝い落ちていた。
+do Sound.sfx("gate")
 퇴근하는 연구원들이 차례로 게이트에 출입증을 찍고 나갔다. 삑, 삑, 하는 소리가 일정하게 이어졌다. #id:d1p7_002
 @en Researchers filed out, tapping their passes at the gates one after another, the beeps coming in a steady rhythm.
 @ja 退勤する研究員たちが、順にゲートへ入館証をかざして出ていく。ピッ、ピッと、規則正しい音が続いた。
@@ -76,6 +77,7 @@ char_seth (grin): 값이요? 아주 작은 거예요. 정말로, 아주 작은 �
 char_seth (smile): 걱정 마세요. 전 거짓말을 못 하는 사람이거든요. #id:d1o043
 @en Don't worry. I'm quite incapable of lying.
 @ja ご心配なく。僕、嘘がつけない性分でしてね。
+do Sound.sfx("tick_back")
 째깍. 조끼에 매달린 회중시계 하나가 거꾸로 한 칸 돌아갔다. #id:d1o044
 @en Tick. One of the watches on his waistcoat went back a notch.
 @ja カチリ。チョッキに下がった懐中時計のひとつが、逆向きに一目盛り戻った。
@@ -172,6 +174,7 @@ char_seth (smile): 정직한 사람은 값을 깎아 주는 법이 없죠. 그�
 char_seth (grin): 저 같은 장사꾼은요, 적어도 흥정은 해 드리거든요. #id:d1p7_089
 @en A merchant like me, though, will always haggle.
 @ja 僕みたいな商売人なら、少なくとも値切りには付き合いますよ。
+do Sound.sfx("ticks")
 그가 웃자 조끼의 시계들이 한꺼번에 째깍거렸다. 수십 개의 심장이 동시에 뛰는 소리 같았다. #id:d1p7_090
 @en When he laughed, all the watches on his waistcoat ticked at once. It sounded like dozens of hearts beating together.
 @ja 彼が笑うと、チョッキの時計がいっせいにカチカチと鳴った。何十もの心臓が一度に打つ音のようだった。
@@ -358,6 +361,7 @@ do Sound.bgm("lullaby")
 	침대에 누워 눈을 감았다. 내일 아침, 소장보다 먼저 가면 된다. #id:d1p7_081
 	@en I lay down on the bed and closed my eyes. Tomorrow morning I'd just get there before the director.
 	@ja ベッドに横になって目を閉じた。明日の朝、所長より先に行けばいい。
+	do Sound.sfx("terminal")
 	눈을 감고 있는데 손목 단말기가 짧게 떨렸다. [i]B2-07 관찰실: 미회수 장비 1건. 담당 연구원 확인 요망.[/i] 나는 코트를 집어 들었다. #id:d1p7_082
 	@en I was lying with my eyes shut when my wrist terminal gave a short buzz. [i]B2-07 observation room: 1 item of equipment not collected. Assigned researcher to confirm.[/i] I picked up my coat.
 	@ja 目を閉じていると、手首の端末が短く震えた。[i]B2-07観察室：未回収の機器1件。担当研究員の確認を要す。[/i]私はコートを手に取った。

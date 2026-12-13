@@ -5,12 +5,12 @@ extends Node
 ##   bgm_*  looping music (crossfades)      amb_*  looping ambience under the music
 ##   sfx_*  one-shot effects                 ui_*   interface clicks
 ## A missing file is simply silent, so the game runs without the audio pack
-## (the audio lives in a private repository; see .github/workflows/build.yml).
+## (all audio here may be redistributed; see CREDITS.md).
 ##
 ## Timelines:
-##   do Sound.bgm("rabbit")        crossfade to bgm_rabbit   (do Sound.bgm("") fades out)
+##   do Sound.bgm("lab")           crossfade to bgm_lab      (do Sound.bgm("") fades out)
 ##   do Sound.amb("ticking")       ambience layer            (do Sound.amb("") stops it)
-##   do Sound.sfx("phone_buzz")    one-shot
+##   do Sound.sfx("terminal")      one-shot
 ## The current bgm/amb are mirrored into Dialogic variables (audio_bgm, audio_amb),
 ## so saves restore the music. On the Web build, music that streams in the
 ## content pack starts as soon as the pack is mounted.
@@ -93,7 +93,8 @@ func bgm(name: String, fade := 1.2) -> void:
 
 
 ## Looping ambience under the music ("" stops it).
-func amb(name: String, fade := 1.5) -> void:
+## volume_db: how loud the layer settles (default AMB_DB; a music box in the room is louder).
+func amb(name: String, fade := 1.5, volume_db := AMB_DB) -> void:
 	if name == current_amb and _amb_player.playing:
 		return
 	current_amb = name
@@ -109,7 +110,7 @@ func amb(name: String, fade := 1.5) -> void:
 	_amb_player.stream = stream
 	_amb_player.volume_db = -40.0
 	_amb_player.play()
-	_amb_tween.tween_property(_amb_player, "volume_db", AMB_DB, fade)
+	_amb_tween.tween_property(_amb_player, "volume_db", volume_db, fade)
 
 
 ## One-shot effect: sfx_<name>.
