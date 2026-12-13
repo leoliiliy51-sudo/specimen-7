@@ -39,7 +39,7 @@ do Stage.nvl_page()
 [i]오늘, {mc_she}(이)가 온다.[/i] #id:d1n004
 do ScreenFX.glitch(0.5, 0.4)
 do Stage.nvl_page()
-[background arg="res://assets/bg/bg_lobby.webp" fade="1.6" wait="true"]
+[background arg="res://assets/bg/bg_harbor_night.webp" fade="1.6" wait="true"]
 do Sound.bgm("seth")
 석 달 전, 안개 자욱한 항구 도시 애쉬포드에 떠돌이 공연단이 들어왔다. #id:d1n005
 유리병을 잔뜩 실은 낡은 트레일러와 보랏빛 천막, 그리고 무엇이든 낫게 한다는 “기적의 비약”. 처방전도 인증 마크도 없는 그 약을 사람들은 앞다투어 사 갔다. #id:d1n006
@@ -173,7 +173,9 @@ do Sound.sfx("terminal")
 무슨 뜻인지 물어보기도 전에, 아주머니는 “늦겠어요” 하고 문을 닫아 버렸다. #id:d1p2_229
 손에 남은 사과는 차갑고 단단했다. #id:d1p2_237
 죽지 않는 남자. 그의 손바닥에 정말로 나와 같은 흉터가 있다면. #id:d1p2_230
-엘리베이터를 타고 내려가는 동안, 거울 속의 내가 머리핀을 한 번 더 만졌다. #id:d1p2_057
+[background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
+엘리베이터를 타고 내려가는 동안, 스테인리스 벽에 흐릿하게 비친 내가 머리핀을 한 번 더 만졌다. #id:d1p2_057
+[background arg="res://assets/bg/bg_tram_stop.webp" fade="1.2" wait="true"]
 사택 앞 정류장으로 3번 자율 트램이 7시 40분 정각에 미끄러져 들어왔다. #id:d1p2_058
 안개 속을 달리는 트램은 소리가 없었다. 창밖을 스치는 건물들이 하얀 물속의 그림자처럼 일렁였다. #id:d1p2_059
 천장 화면에서 아침 뉴스가 흘러나왔다. #id:d1p2_060
@@ -297,7 +299,8 @@ char_warden: 모든 관찰은 여섯 대의 카메라로 녹화되며, 연구원
 char_graves (blank): 관찰하는 쪽도 관찰당하는 법이지. 여기선 그게 공평한 거라네. #id:d1p3_048
 그가 처음으로 웃은 것 같았다. 입가는 그대로인 채 눈가의 주름 하나만 움직였다. #id:d1p3_049
 leave --All-- [animation="fade out" length="0.4"]
-엘리베이터에는 층 버튼이 없었다. 카드를 대자 문이 저절로 닫혔다. #id:d1p3_050
+[background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
+엘리베이터 버튼은 2층부터 7층까지뿐이었다. 지하로 가는 버튼은 어디에도 없었다. 카드를 대자 문이 저절로 닫혔다. #id:d1p3_050
 숫자가 1에서 B1으로 내려가다가, B2 앞에서 한 번 멈칫했다. #id:d1p3_051
 “WARDEN, 전임자는 왜 그만둔 거예요? 전부 기록한다면서요.” #id:d1p3_113
 char_warden: 해당 기간의 관찰 기록은 소장 권한으로 봉인되어 있습니다. #id:d1p3_114
@@ -313,10 +316,11 @@ char_warden: 그리고 오늘 오전 6시 정각부터, 표본은 같은 자세�
 “6시 정각이면… 제가 일어난 시간인데요.” #id:d1p3_057
 char_warden: 확인했습니다. 연관성은 현재 데이터로는 판단할 수 없습니다. #id:d1p3_058
 나는 말없이 손에 쥔 출입 카드를 내려다보았다. #id:d1p3_059
-[background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
+[background arg="res://assets/bg/bg_b2_corridor.webp" fade="1.4" wait="true"]
 do Sound.sfx("elevator")
-엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 벽을 따라 늘어선 수조 속에서 이름 모를 것들이 웅크리고 있었다. #id:d1o014
-하얀 복도였다. 수조마다 바닥에서 푸른 조명이 올라오는데, 물속의 것들은 하나같이 빛이 닿지 않는 쪽으로 몸을 돌리고 있었다. #id:d1p3_060
+엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 형광등이 절반쯤 꺼진 긴 복도가 눈앞에 뻗어 있었다. #id:d1o014
+양옆으로 늘어선 문마다 작은 창이 나 있었다. 창 너머 수조에서 푸른 빛이 새어 나왔는데, 물속의 것들은 하나같이 빛이 닿지 않는 쪽으로 몸을 돌리고 있었다. #id:d1p3_060
+복도 끝에는 창문 하나가 하얗게 빛나고 있었다. 지하 2층에 창문이 있을 리 없었다. #id:d1p3_402
 접힌 날개, 비늘 대신 털이 난 물고기, 사람 손가락을 닮은 무언가. 수조 앞 명판에는 번호만 적혀 있었다. #id:d1p3_061
 1호, 2호, 3호… 6호. 그다음 명판은 수조가 아니라 복도 끝 두꺼운 문에 붙어 있었다. #id:d1p3_062
 6호 수조 앞을 지날 때, 물속의 것이 처음으로 몸을 돌렸다. 빛 쪽으로, 내 쪽으로. #id:d1p3_119
@@ -332,6 +336,7 @@ char_warden: 여기서부터는 혼자 들어가셔야 합니다. 안에서도 �
 오르골 같은 선율이었다. 석 달 전 밤마다 항구에서 흘러오다가, 언제나 여섯 번째 음 다음에서 끊기던 그 노래. #id:d1p3_066
 귀를 기울이자 소리는 사라지고 공조기의 낮은 숨소리만 남았다. #id:d1p3_067
 카드를 리더기에 대자 붉은 불이 초록으로 바뀌었다. #id:d1p3_068
+[background arg="res://assets/bg/bg_lab_day.webp" fade="1.2" wait="true"]
 do Sound.bgm("rete")
 문이 소리 없이 미끄러져 열렸다. 관찰실은 복도보다 더 하얗고 조용했다. #id:d1p4_001
 내 쪽에는 의자 하나와 관찰 콘솔이 있었고, 천장까지 닿는 유리벽이 방을 정확히 반으로 가르고 있었다. #id:d1p4_002
@@ -572,7 +577,7 @@ if {asked} >= 3:
 label after_questions
 char_warden: 질문 세션 종료. 다음 일정은 오후 두 시, 생체 측정입니다. #id:d1p5_034
 leave char_rete [animation="fade out" length="0.5"]
-[background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
+[background arg="res://assets/bg/bg_cafeteria.webp" fade="1.0" wait="true"]
 do Sound.bgm("lab")
 점심은 매점 샌드위치로 때웠다. 엘리베이터를 기다리는 동안, 그의 대답들을 머릿속에서 몇 번이고 되감았다. #id:d1p5_035
 그는 한 번도 머뭇거리지 않았다. 대답하지 않을 때조차, 대답하지 않겠다고 분명히 말했다. #id:d1p5_036
@@ -580,6 +585,7 @@ do Sound.bgm("lab")
 “…7호 담당이세요?” 한 사람이 조심스럽게 물었다. 고개를 끄덕이자, 그는 뭔가 말하려다 동료와 눈이 마주치고는 입을 다물었다. #id:d1p5_115
 “밥은 꼭 챙겨 드세요.” 결국 그가 한 말은 그것뿐이었다. 위로인지 경고인지 모를 목소리였다. #id:d1p5_116
 샌드위치는 반쯤 남겼다. 오후의 측정이 기다리고 있었다. #id:d1p5_117
+[background arg="res://assets/bg/bg_b2_corridor.webp" fade="1.0" wait="true"]
 지하 2층으로 돌아가는 길, 아침에 지나쳤던 수조의 명판을 하나씩 세었다. 1호, 2호, 3호, 4호, 5호. #id:d1p5_128
 6호 수조는 비어 있었다. 물이 빠진 유리 안쪽에 긁힌 자국만 어지럽게 남았고, 명판 아래에는 새 줄이 덧붙어 있었다. 폐기 · 12:07. #id:d1p5_129
 아침에 빛 쪽으로, 내 쪽으로 몸을 돌렸던 그것이었다. 그 시각에 나는 지상 1층에서 샌드위치를 먹고 있었다. #id:d1p5_130
@@ -677,9 +683,10 @@ char_rete (eerie): 안 돌아오시면… 제가 찾으러 갈게요. 어디에 
 char_warden: 참고 정보입니다. 오늘 표본이 발화한 단어는 214개입니다. #id:d1p5_133
 “…그게 왜요?” #id:d1p5_134
 char_warden: 석 달 동안의 합계는, 열한 개였습니다. 전부 입소하던 밤, 접수대 앞에서 한 말입니다. #id:d1p5_135
-do Sound.sfx("elevator")
-엘리베이터가 덜컹 움직이기 시작했다. 그제야 참고 있던 숨이 새어 나왔다. #id:d1p5_136
 leave --All-- [animation="fade out" length="0.4"]
+do Sound.sfx("elevator")
+[background arg="res://assets/bg/bg_elevator.webp" fade="0.6" wait="true"]
+엘리베이터가 덜컹 움직이기 시작했다. 그제야 참고 있던 숨이 새어 나왔다. #id:d1p5_136
 set {reported_cure} = 0
 set {asked_predecessor} = 0
 [background arg="res://assets/bg/bg_study.webp" fade="1.2" wait="true"]
@@ -971,6 +978,7 @@ char_warden: 참고로, 표본 7호는 22시 51분부터 같은 자세로 관찰
 “…우연이겠죠.” #id:d1p8_011
 char_warden: 판단은 연구원의 권한입니다. 저는 기록할 뿐입니다. #id:d1p8_012
 불 꺼진 로비를 가로질렀다. 저녁에 그 남자가 서 있던 자리에는 젖은 발자국 하나 없었다. #id:d1p8_013
+[background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
 층수 표시는 한참 동안 B1에 머물러 있었다. #id:d1p8_014
 문이 열리자 붉은 빛이 쏟아져 들어왔다. #id:d1p8_015
 [background arg="res://assets/bg/bg_lab_night.webp" fade="1.6" wait="true"]

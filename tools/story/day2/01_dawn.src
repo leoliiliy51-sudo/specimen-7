@@ -245,6 +245,7 @@ do Sound.bgm("lab")
 @en The parents were at the main gate again. A few more than yesterday, and as many more children in the photographs they held.
 @ja 正門の前には今日も親たちが来ていた。昨日より何人か増えていて、彼らの掲げる写真の子どもたちも、そのぶん増えていた。
 do Sound.sfx("gate")
+[background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
 출입증을 대자 엘리베이터 문이 저 혼자 스르륵 닫혔다. #id:d2p1_065
 @en I touched my pass to the reader, and the lift doors slid shut by themselves.
 @ja 入館証をかざすと、エレベーターの扉がひとりでにすっと閉まった。

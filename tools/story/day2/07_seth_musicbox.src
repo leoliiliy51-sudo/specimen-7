@@ -24,10 +24,13 @@ if {seth_dinner} == 1:
 	char_seth (smile): 부두 끝에 조그만 식당이 있거든요. 생선이 맛있고, 시계가 하나도 없는 집이죠. #id:d2p7_007
 	@en There's a tiny place at the end of the pier. Lovely fish, and not a single clock on the premises.
 	@ja 波止場の先にちっちゃな食堂がありましてね。魚が旨くて、時計がひとつもない店なんです。
-	[background arg="" fade="1.0" wait="true"]
-	식당은 정말 부두 끝에 붙어 있었다. 창이 셋, 탁자가 넷인 가게 안에 젖은 밧줄 냄새와 버터 냄새가 뒤섞여 있었다. #id:d2p7_008
-	@en The restaurant really did cling to the end of the pier: three windows, four tables, and the smell of wet rope tangled up with butter.
-	@ja 食堂は本当に波止場の先にしがみつくように建っていた。窓が三つ、テーブルが四つの店内に、濡れた縄とバターの匂いが入り混じっていた。
+	[background arg="res://assets/bg/bg_pier_restaurant.webp" fade="1.0" wait="true"]
+	식당은 정말 부두 끝에 붙어 있었다. 빛바랜 옛 광고 포스터가 벽마다 걸린 어둑한 가게였고, 탁자마다 종이 등불이 노랗게 타고 있었다. 젖은 밧줄 냄새와 버터 냄새가 뒤섞여 있었다. #id:d2p7_008
+	@en The restaurant really did cling to the end of the pier: a dim room with faded old advertising posters on every wall and a paper lantern burning yellow on each table. The smell of wet rope tangled up with butter.
+	@ja 食堂は本当に波止場の先にしがみつくように建っていた。色褪せた古い広告ポスターが壁ごとに掛かった薄暗い店で、テーブルごとに紙の灯りが黄色く燃えていた。濡れた縄とバターの匂いが入り混じっていた。
+	“시계가 하나도 없는 집”이라더니, 벽 높은 곳에 괘종시계가 하나 걸려 있었다. 바늘이 없었다. #id:d2p7_401
+	@en So much for “not a single clock”: a wall clock hung high on the wall. It had no hands.
+	@ja 「時計がひとつもない店」と言っていたのに、壁の高いところに掛け時計がひとつあった。針がなかった。
 	손님은 우리 둘뿐이었다. 주인은 세스에게 인사도 하지 않고, 주문도 받지 않은 채 접시 두 개를 내려놓았다. #id:d2p7_009
 	@en We were the only customers. The owner set down two plates without greeting Seth or asking what we wanted.
 	@ja 客は私たちふたりだけだった。店主はセスに挨拶もせず、注文も取らないまま皿を二枚置いていった。

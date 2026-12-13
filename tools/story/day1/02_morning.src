@@ -154,9 +154,11 @@ do Sound.sfx("terminal")
 죽지 않는 남자. 그의 손바닥에 정말로 나와 같은 흉터가 있다면. #id:d1p2_230
 @en The man who does not die. If his palm really carries the same scar as mine…
 @ja 死なない男。その手のひらに、本当に私と同じ傷痕があるのなら。
-엘리베이터를 타고 내려가는 동안, 거울 속의 내가 머리핀을 한 번 더 만졌다. #id:d1p2_057
-@en On the way down in the lift, the me in the mirror touched the hairpin once more.
-@ja エレベーターで降りるあいだ、鏡の中の私がもう一度ヘアピンに触れた。
+[background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
+엘리베이터를 타고 내려가는 동안, 스테인리스 벽에 흐릿하게 비친 내가 머리핀을 한 번 더 만졌다. #id:d1p2_057
+@en On the way down in the lift, my blurred reflection in the steel wall touched the hairpin once more.
+@ja エレベーターで降りるあいだ、ステンレスの壁にぼんやり映る私が、もう一度ヘアピンに触れた。
+[background arg="res://assets/bg/bg_tram_stop.webp" fade="1.2" wait="true"]
 사택 앞 정류장으로 3번 자율 트램이 7시 40분 정각에 미끄러져 들어왔다. #id:d1p2_058
 @en The Line 3 self-driving tram slid into the stop outside staff housing at 7:40 on the dot.
 @ja 社宅前の停留所に、三番の自動運転トラムが七時四十分きっかりに滑り込んできた。

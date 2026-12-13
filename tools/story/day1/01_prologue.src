@@ -79,7 +79,7 @@ do Stage.nvl_page()
 @ja [i]今日、{mc_she}が来る。[/i]
 do ScreenFX.glitch(0.5, 0.4)
 do Stage.nvl_page()
-[background arg="res://assets/bg/bg_lobby.webp" fade="1.6" wait="true"]
+[background arg="res://assets/bg/bg_harbor_night.webp" fade="1.6" wait="true"]
 do Sound.bgm("seth")
 석 달 전, 안개 자욱한 항구 도시 애쉬포드에 떠돌이 공연단이 들어왔다. #id:d1n005
 @en Three months ago, a travelling troupe rolled into Ashford, a harbour town forever wrapped in fog.

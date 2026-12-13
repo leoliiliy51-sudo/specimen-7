@@ -39,6 +39,7 @@ char_warden: 판단은 연구원의 권한입니다. 저는 기록할 뿐입니�
 불 꺼진 로비를 가로질렀다. 저녁에 그 남자가 서 있던 자리에는 젖은 발자국 하나 없었다. #id:d1p8_013
 @en I crossed the darkened lobby. Where that man had stood earlier that evening, there wasn’t so much as a wet footprint.
 @ja 明かりの消えたロビーを横切った。夕方にあの男が立っていた場所には、濡れた足跡ひとつなかった。
+[background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
 층수 표시는 한참 동안 B1에 머물러 있었다. #id:d1p8_014
 @en The floor display lingered on B1 for a long while.
 @ja 階数表示は、しばらくB1のまま動かなかった。

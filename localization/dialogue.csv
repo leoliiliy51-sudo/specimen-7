@@ -133,7 +133,7 @@ Text/d1p2_053/text,“아니요. 다들 그랬대요. 그 남자가 자기를 �
 Text/d1p2_229/text,"무슨 뜻인지 물어보기도 전에, 아주머니는 “늦겠어요” 하고 문을 닫아 버렸다.","Before I could ask what she meant, she said, “You'll be late,” and shut the door.",どういう意味か聞く前に、おばさんは「遅れるわよ」と言ってドアを閉めてしまった。
 Text/d1p2_237/text,손에 남은 사과는 차갑고 단단했다.,The apple in my hand was cold and firm.,手に残ったりんごは、冷たくて硬かった。
 Text/d1p2_230/text,죽지 않는 남자. 그의 손바닥에 정말로 나와 같은 흉터가 있다면.,The man who does not die. If his palm really carries the same scar as mine…,死なない男。その手のひらに、本当に私と同じ傷痕があるのなら。
-Text/d1p2_057/text,"엘리베이터를 타고 내려가는 동안, 거울 속의 내가 머리핀을 한 번 더 만졌다.","On the way down in the lift, the me in the mirror touched the hairpin once more.",エレベーターで降りるあいだ、鏡の中の私がもう一度ヘアピンに触れた。
+Text/d1p2_057/text,"엘리베이터를 타고 내려가는 동안, 스테인리스 벽에 흐릿하게 비친 내가 머리핀을 한 번 더 만졌다.","On the way down in the lift, my blurred reflection in the steel wall touched the hairpin once more.",エレベーターで降りるあいだ、ステンレスの壁にぼんやり映る私が、もう一度ヘアピンに触れた。
 Text/d1p2_058/text,사택 앞 정류장으로 3번 자율 트램이 7시 40분 정각에 미끄러져 들어왔다.,The Line 3 self-driving tram slid into the stop outside staff housing at 7:40 on the dot.,社宅前の停留所に、三番の自動運転トラムが七時四十分きっかりに滑り込んできた。
 Text/d1p2_059/text,안개 속을 달리는 트램은 소리가 없었다. 창밖을 스치는 건물들이 하얀 물속의 그림자처럼 일렁였다.,"The tram ran through the fog without a sound, and the buildings sliding past the window wavered like shadows under white water.",霧の中を走るトラムは音を立てなかった。窓の外を過ぎていく建物が、白い水の底の影みたいに揺らめいた。
 Text/d1p2_060/text,천장 화면에서 아침 뉴스가 흘러나왔다.,The morning news was playing on the screen in the ceiling.,天井の画面から、朝のニュースが流れていた。
@@ -249,7 +249,7 @@ Text/d1p3_046/text,"모든 관찰은 여섯 대의 카메라로 녹화되며, �
 Text/d1p3_047/text,“제 생체 신호까지요?”,“My vital signs too?”,「私の生体信号まで？」
 Text/d1p3_048/text,관찰하는 쪽도 관찰당하는 법이지. 여기선 그게 공평한 거라네.,"The observer is observed as well. Down here, that is what passes for fair.",観察する側も観察されるものだ。ここではそれが公平というものだよ。
 Text/d1p3_049/text,그가 처음으로 웃은 것 같았다. 입가는 그대로인 채 눈가의 주름 하나만 움직였다.,"For the first time, he seemed to smile. His mouth didn’t move; only one line at the corner of his eye did.",彼が初めて笑ったような気がした。口元はそのままで、目尻の皺がひとつ動いただけだった。
-Text/d1p3_050/text,엘리베이터에는 층 버튼이 없었다. 카드를 대자 문이 저절로 닫혔다.,"The lift had no floor buttons. When I touched my card to the reader, the doors closed by themselves.",エレベーターには階数ボタンがなかった。カードをかざすと、扉がひとりでに閉まった。
+Text/d1p3_050/text,엘리베이터 버튼은 2층부터 7층까지뿐이었다. 지하로 가는 버튼은 어디에도 없었다. 카드를 대자 문이 저절로 닫혔다.,"The lift’s buttons went from 2 to 7 and no lower. There was no button for the basement anywhere. When I touched my card to the reader, the doors closed by themselves.",エレベーターのボタンは二階から七階までしかなかった。地下へ行くボタンはどこにもない。カードをかざすと、扉がひとりでに閉まった。
 Text/d1p3_051/text,"숫자가 1에서 B1으로 내려가다가, B2 앞에서 한 번 멈칫했다.","The numbers went from 1 to B1, and just before B2, it hesitated.",数字が1からB1へと下がり、B2の手前で一度ためらった。
 Text/d1p3_113/text,"“WARDEN, 전임자는 왜 그만둔 거예요? 전부 기록한다면서요.”","“WARDEN, why did my predecessor quit? You said you record everything.”",「WARDEN、前任者はどうして辞めたんですか？全部記録してるんですよね」
 Text/d1p3_114/text,해당 기간의 관찰 기록은 소장 권한으로 봉인되어 있습니다.,The observation records for that period are sealed under the director’s authority.,該当期間の観察記録は、所長の権限で封印されています。
@@ -265,8 +265,9 @@ Text/d1p3_056/text,"그리고 오늘 오전 6시 정각부터, 표본은 같은 
 Text/d1p3_057/text,“6시 정각이면… 제가 일어난 시간인데요.”,“Six sharp… that’s when I woke up.”,「6時ちょうどって……私が起きた時間なんですけど」
 Text/d1p3_058/text,확인했습니다. 연관성은 현재 데이터로는 판단할 수 없습니다.,Noted. Correlation cannot be determined from current data.,確認しました。関連性は、現在のデータでは判断できません。
 Text/d1p3_059/text,나는 말없이 손에 쥔 출입 카드를 내려다보았다.,"Without a word, I looked down at the access card in my hand.",私は黙って、手の中の入館カードを見下ろした。
-Text/d1o014/text,엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 벽을 따라 늘어선 수조 속에서 이름 모를 것들이 웅크리고 있었다.,"The air turned cold as the lift stopped at B2. Tanks lined the walls, and in them, nameless things lay curled.",エレベーターが地下二階で止まると、空気がひやりとした。壁沿いに並ぶ水槽の中で、名も知らぬものたちがうずくまっていた。
-Text/d1p3_060/text,"하얀 복도였다. 수조마다 바닥에서 푸른 조명이 올라오는데, 물속의 것들은 하나같이 빛이 닿지 않는 쪽으로 몸을 돌리고 있었다.","A white corridor. Blue light rose from the base of every tank, and every one of the things inside had turned its body toward wherever the light didn’t reach.",白い廊下だった。どの水槽も底から青い光に照らされているのに、水の中のものたちは揃って、光の届かない側へ身を向けていた。
+Text/d1o014/text,엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 형광등이 절반쯤 꺼진 긴 복도가 눈앞에 뻗어 있었다.,"The air turned cold as the lift stopped at B2. A long corridor stretched ahead, half its ceiling lights dark.",エレベーターが地下二階で止まると、空気がひやりとした。天井の蛍光灯が半分ほど消えた長い廊下が、目の前に延びていた。
+Text/d1p3_060/text,"양옆으로 늘어선 문마다 작은 창이 나 있었다. 창 너머 수조에서 푸른 빛이 새어 나왔는데, 물속의 것들은 하나같이 빛이 닿지 않는 쪽으로 몸을 돌리고 있었다.","Every door along both walls had a small window. Blue light seeped from the tanks beyond them, and every one of the things inside had turned its body toward wherever the light didn’t reach.",両側に並ぶ扉には、どれも小さな窓がついていた。窓の向こうの水槽から青い光が漏れているのに、水の中のものたちは揃って、光の届かない側へ身を向けていた。
+Text/d1p3_402/text,복도 끝에는 창문 하나가 하얗게 빛나고 있었다. 지하 2층에 창문이 있을 리 없었다.,"At the far end, a window glowed white. There was no reason for a window to exist two floors underground.",廊下の突き当たりで、窓がひとつ白く光っていた。地下二階に窓などあるはずがなかった。
 Text/d1p3_061/text,"접힌 날개, 비늘 대신 털이 난 물고기, 사람 손가락을 닮은 무언가. 수조 앞 명판에는 번호만 적혀 있었다.",Folded wings. A fish with fur instead of scales. Something that looked like a human finger. The plates on the tanks gave only numbers.,畳まれた翼、鱗の代わりに毛の生えた魚、人の指に似た何か。水槽の銘板には番号しか書かれていなかった。
 Text/d1p3_062/text,"1호, 2호, 3호… 6호. 그다음 명판은 수조가 아니라 복도 끝 두꺼운 문에 붙어 있었다.","No. 1, No. 2, No. 3… No. 6. The next plate wasn’t on a tank. It was fixed to the heavy door at the end of the corridor.",一号、二号、三号……六号。その次の銘板は水槽ではなく、廊下の突き当たりの分厚い扉に掛かっていた。
 Text/d1p3_119/text,"6호 수조 앞을 지날 때, 물속의 것이 처음으로 몸을 돌렸다. 빛 쪽으로, 내 쪽으로.","As I passed the No. 6 tank, the thing inside turned for the first time. Toward the light. Toward me.",六号の水槽の前を通ったとき、水の中のものが初めて身を翻した。光のほうへ、私のほうへ。
@@ -1416,7 +1417,8 @@ Text/d2p7_004/text,"회전문을 밀기도 전에, 유리 너머의 누군가가
 Text/d2p7_005/text,"약속대로 모시러 왔어요, {mc_seth}. 저녁 식사, 잊지 않으셨죠?","I've come to collect you, as promised, {mc_seth}. Dinner—you hadn't forgotten?",お約束どおりお迎えに上がりましたよ、{mc_seth}。お食事、お忘れじゃありませんよね？
 Text/d2p7_006/text,"어디서 만나자고 정한 적도 없는데, 그는 정말로 나를 찾아왔다.","We'd never agreed on where to meet, and yet he'd come and found me all the same.",どこで会うかなんて決めてもいないのに、彼は本当に私を見つけに来た。
 Text/d2p7_007/text,"부두 끝에 조그만 식당이 있거든요. 생선이 맛있고, 시계가 하나도 없는 집이죠.","There's a tiny place at the end of the pier. Lovely fish, and not a single clock on the premises.",波止場の先にちっちゃな食堂がありましてね。魚が旨くて、時計がひとつもない店なんです。
-Text/d2p7_008/text,"식당은 정말 부두 끝에 붙어 있었다. 창이 셋, 탁자가 넷인 가게 안에 젖은 밧줄 냄새와 버터 냄새가 뒤섞여 있었다.","The restaurant really did cling to the end of the pier: three windows, four tables, and the smell of wet rope tangled up with butter.",食堂は本当に波止場の先にしがみつくように建っていた。窓が三つ、テーブルが四つの店内に、濡れた縄とバターの匂いが入り混じっていた。
+Text/d2p7_008/text,"식당은 정말 부두 끝에 붙어 있었다. 빛바랜 옛 광고 포스터가 벽마다 걸린 어둑한 가게였고, 탁자마다 종이 등불이 노랗게 타고 있었다. 젖은 밧줄 냄새와 버터 냄새가 뒤섞여 있었다.",The restaurant really did cling to the end of the pier: a dim room with faded old advertising posters on every wall and a paper lantern burning yellow on each table. The smell of wet rope tangled up with butter.,食堂は本当に波止場の先にしがみつくように建っていた。色褪せた古い広告ポスターが壁ごとに掛かった薄暗い店で、テーブルごとに紙の灯りが黄色く燃えていた。濡れた縄とバターの匂いが入り混じっていた。
+Text/d2p7_401/text,"“시계가 하나도 없는 집”이라더니, 벽 높은 곳에 괘종시계가 하나 걸려 있었다. 바늘이 없었다.",So much for “not a single clock”: a wall clock hung high on the wall. It had no hands.,「時計がひとつもない店」と言っていたのに、壁の高いところに掛け時計がひとつあった。針がなかった。
 Text/d2p7_009/text,"손님은 우리 둘뿐이었다. 주인은 세스에게 인사도 하지 않고, 주문도 받지 않은 채 접시 두 개를 내려놓았다.",We were the only customers. The owner set down two plates without greeting Seth or asking what we wanted.,客は私たちふたりだけだった。店主はセスに挨拶もせず、注文も取らないまま皿を二枚置いていった。
 Text/d2p7_010/text,"세스는 포크에 손도 대지 않고, 내가 먹는 모습을 공연이라도 보는 사람처럼 즐겁게 구경했다.",Seth never touched his fork. He watched me eat with the delight of a man in the stalls.,セスはフォークに手も触れず、私が食べるのを、芝居見物の客のように楽しそうに眺めていた。
 Text/d2p7_011/text,“안 드세요?”,“Aren't you having any?”,「食べないんですか？」

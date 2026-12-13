@@ -272,7 +272,7 @@ char_warden: 질문 세션 종료. 다음 일정은 오후 두 시, 생체 측�
 @en Question session closed. Next on the schedule: biometric check at two p.m.
 @ja 質問セッション終了。次の予定は午後二時、生体測定です。
 leave char_rete [animation="fade out" length="0.5"]
-[background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
+[background arg="res://assets/bg/bg_cafeteria.webp" fade="1.0" wait="true"]
 do Sound.bgm("lab")
 점심은 매점 샌드위치로 때웠다. 엘리베이터를 기다리는 동안, 그의 대답들을 머릿속에서 몇 번이고 되감았다. #id:d1p5_035
 @en Lunch was a sandwich from the kiosk. Waiting for the lift, I ran his answers back in my head again and again.
@@ -292,6 +292,7 @@ do Sound.bgm("lab")
 샌드위치는 반쯤 남겼다. 오후의 측정이 기다리고 있었다. #id:d1p5_117
 @en I left half the sandwich. The afternoon check was waiting.
 @ja サンドイッチは半分残した。午後の測定が待っていた。
+[background arg="res://assets/bg/bg_b2_corridor.webp" fade="1.0" wait="true"]
 지하 2층으로 돌아가는 길, 아침에 지나쳤던 수조의 명판을 하나씩 세었다. 1호, 2호, 3호, 4호, 5호. #id:d1p5_128
 @en On the way back down to B2, I counted the plates on the tanks I had passed that morning, one by one. No. 1, No. 2, No. 3, No. 4, No. 5.
 @ja 地下二階へ戻る途中、朝に通り過ぎた水槽の銘板をひとつずつ数えた。一号、二号、三号、四号、五号。
@@ -553,8 +554,9 @@ char_warden: 참고 정보입니다. 오늘 표본이 발화한 단어는 214개
 char_warden: 석 달 동안의 합계는, 열한 개였습니다. 전부 입소하던 밤, 접수대 앞에서 한 말입니다. #id:d1p5_135
 @en The total for the previous three months was eleven. All of them spoken at the reception desk, the night he arrived.
 @ja 過去三か月の合計は、十一語でした。すべて、入所した夜に受付の前で発せられたものです。
+leave --All-- [animation="fade out" length="0.4"]
 do Sound.sfx("elevator")
+[background arg="res://assets/bg/bg_elevator.webp" fade="0.6" wait="true"]
 엘리베이터가 덜컹 움직이기 시작했다. 그제야 참고 있던 숨이 새어 나왔다. #id:d1p5_136
 @en The lift lurched into motion. Only then did the breath I’d been holding slip out.
 @ja エレベーターががたんと動き出した。そこでようやく、止めていた息が漏れた。
-leave --All-- [animation="fade out" length="0.4"]

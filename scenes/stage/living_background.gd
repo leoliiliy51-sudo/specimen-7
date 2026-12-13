@@ -15,8 +15,8 @@ const SHADER := preload("res://shaders/living_background.gdshader")
 const ROOMS := {
 	# Room 707: the pale-pink standing lamp, morning light at the window
 	"bg_lodging": {
-		"glow_a": [Vector2(0.37, 0.36), 0.16, Color(1.0, 0.55, 0.72), 0.20, 0.06],   # pos, r, colour, amount, breathing
-		"glow_b": [Vector2(0.55, 0.31), 0.22, Color(0.75, 0.85, 1.0), 0.07, 0.0],
+		"glow_a": [Vector2(0.38, 0.40), 0.14, Color(1.0, 0.55, 0.72), 0.16, 0.06],   # pos, r, colour, amount, breathing
+		"glow_b": [Vector2(0.56, 0.36), 0.22, Color(0.75, 0.85, 1.0), 0.06, 0.0],
 		"vignette": 0.25,
 		"dust": 0,
 		"light": {"tint": Color(1.0, 0.9, 0.93), "tint_amount": 0.18, "rim": Color(1.0, 0.62, 0.78), "rim_amount": 0.30, "rim_dir": Vector2(-0.8, -0.5)},
@@ -52,6 +52,52 @@ const ROOMS := {
 		"vignette": 0.18,
 		"dust": 0,
 		"light": {"tint": Color(0.9, 0.95, 1.0), "tint_amount": 0.12, "rim": Color(0.92, 0.97, 1.0), "rim_amount": 0.35, "rim_dir": Vector2(0.9, -0.4)},
+	},
+}
+# --- photographs from Pixabay (Pixabay Content License), see CREDITS.md ---
+const ROOMS_PHOTO := {
+	# the institute lift: warm downlight on brushed steel
+	"bg_elevator": {
+		"glow_a": [Vector2(0.5, -0.05), 0.45, Color(1.0, 0.85, 0.65), 0.08, 0.0],
+		"flicker": 0.03,
+		"vignette": 0.35,
+		"light": {"tint": Color(1.0, 0.9, 0.78), "tint_amount": 0.2, "rim": Color(1.0, 0.86, 0.66), "rim_amount": 0.35, "rim_dir": Vector2(0.0, -1.0)},
+	},
+	# B2 corridor: half the tubes dead, a window that shouldn't exist at the end
+	"bg_b2_corridor": {
+		"glow_a": [Vector2(0.58, 0.61), 0.10, Color(0.85, 0.95, 1.0), 0.10, 0.04],
+		"glow_b": [Vector2(0.6, 0.32), 0.30, Color(0.8, 0.92, 1.0), 0.05, 0.0],
+		"flicker": 0.3,
+		"vignette": 0.4,
+		"dust": 16,
+		"light": {"tint": Color(0.74, 0.82, 0.95), "tint_amount": 0.38, "rim": Color(0.85, 0.95, 1.0), "rim_amount": 0.5, "rim_dir": Vector2(0.0, -1.0)},
+	},
+	# the tram stop in Ashford's fog: the fog itself slowly breathes
+	"bg_tram_stop": {
+		"glow_a": [Vector2(0.62, 0.42), 0.55, Color(1.0, 0.98, 0.95), 0.06, 0.08],
+		"vignette": 0.12,
+		"light": {"tint": Color(0.95, 0.95, 1.0), "tint_amount": 0.15, "rim": Color(1.0, 1.0, 1.0), "rim_amount": 0.45, "rim_dir": Vector2(0.9, -0.3)},
+	},
+	# the restaurant at the end of the pier: paper lanterns on the tables
+	"bg_pier_restaurant": {
+		"glow_a": [Vector2(0.43, 0.6), 0.07, Color(1.0, 0.8, 0.4), 0.14, 0.12],
+		"glow_b": [Vector2(0.64, 0.62), 0.07, Color(1.0, 0.8, 0.4), 0.12, 0.0],
+		"flicker": 0.08,
+		"vignette": 0.35,
+		"light": {"tint": Color(1.0, 0.82, 0.62), "tint_amount": 0.3, "rim": Color(1.0, 0.75, 0.4), "rim_amount": 0.5, "rim_dir": Vector2(0.3, 0.9)},
+	},
+	# the harbour at night: sodium lights on the water
+	"bg_harbor_night": {
+		"glow_a": [Vector2(0.55, 0.5), 0.35, Color(1.0, 0.7, 0.45), 0.05, 0.05],
+		"vignette": 0.3,
+		"light": {"tint": Color(0.8, 0.85, 1.0), "tint_amount": 0.3, "rim": Color(1.0, 0.72, 0.48), "rim_amount": 0.45, "rim_dir": Vector2(1.0, 0.0)},
+	},
+	# the staff canteen: daylight from the tall windows on the left
+	"bg_cafeteria": {
+		"glow_a": [Vector2(0.43, 0.3), 0.3, Color(0.9, 0.95, 1.0), 0.05, 0.0],
+		"vignette": 0.15,
+		"dust": 12,
+		"light": {"tint": Color(1.0, 0.97, 0.93), "tint_amount": 0.1, "rim": Color(1.0, 1.0, 0.95), "rim_amount": 0.35, "rim_dir": Vector2(-0.8, -0.4)},
 	},
 }
 const NEUTRAL_LIGHT := {"tint": Color.WHITE, "tint_amount": 0.0, "rim": Color.WHITE, "rim_amount": 0.0, "rim_dir": Vector2(-0.7, -0.7)}
@@ -92,7 +138,8 @@ func _update_background(argument: String, _time: float) -> void:
 		return
 	_rect.visible = true
 	_rect.texture = load(argument)
-	_room = ROOMS.get(argument.get_file().get_basename(), {})
+	var key := argument.get_file().get_basename()
+	_room = ROOMS.get(key, ROOMS_PHOTO.get(key, {}))
 	current_light = _room.get("light", NEUTRAL_LIGHT)
 	_apply_room()
 

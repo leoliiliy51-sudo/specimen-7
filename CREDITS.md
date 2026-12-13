@@ -34,6 +34,11 @@ wrist terminal, security gate, lift, Seth's watches (single tick, tick backwards
 waistcoat full, looping), music box winding and Seth's music box (the six-note tune),
 journal page and pen, heartbeat, glitch.
 
+## Background photographs
+From Pixabay, used under the Pixabay Content License (https://pixabay.com/service/license-summary/),
+resized to 1920×1080; the restaurant's brand posters, coaster and label are blurred:
+bg_elevator, bg_b2_corridor, bg_tram_stop, bg_pier_restaurant, bg_harbor_night, bg_cafeteria.
+
 ## Fonts
 Nanum Myeongjo, Shippori Mincho, Cormorant Garamond, DM Sans, Anonymous Pro: SIL Open Font
 License 1.1 (see assets/fonts/OFL_*.txt).

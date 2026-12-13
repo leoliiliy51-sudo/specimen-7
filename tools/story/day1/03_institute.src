@@ -233,9 +233,10 @@ char_graves (blank): 관찰하는 쪽도 관찰당하는 법이지. 여기선 �
 @en For the first time, he seemed to smile. His mouth didn’t move; only one line at the corner of his eye did.
 @ja 彼が初めて笑ったような気がした。口元はそのままで、目尻の皺がひとつ動いただけだった。
 leave --All-- [animation="fade out" length="0.4"]
-엘리베이터에는 층 버튼이 없었다. 카드를 대자 문이 저절로 닫혔다. #id:d1p3_050
-@en The lift had no floor buttons. When I touched my card to the reader, the doors closed by themselves.
-@ja エレベーターには階数ボタンがなかった。カードをかざすと、扉がひとりでに閉まった。
+[background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
+엘리베이터 버튼은 2층부터 7층까지뿐이었다. 지하로 가는 버튼은 어디에도 없었다. 카드를 대자 문이 저절로 닫혔다. #id:d1p3_050
+@en The lift’s buttons went from 2 to 7 and no lower. There was no button for the basement anywhere. When I touched my card to the reader, the doors closed by themselves.
+@ja エレベーターのボタンは二階から七階までしかなかった。地下へ行くボタンはどこにもない。カードをかざすと、扉がひとりでに閉まった。
 숫자가 1에서 B1으로 내려가다가, B2 앞에서 한 번 멈칫했다. #id:d1p3_051
 @en The numbers went from 1 to B1, and just before B2, it hesitated.
 @ja 数字が1からB1へと下がり、B2の手前で一度ためらった。
@@ -281,14 +282,17 @@ char_warden: 확인했습니다. 연관성은 현재 데이터로는 판단할 �
 나는 말없이 손에 쥔 출입 카드를 내려다보았다. #id:d1p3_059
 @en Without a word, I looked down at the access card in my hand.
 @ja 私は黙って、手の中の入館カードを見下ろした。
-[background arg="res://assets/bg/bg_lab_day.webp" fade="1.4" wait="true"]
+[background arg="res://assets/bg/bg_b2_corridor.webp" fade="1.4" wait="true"]
 do Sound.sfx("elevator")
-엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 벽을 따라 늘어선 수조 속에서 이름 모를 것들이 웅크리고 있었다. #id:d1o014
-@en The air turned cold as the lift stopped at B2. Tanks lined the walls, and in them, nameless things lay curled.
-@ja エレベーターが地下二階で止まると、空気がひやりとした。壁沿いに並ぶ水槽の中で、名も知らぬものたちがうずくまっていた。
-하얀 복도였다. 수조마다 바닥에서 푸른 조명이 올라오는데, 물속의 것들은 하나같이 빛이 닿지 않는 쪽으로 몸을 돌리고 있었다. #id:d1p3_060
-@en A white corridor. Blue light rose from the base of every tank, and every one of the things inside had turned its body toward wherever the light didn’t reach.
-@ja 白い廊下だった。どの水槽も底から青い光に照らされているのに、水の中のものたちは揃って、光の届かない側へ身を向けていた。
+엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 형광등이 절반쯤 꺼진 긴 복도가 눈앞에 뻗어 있었다. #id:d1o014
+@en The air turned cold as the lift stopped at B2. A long corridor stretched ahead, half its ceiling lights dark.
+@ja エレベーターが地下二階で止まると、空気がひやりとした。天井の蛍光灯が半分ほど消えた長い廊下が、目の前に延びていた。
+양옆으로 늘어선 문마다 작은 창이 나 있었다. 창 너머 수조에서 푸른 빛이 새어 나왔는데, 물속의 것들은 하나같이 빛이 닿지 않는 쪽으로 몸을 돌리고 있었다. #id:d1p3_060
+@en Every door along both walls had a small window. Blue light seeped from the tanks beyond them, and every one of the things inside had turned its body toward wherever the light didn’t reach.
+@ja 両側に並ぶ扉には、どれも小さな窓がついていた。窓の向こうの水槽から青い光が漏れているのに、水の中のものたちは揃って、光の届かない側へ身を向けていた。
+복도 끝에는 창문 하나가 하얗게 빛나고 있었다. 지하 2층에 창문이 있을 리 없었다. #id:d1p3_402
+@en At the far end, a window glowed white. There was no reason for a window to exist two floors underground.
+@ja 廊下の突き当たりで、窓がひとつ白く光っていた。地下二階に窓などあるはずがなかった。
 접힌 날개, 비늘 대신 털이 난 물고기, 사람 손가락을 닮은 무언가. 수조 앞 명판에는 번호만 적혀 있었다. #id:d1p3_061
 @en Folded wings. A fish with fur instead of scales. Something that looked like a human finger. The plates on the tanks gave only numbers.
 @ja 畳まれた翼、鱗の代わりに毛の生えた魚、人の指に似た何か。水槽の銘板には番号しか書かれていなかった。
