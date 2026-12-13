@@ -372,7 +372,7 @@ char_warden: 표본 7호는, 여전히 같은 자리에 서 있습니다. #id:d1
 빗속에서 왼손을 펼쳤다. 오래된 흉터 위로 빗물이 고이고, 혀끝에 레몬 사탕의 신맛이 돌았다. #id:d1p8_064
 @en I opened my left hand in the rain. Water pooled over the old scar, and the sourness of a lemon sweet spread over my tongue.
 @ja 雨の中で左手を開いた。古い傷痕に雨水がたまり、舌先にレモン飴の酸っぱさが広がった。
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#night" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
 집에 돌아오니 새벽 한 시가 넘어 있었다. 젖은 코트도 벗지 못하고 그대로 침대에 쓰러졌다. #id:d1p8_086
 @en It was past one in the morning when I got home. I didn’t even take off my wet coat before I collapsed onto the bed.

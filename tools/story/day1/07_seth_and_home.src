@@ -256,7 +256,7 @@ do Sound.bgm("", 2.0)
 고개를 돌려 보았지만 트램 안에는 역시 아무도 없었다. #id:d1p7_057
 @en I turned my head, but of course the tram was empty.
 @ja 振り向いてみたが、トラムの中にはやはり誰もいなかった。
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#evening" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
 불 꺼진 원룸은 아침에 나설 때와 한 치도 다르지 않았다. 혼자 사는 방이 다 그렇듯이. #id:d1o048
 @en The dark studio was exactly as I'd left it that morning, the way a room you live in alone always is.

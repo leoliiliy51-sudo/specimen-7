@@ -44,7 +44,7 @@ do ScreenFX.glitch(0.5, 0.4)
 do Stage.nvl_page()
 do Stage.nvl(false)
 do Stage.day_card(2)
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#night" fade="1.2" wait="true"]
 do Sound.bgm("dread")
 잠이 오지 않았다. #id:d2p1_009
 @en Sleep wouldn’t come.
@@ -143,7 +143,7 @@ do Sound.bgm("dread")
 @ja 雨音を数えているうちに、どこまで数えたか分からなくなった。
 [background arg="" fade="0.6" wait="true"]
 [wait time="0.8"]
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.0" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#dawn" fade="1.0" wait="true"]
 do Sound.bgm("lullaby")
 do Sound.sfx("terminal")
 손목 단말기가 떨렸다. 여섯 시 삼십 분이었다. #id:d2p1_036

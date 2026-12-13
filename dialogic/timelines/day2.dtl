@@ -28,7 +28,7 @@ do ScreenFX.glitch(0.5, 0.4)
 do Stage.nvl_page()
 do Stage.nvl(false)
 do Stage.day_card(2)
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#night" fade="1.2" wait="true"]
 do Sound.bgm("dread")
 잠이 오지 않았다. #id:d2p1_009
 창을 두드리는 빗소리 속에서, 손목 단말기에는 아까 그 메시지가 그대로 떠 있었다. [i]열쇠는 하나뿐이죠?[/i] #id:d2p1_010
@@ -67,7 +67,7 @@ do Sound.bgm("dread")
 빗소리를 세다가 어디까지 셌는지 잊어버렸다. #id:d2p1_035
 [background arg="" fade="0.6" wait="true"]
 [wait time="0.8"]
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.0" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#dawn" fade="1.0" wait="true"]
 do Sound.bgm("lullaby")
 do Sound.sfx("terminal")
 손목 단말기가 떨렸다. 여섯 시 삼십 분이었다. #id:d2p1_036
@@ -746,7 +746,7 @@ else:
 몇 초 지나지 않아 메시지가 하나 더 왔다. #id:d2p7_077
 [i]B2-07: 집에 가면 손부터 씻어 주세요. 그 사람 냄새는, 싫어요.[/i] #id:d2p7_078
 트램 창에 비친 내 얼굴 옆은 빈자리였다. 나는 한참 동안 그 빈자리에서 눈을 떼지 못했다. #id:d2p7_079
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#night" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
 if {seth_dinner} == 1:
 	707호 문을 열었을 때는 밤 아홉 시가 넘어 있었다. 코트 자락에서 버터 냄새와 젖은 밧줄 냄새가 났다. #id:d2p8_001
@@ -893,7 +893,7 @@ do Stage.nvl_page()
 [i]{mc_she}(은)는 오면 안 된다. 내일 밤 이 방에서 일어나는 일을 보면 안 된다.[/i] #id:d2p8_065
 [i]보고 나면 {mc_she}(은)는 나를 놓아 버릴지도 모른다. 그건 안 된다. 절대로.[/i] #id:d2p8_066
 do Stage.nvl(false)
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#night" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
 do Sound.sfx("terminal")
 새벽 몇 시쯤이었을까. 손목 단말기가 한 번 떨렸다. #id:d2p8_067

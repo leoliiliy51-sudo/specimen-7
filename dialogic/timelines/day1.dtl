@@ -920,7 +920,7 @@ do Sound.bgm("", 2.0)
 옆집 메이 아주머니의 메시지도 있었다. [i]저녁은 먹었어요? 국 끓였어. 이따 갖다줄게.[/i] #id:d1p7_055
 창에 비친 내 얼굴 너머로 문득 다른 얼굴이 겹쳐 보였다. 깜박이지 않는 자홍색 눈이었다. #id:d1p7_056
 고개를 돌려 보았지만 트램 안에는 역시 아무도 없었다. #id:d1p7_057
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#evening" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
 불 꺼진 원룸은 아침에 나설 때와 한 치도 다르지 않았다. 혼자 사는 방이 다 그렇듯이. #id:d1o048
 코트를 벗기도 전에 초인종이 울렸다. 문을 열자 메이 아주머니가 냄비를 안고 서 있었다. #id:d1p7_058
@@ -1105,7 +1105,7 @@ leave --All-- [animation="fade out" length="1.0"]
 char_warden: 퇴실을 기록했습니다. 안녕히 가십시오, {mc_name} 연구원. #id:d1p8_062
 char_warden: 표본 7호는, 여전히 같은 자리에 서 있습니다. #id:d1p8_063
 빗속에서 왼손을 펼쳤다. 오래된 흉터 위로 빗물이 고이고, 혀끝에 레몬 사탕의 신맛이 돌았다. #id:d1p8_064
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#night" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
 집에 돌아오니 새벽 한 시가 넘어 있었다. 젖은 코트도 벗지 못하고 그대로 침대에 쓰러졌다. #id:d1p8_086
 그리고 꿈을 꾸었다. 늘 꾸던 꿈이었다. 비와 강, 그리고 이름을 부르는 소년의 목소리. #id:d1p8_087

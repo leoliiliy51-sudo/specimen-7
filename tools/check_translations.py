@@ -147,7 +147,8 @@ def main() -> int:
                 errors.append(f"{where}: {who} has no portrait '{portrait}' (has: {', '.join(sorted(portraits[who]))})")
 
         for no, res in info["paths"]:
-            if not (ROOT / res.removeprefix("res://")).exists():
+            # "#night" etc. after a background path picks a time of day (LivingBackground.TIMES)
+            if not (ROOT / res.split("#")[0].removeprefix("res://")).exists():
                 errors.append(f"{rel}:{no}: missing file {res}")
 
         for no, target_tl, label in info["jumps"]:

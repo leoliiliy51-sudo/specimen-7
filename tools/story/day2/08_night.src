@@ -1,4 +1,4 @@
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#night" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
 if {seth_dinner} == 1:
 	707호 문을 열었을 때는 밤 아홉 시가 넘어 있었다. 코트 자락에서 버터 냄새와 젖은 밧줄 냄새가 났다. #id:d2p8_001
@@ -319,7 +319,7 @@ do Stage.nvl_page()
 @en [i]Once {mc_she} has seen it, {mc_she} might let go of me. That cannot happen. Ever.[/i]
 @ja [i]見てしまったら、僕を手放してしまうかもしれない。それはだめだ。絶対に。[/i]
 do Stage.nvl(false)
-[background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
+[background arg="res://assets/bg/bg_lodging.webp#night" fade="1.2" wait="true"]
 do Sound.bgm("lullaby")
 do Sound.sfx("terminal")
 새벽 몇 시쯤이었을까. 손목 단말기가 한 번 떨렸다. #id:d2p8_067

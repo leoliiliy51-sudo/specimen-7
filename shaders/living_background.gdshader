@@ -31,6 +31,14 @@ uniform vec2 rays_from = vec2(1.0, 0.0);
 
 uniform float vignette = 0.0;
 
+// time of day (evening / night / dawn), applied to the picture before the room's lights:
+// the whole picture is darkened and tinted, and the window glass is darkened further
+uniform vec4 grade : source_color = vec4(1.0);     // multiply
+uniform float grade_amount = 0.0;
+uniform vec4 window_rect = vec4(0.0);              // x0, y0, x1, y1 in UV (glass only)
+uniform vec4 window_col : source_color = vec4(0.05, 0.08, 0.18, 1.0);
+uniform float window_amount = 0.0;
+
 float hash(float n) { return fract(sin(n) * 43758.5453); }
 float noise1(float x) {
 	float i = floor(x);
@@ -42,6 +50,15 @@ void fragment() {
 	vec2 uv = (UV - 0.5) / zoom + 0.5 + drift + focus;
 	vec3 col = texture(TEXTURE, uv).rgb;
 	float aspect = 16.0 / 9.0;
+	if (window_amount > 0.0) {
+		float wx = smoothstep(window_rect.x - 0.004, window_rect.x + 0.004, uv.x) * (1.0 - smoothstep(window_rect.z - 0.004, window_rect.z + 0.004, uv.x));
+		float wy = smoothstep(window_rect.y - 0.004, window_rect.y + 0.004, uv.y) * (1.0 - smoothstep(window_rect.w - 0.004, window_rect.w + 0.004, uv.y));
+		float lum = dot(col, vec3(0.299, 0.587, 0.114));
+		// only the sky in the glass, not the frame or the pots on the sill
+		float sky = smoothstep(0.03, 0.15, col.b - col.r);
+		col = mix(col, window_col.rgb * (0.6 + 0.8 * lum), wx * wy * sky * window_amount);
+	}
+	col = mix(col, col * grade.rgb, grade_amount);
 
 	vec2 da = (UV - glow_a_pos) * vec2(aspect, 1.0);
 	col += glow_a_col.rgb * glow_a_amount * exp(-dot(da, da) / max(glow_a_r * glow_a_r, 1e-5));

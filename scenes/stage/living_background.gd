@@ -13,7 +13,8 @@ const SHADER := preload("res://shaders/living_background.gdshader")
 
 ## Per picture (file name without extension). Positions in UV (0..1).
 const ROOMS := {
-	# Room 707: the pale-pink standing lamp, morning light at the window
+	# Room 707: the pale-pink standing lamp, morning light at the window.
+	# "#evening", "#night", "#dawn" after the path pick a time of day (see TIMES).
 	"bg_lodging": {
 		"glow_a": [Vector2(0.38, 0.40), 0.14, Color(1.0, 0.55, 0.72), 0.16, 0.06],   # pos, r, colour, amount, breathing
 		"glow_b": [Vector2(0.56, 0.36), 0.22, Color(0.75, 0.85, 1.0), 0.06, 0.0],
@@ -100,6 +101,31 @@ const ROOMS_PHOTO := {
 		"light": {"tint": Color(1.0, 0.97, 0.93), "tint_amount": 0.1, "rim": Color(1.0, 1.0, 0.95), "rim_amount": 0.35, "rim_dir": Vector2(-0.8, -0.4)},
 	},
 }
+## Time of day: `[background arg="res://assets/bg/bg_lodging.webp#night"]`.
+## Keys override the room's own (lights, character light); "grade" darkens and
+## tints the picture, "window" darkens the glass ([rect, colour, amount]).
+const TIMES := {
+	"bg_lodging": {
+		# lights not yet on: the last of the daylight, the room going grey
+		"evening": {"grade": [Color(0.55, 0.5, 0.62), 0.85], "window": [Vector4(0.433, 0.2, 0.662, 0.545), Color(0.55, 0.38, 0.45), 0.75],
+			"glow_a": [Vector2(0.38, 0.40), 0.14, Color(1.0, 0.55, 0.72), 0.05, 0.0],
+			"glow_b": [Vector2(0.56, 0.36), 0.25, Color(1.0, 0.6, 0.5), 0.08, 0.0],
+			"vignette": 0.4,
+			"light": {"tint": Color(0.72, 0.66, 0.8), "tint_amount": 0.45, "rim": Color(1.0, 0.65, 0.6), "rim_amount": 0.35, "rim_dir": Vector2(0.6, -0.6)}},
+		# only the pink lamp is on
+		"night": {"grade": [Color(0.26, 0.27, 0.4), 1.0], "window": [Vector4(0.433, 0.2, 0.662, 0.545), Color(0.04, 0.06, 0.14), 0.95],
+			"glow_a": [Vector2(0.38, 0.40), 0.26, Color(1.0, 0.5, 0.68), 0.30, 0.05],
+			"glow_b": [Vector2(0.56, 0.45), 0.2, Color(1.0, 0.72, 0.45), 0.05, 0.0],   # streetlight through the window
+			"vignette": 0.6,
+			"light": {"tint": Color(0.55, 0.52, 0.72), "tint_amount": 0.55, "rim": Color(1.0, 0.55, 0.75), "rim_amount": 0.65, "rim_dir": Vector2(-0.9, -0.3)}},
+		# grey rainy morning before anyone is up
+		"dawn": {"grade": [Color(0.7, 0.75, 0.85), 0.8], "window": [Vector4(0.433, 0.2, 0.662, 0.545), Color(0.6, 0.66, 0.78), 0.6],
+			"glow_a": [Vector2(0.38, 0.40), 0.14, Color(1.0, 0.55, 0.72), 0.06, 0.0],
+			"glow_b": [Vector2(0.56, 0.36), 0.25, Color(0.75, 0.85, 1.0), 0.06, 0.0],
+			"vignette": 0.35,
+			"light": {"tint": Color(0.82, 0.86, 0.95), "tint_amount": 0.3, "rim": Color(0.85, 0.9, 1.0), "rim_amount": 0.4, "rim_dir": Vector2(0.4, -0.8)}},
+	},
+}
 const NEUTRAL_LIGHT := {"tint": Color.WHITE, "tint_amount": 0.0, "rim": Color.WHITE, "rim_amount": 0.0, "rim_dir": Vector2(-0.7, -0.7)}
 
 static var current_light: Dictionary = NEUTRAL_LIGHT
@@ -131,6 +157,10 @@ func _ready() -> void:
 
 
 func _update_background(argument: String, _time: float) -> void:
+	var time_of_day := ""
+	if argument.contains("#"):
+		time_of_day = argument.get_slice("#", 1)
+		argument = argument.get_slice("#", 0)
 	if not argument.begins_with("res://") or not ResourceLoader.exists(argument):
 		_rect.texture = null
 		_rect.visible = false
@@ -139,7 +169,10 @@ func _update_background(argument: String, _time: float) -> void:
 	_rect.visible = true
 	_rect.texture = load(argument)
 	var key := argument.get_file().get_basename()
-	_room = ROOMS.get(key, ROOMS_PHOTO.get(key, {}))
+	_room = ROOMS.get(key, ROOMS_PHOTO.get(key, {})).duplicate()
+	var times: Dictionary = TIMES.get(key, {})
+	if times.has(time_of_day):
+		_room.merge(times[time_of_day], true)
 	current_light = _room.get("light", NEUTRAL_LIGHT)
 	_apply_room()
 
@@ -168,6 +201,15 @@ func _apply_room() -> void:
 		_mat.set_shader_parameter("rays_from", r[2])
 		_mat.set_shader_parameter("rays_col", r[3])
 	_mat.set_shader_parameter("vignette", _room.get("vignette", 0.0))
+	var gr: Array = _room.get("grade", [])
+	_mat.set_shader_parameter("grade_amount", 0.0 if gr.is_empty() else gr[1])
+	if not gr.is_empty():
+		_mat.set_shader_parameter("grade", gr[0])
+	var w: Array = _room.get("window", [])
+	_mat.set_shader_parameter("window_amount", 0.0 if w.is_empty() else w[2])
+	if not w.is_empty():
+		_mat.set_shader_parameter("window_rect", w[0])
+		_mat.set_shader_parameter("window_col", w[1])
 	_make_dust(int(_room.get("dust", 0)), bool(_room.get("dust_cone", false)))
 
 
