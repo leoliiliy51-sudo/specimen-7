@@ -1,6 +1,7 @@
 extends Control
 ## Title screen: the B2 observation ward of the Ashford Institute of Life
-## Sciences, 2XXX, seen through its camera feed.
+## Sciences, 2XXX, seen through its camera feed: the specimen's raised hand
+## with the magenta wound (author's art).
 ##
 ## Motion (staged intro, ~3.6 s; any click/key fast-forwards it):
 ##   fade from black while the background settles (slow Ken Burns pull-back)
@@ -31,9 +32,10 @@ const VERSION := "v0.3 · vertical slice"
 
 const STAGE := Vector2(1920, 1080)
 const LOGO_X := 150.0
-## The overhead fluorescent's pool of light, and the glow of the containment glass (stage px).
-const LAMP := Vector2(1100, 40)
-const GLASS := Vector2(1380, 470)
+## A cold wash from above the raised hand, and the magenta wound in its palm (stage px;
+## matches the author's title art, 1920×1080).
+const LAMP := Vector2(1500, -40)
+const GLASS := Vector2(1530, 700)
 
 ## Per-locale logo sizes: [line1, line2, tagline]
 const LOGO_SIZES := {"ko": [58, 158, 30], "ja": [52, 96, 29], "en": [58, 132, 32]}
@@ -117,8 +119,8 @@ func _build() -> void:
 	bg.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_bg_layer.add_child(bg)
-	_glows.append(_add_glow(_bg_layer, LAMP, 620.0, Color(0.72, 0.9, 1.0, 0.3)))
-	_glows.append(_add_glow(_bg_layer, GLASS, 760.0, Color(0.3, 0.9, 0.72, 0.22)))
+	_glows.append(_add_glow(_bg_layer, LAMP, 620.0, Color(0.72, 0.9, 1.0, 0.16)))
+	_glows.append(_add_glow(_bg_layer, GLASS, 520.0, Color(1.0, 0.3, 0.82, 0.22)))
 
 	_fog = ColorRect.new()
 	_fog.size = STAGE + Vector2(80, 0)
@@ -542,9 +544,12 @@ func _process(delta: float) -> void:
 	# breathing light sources
 	# the fluorescent tube steadies, with a rare stutter; the glass glows slowly
 	var stutter := 0.0 if fmod(_time, 9.0) > 0.35 else (0.2 if fmod(_time * 30.0, 2.0) < 1.0 else 0.0)
-	_glows[0].modulate.a = 0.3 - stutter + 0.02 * sin(_time * 1.3)
-	_glows[1].modulate.a = 0.18 + 0.05 * sin(_time * 0.6 + 1.0)
-	_glows[1].scale = Vector2.ONE * (1.0 + 0.03 * sin(_time * 0.6))
+	_glows[0].modulate.a = 0.16 - stutter * 0.6 + 0.02 * sin(_time * 1.3)
+	# the wound beats slowly, like a pulse (two quick swells, then rest)
+	var beat := fmod(_time, 1.6)
+	var pulse := exp(-pow((beat - 0.15) / 0.09, 2.0)) + 0.6 * exp(-pow((beat - 0.42) / 0.09, 2.0))
+	_glows[1].modulate.a = 0.14 + 0.12 * pulse
+	_glows[1].scale = Vector2.ONE * (1.0 + 0.05 * pulse)
 	if _emblem and _intro_done and not _busy:
 		_emblem.position = _emblem_base + Vector2(0, sin(_time * 0.8) * 4.0) + _parallax * 9.0
 		_emblem.rotation = sin(_time * 0.35) * 0.012
