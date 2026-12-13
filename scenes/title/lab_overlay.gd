@@ -51,8 +51,8 @@ func _draw() -> void:
 	# targeting reticle over the containment glass
 	_reticle(a)
 	# camera-feed overlay and the vitals readout
-	_feed_header(Vector2(780, 214), a)
-	_vitals(Vector2(690, 862), a)
+	_feed_header(Vector2(600, 214), a)
+	_vitals(Vector2(470, 862), a)
 
 
 func _vertical_scale(at: Vector2, length: float, col: Color) -> void:

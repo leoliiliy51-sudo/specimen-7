@@ -1,7 +1,7 @@
 extends Control
 ## Title screen: the B2 observation ward of the Ashford Institute of Life
-## Sciences, 2XXX, seen through its camera feed: the specimen's raised hand
-## with the magenta wound (author's art).
+## Sciences, 2XXX, seen through its camera feed: Specimen No. 7 staring
+## out of the dark, crying magenta (author's art).
 ##
 ## Motion (staged intro, ~3.6 s; any click/key fast-forwards it):
 ##   fade from black while the background settles (slow Ken Burns pull-back)
@@ -32,10 +32,10 @@ const VERSION := "v0.3 · vertical slice"
 
 const STAGE := Vector2(1920, 1080)
 const LOGO_X := 150.0
-## A cold wash from above the raised hand, and the magenta wound in its palm (stage px;
+## A cold wash from above his head, and the magenta glow of his eyes (stage px;
 ## matches the author's title art, 1920×1080).
-const LAMP := Vector2(1500, -40)
-const GLASS := Vector2(1530, 700)
+const LAMP := Vector2(1420, -60)
+const GLASS := Vector2(1425, 560)
 
 ## Per-locale logo sizes: [line1, line2, tagline]
 const LOGO_SIZES := {"ko": [58, 158, 30], "ja": [52, 96, 29], "en": [58, 132, 32]}
@@ -121,6 +121,9 @@ func _build() -> void:
 	_bg_layer.add_child(bg)
 	_glows.append(_add_glow(_bg_layer, LAMP, 620.0, Color(0.72, 0.9, 1.0, 0.16)))
 	_glows.append(_add_glow(_bg_layer, GLASS, 520.0, Color(1.0, 0.3, 0.82, 0.22)))
+	_glows[-1].size = Vector2(620, 300)
+	_glows[-1].position = GLASS - _glows[-1].size / 2.0
+	_glows[-1].pivot_offset = _glows[-1].size / 2.0
 
 	_fog = ColorRect.new()
 	_fog.size = STAGE + Vector2(80, 0)
@@ -545,7 +548,7 @@ func _process(delta: float) -> void:
 	# the fluorescent tube steadies, with a rare stutter; the glass glows slowly
 	var stutter := 0.0 if fmod(_time, 9.0) > 0.35 else (0.2 if fmod(_time * 30.0, 2.0) < 1.0 else 0.0)
 	_glows[0].modulate.a = 0.16 - stutter * 0.6 + 0.02 * sin(_time * 1.3)
-	# the wound beats slowly, like a pulse (two quick swells, then rest)
+	# his eyes glow in a slow beat, like a pulse (two quick swells, then rest)
 	var beat := fmod(_time, 1.6)
 	var pulse := exp(-pow((beat - 0.15) / 0.09, 2.0)) + 0.6 * exp(-pow((beat - 0.42) / 0.09, 2.0))
 	_glows[1].modulate.a = 0.14 + 0.12 * pulse
