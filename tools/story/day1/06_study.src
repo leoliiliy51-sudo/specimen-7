@@ -10,9 +10,9 @@ B2 출입증은 생각보다 눈에 띄었다. 문틈으로 흘끔거리는 시�
 지하에서 받던 시선과는 결이 달랐다. 이 사람들은 내가 아니라 목에 걸린 출입증을 보고 있었다. #id:d1p6_103
 @en It wasn't like being looked at down below. These people weren't looking at me, but at the pass round my neck.
 @ja 地下で浴びた視線とは、質が違った。この人たちが見ているのは私ではなく、首に下げた入館証のほうだった。
-내 연구실은 3층 맨 끝이었다. 책상 하나에 모니터 세 대, 안개에 잠긴 항구가 내다보이는 좁은 창 하나. #id:d1p6_001
-@en My office was at the very end of the third floor. One desk, three monitors, and a narrow window looking out over the fog-bound harbour.
-@ja 私の研究室は三階のいちばん奥にあった。机がひとつにモニターが三台、それから霧に沈んだ港が見える細い窓がひとつ。
+내 연구실은 3층 맨 끝이었다. 선반마다 플라스크와 비커가 늘어서 있고, 길쭉한 실험대 위에는 노트북 한 대와 현미경 한 대. 등 뒤로는 안개에 잠긴 항구가 내다보이는 좁은 창이 하나 있었다. #id:d1p6_001
+@en My lab was at the very end of the third floor. Flasks and beakers lined every shelf, and on the long bench sat one laptop and one microscope. Behind me, a narrow window looked out over the fog-bound harbour.
+@ja 私の研究室は三階のいちばん奥にあった。どの棚にもフラスコとビーカーが並び、細長い実験台の上にはノートパソコンが一台と顕微鏡が一台。背後には、霧に沈んだ港が見える細い窓がひとつあった。
 지하에서 막 올라와서인지 창밖의 흐린 빛마저 눈이 시렸다. 나는 의자에 앉아 한동안 아무것도 하지 않았다. #id:d1p6_002
 @en Fresh up from the basement, even the grey light at the window stung my eyes. I sat in my chair and did nothing for a while.
 @ja 地下から上がってきたばかりのせいか、窓の外の鈍い光さえ目にしみた。私は椅子に座ったまま、しばらく何もしなかった。
@@ -83,9 +83,9 @@ B2 출입증은 생각보다 눈에 띄었다. 문틈으로 흘끔거리는 시�
 char_warden: 기록을 임시 저장했습니다. 표본의 오늘 생체 요약을 첨부하시겠습니까. #id:d1p6_104
 @en Record saved as draft. Would you like to attach today's biometric summary for the specimen?
 @ja 記録を一時保存しました。標本の本日の生体サマリーを添付しますか。
-오른쪽 모니터에 표가 떠올랐다. 맥박, 호흡, 체온, 수면. #id:d1p6_105
-@en A table appeared on the right-hand monitor. Pulse, breathing, temperature, sleep.
-@ja 右のモニターに表が浮かんだ。脈拍、呼吸、体温、睡眠。
+노트북 화면에 표가 떠올랐다. 맥박, 호흡, 체온, 수면. #id:d1p6_105
+@en A table came up on the laptop screen. Pulse, breathing, temperature, sleep.
+@ja ノートパソコンの画面に表が浮かんだ。脈拍、呼吸、体温、睡眠。
 석 달 치의 칸이 거의 똑같은 숫자로 메워져 있었다. 하루를 복사해서 백 번 붙여 넣은 표 같았다. #id:d1p6_105b
 @en Three months of cells, nearly all the same numbers. It looked like one day copied and pasted a hundred times.
 @ja 三か月分の欄が、ほとんど同じ数字で埋まっていた。一日をコピーして百回貼りつけた表のようだった。
@@ -104,9 +104,9 @@ char_warden: 기준 범위 이탈. 석 달 만의 첫 기록입니다. #id:d1p6_
 char_warden: 확인했습니다. 담당 연구원 부재 시간, 12시 06분부터 13시 58분까지. 재생합니다. #id:d1p6_016
 @en Confirmed. Assigned researcher absent from 12:06 to 13:58. Playing.
 @ja 確認しました。担当研究員の不在時間、十二時六分から十三時五十八分まで。再生します。
-가운데 모니터에 격리실이 떴다. 천장에서 내려다보는 흑백 화면이었고, 오른쪽 아래 구석에서 시각 표시가 소리 없이 넘어갔다. #id:d1p6_017
-@en The cell came up on the centre monitor: a black-and-white view from the ceiling, the timestamp ticking silently over in the lower right.
-@ja 真ん中のモニターに隔離室が映った。天井から見下ろす白黒の画面で、右下の隅では時刻表示が音もなく進んでいく。
+표 옆으로 창이 하나 더 열리며 격리실이 떴다. 천장에서 내려다보는 흑백 화면이었고, 오른쪽 아래 구석에서 시각 표시가 소리 없이 넘어갔다. #id:d1p6_017
+@en A second window opened beside the table and the cell came up: a black-and-white view from the ceiling, the timestamp ticking silently over in the lower right.
+@ja 表の横にもうひとつウィンドウが開き、隔離室が映った。天井から見下ろす白黒の画面で、右下の隅では時刻表示が音もなく進んでいく。
 12시 06분, 엘리베이터 문이 닫혔다. 그와 동시에 그가 일어섰다. #id:d1p6_018
 @en 12:06. The lift doors closed, and in that same moment he stood up.
 @ja 十二時六分、エレベーターの扉が閉まる。それと同時に、彼が立ち上がった。
@@ -174,9 +174,9 @@ do ScreenFX.glitch(0.3, 0.4)
 영상을 멈추자, 정지된 흑백 화면 속에서 유리 앞에 선 그가 웃고 있었다. 아무도 없는 문 쪽을 보며. #id:d1p6_036
 @en When I paused it, there he was in the frozen black-and-white frame, standing at the glass and smiling at a doorway with no one in it.
 @ja 映像を止めると、静止した白黒の画面の中で、ガラスの前に立つ彼が笑っていた。誰もいない扉のほうを見ながら。
-화면을 끈 뒤에도 그 미소는 검은 모니터에 비친 내 얼굴 위로 한참 겹쳐 있었다. #id:d1p6_037
-@en Even after I switched off the screen, that smile lingered over my reflection in the black monitor.
-@ja 画面を消したあとも、その微笑みは黒いモニターに映る私の顔に、しばらく重なっていた。
+화면을 끈 뒤에도 그 미소는 검게 꺼진 노트북 화면에 비친 내 얼굴 위로 한참 겹쳐 있었다. #id:d1p6_037
+@en Even after I switched it off, that smile lingered over my reflection in the dark laptop screen.
+@ja 画面を消したあとも、その微笑みは黒く消えたノートパソコンの画面に映る私の顔に、しばらく重なっていた。
 마음에 걸리는 게 하나 더 있었다. 사흘 만에 그만뒀다는 전임자. #id:d1p6_038
 @en One more thing nagged at me: my predecessor, who'd quit after three days.
 @ja 気になることが、もうひとつあった。三日で辞めたという前任者。
@@ -217,9 +217,9 @@ join char_graves (blank) center [animation="fade in" length="0.5"]
 char_graves (blank): 첫날 기록은 올렸나. #id:d1p6_048
 @en Have you filed your first-day record?
 @ja 初日の記録は上げたかね。
-소장은 대답도 기다리지 않고 내 왼쪽 어깨에 손을 얹은 채 모니터를 들여다보았다. 전임자의 지워진 기록이 아직 화면에 떠 있었다. #id:d1p6_049
-@en He didn't wait for an answer. With a hand resting on my left shoulder, he leaned in to look at the monitor, where my predecessor's redacted file was still open.
-@ja 所長は返事も待たずに私の左肩に手を置き、モニターを覗き込んだ。前任者の消された記録が、まだ画面に出ていた。
+소장은 대답도 기다리지 않고 내 왼쪽 어깨에 손을 얹은 채 노트북 화면을 들여다보았다. 전임자의 지워진 기록이 아직 화면에 떠 있었다. #id:d1p6_049
+@en He didn't wait for an answer. With a hand resting on my left shoulder, he leaned in to look at the laptop screen, where my predecessor's redacted file was still open.
+@ja 所長は返事も待たずに私の左肩に手を置き、ノートパソコンの画面を覗き込んだ。前任者の消された記録が、まだ画面に出ていた。
 char_graves (displeased): 남의 기록 들여다볼 시간에 자네 표본이나 보게. #id:d1p6_050
 @en If you've time to pry into other people's files, spend it on your own specimen.
 @ja 他人の記録を覗く暇があるなら、自分の標本を見たまえ。
@@ -315,9 +315,9 @@ char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 �
 	@en The door shut. Three days. The number wouldn't leave me.
 	@ja 扉が閉まった。三日という数字が、頭から離れなかった。
 leave char_graves [animation="fade out" length="0.4"]
-혼자 남은 연구실에서 한참 동안 꺼진 모니터만 바라보았다. #id:d1p6_120
-@en Alone in the office, I stared at the dark monitor for a long while.
-@ja ひとり残された研究室で、しばらく消えたモニターを眺めていた。
+혼자 남은 연구실에서 한참 동안 꺼진 노트북 화면만 바라보았다. #id:d1p6_120
+@en Alone in the lab, I stared at the dark laptop screen for a long while.
+@ja ひとり残された研究室で、しばらく消えたノートパソコンの画面を眺めていた。
 왼손 엄지 아래 흉터를 문질렀다. 열 살 여름의 사흘. 그 빈칸을 메울 단서가 이 건물 지하에 있다고, 그것 하나만 믿고 여기까지 왔다. #id:d1p6_121
 @en I rubbed the scar under my left thumb. Three days, the summer I was ten. I'd come all this way on the single belief that whatever could fill that blank lay somewhere beneath this building.
 @ja 左手の親指の下の傷痕をこすった。十歳の夏の、三日間。その空白を埋める手がかりがこの建物の地下にある。それだけを信じて、ここまで来た。

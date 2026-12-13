@@ -86,9 +86,9 @@ char_warden: 소장님은 이미 담당 연구원의 연구실에 계십니다. 
 @en The office door stood open, and the director was sitting in my chair.
 @ja 研究室のドアは開いていて、所長は私の椅子に座っていた。
 join char_graves (blank) center [animation="fade in" length="0.5"]
-그는 일어설 생각이 없어 보였다. 모니터 세 대는 모두 꺼져 있고, 책상 위에는 종이 한 장만 덩그러니 놓여 있었다. #id:d2p5_017
-@en He showed no sign of getting up. All three monitors were dark, and a single sheet of paper lay alone on the desk.
-@ja 彼は立ち上がる気配もなかった。モニターは三台とも消え、机の上には紙が一枚、ぽつんと置かれていた。
+그는 일어설 생각이 없어 보였다. 노트북은 덮여 있었고, 현미경 옆 실험대 위에는 종이 한 장만 덩그러니 놓여 있었다. #id:d2p5_017
+@en He showed no sign of getting up. The laptop was shut, and a single sheet of paper lay alone on the bench beside the microscope.
+@ja 彼は立ち上がる気配もなかった。ノートパソコンは閉じられ、顕微鏡の横の実験台には紙が一枚、ぽつんと置かれていた。
 이 건물에 와서 종이를 보는 건 처음이었다. #id:d2p5_018
 @en It was the first paper I'd seen since coming to this building.
 @ja この建物に来て、紙を見るのは初めてだった。

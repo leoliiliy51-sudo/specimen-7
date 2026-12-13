@@ -154,9 +154,9 @@ else:
 @en Leave it as it is
 @ja そのままにしておく
 	set {research} += 1
-	창을 닫지도 지우지도 않았다. 아홉 줄은 모니터 한구석에 그대로 떠 있었다. #id:d2p6_041
-	@en I neither closed it nor deleted it. The nine lines stayed up in a corner of the monitor.
-	@ja ウィンドウは閉じも消しもしなかった。九件はモニターの片隅に浮かんだままだった。
+	창을 닫지도 지우지도 않았다. 아홉 줄은 화면 한구석에 그대로 떠 있었다. #id:d2p6_041
+	@en I neither closed it nor deleted it. The nine lines stayed up in a corner of the screen.
+	@ja ウィンドウは閉じも消しもしなかった。九件は画面の片隅に浮かんだままだった。
 	오늘 밤 열 시가 되면 열 번째 줄이 생길 것이다. 어제와 다른 건, 이제 내가 그걸 안다는 것 하나였다. #id:d2p6_042
 	@en At ten tonight there would be a tenth. The only difference from yesterday was that now I knew.
 	@ja 今夜十時になれば十件目ができる。昨日と違うのは、今の私がそれを知っているということだけだった。
