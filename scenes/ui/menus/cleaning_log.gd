@@ -161,19 +161,19 @@ func _label(pos: Vector2, sz: Vector2) -> Label:
 
 func _apply_fonts() -> void:
 	var code: String = Locale.code
-	_style(_title, Locale.title_font, 56 if code != "en" else 60, INK)
+	_style(_title, Locale.title_font, 56 if not (code in ["en", "pt"]) else 60, INK)
 	_title.text = tr("ui/ledger/log_title")
 	_style(_subtitle, UI.mono_font(), 18, Color(INK_SOFT, 0.95))
 	_subtitle.text = "OBSERVATION TRANSCRIPT  ·  SUBJECT-07"
-	_style(_clock, Locale.body_font, 28 if code != "en" else 30, GILT)
+	_style(_clock, Locale.body_font, 28 if not (code in ["en", "pt"]) else 30, GILT)
 	_clock.text = _date_line()
-	_style(_status, Locale.body_font, 22 if code != "en" else 25, INK_SOFT)
+	_style(_status, Locale.body_font, 22 if not (code in ["en", "pt"]) else 25, INK_SOFT)
 	_status.text = tr("ui/ledger/wonderland") if GameState.is_wonderland else tr("ui/ledger/reality")
 	_style(_empty, Locale.body_font, 30, Color(INK_SOFT, 0.8))
 	_empty.text = tr("ui/ledger/log_empty")
 	_style(_end_mark, UI.mono_font(), 18, Color(INK_SOFT, 0.0))
 	_end_mark.text = "— END OF TRANSCRIPT —"
-	_style(_hint, Locale.body_font, 20 if code != "en" else 22, Color(IVORY, 0.7))
+	_style(_hint, Locale.body_font, 20 if not (code in ["en", "pt"]) else 22, Color(IVORY, 0.7))
 	_hint.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.85))
 	_hint.add_theme_constant_override(&"shadow_offset_y", 2)
 	_hint.text = tr("ui/ledger/log_hint")
@@ -211,8 +211,8 @@ func _populate() -> void:
 	var entries: Array[Dictionary] = LogBook.entries()
 	_empty.visible = entries.is_empty()
 	var code: String = Locale.code
-	var text_size := 29 if code == "en" else 27
-	var name_size := 25 if code == "en" else 23
+	var text_size := 29 if (code in ["en", "pt"]) else 27
+	var name_size := 25 if (code in ["en", "pt"]) else 23
 	var last_speaker := "<none>"
 	var line_no := 0
 	for e in entries:

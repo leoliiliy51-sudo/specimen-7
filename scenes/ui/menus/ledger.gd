@@ -195,19 +195,19 @@ func _apply_fonts() -> void:
 	var title: Font = Locale.title_font
 	var display: Font = Locale.display_font
 	var code: String = Locale.code
-	var bsize := 26 if code == "en" else 23
+	var bsize := 26 if (code in ["en", "pt"]) else 23
 	_art.title_font = title
 	_art.display_font = display
 	_art.cover_title = tr("ui/ledger/title")
-	_style(_header.title, title, 54 if code != "en" else 58, INK)
+	_style(_header.title, title, 54 if not (code in ["en", "pt"]) else 58, INK)
 	_style(_header.subtitle, UI.mono_font(), 18, Color(INK_SOFT, 0.95))
 	_header.subtitle.text = "ASHFORD INSTITUTE OF LIFE SCIENCES  ·  OBSERVATION RECORDS"
 	_style(_header.spread, UI.mono_font(), 22, Color(INK, 0.7))
 	for k in ["mode_save", "mode_load"]:
-		_style(_header[k], title, 29 if code != "en" else 33, INK_SOFT)
-	_style(_header.auto_note, body, 22 if code != "en" else 25, Color(INK_SOFT, 0.85))
+		_style(_header[k], title, 29 if not (code in ["en", "pt"]) else 33, INK_SOFT)
+	_style(_header.auto_note, body, 22 if not (code in ["en", "pt"]) else 25, Color(INK_SOFT, 0.85))
 	_header.auto_note.text = Locale.keep_words(tr("ui/ledger/auto_note"))
-	_style(_hint, body, 21 if code != "en" else 23, Color(IVORY, 0.72))
+	_style(_hint, body, 21 if not (code in ["en", "pt"]) else 23, Color(IVORY, 0.72))
 	_hint.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.8))
 	_hint.add_theme_constant_override(&"shadow_offset_y", 2)
 	_hint.text = tr("ui/ledger/hint")
@@ -508,7 +508,7 @@ func _confirm(message: String) -> bool:
 	_refresh_focus()
 	_slip = PaperSlip.new()
 	_slip.body_font = Locale.body_font
-	_slip.body_size = 32 if Locale.code == "en" else 29
+	_slip.body_size = 32 if (Locale.code in ["en", "pt"]) else 29
 	add_child(_slip)
 	move_child(_slip, _veil.get_index())
 	_slip.ask(Locale.keep_words(message), tr("ui/ledger/yes"), tr("ui/ledger/no"))

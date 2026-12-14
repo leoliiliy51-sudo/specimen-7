@@ -207,7 +207,7 @@ class QuickButton extends Button:
 		mouse_exited.connect(func() -> void: _restyle())
 
 	func relabel() -> void:
-		var en := UIx.code() == "en"
+		var en := (UIx.code() in ["en", "pt"])
 		UIx.set_font(_label, UIx.spaced(UIx.mono_font(), 1) if en else UIx.body_font(), 21 if en else 22)
 		_label.text = tr(key).to_upper() if en else tr(key)
 		_label.reset_size()

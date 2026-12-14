@@ -6,10 +6,10 @@ uid="uid://c2e4v4sy08ukq"
 
 [deps]
 
-files=["res://localization/ui_ledger.ko.translation", "res://localization/ui_ledger.en.translation", "res://localization/ui_ledger.ja.translation"]
+files=["res://localization/ui_ledger.ko.translation", "res://localization/ui_ledger.en.translation", "res://localization/ui_ledger.ja.translation", "res://localization/ui_ledger.zh.translation", "res://localization/ui_ledger.pt.translation"]
 
 source_file="res://localization/ui_ledger.csv"
-dest_files=["res://localization/ui_ledger.ko.translation", "res://localization/ui_ledger.en.translation", "res://localization/ui_ledger.ja.translation"]
+dest_files=["res://localization/ui_ledger.ko.translation", "res://localization/ui_ledger.en.translation", "res://localization/ui_ledger.ja.translation", "res://localization/ui_ledger.zh.translation", "res://localization/ui_ledger.pt.translation"]
 
 [params]
 

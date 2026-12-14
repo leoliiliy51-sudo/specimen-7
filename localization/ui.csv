@@ -1,13 +1,13 @@
-keys,ko,en,ja
-ui/time_passed,+%d분,+%d min,+%d分
-ui/dawn_warning,새벽 6시까지 %d분,%d minutes until six,夜明けの六時まで%d分
-ui/time_rewound,-%d분,-%d min,-%d分
-ui/content_loading,관찰 피드에 접속하는 중…,Connecting to the observation feed…,観察フィードに接続しています…
-ui/content_failed,연결이 불안정해요. 다시 시도하는 중…,Connection hiccup — retrying…,接続が不安定です。再試行しています…
-ui/name_prompt,연구원 명부에 이름을 적어 주세요.,Write your name in the researchers' register.,研究員名簿に名前を記入してください。
-ui/name_hint,Enter로 확인 · 비워 두면 기본 이름,Enter to confirm · leave blank for the default name,Enterで決定　·　空欄なら既定の名前
-ui/name_default,엘리노어,Eleanor,エレノア
-ui/role/char_rete,연구소 지하의 표본 7호,Kept in the institute's basement,研究所地下の標本七号
-ui/role/char_seth,기적의 비약 쇼 단장,Master of the Miracle Elixir Show,奇跡の霊薬ショーの座長
-ui/role/char_graves,생명과학연구소 소장,"Director, Institute of Life Sciences",生命科学研究所の所長
-ui/role/char_warden,B2 관찰 병동 관리 AI,B2 Observation Ward AI,B2観察病棟管理AI
+keys,ko,en,ja,zh,pt
+ui/time_passed,+%d분,+%d min,+%d分,+%d分钟,+%d min
+ui/dawn_warning,새벽 6시까지 %d분,%d minutes until six,夜明けの六時まで%d分,距凌晨六点还有%d分钟,%d min até as seis
+ui/time_rewound,-%d분,-%d min,-%d分,-%d分钟,-%d min
+ui/content_loading,관찰 피드에 접속하는 중…,Connecting to the observation feed…,観察フィードに接続しています…,正在接入观察画面…,Conectando ao feed de observação…
+ui/content_failed,연결이 불안정해요. 다시 시도하는 중…,Connection hiccup — retrying…,接続が不安定です。再試行しています…,连接不稳定，正在重试…,Falha na conexão — repetindo…
+ui/name_prompt,연구원 명부에 이름을 적어 주세요.,Write your name in the researchers' register.,研究員名簿に名前を記入してください。,请在研究员名册上写下你的名字。,Assine o registro de pesquisadores.
+ui/name_hint,Enter로 확인 · 비워 두면 기본 이름,Enter to confirm · leave blank for the default name,Enterで決定　·　空欄なら既定の名前,Enter确认　·　留空则用默认名字,Enter para confirmar · em branco usa o nome padrão
+ui/name_default,엘리노어,Eleanor,エレノア,埃莉诺,Eleanor
+ui/role/char_rete,연구소 지하의 표본 7호,Kept in the institute's basement,研究所地下の標本七号,研究所地下的标本七号,Mantido no subsolo do instituto
+ui/role/char_seth,기적의 비약 쇼 단장,Master of the Miracle Elixir Show,奇跡の霊薬ショーの座長,奇迹灵药秀的团长,Dono do Show do Elixir Milagroso
+ui/role/char_graves,생명과학연구소 소장,"Director, Institute of Life Sciences",生命科学研究所の所長,生命科学研究所所长,Diretor do Inst. de Ciências da Vida
+ui/role/char_warden,B2 관찰 병동 관리 AI,B2 Observation Ward AI,B2観察病棟管理AI,B2观察病房管理AI,IA da Ala B2

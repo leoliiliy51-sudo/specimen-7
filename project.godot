@@ -126,7 +126,7 @@ layout/style_directory={
 }
 translation/enabled=true
 translation/original_locale="ko"
-translation/locales=["ko", "en", "ja"]
+translation/locales=["ko", "en", "ja", "zh", "pt"]
 translation/id_counter=4096
 text/letter_speed=0.045
 text/autopauses={
@@ -159,7 +159,7 @@ texture={
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://localization/dialogue.ko.translation", "res://localization/dialogue.en.translation", "res://localization/dialogue.ja.translation", "res://localization/ui.ko.translation", "res://localization/ui.en.translation", "res://localization/ui.ja.translation", "res://localization/ui_menu.ko.translation", "res://localization/ui_menu.en.translation", "res://localization/ui_menu.ja.translation", "res://localization/ui_ledger.ko.translation", "res://localization/ui_ledger.en.translation", "res://localization/ui_ledger.ja.translation")
+locale/translations=PackedStringArray("res://localization/dialogue.ko.translation", "res://localization/dialogue.en.translation", "res://localization/dialogue.ja.translation", "res://localization/dialogue.zh.translation", "res://localization/dialogue.pt.translation", "res://localization/ui.ko.translation", "res://localization/ui.en.translation", "res://localization/ui.ja.translation", "res://localization/ui.zh.translation", "res://localization/ui.pt.translation", "res://localization/ui_menu.ko.translation", "res://localization/ui_menu.en.translation", "res://localization/ui_menu.ja.translation", "res://localization/ui_menu.zh.translation", "res://localization/ui_menu.pt.translation", "res://localization/ui_ledger.ko.translation", "res://localization/ui_ledger.en.translation", "res://localization/ui_ledger.ja.translation", "res://localization/ui_ledger.zh.translation", "res://localization/ui_ledger.pt.translation")
 
 [rendering]
 

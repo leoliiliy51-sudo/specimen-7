@@ -11,6 +11,8 @@ extends Node
 ##   {mc_his} {mc_His}   possessive (en)               her / his / its
 ##   {mc_self}           reflexive (en)                herself / himself / itself
 ##   {mc_child}          a child of that gender        여자아이 / 남자아이 / 아이 · girl / boy / child
+##   {mc_g:A/B/C}        any word in three forms (she/he/it), e.g. Portuguese
+##                       agreement: "{mc_g:cansada/cansado/cansado}"
 ## Korean particles after a token are written with both forms and fixed up here:
 ##   (이)가 (은)는 (을)를 (과)와 (으)로 (아)야, and a bare (이) before 라/여/며/고/나…
 
@@ -42,9 +44,28 @@ const TERMS := {
 		"self": ["彼女自身", "彼自身", "それ自身"],
 		"child": ["女の子", "男の子", "子ども"],
 	},
+	"zh": {
+		"ad": ["小姐", "少爷", "您"],
+		"seth": ["研究员小姐", "研究员先生", "研究员"],
+		"she": ["她", "他", "它"],
+		"her": ["她", "他", "它"],
+		"his": ["她的", "他的", "它的"],
+		"self": ["她自己", "他自己", "它自己"],
+		"child": ["女孩", "男孩", "孩子"],
+	},
+	"pt": {
+		"ad": ["minha senhora", "jovem senhor", "você"],
+		"seth": ["senhorita pesquisadora", "senhor pesquisador", "pesquisador"],
+		"she": ["ela", "ele", "isso"],
+		"her": ["ela", "ele", "isso"],
+		"his": ["dela", "dele", "disso"],
+		"self": ["ela mesma", "ele mesmo", "isso mesmo"],
+		"child": ["menina", "menino", "criança"],
+	},
 }
 
 var _token_re := RegEx.create_from_string("\\{mc_(ad|Ad|seth|Seth|she|She|her|Her|his|His|self|Self|child|Child)\\}")
+var _g_re := RegEx.create_from_string("\\{mc_g:([^/}]*)/([^/}]*)/([^}]*)\\}")
 var _josa_re := RegEx.create_from_string("(.)\\((이|은|을|과|으|아)\\)(가|는|를|와|로|야)?")
 var _hooked := false
 
@@ -89,6 +110,14 @@ func _hook() -> void:
 func parse(text: String) -> String:
 	if not "{mc_" in text and not "(" in text:
 		return text
+	if "{mc_g:" in text:
+		var g := gender()
+		var picked := ""
+		var at := 0
+		for m in _g_re.search_all(text):
+			picked += text.substr(at, m.get_start() - at) + m.get_string(g + 1)
+			at = m.get_end()
+		text = picked + text.substr(at)
 	var out := ""
 	var last := 0
 	for m in _token_re.search_all(text):

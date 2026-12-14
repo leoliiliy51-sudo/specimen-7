@@ -211,7 +211,7 @@ func _apply_fonts() -> void:
 	locale.apply_rich_fonts(_text, locale.body_size())
 	locale.apply_rich_fonts(_nvl_history, locale.body_size())
 	_name_label.add_theme_font_override(&"font", locale.title_font)
-	_name_label.add_theme_font_size_override(&"font_size", 40 if locale.code != "en" else 44)
+	_name_label.add_theme_font_size_override(&"font_size", 40 if not (locale.code in ["en", "pt"]) else 44)
 	_role_label.add_theme_font_override(&"font", locale.body_font)
 	_rule_page(locale.body_size())
 
@@ -275,7 +275,7 @@ func _on_about_to_show_text(info: Dictionary) -> void:
 		_role_label.text = ""
 		_tab.hide_tab()
 		return
-	_role_label.text = tr("ui/role/" + id).to_upper() if TranslationServer.get_locale() == "en" else tr("ui/role/" + id)
+	_role_label.text = tr("ui/role/" + id).to_upper() if TranslationServer.get_locale() in ["en", "pt"] else tr("ui/role/" + id)
 	_tab.show_tab(character.color)
 	_role_label.modulate.a = 0.0
 	create_tween().tween_property(_role_label, "modulate:a", 1.0, 0.35).set_delay(0.12)

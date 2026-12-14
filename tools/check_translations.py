@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TIMELINES = ROOT / "dialogic/timelines"
 CHARACTERS = ROOT / "dialogic/characters"
 CSV_PATH = ROOT / "localization/dialogue.csv"
-LANGS = ("ko", "en", "ja")
+LANGS = ("ko", "en", "ja", "zh", "pt")
 
 ID_RE = re.compile(r"#id:\s*(\S+)\s*$")
 SPEAKER_RE = re.compile(r"^(?P<who>[A-Za-z_][\w]*)\s*(\((?P<portrait>[^)]*)\))?\s*:\s*(?P<text>.*)$")

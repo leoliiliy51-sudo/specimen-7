@@ -3,211 +3,343 @@
 단말기를 켜고 오늘 치 관찰 기록을 열자, 커서가 어제 멈춘 자리에서 그대로 깜박이고 있었다. #id:d2p6_001
 @en I switched on the terminal and opened today's observation record. The cursor was blinking exactly where I'd left it yesterday.
 @ja 端末を立ち上げて今日の観察記録を開くと、カーソルが昨日止めた場所でそのまま点滅していた。
+@zh 我打开终端，调出今天的观察记录，光标仍在昨天停下的地方一闪一闪。
+@pt Liguei o terminal e abri o registro de observação do dia; o cursor piscava exatamente onde havia parado ontem.
 맥박, 체온, 섭취량까지는 금방이었다. 숫자도 어제와 거의 다르지 않았다. #id:d2p6_002
 @en Pulse, temperature, intake—those went quickly. The numbers were hardly any different from yesterday's.
 @ja 脈拍、体温、摂取量まではすぐだった。数字も昨日とほとんど変わらない。
+@zh 脉搏、体温、摄入量，这些很快就填完了。数字也和昨天几乎没有差别。
+@pt Pulso, temperatura, ingestão — isso foi rápido. Os números quase não diferiam dos de ontem.
 막힌 건 그다음 칸, ‘특이 사항’이었다. #id:d2p6_003
 @en What stopped me was the next field: “Notable observations.”
 @ja 手が止まったのは、その次の「特記事項」の欄だった。
+@zh 卡住我的，是下一栏——“特殊事项”。
+@pt O que me travou foi o campo seguinte: “Observações relevantes”.
 - “표본은 담당 연구원의 사택 내부 상황을 알고 있음. 경로 확인 필요.” #id:d2p6_c01
 @en “The specimen is aware of conditions inside the assigned researcher's residence. Source to be confirmed.”
 @ja 「標本は担当研究員の社宅内部の状況を把握している。経路の確認が必要。」
+@zh “标本知晓负责研究员住所内部情况。信息来源待查。”
+@pt “O espécime conhece as condições dentro da residência {mc_g:da pesquisadora responsável/do pesquisador responsável/do pesquisador responsável}. Origem a confirmar.”
 	set {research} += 1
 	set {truth} += 1
 	써 놓고 보니 문장이 너무 얌전했다. 오늘 아침 격리실 안에서 들은 말은 이보다 훨씬 구체적이었는데. #id:d2p6_004
 	@en Written down, the sentence was far too tame. What I had heard inside the cell this morning was much more specific.
 	@ja 書いてみると、文があまりにおとなしかった。今朝、隔離室の中で聞いた言葉は、これよりずっと具体的だったのに。
+	@zh 写完再看，这句话实在太过温顺。今早在隔离室里听到的话，要具体得多。
+	@pt Escrita, a frase soava comportada demais. O que eu tinha ouvido dentro da cela naquela manhã era bem mais específico.
 - “표본은 담당 연구원의 머리를 빗겨 달라고 요청하지 않았음. 연구원이 먼저 빗을 가지고 들어갔음.” #id:d2p6_c02
 @en “The specimen did not ask to have its hair combed. The researcher brought the comb in first.”
 @ja 「標本は髪を梳くよう求めなかった。研究員が先に櫛を持って入った。」
+@zh “标本并未要求负责研究员为其梳头。是研究员先带着梳子进去的。”
+@pt “O espécime não pediu que lhe penteassem o cabelo. {mc_g:A pesquisadora/O pesquisador/O pesquisador} entrou primeiro com o pente.”
 	set {research} += 1
 	틀린 말은 아니었다. 돌봄 지침서의 순서를 따랐을 뿐이니까. 그런데 막상 적어 놓으니 변명처럼 읽혔다. #id:d2p6_005
 	@en It wasn't untrue. I'd only followed the order on the care sheet. Yet once it was written, it read like an excuse.
 	@ja 嘘ではなかった。世話の手順書どおりにしただけなのだから。それなのに書いてみると、言い訳めいて読めた。
+	@zh 这并没有错，我只是照着照护指南的顺序做而已。可真正写下来，读着却像在辩解。
+	@pt Não era mentira. Eu só tinha seguido a ordem da ficha de cuidados. Mas, uma vez escrito, soava como desculpa.
 - “특이 사항 없음.” #id:d2p6_c03
 @en “Nothing notable.”
 @ja 「特記事項なし。」
+@zh “无特殊事项。”
+@pt “Nada a relatar.”
 	set {suspicion} += 1
 	set {affection_rete} += 1
 	거짓말을 못 하는 남자에 대한 기록에, 나는 거짓말을 한 줄 적어 넣었다. #id:d2p6_006
 	@en Into the record of a man who couldn't lie, I typed a lie.
 	@ja 嘘をつけない男の記録に、私は嘘を一行書き込んだ。
+	@zh 在一个不会说谎的男人的记录里，我写下了一行谎言。
+	@pt No registro de um homem incapaz de mentir, escrevi uma mentira.
 기록을 저장하고 나서, 아침부터 미뤄 두었던 질문을 단말기에 쳐 넣었다. #id:d2p6_007
 @en I saved the record, then typed in the question I'd been putting off since the morning.
 @ja 記録を保存してから、朝から後回しにしていた質問を端末に打ち込んだ。
+@zh 保存好记录后，我把从早上一直拖着的问题输进了终端。
+@pt Salvei o registro e digitei no terminal a pergunta que vinha adiando desde a manhã.
 “WARDEN. 표본 7호, 혹은 B2-07 단말이 보낸 시스템 요청 기록. 있는 대로 전부.” #id:d2p6_008
 @en “WARDEN. Every system request sent by Specimen No. 7 or the B2-07 terminal. All of them.”
 @ja 「WARDEN。標本七号、またはB2-07端末が送ったシステム要求の記録。あるだけ全部」
+@zh “WARDEN。标本七号，或B2-07终端发出的系统请求记录。有多少调多少。”
+@pt “WARDEN. Todas as solicitações de sistema enviadas pelo Espécime Nº 7 ou pelo terminal B2-07. Todas, sem exceção.”
 char_warden: 담당 연구원과 관련된 항목만 표시합니다. #id:d2p6_009
 @en Displaying entries relating to the assigned researcher only.
 @ja 担当研究員に関連する項目のみ表示します。
+@zh 仅显示与负责研究员相关的条目。
+@pt Exibindo apenas entradas relacionadas {mc_g:à pesquisadora responsável/ao pesquisador responsável/ao pesquisador responsável}.
 화면에 첫 줄이 떴다. #id:d2p6_010
 @en The first line appeared on the screen.
 @ja 画面に、最初の一行が浮かんだ。
+@zh 屏幕上跳出了第一行。
+@pt A primeira linha surgiu na tela.
 [i]9월 30일 22:00 · B2-07 요청: 사택 707 환경 센서 열람 — 승인[/i] #id:d2p6_011
 @en [i]30 Sep 22:00 · B2-07 request: Staff housing 707 environment sensor access — approved[/i]
 @ja [i]9月30日 22:00・B2-07要求：社宅707 環境センサー閲覧――承認[/i]
+@zh [i]9月30日 22:00 · B2-07请求：调阅宿舍707环境传感器——已批准[/i]
+@pt [i]30 set. 22:00 · Solicitação B2-07: acesso aos sensores ambientais da moradia 707 — aprovada[/i]
 그 아래로 같은 문장이 자로 잰 듯한 간격을 두고, 하루도 빠짐없이 이어졌다. #id:d2p6_401
 @en Below it, the same sentence repeated at measured intervals, without missing a single day.
 @ja その下に、同じ一文が定規で測ったような間隔で、一日も欠かさず続いていた。
+@zh 其下，同样的句子以尺子量过般的间隔排列下去，一天也不曾落下。
+@pt Abaixo dela, a mesma frase se repetia em intervalos milimétricos, sem faltar um único dia.
 맨 첫 줄의 날짜는 9월 30일, 내가 707호에서 이삿짐을 풀던 날이었다. 첫 출근보다 사흘이나 앞선 날. #id:d2p6_018
 @en The very first entry was dated the thirtieth of September—the day I unpacked my boxes in 707, three whole days before my first shift.
 @ja いちばん最初の行の日付は9月30日。私が707号室で荷解きをしていた日で、初出勤より三日も前だった。
+@zh 最早那一行的日期是9月30日，正是我在707号房拆行李的那天。比我第一天上班还早了整整三天。
+@pt A primeira entrada era de 30 de setembro — o dia em que desfiz as malas no 707, três dias inteiros antes do meu primeiro expediente.
 그는 나를 만나기도 전부터, 밤 열 시와 아침 여섯 시 반이면 어김없이 내 방을 들여다보고 있었다. #id:d2p6_019
 @en Before we'd ever met, he had been looking in on my room without fail at ten each night and half past six each morning.
 @ja 彼は私と出会う前から、夜十時と朝六時半になると欠かさず、私の部屋を覗いていたのだ。
+@zh 早在我们见面之前，每晚十点和清晨六点半，他都会准时窥看我的房间。
+@pt Antes mesmo de me conhecer, ele espiava meu quarto sem falta, às dez da noite e às seis e meia da manhã.
 맨 마지막 줄만 시각이 달랐다. 오늘 새벽 04시 02분. 내가 의자에 올라서서 천장의 렌즈를 찾아낸 무렵이었다. #id:d2p6_020
 @en Only the last line had a different time. Four-oh-two this morning. Around the time I'd climbed onto the chair and found the lens in the ceiling.
 @ja 最後の一行だけ、時刻が違った。今朝の四時二分。私が椅子に上って、天井のレンズを見つけた頃だった。
+@zh 只有最后一行的时间不同。今天凌晨04点02分。正是我站上椅子、找到天花板里那枚镜头的时候。
+@pt Só a última linha tinha outro horário. 04h02 desta madrugada. Mais ou menos quando subi na cadeira e encontrei a lente no teto.
 이 기록을 어떻게 할지 정해야 했다. #id:d2p6_034
 @en I had to decide what to do with this log.
 @ja この記録をどうするか、決めなければならなかった。
+@zh 我得决定该拿这份记录怎么办。
+@pt Eu precisava decidir o que fazer com aquele registro.
 - 소장에게 보고한다 #id:d2p6_c04
 @en Report it to the director
 @ja 所長に報告する
+@zh 向所长报告
+@pt Relatar ao diretor
 	set {research} += 2
 	set {suspicion} += 1
 	보고서 양식을 열어 그 기록을 그대로 붙여 넣고, 제목을 ‘표본의 비인가 정보 접근’이라고 달았다. #id:d2p6_035
 	@en I opened a report form, pasted the log in as it was, and titled it “Unauthorised information access by the specimen.”
 	@ja 報告書の様式を開いてその記録をそのまま貼り付け、件名を「標本による無許可の情報アクセス」とした。
+	@zh 我打开报告模板，把记录原样贴了进去，标题写作“标本未经授权访问信息”。
+	@pt Abri um formulário de relatório, colei o registro tal como estava e dei o título “Acesso não autorizado a informações pelo espécime”.
 	전송을 누르자마자 수신 확인이 떴고, 소장의 답장은 딱 한 줄이었다. #id:d2p6_036
 	@en The read receipt came the instant I pressed send. The director's reply was a single line.
 	@ja 送信を押した途端に既読がつき、所長の返信はたった一行だった。
+	@zh 刚按下发送，已读回执便跳了出来。所长的回复只有一行。
+	@pt A confirmação de leitura chegou no instante em que cliquei em enviar. A resposta do diretor tinha uma linha só.
 	[i]알고 있네. 그 요청은 내 서명으로 등록된 것이 아니야.[/i] #id:d2p6_037
 	@en [i]I'm aware. That request was not registered under my signature.[/i]
 	@ja [i]知っている。あの要求は私の署名で登録されたものではない。[/i]
+	@zh [i]我知道。那项请求并非以我的签名登记的。[/i]
+	@pt [i]Estou ciente. Essa solicitação não foi registrada com a minha assinatura.[/i]
 	알면서도 막지 않았다는 건지, 막지 못했다는 건지. 답장은 그 이상 말해 주지 않았다. #id:d2p6_038
 	@en Whether that meant he'd known and let it be, or known and been unable to stop it, the reply didn't say.
 	@ja 知っていて止めなかったのか、止められなかったのか。返信はそれ以上、何も語らなかった。
+	@zh 是明知而不阻止，还是明知却阻止不了——回复里没有再多说一个字。
+	@pt Se ele sabia e deixou estar, ou se sabia e não conseguiu impedir, a resposta não dizia.
 - 내 화면에서만 그 줄들을 지운다 #id:d2p6_c05
 @en Delete the lines from my own screen
 @ja 自分の画面からだけ、その行を消す
+@zh 只在自己的屏幕上删掉那几行
+@pt Apagar as linhas só da minha tela
 	set {affection_rete} += 1
 	set {truth} += 1
 	표시 설정에서 B2-07 항목을 숨겼다. 화면은 말끔해졌지만, 기록은 어디로도 사라지지 않았다. 내 눈에만 안 보일 뿐이었다. #id:d2p6_039
 	@en I hid the B2-07 entries in the display settings. The screen was spotless, but the log hadn't gone anywhere. I just couldn't see it any more.
 	@ja 表示設定でB2-07の項目を非表示にした。画面はすっきりしたけれど、記録はどこへも消えていない。私の目に見えなくなっただけだ。
+	@zh 我在显示设置里隐藏了B2-07的条目。屏幕变得干干净净，可记录哪儿也没去。只是我看不见了而已。
+	@pt Ocultei as entradas do B2-07 nas configurações de exibição. A tela ficou impecável, mas o registro não tinha ido a lugar nenhum. Eu só não o via mais.
 	격리실 안의 그는 보이지 않는 것까지 들여다보는데, 나는 보이는 것을 덮어 버렸다. #id:d2p6_040
 	@en He, inside the cell, looked into even what could not be seen, and I had covered up what could.
 	@ja 隔離室の中の彼は見えないものまで覗き込むのに、私は見えるものを覆ってしまった。
+	@zh 隔离室里的他，连看不见的东西都在窥看；而我，却把看得见的东西盖了起来。
+	@pt Ele, dentro da cela, enxergava até o que não se via; e eu tinha encoberto o que estava à vista.
 - 그대로 둔다 #id:d2p6_c06
 @en Leave it as it is
 @ja そのままにしておく
+@zh 保持原样
+@pt Deixar como está
 	set {research} += 1
 	창을 닫지도 지우지도 않았다. 그 줄들은 화면 한구석에 그대로 떠 있었다. #id:d2p6_041
 	@en I neither closed the window nor deleted anything. The lines stayed there in a corner of the screen.
 	@ja ウィンドウを閉じも消しもしなかった。その行は、画面の隅にそのまま浮かんでいた。
+	@zh 我既没有关掉窗口，也没有删除。那几行字就那样浮在屏幕一角。
+	@pt Não fechei a janela nem apaguei nada. As linhas continuaram ali, num canto da tela.
 	오늘 밤 열 시가 되면 새 줄이 하나 더 생길 것이다. 어제와 다른 건, 이제 내가 그걸 안다는 것 하나였다. #id:d2p6_042
 	@en At ten tonight there would be one more line. The only difference from yesterday was that now I knew.
 	@ja 今夜十時になれば、また一行増えるだろう。昨日と違うのは、今はそれを私が知っているということだけだった。
+	@zh 今晚到了十点，又会多出新的一行。和昨天唯一的不同，是如今我知道了。
+	@pt Às dez da noite surgiria mais uma linha. A única diferença em relação a ontem era que agora eu sabia.
 확인할 게 하나 더 남아 있었다. #id:d2p6_043
 @en There was one more thing to check.
 @ja 確かめることが、もうひとつ残っていた。
+@zh 还剩一件事要确认。
+@pt Faltava verificar mais uma coisa.
 “WARDEN. 어제 B2 격리실 영상. 내가 퇴근한 뒤부터.” #id:d2p6_044
 @en “WARDEN. Yesterday's footage from the B2 cell. From after I left.”
 @ja 「WARDEN。昨日のB2隔離室の映像。私が退勤したあとから」
+@zh “WARDEN。昨天B2隔离室的录像。从我下班之后开始。”
+@pt “WARDEN. As imagens de ontem da cela da B2. A partir de quando saí.”
 char_warden: 확인했습니다. 담당 연구원 퇴근, 18시 02분. 재생합니다. #id:d2p6_045
 @en Confirmed. Assigned researcher left at 18:02. Playing.
 @ja 確認しました。担当研究員の退勤、18時02分。再生します。
+@zh 已确认。负责研究员下班时间，18点02分。开始播放。
+@pt Confirmado. Saída {mc_g:da pesquisadora responsável/do pesquisador responsável/do pesquisador responsável}: 18h02. Reproduzindo.
 흑백 화면 속에서 엘리베이터 문이 닫히자, 그가 어제 점심때처럼 자리에서 일어나 유리 앞으로 걸어왔다. #id:d2p6_046
 @en In the black-and-white picture the lift doors closed, and he rose just as he had at lunchtime yesterday and walked up to the glass.
 @ja 白黒の画面の中でエレベーターの扉が閉まると、彼は昨日の昼と同じように立ち上がり、ガラスの前まで歩いてきた。
+@zh 黑白画面里，电梯门一合上，他便像昨天午饭时那样站起身，走到了玻璃前。
+@pt Na imagem em preto e branco, as portas do elevador se fecharam, e ele se levantou como no almoço de ontem e caminhou até o vidro.
 그러고는 엘리베이터 쪽을 바라보고 섰다. 꼭 12분 동안. #id:d2p6_047
 @en Then he stood there, facing the lift. For exactly twelve minutes.
 @ja そして、エレベーターのほうを向いて立った。きっかり十二分間。
+@zh 然后他面朝电梯站着。整整十二分钟。
+@pt Então ficou ali, de frente para o elevador. Por exatos doze minutos.
 “빨리 감기.” #id:d2p6_048
 @en “Fast forward.”
 @ja 「早送り」
+@zh “快进。”
+@pt “Avançar.”
 그다음은 WARDEN에게 들은 그대로였다. 열아홉 시, 스무 시, 스물한 시. 조명이 야간 모드로 바뀌어 화면이 한층 어두워지는 동안, 그는 침대 끝에 앉아 무릎 위의 공책에 무언가를 적고 또 적었다. #id:d2p6_049
 @en After that it was just as WARDEN had told me. Seven, eight, nine. While the lights went over to night mode and the picture darkened a shade, he sat on the end of the bed, writing and writing in the notebook on his knees.
 @ja そこから先は、WARDENに聞いたとおりだった。十九時、二十時、二十一時。照明が夜間モードに切り替わって画面が一段暗くなるあいだ、彼はベッドの端に座り、膝の上のノートに何かを書きつづけていた。
+@zh 接下来正如WARDEN告诉我的那样。十九点，二十点，二十一点。照明切换成夜间模式、画面又暗了一层，他坐在床尾，在膝上的本子里写了又写。
+@pt Dali em diante, foi como o WARDEN tinha dito. Sete, oito, nove da noite. Enquanto a luz passava ao modo noturno e a imagem escurecia um tom, ele, sentado na ponta da cama, escrevia e escrevia no caderno sobre os joelhos.
 21시 14분, 펜 끝이 처음으로 멈췄다. 그는 공책을 무릎에 덮어 둔 채 한참을 그대로 앉아 있었다. #id:d2p6_050
 @en At 21:14 the pen stopped for the first time. He sat on, the notebook closed on his knees, for a long while.
 @ja 21時14分、ペン先が初めて止まった。彼はノートを膝の上で閉じたまま、長いあいだそのまま座っていた。
+@zh 21点14分，笔尖第一次停了下来。他把本子合在膝上，就那样坐了很久。
+@pt Às 21h14, a ponta da caneta parou pela primeira vez. Ele ficou sentado um bom tempo, com o caderno fechado sobre os joelhos.
 char_warden: 표본이 쉬지 않고 필기한 시간, 3시간 정각입니다. #id:d2p6_051
 @en Time the specimen spent writing without a break: exactly 3 hours.
 @ja 標本が休まず筆記していた時間、ちょうど3時間です。
+@zh 标本连续书写时长，整3小时。
+@pt Tempo de escrita ininterrupta do espécime: exatamente 3 horas.
 거기서 딱 멈춘 이유는 알 수 없었다. 쓸 말이 다 떨어진 건지, 더 쓰면 견딜 수 없을 것 같았던 건지. #id:d2p6_052
 @en There was no telling why he'd stopped right there—whether he'd run out of things to write, or couldn't have borne to write any more.
 @ja なぜそこできっかりやめたのかは分からない。書くことが尽きたのか、それ以上書けば耐えられなかったのか。
+@zh 不知道他为何偏偏停在那里。是无话可写了，还是再写下去就会承受不住。
+@pt Não havia como saber por que parara bem ali — se as palavras tinham acabado, ou se não suportaria escrever mais.
 “계속.” #id:d2p6_054
 @en “Keep going.”
 @ja 「続けて」
+@zh “继续。”
+@pt “Continuar.”
 그는 다시 펜을 들었다가, 열 시 정각이 되자 고개를 아주 조금 들어 천장 어딘가를 올려다보았다. #id:d2p6_055
 @en He picked up the pen again, and at ten exactly he raised his head the smallest amount and looked up at somewhere in the ceiling.
 @ja 彼はまたペンを取ったが、十時ちょうどになると、ほんの少しだけ顔を上げて天井のどこかを見上げた。
+@zh 他又拿起笔，到了十点整，微微抬起头，望向天花板的某处。
+@pt Ele voltou a pegar a caneta e, às dez em ponto, ergueu a cabeça só um pouquinho e olhou para algum ponto do teto.
 로그 창을 보았다. [i]10월 3일 22:00 · B2-07 요청 — 승인.[/i] 같은 시각이었다. #id:d2p6_056
 @en I looked at the log window. [i]3 Oct 22:00 · B2-07 request — approved.[/i] The same minute.
 @ja ログのウィンドウを見た。[i]10月3日 22:00・B2-07要求――承認。[/i]同じ時刻だった。
+@zh 我看向日志窗口。[i]10月3日 22:00 · B2-07请求——已批准。[/i]分秒不差。
+@pt Olhei para a janela de registros. [i]3 out. 22:00 · Solicitação B2-07 — aprovada.[/i] O mesmo minuto.
 그의 앞에는 화면 한 장 없었다. 그런데도 그 얼굴은 이 도시 어딘가에 있는 707호를 정확히 향해 있었다. #id:d2p6_057
 @en There wasn't a screen anywhere in front of him. Even so, his face was turned precisely towards Room 707, somewhere in this city.
 @ja 彼の前には画面ひとつなかった。それなのにその顔は、この街のどこかにある707号室を、まっすぐ向いていた。
+@zh 他面前连一块屏幕都没有。可那张脸，却分毫不差地朝着这座城市某处的707号房。
+@pt Não havia tela nenhuma diante dele. Ainda assim, seu rosto se voltava com precisão para o quarto 707, em algum lugar desta cidade.
 22시 51분. #id:d2p6_058
 @en 22:51.
 @ja 22時51分。
+@zh 22点51分。
+@pt 22h51.
 그가 다시 일어섰다. 이번에는 엘리베이터 쪽이 아니라, 아무도 앉지 않은 탁자 건너편의 내 의자 쪽으로 몸을 돌렸다. #id:d2p6_059
 @en He got up again. This time he turned not towards the lift but towards my empty stool across the table.
 @ja 彼がまた立ち上がった。今度はエレベーターではなく、テーブルの向こうの、誰も座っていない私の椅子のほうへ身を向けた。
+@zh 他再次站了起来。这一次他转过身，面向的不是电梯，而是桌子对面那张空着的、我的椅子。
+@pt Ele se levantou de novo. Dessa vez, não se virou para o elevador, e sim para a minha cadeira vazia do outro lado da mesa.
 그리고 입을 열었다. #id:d2p6_060
 @en And opened his mouth.
 @ja そして、口を開いた。
+@zh 然后，他开了口。
+@pt E abriu a boca.
 char_warden: 해당 시각, 음성 입력은 감지되지 않았습니다. #id:d2p6_061
 @en No voice input was detected at that time.
 @ja 当該時刻、音声入力は検出されていません。
+@zh 该时段未检测到语音输入。
+@pt Nenhuma entrada de voz detectada nesse horário.
 소리는 없이 입술만 두 번 움직였다. 두 음절이었다. #id:d2p6_062
 @en No sound came. His lips moved twice. Two syllables.
 @ja 声はなく、唇が二度だけ動いた。二音節だった。
+@zh 没有声音，只有嘴唇动了两下。是两个音节。
+@pt Não saiu som algum. Os lábios se moveram duas vezes. Duas sílabas.
 “다시.” #id:d2p6_063
 @en “Again.”
 @ja 「もう一度」
+@zh “重放。”
+@pt “De novo.”
 같은 장면을 세 번이나 돌려 보았다. 화질을 높여도, 속도를 늦춰도 그 입 모양에 맞는 말은 떠오르지 않았다. #id:d2p6_064
 @en I went back over it three times. Sharpened or slowed, no word I knew would fit the shape of his mouth.
 @ja 同じ場面を三度も見返した。画質を上げても、速度を落としても、その口の形に合う言葉は浮かばなかった。
+@zh 同一个画面我反复看了三遍。调高画质也好，放慢速度也好，都想不出哪句话能对上那个口型。
+@pt Revi a mesma cena três vezes. Com mais nitidez ou em câmera lenta, nenhuma palavra que eu conhecesse cabia naquele formato de boca.
 - 그 입 모양을 따라 해 본다 #id:d2p6_c07
 @en Try shaping the word myself
 @ja その口の形を真似てみる
+@zh 试着模仿那个口型
+@pt Imitar o movimento dos lábios
 	set {truth} += 1
 	화면 속 그를 따라 소리 없이 입술을 두 번 움직여 보았다. #id:d2p6_065
 	@en I followed him on the screen, moving my lips twice without a sound.
 	@ja 画面の中の彼に合わせて、声を出さずに唇を二度動かしてみた。
+	@zh 我跟着画面里的他，无声地动了两下嘴唇。
+	@pt Acompanhei-o na tela, movendo os lábios duas vezes, sem som.
 	왼손의 흉터가 아주 잠깐 따뜻해졌다가 식었다. 그뿐이었다. #id:d2p6_066
 	@en The scar on my left hand grew warm for the briefest moment, then cooled. That was all.
 	@ja 左手の傷痕が、ほんの一瞬あたたかくなって、また冷えた。それだけだった。
+	@zh 左手的伤疤极短暂地暖了一下，又凉了下去。仅此而已。
+	@pt A cicatriz da minha mão esquerda esquentou por um brevíssimo instante e esfriou. Só isso.
 - 화면을 멈추고 기록만 남긴다 #id:d2p6_c08
 @en Pause the footage and just log it
 @ja 映像を止めて、記録だけ残す
+@zh 暂停画面，只做记录
+@pt Pausar as imagens e só registrar
 	set {research} += 1
 	관찰 기록 맨 끝에 한 줄을 덧붙였다. [i]10월 3일 22:51, 표본, 무음 발화 추정. 2음절. 의미 불명.[/i] #id:d2p6_067
 	@en At the very end of the observation record I added one line. [i]3 Oct 22:51, specimen, presumed silent utterance. Two syllables. Meaning unknown.[/i]
 	@ja 観察記録のいちばん最後に一行を書き足した。[i]10月3日 22:51、標本、無音の発話と推定。二音節。意味不明。[/i]
+	@zh 我在观察记录的最末尾添了一行。[i]10月3日 22:51，标本，疑似无声发话。2音节。含义不明。[/i]
+	@pt No fim do registro de observação, acrescentei uma linha. [i]3 out. 22:51, espécime, provável fala sem som. Duas sílabas. Significado desconhecido.[/i]
 22시 51분이라는 시각을 어디서 봤는지는 한참 지나서야 떠올랐다. 어젯밤, 태블릿이 없다는 걸 알아차린 바로 그때였다. #id:d2p6_068
 @en It was a while before I remembered where I'd seen 22:51 before. Last night—the very moment I realised my tablet was gone.
 @ja 22時51分という時刻をどこで見たのか、しばらく経ってからやっと思い出した。昨夜、タブレットがないと気づいた、ちょうどそのときだった。
+@zh 过了好一阵，我才想起在哪里见过22点51分这个时间。昨晚——正是我发现平板不见了的那一刻。
+@pt Demorei a lembrar onde já tinha visto aquele 22h51. Ontem à noite — no exato momento em que percebi que meu tablet tinha sumido.
 그다음은 내가 아는 장면이었다. 그는 빛기둥 밖으로 걸어 나가 안쪽 문 앞의 어둠 속에 섰고, 한참 뒤 비에 젖은 내가 엘리베이터에서 내렸다. #id:d2p6_069
 @en What came next I already knew. He walked out of the column of light and stood in the dark by the inner door, and a long while later a rain-soaked me stepped out of the lift.
 @ja その先は、私の知っている場面だった。彼は光の柱の外へ歩いていき、内扉の前の暗がりに立った。しばらくして、雨に濡れた私がエレベーターを降りた。
+@zh 接下来的画面我都知道。他走出光柱，站到内门前的黑暗里；过了很久，浑身湿透的我走出了电梯。
+@pt O que veio depois eu já conhecia. Ele saiu da coluna de luz e parou no escuro junto à porta interna e, muito tempo depois, eu desci do elevador {mc_g:encharcada/encharcado/encharcado} de chuva.
 나는 영상을 껐다. 세 번째 규칙에 예외가 찍힌 그 밤이 이 건물 어딘가에 고스란히 저장되어 있다는 걸 알면서. #id:d2p6_070
 @en I switched the footage off, knowing the night stamped as an exception to the third rule was saved whole somewhere in this building.
 @ja 私は映像を消した。三つ目の規則の例外と記されたあの夜が、この建物のどこかにそっくり保存されていると知りながら。
+@zh 我关掉了录像。我知道，那个在第三条规则上被盖下例外印记的夜晚，原原本本地保存在这栋楼的某处。
+@pt Desliguei as imagens, sabendo que aquela noite, marcada como exceção à terceira regra, estava guardada intacta em algum lugar deste prédio.
 char_warden: 참고로, 해당 영상의 열람 기록은 소장님께 자동으로 공유됩니다. #id:d2p6_071
 @en For reference, access records for this footage are shared automatically with the director.
 @ja 参考までに、当該映像の閲覧記録は所長へ自動的に共有されます。
+@zh 附注：该录像的调阅记录将自动共享给所长。
+@pt Para sua informação, os registros de acesso a estas imagens são compartilhados automaticamente com o diretor.
 set {suspicion} += 1
 창밖을 내다보았다. 비는 진작 그쳤고, 구름이 걷힌 하늘이 차갑고 맑게 저물고 있었다. #id:d2p6_072
 @en I looked out of the window. The rain had long since stopped, and with the clouds gone the sky was darkening, cold and clear.
 @ja 窓の外を眺めた。雨はとうにやみ、雲の晴れた空が冷たく澄んだまま暮れていくところだった。
+@zh 我望向窗外。雨早已停了，云散后的天空清冷澄澈，正渐渐暗下来。
+@pt Olhei pela janela. A chuva tinha parado havia muito e, sem nuvens, o céu escurecia frio e límpido.
 항구의 크레인들이 그림자를 늘어뜨리고 줄지어 서 있었다. 707호는 그 너머 어딘가에 있었다. #id:d2p6_073
 @en The harbour cranes stood in a row, trailing their shadows. Room 707 was somewhere beyond them.
 @ja 港のクレーンが影を長く引いて並んでいた。707号室は、その向こうのどこかにあった。
+@zh 港口的起重机拖着长长的影子排成一列。707号房就在它们后方的某处。
+@pt Os guindastes do porto se enfileiravam, estendendo suas sombras. O quarto 707 ficava em algum lugar além deles.
 char_warden: 17시 50분입니다. 담당 연구원의 근무 종료까지 10분 남았습니다. #id:d2p6_074
 @en It is 17:50. Ten minutes remain until the end of the assigned researcher's shift.
 @ja 17時50分です。担当研究員の勤務終了まで、あと10分です。
+@zh 现在是17点50分。距负责研究员下班还有10分钟。
+@pt São 17h50. Faltam 10 minutos para o fim do expediente {mc_g:da pesquisadora responsável/do pesquisador responsável/do pesquisador responsável}.
 단말기를 끄자 까만 화면에 내 얼굴이 떠올랐다. 그 어깨 너머로, 천장 구석의 작은 불빛도 함께 비쳤다. #id:d2p6_075
 @en When I shut the terminal down, my face surfaced in the black screen—and over its shoulder, the small light in the corner of the ceiling.
 @ja 端末を落とすと、黒い画面に自分の顔が浮かんだ。その肩越しに、天井の隅の小さな光も一緒に映っていた。
+@zh 终端一关，漆黑的屏幕上便浮现出我的脸。越过那张脸的肩头，天花板角落里的一点小小光亮也映了进来。
+@pt Quando desliguei o terminal, meu rosto surgiu na tela preta — e, por cima do ombro, a pequena luz no canto do teto.
 코트를 걸치고 연구실을 나섰다. 로비로 내려가는 엘리베이터 안에서 손목 단말기를 한참 들여다보았지만, 메시지는 오지 않았다. #id:d2p6_077
 @en I put on my coat and left the office. In the lift down to the lobby I kept looking at my wrist terminal, but no message came.
 @ja コートを羽織って研究室を出た。ロビーへ降りるエレベーターの中でしばらく手首の端末を見つめていたが、メッセージは来なかった。
+@zh 我披上大衣，走出研究室。下行到大厅的电梯里，我盯着腕上的终端看了许久，消息却始终没有来。
+@pt Vesti o casaco e saí da sala. No elevador até o saguão, olhei e olhei o terminal de pulso, mas nenhuma mensagem chegou.
 아직 열 시가 아니었으니까. #id:d2p6_078
 @en It wasn't ten yet, after all.
 @ja まだ十時ではなかったのだから。
+@zh 毕竟还没到十点。
+@pt Afinal, ainda não eram dez horas.

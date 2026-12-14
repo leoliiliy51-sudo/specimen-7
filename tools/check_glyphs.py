@@ -24,7 +24,7 @@ STRING_RE = re.compile(r'"(?:[^"\\\n]|\\.)*"|\'(?:[^\'\\\n]|\\.)*\'')
 
 def font_chars() -> set[int]:
     chars: set[int] = set()
-    for f in sorted((ROOT / "assets/fonts").glob("*.ttf")):
+    for f in sorted(list((ROOT / "assets/fonts").glob("*.ttf")) + list((ROOT / "assets/fonts").glob("*.otf"))):
         chars |= set(TTFont(str(f)).getBestCmap())
     return chars
 

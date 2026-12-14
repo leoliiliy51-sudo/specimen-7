@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
 """story/*.src -> dialogic/timelines/*.dtl + rows in localization/dialogue.csv.
-A line with `#id:X` must be followed by `@en ...` and `@ja ...` lines."""
+A line with `#id:X` must be followed by `@en ...` and `@ja ...` lines, then
+optionally `@zh ...` and `@pt ...` (a missing one falls back to English and is
+counted as untranslated)."""
 import csv, re, sys
 from pathlib import Path
 REPO = Path(sys.argv[1]); SRC = Path(__file__).parent
 ID_RE = re.compile(r"#id:\s*(\S+)\s*$")
 SPEAKER_RE = re.compile(r"^(?P<who>char_\w+)\s*(\([^)]*\))?\s*:\s*(?P<text>.*)$")
 CHOICE_RE = re.compile(r"^-\s*(?P<text>(?:\\\||[^|])*?)\s*(\|.*)?$")
+LANGS = ("en", "ja", "zh", "pt")
 rows = {}
 errors = []
+untranslated = {"zh": 0, "pt": 0}
 def _sources():
     """(timeline stem, display name, lines). A folder tools/story/<stem>/ of
     *.src parts is concatenated in name order into one timeline <stem>."""
@@ -33,7 +37,7 @@ for _stem, _name, lines in _sources():
         raw = lines[i]; st = raw.strip()
         if i == 0 and st.startswith("#"):
             out.append(raw.replace("Source of truth for Korean; ", "")); i += 1; continue
-        if st.startswith("@en") or st.startswith("@ja"):
+        if any(st.startswith("@" + l) for l in LANGS):
             errors.append(f"{src.name}:{i+1} stray {st[:3]}"); i += 1; continue
         m = ID_RE.search(st)
         if m and not st.startswith("#"):
@@ -44,40 +48,46 @@ for _stem, _name, lines in _sources():
             else:
                 sm = SPEAKER_RE.match(body)
                 kind = "Text"; text = sm.group("text").strip() if sm else body
-            try:
-                en = lines[i+1].strip(); ja = lines[i+2].strip()
-                assert en.startswith("@en ") and ja.startswith("@ja ")
-            except Exception:
+            tr = {}
+            j = i + 1
+            while j < len(lines) and lines[j].strip()[:3] in tuple("@" + l for l in LANGS):
+                t = lines[j].strip()
+                tr[t[1:3]] = t[4:].strip(); j += 1
+            if "en" not in tr or "ja" not in tr:
                 errors.append(f"{src.name}:{i+1} {tid} missing @en/@ja"); i += 1; continue
+            for l in ("zh", "pt"):
+                if not tr.get(l):
+                    tr[l] = tr["en"]; untranslated[l] += 1
             key = f"{kind}/{tid}/text"
             if key in rows: errors.append(f"duplicate {tid}")
-            rows[key] = (text, en[4:].strip(), ja[4:].strip())
-            for lang, t in (("en", en[4:]), ("ja", ja[4:])):
+            rows[key] = (text, tr["en"], tr["ja"], tr["zh"], tr["pt"])
+            for lang in LANGS:
+                t = tr[lang]
                 if text.count("{mc_name}") != t.count("{mc_name}"): errors.append(f"{tid} {lang} mc_name mismatch")
                 if ("[i]" in text) != ("[i]" in t): errors.append(f"{tid} {lang} italics mismatch")
-            out.append(raw); i += 3; continue
+            out.append(raw); i = j; continue
         out.append(raw); i += 1
     (REPO / "dialogic/timelines" / (src.stem + ".dtl")).write_text("\n".join(out) + "\n", encoding="utf-8")
 if errors:
     print("\n".join(errors)); sys.exit(1)
 csv_path = REPO / "localization/dialogue.csv"
 old = list(csv.reader(csv_path.open(encoding="utf-8")))
-header = old[0]
+header = ["keys", "ko", "en", "ja", "zh", "pt"]
 chars = {r[0]: r for r in old[1:] if r[0].startswith("Character/")}
 CHARACTERS = [
-    ["Character/rete/name", "표본 7호", "Specimen No. 7", "標本七号"],
-    ["Character/seth/name", "세스", "Seth", "セス"],
-    ["Character/graves/name", "그레이브스 소장", "Director Graves", "グレイヴス所長"],
-    ["Character/warden/name", "WARDEN", "WARDEN", "WARDEN"],
+    ["Character/rete/name", "표본 7호", "Specimen No. 7", "標本七号", "标本七号", "Espécime Nº 7"],
+    ["Character/seth/name", "세스", "Seth", "セス", "塞斯", "Seth"],
+    ["Character/graves/name", "그레이브스 소장", "Director Graves", "グレイヴス所長", "格雷夫斯所长", "Diretor Graves"],
+    ["Character/warden/name", "WARDEN", "WARDEN", "WARDEN", "WARDEN", "WARDEN"],
 ]
 with csv_path.open("w", encoding="utf-8", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(header)
     for row in CHARACTERS:
         w.writerow(row)
-    for k, (ko, en, ja) in rows.items():
-        w.writerow([k, ko, en, ja])
-print(f"{len(rows)} lines")
+    for k, v in rows.items():
+        w.writerow([k, *v])
+print(f"{len(rows)} lines" + (f" (untranslated: zh {untranslated['zh']}, pt {untranslated['pt']})" if any(untranslated.values()) else ""))
 
 # --- endings list for the Keepsakes menu (ui/ending/<file:label> in ui_menu.csv + endings_list.gd)
 import re as _re
@@ -90,9 +100,12 @@ for stem, _n, L in _sources():
             title = None
         if s.startswith("— ") and "END ·" in s:
             ko = _re.sub(r"\s*#id:\S+\s*$", "", s)[2:]
-            en = L[i + 1].strip()[4:].lstrip("— ").strip()
-            ja = L[i + 2].strip()[4:].lstrip("—").strip()
-            title = (ko, en, ja)
+            tl = {}
+            for k in range(i + 1, min(i + 5, len(L))):
+                t = L[k].strip()
+                if t[:3] in ("@en", "@ja", "@zh", "@pt"):
+                    tl[t[1:3]] = t[4:].lstrip("—— ").strip()
+            title = (ko, tl["en"], tl["ja"], tl.get("zh", tl["en"]), tl.get("pt", tl["en"]))
         m = _re.search(r'GameState\.record_ending\("([^"]+)"\)', s)
         if m and title:
             _endings.append((m.group(1), title))

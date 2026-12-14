@@ -79,7 +79,7 @@ func open_menu(args: Dictionary) -> void:
 func _relabel_content() -> void:
 	UI.set_font(_count, UI.mono_font(), 26)
 	_count.text = "%02d / %02d" % [_unlocked.size(), COLS * ROWS]
-	UI.set_font(_toast, UI.body_font(), 26 if UI.code() != "en" else 29)
+	UI.set_font(_toast, UI.body_font(), 26 if not (UI.code() in ["en", "pt"]) else 29)
 	for b in _frames:
 		b.queue_redraw()
 

@@ -6,10 +6,10 @@ uid="uid://clocjfnfl6puh"
 
 [deps]
 
-files=["res://localization/dialogue.ko.translation", "res://localization/dialogue.en.translation", "res://localization/dialogue.ja.translation"]
+files=["res://localization/dialogue.ko.translation", "res://localization/dialogue.en.translation", "res://localization/dialogue.ja.translation", "res://localization/dialogue.zh.translation", "res://localization/dialogue.pt.translation"]
 
 source_file="res://localization/dialogue.csv"
-dest_files=["res://localization/dialogue.ko.translation", "res://localization/dialogue.en.translation", "res://localization/dialogue.ja.translation"]
+dest_files=["res://localization/dialogue.ko.translation", "res://localization/dialogue.en.translation", "res://localization/dialogue.ja.translation", "res://localization/dialogue.zh.translation", "res://localization/dialogue.pt.translation"]
 
 [params]
 

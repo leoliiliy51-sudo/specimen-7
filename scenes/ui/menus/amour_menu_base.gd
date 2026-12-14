@@ -178,14 +178,14 @@ func _on_locale_changed(_code: String) -> void:
 
 func _relabel() -> void:
 	_title.text = tr(title_key)
-	UI.set_font(_title, UI.title_font(), 50 if UI.code() != "en" else 56)
+	UI.set_font(_title, UI.title_font(), 50 if not (UI.code() in ["en", "pt"]) else 56)
 	_title.reset_size()
 	_sub.text = tr(sub_key)
-	UI.set_font(_sub, UI.body_font(), 24 if UI.code() != "en" else 27)
+	UI.set_font(_sub, UI.body_font(), 24 if not (UI.code() in ["en", "pt"]) else 27)
 	_sub.reset_size()
 	_sub.position = Vector2(_title.position.x + _title.size.x + 30.0, _title.position.y + _title.size.y - _sub.size.y - 8.0)
 	_hint.text = tr("ui/menu/close_hint")
-	UI.set_font(_hint, UI.body_font(), 20 if UI.code() != "en" else 23)
+	UI.set_font(_hint, UI.body_font(), 20 if not (UI.code() in ["en", "pt"]) else 23)
 	for entry in _tracked:
 		var node: Control = entry[0]
 		if not is_instance_valid(node):
@@ -195,7 +195,7 @@ func _relabel() -> void:
 			"title": font = UI.title_font()
 			"display": font = UI.display_font()
 		var size_px: int = entry[3]
-		if UI.code() == "en" and entry[2] == "body":
+		if (UI.code() in ["en", "pt"]) and entry[2] == "body":
 			size_px = int(round(size_px * 1.12))
 		UI.set_font(node, font, size_px)
 		var text: String = tr(entry[1])

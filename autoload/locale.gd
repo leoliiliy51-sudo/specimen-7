@@ -7,7 +7,9 @@ extends Node
 
 signal locale_changed(code: String)
 
-const SUPPORTED := ["ko", "en", "ja"]
+const SUPPORTED := ["ko", "en", "ja", "zh", "pt"]
+## Languages set in Latin script (larger body size, English-style layout).
+const LATIN := ["en", "pt"]
 
 const NANUM := "res://assets/fonts/NanumMyeongjo-Regular.ttf"
 const NANUM_XB := "res://assets/fonts/NanumMyeongjo-ExtraBold.ttf"
@@ -16,19 +18,26 @@ const SHIPPORI_B := "res://assets/fonts/ShipporiMincho-Bold.ttf"
 const CORMORANT := "res://assets/fonts/CormorantGaramond-Variable.ttf"
 const DMSANS := "res://assets/fonts/DMSans-Variable.ttf"
 const MONO := "res://assets/fonts/AnonymousPro-Regular.ttf"
+## Simplified Chinese (subset of Noto Serif SC: see tools/asset_pipeline/subset_cjk.py).
+const NOTO_SC := "res://assets/fonts/NotoSerifSC-Regular-subset.otf"
+const NOTO_SC_B := "res://assets/fonts/NotoSerifSC-Bold-subset.otf"
 
 const BODY_CHAIN := {
 	"ko": [NANUM, SHIPPORI, CORMORANT],
 	"ja": [SHIPPORI, NANUM, CORMORANT],
 	"en": [CORMORANT, NANUM, SHIPPORI],
+	"pt": [CORMORANT, NANUM, SHIPPORI],
+	"zh": [NOTO_SC, CORMORANT, NANUM],
 }
 const TITLE_CHAIN := {
 	"ko": [NANUM_XB, SHIPPORI_B, CORMORANT],
 	"ja": [SHIPPORI_B, NANUM_XB, CORMORANT],
 	"en": [CORMORANT, NANUM_XB, SHIPPORI_B],
+	"pt": [CORMORANT, NANUM_XB, SHIPPORI_B],
+	"zh": [NOTO_SC_B, CORMORANT, NANUM_XB],
 }
 ## Body text size per language (Cormorant runs small, so English is larger).
-const BODY_SIZE := {"ko": 37, "ja": 36, "en": 42}
+const BODY_SIZE := {"ko": 37, "ja": 36, "en": 42, "pt": 40, "zh": 35}
 
 var code := "ko"
 var body_font: Font
@@ -71,6 +80,10 @@ func set_locale(new_code: String) -> void:
 	# still gets every glyph the game ships.
 	ThemeDB.fallback_font = body_font
 	locale_changed.emit(code)
+
+
+func is_latin() -> bool:
+	return code in LATIN
 
 
 func body_size() -> int:

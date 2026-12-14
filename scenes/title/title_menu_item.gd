@@ -44,14 +44,14 @@ func _ready() -> void:
 
 
 func relabel() -> void:
-	var title_size := 40 if UI.code() != "en" else 44
-	UI.set_font(_main, UI.title_font() if UI.code() != "en" else UI.body_font(), title_size)
+	var title_size := 40 if not (UI.code() in ["en", "pt"]) else 44
+	UI.set_font(_main, UI.title_font() if not (UI.code() in ["en", "pt"]) else UI.body_font(), title_size)
 	_main.text = UI.keep(tr(key))
 	_main.reset_size()
 	_sub.add_theme_font_override(&"font", UI.spaced(UI.mono_font(), 3))
 	_sub.reset_size()
 	# the Latin kicker would only echo the label in English
-	_sub.visible = UI.code() != "en"
+	_sub.visible = not (UI.code() in ["en", "pt"])
 	_layout()
 	_apply_highlight()
 

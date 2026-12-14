@@ -2,194 +2,310 @@
 저녁 여섯 시. 비가 그친 뒤라 로비 유리벽 너머의 하늘은 씻은 듯 차갑게 개어 있었다. #id:d2p7_001
 @en Six in the evening. With the rain over, the sky beyond the lobby's glass walls had cleared, cold and rinsed.
 @ja 夕方六時。雨上がりのロビーのガラス壁の向こうで、空は洗い流したように冷たく晴れていた。
+@zh 傍晚六点。雨后，大厅玻璃墙外的天空像被洗过一般，清冷而晴朗。
+@pt Seis da tarde. Passada a chuva, o céu além das paredes de vidro do saguão tinha clareado, frio e lavado.
 do Sound.sfx("gate")
 게이트에 출입증을 대자 짧은 전자음과 함께 퇴근이 찍혔다. #id:d2p7_002
 @en I touched my pass to the gate; a short beep, and my departure was logged.
 @ja ゲートに入館証をかざすと、短い電子音とともに退勤が記録された。
+@zh 我把通行证贴上闸机，伴着一声短促的电子音，下班记录打了上去。
+@pt Encostei o crachá na catraca; um bipe curto, e minha saída ficou registrada.
 일요일 저녁의 로비에는 경비원 한 사람과 꺼진 안내 모니터밖에 없었다. #id:d2p7_003
 @en On a Sunday evening the lobby held one guard and a dark information screen, and nothing else.
 @ja 日曜の夕方のロビーには、警備員がひとりと、消えた案内モニターがあるきりだった。
+@zh 周日傍晚的大厅里，只有一名保安和一块熄灭的导览屏。
+@pt Num domingo à noite, o saguão tinha um vigia e um monitor de informações apagado, nada mais.
 if {seth_dinner} == 1:
 	회전문을 밀기도 전에, 유리 너머의 누군가가 모자챙이라도 들어 올리듯 뿔 끝에 손가락을 갖다 댔다. #id:d2p7_004
 	@en Before I'd even pushed the revolving door, someone on the far side of the glass touched a finger to the tip of a horn, as though tipping a hat.
 	@ja 回転ドアを押すより早く、ガラスの向こうの誰かが、帽子のつばでも上げるように角の先へ指を添えた。
+	@zh 我还没推开旋转门，玻璃另一侧便有人将手指搭上角尖，仿佛在轻抬帽檐致意。
+	@pt Antes que eu empurrasse a porta giratória, alguém do outro lado do vidro levou um dedo à ponta de um chifre, como quem toca a aba do chapéu.
 	join char_seth (grin) center [animation="fade in up" length="0.7"]
 	do Sound.bgm("harbour")
 	char_seth (grin): 약속대로 모시러 왔어요, {mc_seth}. 저녁 식사, 잊지 않으셨죠? #id:d2p7_005
 	@en I've come to collect you, as promised, {mc_seth}. Dinner—you hadn't forgotten?
 	@ja お約束どおりお迎えに上がりましたよ、{mc_seth}。お食事、お忘れじゃありませんよね？
+	@zh 我按约定来接您了，{mc_seth}。晚餐的事，您没忘吧？
+	@pt Vim cumprir o combinado, {mc_seth}. O jantar — não se esqueceu, não é?
 	어디서 만나자고 정한 적도 없는데, 그는 정말로 나를 찾아왔다. #id:d2p7_006
 	@en We'd never agreed on where to meet, and yet he'd come and found me all the same.
 	@ja どこで会うかなんて決めてもいないのに、彼は本当に私を見つけに来た。
+	@zh 我们从没说定在哪里碰面，可他真的找来了。
+	@pt Nunca tínhamos combinado onde nos encontrar, e mesmo assim ele veio mesmo me buscar.
 	char_seth (smile): 부두 끝에 조그만 식당이 있거든요. 생선이 맛있고, 시계가 하나도 없는 집이죠. #id:d2p7_007
 	@en There's a tiny place at the end of the pier. Lovely fish, and not a single clock on the premises.
 	@ja 波止場の先にちっちゃな食堂がありましてね。魚が旨くて、時計がひとつもない店なんです。
+	@zh 码头尽头有家小餐馆。鱼做得好，而且店里一只钟都没有。
+	@pt Tem um restaurantezinho no fim do cais. O peixe é ótimo, e lá não há um único relógio.
 	[background arg="res://assets/bg/bg_pier_restaurant.webp" fade="1.0" wait="true"]
 	식당은 정말 부두 끝에 붙어 있었다. 빛바랜 옛 광고 포스터가 벽마다 걸린 어둑한 가게였고, 탁자마다 종이 등불이 노랗게 타고 있었다. 젖은 밧줄 냄새와 버터 냄새가 뒤섞여 있었다. #id:d2p7_008
 	@en The restaurant really did cling to the end of the pier: a dim room with faded old advertising posters on every wall and a paper lantern burning yellow on each table. The smell of wet rope tangled up with butter.
 	@ja 食堂は本当に波止場の先にしがみつくように建っていた。色褪せた古い広告ポスターが壁ごとに掛かった薄暗い店で、テーブルごとに紙の灯りが黄色く燃えていた。濡れた縄とバターの匂いが入り混じっていた。
+	@zh 餐馆真的就挨在码头尽头。那是一家昏暗的小店，每面墙上都贴着褪色的旧广告海报，每张桌上都燃着一盏昏黄的纸灯笼。湿缆绳的气味与黄油香混在一起。
+	@pt O restaurante ficava mesmo grudado no fim do cais: um salão penumbroso, com velhos cartazes publicitários desbotados em todas as paredes e uma lanterna de papel ardendo amarela em cada mesa. O cheiro de corda molhada se misturava ao de manteiga.
 	“시계가 하나도 없는 집”이라더니, 벽 높은 곳에 괘종시계가 하나 걸려 있었다. 바늘이 없었다. #id:d2p7_401
 	@en So much for “not a single clock”: a wall clock hung high on the wall. It had no hands.
 	@ja 「時計がひとつもない店」と言っていたのに、壁の高いところに掛け時計がひとつあった。針がなかった。
+	@zh 说什么“一只钟都没有”，墙上高处却挂着一座挂钟。钟上没有指针。
+	@pt “Nenhum relógio”, ele dissera — e, no alto da parede, havia um relógio de pêndulo. Sem ponteiros.
 	손님은 우리 둘뿐이었다. 주인은 세스에게 인사도 하지 않고, 주문도 받지 않은 채 접시 두 개를 내려놓았다. #id:d2p7_009
 	@en We were the only customers. The owner set down two plates without greeting Seth or asking what we wanted.
 	@ja 客は私たちふたりだけだった。店主はセスに挨拶もせず、注文も取らないまま皿を二枚置いていった。
+	@zh 客人只有我们两个。店主没跟塞斯打招呼，也没问我们点什么，就放下了两只盘子。
+	@pt Éramos os únicos clientes. O dono pousou dois pratos sem cumprimentar Seth e sem anotar pedido algum.
 	세스는 포크에 손도 대지 않고, 내가 먹는 모습을 공연이라도 보는 사람처럼 즐겁게 구경했다. #id:d2p7_010
 	@en Seth never touched his fork. He watched me eat with the delight of a man in the stalls.
 	@ja セスはフォークに手も触れず、私が食べるのを、芝居見物の客のように楽しそうに眺めていた。
+	@zh 塞斯碰都没碰叉子，只是兴致勃勃地看我吃饭，就像台下看戏的观众。
+	@pt Seth nem tocou no garfo. Ficou me vendo comer com o deleite de quem assiste a um espetáculo da plateia.
 	“안 드세요?” #id:d2p7_011
 	@en “Aren't you having any?”
 	@ja 「食べないんですか？」
+	@zh “您不吃吗？”
+	@pt “Não vai comer?”
 	char_seth (smile): 저는 맛보다 값을 음미하는 쪽이라서요. 이 식사 값은 벌써 받았답니다. #id:d2p7_012
 	@en I savour the price rather than the taste. And this meal's been paid for already.
 	@ja 僕は味より値段を味わうたちでしてね。このお食事のお代は、もう頂戴していますよ。
+	@zh 比起味道，我更爱品味价钱。这顿饭的钱，早就收过了。
+	@pt Eu saboreio o preço, não o gosto. E esta refeição já foi paga.
 	그의 눈은 내 얼굴이 아니라 접시에 가 있었다. 포크가 생선 가시를 발라낼 때마다, 그 끝을 따라 눈동자가 천천히 움직였다. #id:d2p7_402
 	@en His eyes weren’t on my face but on my plate. Each time my fork picked a bone from the fish, his gaze followed the tines.
 	@ja 彼の目は私の顔ではなく、皿に向いていた。フォークが魚の骨を外すたび、その先を追って瞳がゆっくり動いた。
+	@zh 他的目光不在我脸上，而在盘子上。每当叉子剔出一根鱼刺，他的眼珠便顺着叉尖缓缓移动。
+	@pt Seus olhos não estavam no meu rosto, e sim no meu prato. Cada vez que o garfo tirava uma espinha do peixe, suas pupilas seguiam a ponta devagar.
 	char_seth (sly): 왼쪽부터 드시는군요. 껍질은 끝까지 남기시고. …어릴 때도 그러셨으려나. #id:d2p7_403
 	@en Left side first, I see. And the skin saved for last. …I wonder if you did that as a child, too.
 	@ja 左側からお召し上がりになるんですね。皮は最後まで残して。……子どもの頃も、そうだったのかな。
+	@zh 您是从左边开始吃的呢。鱼皮也一直留到最后。……小时候大概也是这样吧。
+	@pt Começa pelo lado esquerdo, vejo. E deixa a pele para o final. …Será que já era assim quando criança?
 	char_seth (grin): 아, 실례. 관객이 뭘 먼저 집는지 보는 게 직업병이라서요. 쇼에서는 그걸 보고 오늘 밤 누구를 무대에 올릴지 정하거든요. #id:d2p7_404
 	@en Ah, forgive me. Watching what the audience reaches for first is an occupational hazard. At the show, that’s how we choose who comes up on stage tonight.
 	@ja ああ、失礼。お客さんが何から手をつけるか見るのは職業病でして。ショーでは、それで今夜誰を舞台に上げるか決めるんですよ。
+	@zh 啊，失礼了。看观众先伸手拿什么，是我的职业病。在秀上，我们就是凭这个决定今晚请谁上台的。
+	@pt Ah, perdão. Reparar no que a plateia pega primeiro é vício de profissão. No show, é assim que escolhemos quem sobe ao palco naquela noite.
 	계산서는 끝까지 나오지 않았고, 주인은 마지막까지 그와 눈 한 번 맞추지 않았다. #id:d2p7_013
 	@en No bill ever came, and to the very end the owner never once met his eye.
 	@ja 勘定書きは最後まで出てこず、店主は最後の最後まで一度も彼と目を合わせなかった。
+	@zh 账单始终没有送来，店主直到最后也没和他对视过一眼。
+	@pt A conta nunca veio, e até o fim o dono não cruzou o olhar com ele nem uma vez.
 else:
 	회전문을 밀고 나가니, 젖은 계단 위 차양 밑에 그가 서 있었다. 비가 그쳤는데도 우산을 펼쳐 든 채였다. #id:d2p7_014
 	@en When I pushed out through the revolving door, there he was under the awning above the wet steps—umbrella still open, though the rain had stopped.
 	@ja 回転ドアを抜けると、濡れた階段の上の庇の下に彼が立っていた。雨はやんだというのに、傘を広げたまま。
+	@zh 推开旋转门出去，他就站在湿漉漉的台阶上方、遮雨棚下。雨已经停了，他却仍撑着伞。
+	@pt Quando passei pela porta giratória, lá estava ele, sob o toldo acima dos degraus molhados — de guarda-chuva aberto, embora a chuva tivesse parado.
 	join char_seth (smile) center [animation="fade in up" length="0.7"]
 	do Sound.bgm("seth")
 	char_seth (smile): 식사는 거절하셨잖아요. 그러니 오늘은 짧게 할게요. 여기서 딱 십 분만. #id:d2p7_015
 	@en You turned down dinner. So tonight I'll be brief. Ten minutes, right here.
 	@ja お食事は断られましたからね。今夜は手短にしましょう。ここで、ほんの十分だけ。
+	@zh 您拒绝了晚餐嘛。所以今天我长话短说。就在这里，只要十分钟。
+	@pt Recusou o jantar, não foi? Então hoje serei breve. Só dez minutos, aqui mesmo.
 	차양 끝에서 떨어진 물방울이 우산 위에서 째깍, 째깍 박자를 맞췄다. #id:d2p7_016
 	@en Drips from the edge of the awning kept time on his umbrella. Tick, tick.
 	@ja 庇の端から落ちるしずくが、傘の上でカチ、カチと拍子を刻んだ。
+	@zh 雨棚边缘落下的水滴打在伞面上，嘀嗒、嘀嗒地打着拍子。
+	@pt As gotas que caíam da beira do toldo marcavam o compasso no guarda-chuva. Tique, tique.
 	“거절했는데도 오셨네요.” #id:d2p7_017
 	@en “You came even though I said no.”
 	@ja 「断ったのに、いらしたんですね」
+	@zh “我都拒绝了，您还是来了。”
+	@pt “Veio mesmo depois que eu recusei.”
 	char_seth (grin): 거절은 거래의 첫 단계예요, {mc_seth}. 처음엔 다들 그렇게 말하거든요. #id:d2p7_018
 	@en A refusal is the first step of any deal, {mc_seth}. Everyone says no to begin with.
 	@ja お断りは取引の第一歩ですよ、{mc_seth}。最初はみなさん、そうおっしゃるんです。
+	@zh 拒绝是交易的第一步哦，{mc_seth}。一开始大家都这么说。
+	@pt A recusa é o primeiro passo de qualquer negócio, {mc_seth}. No começo, todo mundo diz não.
 char_seth (sly): 그건 그렇고… 지하 냄새가 나네요. #id:d2p7_019
 @en That aside… you smell of the basement.
 @ja それはさておき……地下の匂いがしますねえ。
+@zh 话说回来……您身上有地下的气味呢。
+@pt Mas, deixando isso de lado… sinto cheiro de subsolo.
 그가 고개를 살짝 기울이고 숨을 들이켰다. 어젯밤 격리실의 어둠 속에서 누군가도 꼭 저렇게 했었다. #id:d2p7_020
 @en He tilted his head slightly and breathed in. Last night, in the dark of the cell, someone else had done exactly that.
 @ja 彼は少し首を傾けて、息を吸い込んだ。昨夜、隔離室の暗がりで、誰かもちょうどそうしていた。
+@zh 他微微偏过头，吸了一口气。昨晚隔离室的黑暗里，也有人正是这样做的。
+@pt Ele inclinou levemente a cabeça e inspirou. Na noite anterior, no escuro da cela, outra pessoa tinha feito exatamente o mesmo.
 if {d2.comb} == 1:
 	char_seth (sly): 소매에서도 손끝에서도 나요. 그 애 머리를 만졌군요. 얌전히 굴던가요? #id:d2p7_021
 	@en It's on your sleeve, on your fingertips. You've touched his hair. Did he behave himself?
 	@ja 袖からも指先からも。あの子の髪に触れたんですね。おとなしくしていましたか？
+	@zh 袖口有，指尖也有。您摸过那孩子的头发了吧。他乖不乖？
+	@pt Está na manga, nas pontas dos dedos. Tocou o cabelo do menino. Ele se comportou?
 	대답하지 않았지만, 그도 대답을 바라고 물은 건 아닌 듯했다. #id:d2p7_022
 	@en I didn't answer, and he didn't seem to have asked for one.
 	@ja 答えなかったけれど、彼のほうも答えが欲しくて訊いたわけではなさそうだった。
+	@zh 我没有回答，而他似乎也并不是为了听答案才问的。
+	@pt Não respondi, mas ele também não parecia ter perguntado à espera de resposta.
 else:
 	char_seth (sly): 오늘은 꽤 가까이 갔었나 봐요. 유리 한 장도 없이. #id:d2p7_023
 	@en You got rather close today, didn’t you. Without even a pane of glass between you.
 	@ja 今日はずいぶん近くまで行ったようですね。ガラス一枚もなしに。
+	@zh 看来今天您靠得相当近啊。连一块玻璃都没隔着。
+	@pt Pelo visto, chegou bem perto hoje. Sem nem um vidro no meio.
 char_seth (smile): 걱정 마세요. 그 애는 착한 아이예요. 자기 걸 아주, 아주 소중히 여기죠. #id:d2p7_024
 @en Don't worry. He's a good boy. He takes very, very good care of what's his.
 @ja ご心配なく。あの子はいい子ですよ。自分のものを、それはそれは大事にする。
+@zh 别担心。那孩子是个好孩子。对自己的东西，他会非常、非常珍惜的。
+@pt Não se preocupe. Ele é um bom menino. Cuida muito, muito bem do que é dele.
 조끼에 매달린 시계들은 하나같이 앞으로만 째깍거렸다. 거짓말이 아니라는 뜻이었다. #id:d2p7_025
 @en Every watch on his waistcoat ticked steadily forward. So it wasn't a lie.
 @ja チョッキに下がった時計はどれも、前へ前へと時を刻んでいた。嘘ではないということだ。
+@zh 挂在他马甲上的那些表，全都只往前走。说明这不是谎话。
+@pt Todos os relógios pendurados no colete faziam tique-taque só para a frente. Ou seja, não era mentira.
 그가 연미복 안주머니에서 무언가를 꺼냈다. 이번에는 유리병이 아니었다. #id:d2p7_026
 @en He drew something from inside his tailcoat. This time it wasn't a bottle.
 @ja 彼が燕尾服の内ポケットから何かを取り出した。今度は瓶ではなかった。
+@zh 他从燕尾服内袋里取出了什么。这次不是玻璃瓶。
+@pt Ele tirou algo do bolso interno do fraque. Desta vez não era um frasco.
 손바닥만 한 놋쇠 상자였다. 모서리는 닳아 반들거렸고, 뚜껑 한쪽은 찌그러졌고, 옆구리에는 작은 태엽 손잡이가 달려 있었다. #id:d2p7_027
 @en A brass box no bigger than a palm, its corners worn glossy, one side of the lid dented, a tiny winding key on its flank.
 @ja 手のひらほどの真鍮の箱だった。角はすり減って艶が出て、蓋の片側はへこみ、脇には小さなぜんまいのつまみがついている。
+@zh 是一只巴掌大的黄铜盒子。边角被磨得锃亮，盖子一侧凹了进去，侧面还装着一个小小的发条柄。
+@pt Uma caixa de latão do tamanho de uma palma, os cantos lustrosos de gastos, a tampa amassada de um lado e uma pequena chave de corda na lateral.
 char_seth (smile): 쇼에서 제일 오래된 소품이에요. 천막보다도 나이가 많죠. #id:d2p7_028
 @en The oldest prop in the show. Older than the tent, even.
 @ja 一座でいちばん古い小道具です。天幕より年寄りなんですよ。
+@zh 这是秀里最古老的道具。比帐篷的年纪还大呢。
+@pt O adereço mais antigo do show. Mais velho até que a tenda.
 do Sound.bgm("", 1.0)
 do Sound.sfx("windup")
 do Sound.amb("musicbox", 0.3, -4.0)
 그가 태엽을 감고 뚜껑을 열자, 귀에 익은 선율이 흘러나왔다. #id:d2p7_029
 @en He wound the key and opened the lid, and a melody I knew came spilling out.
 @ja 彼がぜんまいを巻いて蓋を開けると、聞き覚えのある旋律がこぼれ出した。
+@zh 他上好发条，掀开盖子，一段耳熟的旋律流淌而出。
+@pt Ele deu corda e abriu a tampa, e uma melodia conhecida escorreu lá de dentro.
 석 달 전, 밤마다 창밖에서 들려오던 그 노래였다. 여섯 개의 음이 계단을 밟듯 하나씩 올라가더니 #id:d2p7_030
 @en The song that had drifted in through my window every night three months ago. Six notes climbed one by one, like footsteps on a stair,
 @ja 三か月前、毎晩窓の外から流れてきたあの歌だった。六つの音が階段を踏むようにひとつずつ上っていって、
+@zh 正是三个月前，每夜从窗外传来的那首歌。六个音如同踏着台阶般一个个往上爬，
+@pt Era a canção que, três meses atrás, entrava toda noite pela minha janela. Seis notas subiram uma a uma, como passos numa escada,
 여섯 번째 음에 닿자 아무 일 없었다는 듯 처음으로 돌아갔다. #id:d2p7_031
 @en and on reaching the sixth went back to the beginning as if nothing had happened.
 @ja 六つ目の音に着くと、何事もなかったように最初へ戻った。
+@zh 到了第六个音，又若无其事地回到了开头。
+@pt e, ao chegar à sexta, voltaram ao começo como se nada tivesse acontecido.
 char_seth (smile): 이 오르골은 꼭 여기까지만 불러요. 몇 번을 고쳐도 늘 여기까지. #id:d2p7_032
 @en This music box only ever sings this far. However often I mend it, always just this far.
 @ja このオルゴールは、決まってここまでしか歌わないんです。何度直しても、いつもここまで。
+@zh 这只八音盒总是只唱到这里。不管修多少次，都只到这里。
+@pt Esta caixa de música só canta até aqui. Por mais que eu conserte, sempre só até aqui.
 char_seth (sly): 혹시, 뒷부분 아세요? #id:d2p7_033
 @en You wouldn't happen to know how it goes on?
 @ja ひょっとして、続きをご存じだったりします？
+@zh 您是不是……知道后面怎么唱？
+@pt Por acaso sabe como continua?
 여섯 번째 음이 다시 올라오고, 그 뒤가 텅 비었다. 그 빈자리를 내 입술이 먼저 알아보았다. #id:d2p7_034
 @en The sixth note came round again, and after it, nothing. My lips recognised that empty place before I did.
 @ja 六つ目の音がまた上ってきて、その後ろがぽっかり空いた。その空白を、唇のほうが先に覚えていた。
+@zh 第六个音又一次升起，随后是一片空白。我的嘴唇先于我认出了那个空缺。
+@pt A sexta nota voltou a subir, e depois dela, nada. Meus lábios reconheceram aquele vazio antes de mim.
 숨을 들이쉬었을 때는 이미 목에서 소리가 새어 나오고 있었다. 여섯 개의 음, 그리고— #id:d2p7_035
 @en By the time I'd drawn breath, the sound was already slipping from my throat. Six notes, and then—
 @ja 息を吸ったときには、もう喉から声が漏れていた。六つの音、それから――
+@zh 当我吸进一口气时，声音已经从喉咙里溢了出来。六个音，然后——
+@pt Quando dei por mim, o som já me escapava da garganta. Seis notas, e então—
 일곱 번째 음이 반음 아래로 내려앉았다. #id:d2p7_036
 @en The seventh note sank, half a step down.
 @ja 七つ目の音が、半音下へ沈んだ。
+@zh 第七个音低了半音，沉落下去。
+@pt A sétima nota desceu meio tom.
 do ScreenFX.glitch(0.4, 0.4)
 do Sound.amb("", 0.05)
 태엽이 다 풀린 것도 아닌데 오르골이 뚝 멎었다. #id:d2p7_037
 @en The music box stopped dead, though it hadn't run down.
 @ja ぜんまいが切れたわけでもないのに、オルゴールがぴたりと止まった。
+@zh 发条明明还没走完，八音盒却戛然而止。
+@pt A caixa de música parou de repente, embora a corda não tivesse acabado.
 동시에 그의 조끼에서, 째깍거리던 소리 하나가 사라졌다. #id:d2p7_038
 @en At the same moment, one of the ticks on his waistcoat fell silent.
 @ja 同時に、彼のチョッキから、時を刻む音がひとつ消えた。
+@zh 与此同时，他马甲上的嘀嗒声，消失了一个。
+@pt No mesmo instante, um dos tique-taques do colete dele se calou.
 금빛 회중시계였다. 초침이 숫자 7 위에 박힌 듯 서 있었다. 뒤로 가지도, 앞으로 가지도 않고. #id:d2p7_039
 @en A gold pocket watch, its second hand standing on the seven as if nailed there—neither going back nor going on.
 @ja 金の懐中時計だった。秒針が7の上に打ちつけられたように立っていた。後ろへも、前へも進まずに。
+@zh 是一只金色的怀表。秒针像被钉住一般停在数字7上。既不后退，也不前进。
+@pt Era um relógio de bolso dourado. O ponteiro dos segundos estava parado sobre o sete, como se pregado ali. Nem para trás, nem para a frente.
 char_seth (blank): ……. #id:d2p7_040
 @en ……
 @ja ……
+@zh ……
+@pt …………
 세스는 멈춘 시계를 손가락 끝에 걸어 들어 올려, 한참이나 귀에 대고 있었다. #id:d2p7_041
 @en Seth hooked the stopped watch on a fingertip, lifted it, and held it to his ear for a long while.
 @ja セスは止まった時計を指先に引っかけて持ち上げ、長いこと耳に当てていた。
+@zh 塞斯用指尖勾起那只停下的表，举到耳边，听了许久。
+@pt Seth pendurou o relógio parado na ponta do dedo, ergueu-o e o manteve junto ao ouvido por um bom tempo.
 char_seth (grin): 세상에. 이 녀석이 멈추는 건 처음 보네요. #id:d2p7_042
 @en Good heavens. I've never once seen this fellow stop.
 @ja なんとまあ。こいつが止まるのは初めて見ましたよ。
+@zh 天哪。我还是头一回见这家伙停下来。
+@pt Minha nossa. Nunca vi este sujeitinho parar.
 웃고는 있었지만, 시계를 쥔 손가락은 하얗게 질릴 만큼 힘이 들어가 있었다. #id:d2p7_043
 @en He was smiling, but the fingers round the watch had gone white with the grip.
 @ja 笑ってはいたけれど、時計を握る指は白くなるほど力がこもっていた。
+@zh 他虽然在笑，握着怀表的手指却用力得发白。
+@pt Ele sorria, mas os dedos que seguravam o relógio estavam brancos de tanta força.
 char_seth (sly): {mc_seth}. 그 음, 어디서 배웠어요? #id:d2p7_044
 @en {mc_Seth}. Where did you learn that note?
 @ja {mc_seth}。その音、どこで覚えたんです？
+@zh {mc_seth}。那个音，您是在哪儿学的？
+@pt {mc_Seth}. Onde aprendeu aquela nota?
 “…모르겠어요. 그냥 알고 있었어요.” #id:d2p7_045
 @en “…I don't know. I just knew it.”
 @ja 「……わかりません。ただ、知っていたんです」
+@zh “……我不知道。就是知道。”
+@pt “…Não sei. Eu simplesmente sabia.”
 char_seth (smile): 그렇겠죠. 그런 건 원래 어디서 배웠는지 모르는 법이니까요. #id:d2p7_046
 @en Naturally. That sort of thing, one never knows where one picked it up.
 @ja でしょうねえ。そういうものは、どこで覚えたかわからないのが相場ですから。
+@zh 想来也是。这种东西，本来就不知道是从哪里学来的。
+@pt Claro. Essas coisas a gente nunca sabe onde aprendeu.
 그가 멈춘 시계를 조끼 안쪽으로 밀어 넣는 순간, 그 옆에서 뚜껑에 ‘R’이 새겨진 은시계가 언뜻 빛났다. #id:d2p7_047
 @en As he tucked the stopped watch away inside his waistcoat, a silver watch beside it—an “R” engraved on its lid—glinted for an instant.
 @ja 彼が止まった時計をチョッキの内側へ押し込んだとき、その隣で、蓋に「R」と彫られた銀時計がちらりと光った。
+@zh 他把停下的表塞回马甲内侧的瞬间，旁边一只盖上刻着“R”的银表一闪而过。
+@pt Quando ele enfiou o relógio parado de volta no colete, um relógio de prata ao lado, com um “R” gravado na tampa, brilhou por um instante.
 char_seth (smile): 사실 이 오르골요, 원래는 {mc_seth}의 노래를 담고 있었어요. #id:d2p7_048
 @en Truth be told, this music box was holding your song all along, {mc_seth}.
 @ja 実はこのオルゴール、もとは{mc_seth}の歌を入れていたんですよ。
+@zh 其实这只八音盒啊，原本装着的是{mc_seth}的歌。
+@pt Na verdade, esta caixa de música guardava a sua canção, {mc_seth}.
 농담하듯 가볍게 던진 말이었다. 나는 그의 조끼로 눈을 돌렸다. #id:d2p7_049
 @en He tossed it off lightly, like a joke. My eyes went to his waistcoat.
 @ja 冗談めかして軽く放られた言葉だった。私は彼のチョッキに目をやった。
+@zh 他说得很轻巧，像在开玩笑。我把目光移向他的马甲。
+@pt Ele disse aquilo de leve, como uma piada. Meus olhos foram para o colete dele.
 바늘은 하나도 뒤로 가지 않았다. #id:d2p7_050
 @en Not one hand went back.
 @ja 針は一本も、後ろへ戻らなかった。
+@zh 没有一根指针往回走。
+@pt Nenhum ponteiro andou para trás.
 set {truth} += 1
 “제 노래라니, 무슨 뜻이에요?” #id:d2p7_051
 @en “My song? What do you mean?”
 @ja 「私の歌って、どういう意味ですか」
+@zh “我的歌？什么意思？”
+@pt “Minha canção? Como assim?”
 char_seth (grin): 말 그대로예요. 언젠가 받은 물건이거든요. 값으로요. #id:d2p7_052
 @en Just what I said. It's something I was given once. As payment.
 @ja 言葉どおりですよ。いつだったか頂戴した品でしてね。お代として。
+@zh 字面意思。这是我从前收下的东西。作为报酬。
+@pt Exatamente o que eu disse. É algo que recebi uma vez. Como pagamento.
 do Sound.sfx("tick")
 째깍. 이번에도 바늘은 앞으로 갔다. #id:d2p7_053
 @en Tick. Once again, the hands went forward.
 @ja カチリ。今度も、針は前へ進んだ。
+@zh 嘀嗒。这一次，指针依旧向前。
+@pt Tique. Mais uma vez, os ponteiros andaram para a frente.
 char_seth (smile): 가져가세요. 원래 주인한테 돌아가는 것뿐이니까. #id:d2p7_054
 @en Take it. It's only going home to its owner.
 @ja お持ちなさい。もとの持ち主のところへ帰るだけですから。
+@zh 拿去吧。不过是物归原主而已。
+@pt Leve. Só está voltando para quem é dono.
 if {seth_dinner} == 1:
 	do Sound.bgm("harbour", 2.0)
 else:
@@ -197,95 +313,149 @@ else:
 그가 오르골을 내 쪽으로 내밀었다. 뚜껑 틈새에서 방금 멎은 선율이 아직도 떨고 있는 것 같았다. #id:d2p7_055
 @en He held the music box out to me. In the gap beneath the lid, the melody that had just stopped still seemed to be trembling.
 @ja 彼がオルゴールをこちらへ差し出した。蓋の隙間で、いま止んだばかりの旋律がまだ震えているような気がした。
+@zh 他把八音盒递向我。盖子的缝隙间，刚刚停下的旋律似乎仍在颤动。
+@pt Ele estendeu a caixa de música para mim. Na fresta da tampa, a melodia que acabara de parar ainda parecia tremer.
 어젯밤 어둠 속에서 들은 목소리가 떠올랐다. 누구든 내게서 무언가를 가져가려 하면 되찾아 오겠다던, 그 상냥한 목소리. #id:d2p7_056
 @en I remembered the voice from the dark last night: the gentle voice that said if anyone tried to take something from me, he would bring it back.
 @ja 昨夜、暗がりで聞いた声を思い出した。誰かが私から何かを奪おうとしたら取り戻してくると言った、あの優しい声。
+@zh 我想起昨晚在黑暗中听到的那个声音。说无论谁想从我这里夺走什么，他都会夺回来的——那个温柔的声音。
+@pt Lembrei-me da voz no escuro da noite passada. Aquela voz gentil que dizia que, se alguém tentasse tirar algo de mim, ele traria de volta.
 지금 이건 빼앗기는 걸까, 돌려받는 걸까. #id:d2p7_057
 @en Was this something being taken from me, or given back?
 @ja これは奪われることなのか、返してもらうことなのか。
+@zh 此刻，这究竟是被夺走，还是被归还？
+@pt Aquilo era algo sendo tirado de mim, ou devolvido?
 - 오르골을 손에 쥔다 #id:d2p7_c01
 @en Take the music box in my hand
 @ja オルゴールを手に取る
+@zh 将八音盒握在手中
+@pt Pegar a caixa de música
 	set {d2.box} = 1
 	set {seth_trust} += 2
 	set {truth} += 1
 	놋쇠라 차가울 줄 알았는데, 손바닥에 닿은 오르골은 사람 살갗처럼 따뜻했다. #id:d2p7_058
 	@en I'd expected brass to be cold, but the music box lay warm as skin in my palm.
 	@ja 真鍮だから冷たいと思っていたのに、手のひらに触れたオルゴールは人肌のように温かかった。
+	@zh 我以为黄铜会是冰凉的，可贴在掌心的八音盒却像人的肌肤一样温暖。
+	@pt Achei que o latão estaria frio, mas a caixa de música pousou na minha palma quente como pele.
 	왼손 흉터 위에서 작은 맥박 같은 게 콩, 하고 뛰었다. 태엽 도는 소리였을지도 모르지만. #id:d2p7_059
 	@en Something like a tiny pulse knocked against the scar on my left palm. Perhaps it was only the clockwork turning.
 	@ja 左手の傷痕の上で、小さな脈のようなものがとくん、と打った。ぜんまいの回る音だったのかもしれないけれど。
+	@zh 左手的伤疤上，有什么像微小的脉搏般咚地跳了一下。也许只是发条转动的声音。
+	@pt Algo como um pulso minúsculo bateu sobre a cicatriz da minha mão esquerda. Talvez fosse só a corda girando.
 	char_seth (smile): 값은 안 받을게요. …오늘은. #id:d2p7_060
 	@en No charge. …Not today.
 	@ja お代はいただきませんよ。……今日のところはね。
+	@zh 不收钱。……今天不收。
+	@pt Não vou cobrar nada. …Hoje.
 	조끼 안에서 멈춘 시계 하나만이 여전히 숨을 죽이고 있었다. #id:d2p7_061
 	@en Inside his waistcoat, the one stopped watch was still holding its breath.
 	@ja チョッキの中で、止まった時計だけがまだ息をひそめていた。
+	@zh 只有马甲里那只停下的表，仍屏着呼吸。
+	@pt Dentro do colete, só o relógio parado continuava prendendo a respiração.
 - “받을 수 없어요.” 돌려준다 #id:d2p7_c02
 @en “I can't accept this.” Give it back
 @ja 「受け取れません」と返す
+@zh “我不能收。”还给他
+@pt “Não posso aceitar.” Devolver
 	set {d2.box} = 0
 	set {suspicion} += 1
 	char_seth (blank): …그래요? #id:d2p7_062
 	@en …Is that so?
 	@ja ……そうですか。
+	@zh ……是吗？
+	@pt …É mesmo?
 	char_seth (smile): 그럼 제가 맡아 두죠. 언젠가는 찾으러 오실 테니까. 다들 결국은 오거든요. #id:d2p7_063
 	@en Then I'll keep it safe for you. You'll come for it one day. They all do, in the end.
 	@ja では、僕がお預かりしておきましょう。いつか取りにいらっしゃるでしょうから。みなさん、結局はいらっしゃるんですよ。
+	@zh 那就由我替您保管吧。总有一天您会来取的。大家最后都会来。
+	@pt Então eu guardo para você. Um dia virá buscar. No fim, todos vêm.
 	오르골이 연미복 안으로 사라졌다. 아무도 태엽을 감지 않았는데, 그 안에서 음 하나가 작게 울렸다. #id:d2p7_064
 	@en The music box disappeared into his tailcoat. Nobody had wound it, yet from somewhere inside, a single note sounded softly.
 	@ja オルゴールが燕尾服の中へ消えた。誰もぜんまいを巻いていないのに、その奥で音がひとつ、小さく鳴った。
+	@zh 八音盒消失在燕尾服里。明明没人上发条，里面却轻轻响起了一个音。
+	@pt A caixa de música sumiu dentro do fraque. Ninguém tinha dado corda, mas lá de dentro uma nota soou baixinho.
 char_seth (sly): 내일은 세 번째 날이죠. 전임자는 세 번째 아침에 그만뒀다던데. #id:d2p7_065
 @en Tomorrow's the third day, isn't it? I hear your predecessor quit on the third morning.
 @ja 明日は三日目でしたねえ。前任の方は、三日目の朝に辞めたそうで。
+@zh 明天就是第三天了吧。听说您的前任，是在第三天早上辞职的。
+@pt Amanhã é o terceiro dia, não é? Ouvi dizer que seu antecessor desistiu na terceira manhã.
 char_seth (grin): 그 양반도 제 단골이었어요. 지금은 아무것도 기억 못 하지만요. #id:d2p7_066
 @en He was one of my regulars as well. Not that he remembers a thing now.
 @ja あの方もうちの常連でしてね。今じゃ何ひとつ覚えていらっしゃいませんけど。
+@zh 那位先生也是我的老主顾。虽然如今他什么都不记得了。
+@pt Ele também era meu freguês. Só que hoje não se lembra de nada.
 그의 손가락이 ‘R’이 새겨진 은시계 뚜껑을 톡, 한 번 두드렸다. #id:d2p7_067
 @en His finger gave the lid of the silver “R” watch a single tap.
 @ja 彼の指が、「R」と彫られた銀時計の蓋を、こつんと一度叩いた。
+@zh 他的手指在刻着“R”的银表盖上，轻轻敲了一下。
+@pt O dedo dele deu uma batidinha na tampa do relógio de prata com o “R”.
 char_seth (smile): 좋은 밤 보내세요, {mc_seth}. 그 노래는 끝까지 부르지 않는 게 좋아요. 아직은요. #id:d2p7_068
 @en Have a lovely night, {mc_seth}. Best not to sing that song all the way through. Not yet.
 @ja よい夜を、{mc_seth}。あの歌は、最後まで歌わないほうがいい。まだね。
+@zh 祝您晚安，{mc_seth}。那首歌，最好不要唱到最后。至少现在还不要。
+@pt Tenha uma boa noite, {mc_seth}. É melhor não cantar aquela canção até o fim. Ainda não.
 그 말에도 바늘은 뒤로 가지 않았다. #id:d2p7_069
 @en Not a single hand stepped back at that, either.
 @ja その言葉にも、針は後ろへ戻らなかった。
+@zh 听到这句话，指针也没有往回走。
+@pt Nem com isso os ponteiros andaram para trás.
 leave --All-- [animation="fade out" length="0.5"]
 if {seth_dinner} == 1:
 	고개를 들어 보니 맞은편 의자는 비어 있었다. 손도 대지 않은 그의 접시만 식어 가고 있었다. #id:d2p7_070
 	@en When I looked up, the chair opposite was empty. Only his untouched plate was left, going cold.
 	@ja 顔を上げると、向かいの椅子は空っぽだった。手つかずの彼の皿だけが冷めていく。
+	@zh 抬起头时，对面的椅子已经空了。只剩他那盘碰都没碰的菜，正渐渐变凉。
+	@pt Quando ergui os olhos, a cadeira em frente estava vazia. Só o prato dele, intocado, esfriava.
 else:
 	우산 접히는 소리에 돌아보니, 차양 밑에는 동그란 빗물 자국 하나만 남아 있었다. #id:d2p7_071
 	@en At the sound of an umbrella folding I turned round. All that was left under the awning was a round ring of rainwater.
 	@ja 傘を閉じる音に振り返ると、庇の下には丸い雨の跡がひとつ残っているだけだった。
+	@zh 听到收伞的声音，我回过头，雨棚下只剩一圈圆圆的水渍。
+	@pt Ao som de um guarda-chuva se fechando, me virei. Sob o toldo, só restava uma marca redonda de água de chuva.
 [background arg="" fade="1.0" wait="true"]
 do Sound.bgm("", 2.0)
 무인 트램 안에서는 비 냄새 대신 젖은 쇠 냄새가 났다. 이번에도 승객은 나 혼자였다. #id:d2p7_072
 @en The driverless tram smelled of wet iron rather than rain. Once again I was its only passenger.
 @ja 無人トラムの中は、雨ではなく濡れた鉄の匂いがした。今度も乗客は私ひとりだった。
+@zh 无人驾驶的电车里，闻到的不是雨的气味，而是湿铁的气味。这一次，乘客仍只有我一人。
+@pt No bonde sem condutor, em vez de cheiro de chuva, havia cheiro de ferro molhado. Mais uma vez, eu era {mc_g:a única passageira/o único passageiro/o único passageiro}.
 if {d2.box} == 1:
 	트램이 흔들릴 때마다 무릎 위의 오르골이 조금씩 더 따뜻해지는 것 같았다. #id:d2p7_073
 	@en Each time the tram swayed, the music box in my lap seemed a little warmer.
 	@ja トラムが揺れるたび、膝の上のオルゴールが少しずつ温かくなっていくようだった。
+	@zh 电车每摇晃一下，膝上的八音盒似乎就更暖了一点。
+	@pt A cada solavanco do bonde, a caixa de música no meu colo parecia um pouco mais quente.
 do Sound.sfx("terminal")
 손목 단말기가 떨렸다. 발신자는 B2-07. #id:d2p7_074
 @en My wrist terminal buzzed. Sender: B2-07.
 @ja 手首の端末が震えた。発信者はB2-07。
+@zh 腕上的终端震了一下。发信人是B2-07。
+@pt O terminal no meu pulso vibrou. Remetente: B2-07.
 if {seth_dinner} == 1:
 	[i]B2-07: 퇴근 확인했어요. 부두 끝 식당에서 두 시간 십일 분. 오래 계셨네요.[/i] #id:d2p7_075
 	@en [i]B2-07: I saw you leave. Two hours eleven minutes at the restaurant at the end of the pier. You stayed a long time.[/i]
 	@ja [i]B2-07：退勤、確認しました。波止場の先の食堂で二時間十一分。ずいぶん長くいらしたんですね。[/i]
+	@zh [i]B2-07：确认您下班了。在码头尽头的餐馆待了两小时十一分钟。您待了好久呢。[/i]
+	@pt [i]B2-07: Vi que saiu do trabalho. Duas horas e onze minutos no restaurante no fim do píer. Ficou bastante tempo.[/i]
 else:
 	[i]B2-07: 퇴근 확인했어요. 차양 밑에서 십사 분. 그 사람이랑요.[/i] #id:d2p7_076
 	@en [i]B2-07: I saw you leave. Fourteen minutes under the awning. With him.[/i]
 	@ja [i]B2-07：退勤、確認しました。庇の下で十四分。あの人と。[/i]
+	@zh [i]B2-07：确认您下班了。在雨棚下十四分钟。和那个人一起。[/i]
+	@pt [i]B2-07: Vi que saiu do trabalho. Catorze minutos debaixo do toldo. Com ele.[/i]
 몇 초 지나지 않아 메시지가 하나 더 왔다. #id:d2p7_077
 @en Only seconds later, another message arrived.
 @ja 数秒もしないうちに、もう一通届いた。
+@zh 没过几秒，又来了一条消息。
+@pt Poucos segundos depois, chegou mais uma mensagem.
 [i]B2-07: 집에 가면 손부터 씻어 주세요. 그 사람 냄새는, 싫어요.[/i] #id:d2p7_078
 @en [i]B2-07: When you get home, wash your hands first, please. I don't like his smell on you.[/i]
 @ja [i]B2-07：お帰りになったら、まず手を洗ってくださいね。あの人の匂いは、嫌なんです。[/i]
+@zh [i]B2-07：回家后，请先洗手。那个人的气味，我不喜欢。[/i]
+@pt [i]B2-07: Quando chegar em casa, lave as mãos primeiro, por favor. Não gosto do cheiro dele.[/i]
 트램 창에 비친 내 얼굴 옆은 빈자리였다. 나는 한참 동안 그 빈자리에서 눈을 떼지 못했다. #id:d2p7_079
 @en In the tram window, the seat beside my reflection was empty. For a long while I couldn't take my eyes off it.
 @ja トラムの窓に映る私の顔の隣は、空席だった。私は長いあいだ、その空席から目を離せなかった。
+@zh 电车车窗里，映出的我的脸旁边是个空位。我久久无法从那个空位上移开视线。
+@pt No vidro do bonde, o lugar ao lado do meu reflexo estava vazio. Por muito tempo não consegui tirar os olhos dele.

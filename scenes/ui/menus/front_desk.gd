@@ -362,7 +362,7 @@ func _update_value_label(key: StringName) -> void:
 	if numeric:
 		UI.set_font(l, UI.figures_font(1), 32)
 	else:
-		UI.set_font(l, UI.body_font(), 28 if UI.code() != "en" else 31)
+		UI.set_font(l, UI.body_font(), 28 if not (UI.code() in ["en", "pt"]) else 31)
 
 
 func _sync_from_settings() -> void:

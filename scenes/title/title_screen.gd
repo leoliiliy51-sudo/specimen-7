@@ -38,7 +38,7 @@ const LAMP := Vector2(1420, -60)
 const GLASS := Vector2(1425, 560)
 
 ## Per-locale logo sizes: [line1, line2, tagline]
-const LOGO_SIZES := {"ko": [58, 158, 30], "ja": [52, 96, 29], "en": [58, 132, 32]}
+const LOGO_SIZES := {"ko": [58, 158, 30], "ja": [52, 96, 29], "en": [58, 132, 32], "zh": [56, 150, 29], "pt": [52, 112, 30]}
 
 var _stage: Control
 var _bg_layer: Control
@@ -406,7 +406,7 @@ func _fit_stage() -> void:
 func _relabel() -> void:
 	var code := UI.code()
 	var sizes: Array = LOGO_SIZES.get(code, LOGO_SIZES["en"])
-	UI.set_font(_line1, UI.title_font() if code != "en" else UI.body_font(), sizes[0])
+	UI.set_font(_line1, UI.title_font() if not (code in ["en", "pt"]) else UI.body_font(), sizes[0])
 	UI.set_font(_line2, UI.title_font(), sizes[1])
 	UI.set_font(_tagline, UI.body_font(), sizes[2])
 	_line1.text = tr("ui/menu/title_line1")

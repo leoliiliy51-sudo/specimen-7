@@ -49,5 +49,5 @@ resized to 1920×1080; the restaurant's brand posters, coaster and label are blu
 bg_elevator, bg_b2_corridor, bg_tram_stop, bg_pier_restaurant, bg_harbor_night, bg_cafeteria.
 
 ## Fonts
-Nanum Myeongjo, Shippori Mincho, Cormorant Garamond, DM Sans, Anonymous Pro: SIL Open Font
-License 1.1 (see assets/fonts/OFL_*.txt).
+Nanum Myeongjo, Shippori Mincho, Noto Serif SC (subset, for Simplified Chinese), Cormorant
+Garamond, DM Sans, Anonymous Pro: SIL Open Font License 1.1 (see assets/fonts/OFL_*.txt).

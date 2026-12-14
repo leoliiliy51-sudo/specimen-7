@@ -2,247 +2,407 @@ set {d2.comb} = 0
 봉투를 들어 보니 살이 성긴 회색 플라스틱 빗이 들어 있었다. 손잡이에는 B2-07이라는 각인이 찍혀 있었다. #id:d2p3_002
 @en I picked up the pouch. Inside was a wide-toothed grey plastic comb, B2-07 stamped into its handle.
 @ja 袋を手に取ると、歯の粗い灰色のプラスチックの櫛が入っていた。柄にはB2-07の刻印があった。
+@zh 我拿起袋子，里面是一把齿距很宽的灰色塑料梳。梳柄上刻着B2-07。
+@pt Peguei o envelope. Dentro havia um pente de plástico cinza, de dentes largos, com B2-07 gravado no cabo.
 WARDEN이 자기 부탁이라면 들어준다던 말이 아직 귓가를 맴돌았다. #id:d2p3_003
 @en What he had just said, that WARDEN did whatever he asked, was still ringing in my ears.
 @ja WARDENは彼の頼みなら聞いてくれる。そう言った声が、まだ耳の奥に残っていた。
+@zh 他说WARDEN会答应他的请求，那句话仍在我耳边回响。
+@pt O que ele acabara de dizer, que o WARDEN atendia aos pedidos dele, ainda ecoava nos meus ouvidos.
 그래도 일정표에 적힌 일은 해야 했다. 나는 봉투를 뜯었다. #id:d2p3_004
 @en Still, it was on the schedule. I tore the pouch open.
 @ja それでも、日程表に書かれた仕事はしなければならない。私は袋を破った。
+@zh 可日程表上的事还是得做。我撕开了袋子。
+@pt Ainda assim, estava na agenda. Rasguei o envelope.
 돌봄 지침서 3항에는 위생 관리를 담당 연구원이 직접 하거나 표본에게 도구를 내주라고 적혀 있었다. #id:d2p3_060
 @en Section 3 of the care guidelines said hygiene was to be seen to by the assigned researcher in person, or the tools handed to the specimen.
 @ja ケア指針の第三項には、衛生管理は担当研究員が直接行うか、標本に道具を渡すこと、とあった。
+@zh 照护指南第3条写着：卫生管理须由负责研究员亲自进行，或将工具交给标本。
+@pt O item 3 das diretrizes de cuidado dizia que a higiene devia ser feita pessoalmente pelo pesquisador responsável, ou que os utensílios fossem entregues ao espécime.
 뒷장에 붙은 지난 기록을 넘겨 보니, 전임자의 칸에는 사흘 내내 ‘도구 제공’이라는 말뿐이었다. #id:d2p3_061
 @en Leafing through the old records clipped to the back, I found my predecessor’s column said only ‘tools provided’, all three days.
 @ja 裏に留められた過去の記録をめくると、前任者の欄には三日間ずっと「道具を提供」とだけあった。
+@zh 翻看附在背面的旧记录，前任那一栏连续三天都只写着“提供工具”。
+@pt Folheando os registros antigos presos no verso, vi que a coluna do meu antecessor dizia só ‘utensílios fornecidos’, os três dias.
 셋째 날 칸은 비어 있었다. #id:d2p3_062
 @en The box for the third day was empty.
 @ja 三日目の欄は空白だった。
+@zh 第三天那一格是空的。
+@pt O campo do terceiro dia estava em branco.
 지침서를 덮고, 다시 전실을 지나 안쪽 문 앞에 섰다. #id:d2p3_503
 @en I closed the manual, went back through the anteroom and stood at the inner door again.
 @ja 指針書を閉じて、もう一度前室を抜け、内扉の前に立った。
+@zh 我合上指南，再次穿过前室，站到内门前。
+@pt Fechei o manual, atravessei de novo a antessala e parei diante da porta interna.
 char_warden: 체류 허가 15분. 위생 관리 세션, 계측을 시작합니다. #id:d2p3_501
 @en Permitted stay: fifteen minutes. Hygiene session; timing begins now.
 @ja 滞在許可、十五分。衛生管理セッション、計測を開始します。
+@zh 停留许可：15分钟。卫生管理时段，开始计时。
+@pt Permanência autorizada: 15 minutos. Sessão de higiene. Iniciando a contagem.
 char_rete (blank): 빗이네요. #id:d2p3_005
 @en A comb.
 @ja 櫛ですね。
+@zh 是梳子呢。
+@pt Um pente.
 그는 빗이 아니라, 빗을 쥔 내 손을 보고 있었다. #id:d2p3_006
 @en He wasn’t looking at the comb but at the hand that held it.
 @ja 彼が見ていたのは櫛ではなく、櫛を握る私の手だった。
+@zh 他看的不是梳子，而是握着梳子的我的手。
+@pt Ele não olhava para o pente, e sim para a mão que o segurava.
 엉킨 흰 머리카락이 가슴께까지 흘러내려 있었다. 끝으로 갈수록 번지는 분홍빛이 오늘 아침에는 조금 더 짙어 보였다. #id:d2p3_007
 @en Tangled white hair spilled down to his chest. The pink that bled in toward the ends looked a little deeper this morning.
 @ja もつれた白い髪が胸元まで流れ落ちていた。毛先へ向かって滲む桃色が、今朝は少し濃く見えた。
+@zh 纠结的白发一直垂到胸前。越往发梢越晕开的粉色，今早看起来又深了一些。
+@pt O cabelo branco e embaraçado descia até o peito. O rosa que se espalhava em direção às pontas parecia um pouco mais intenso esta manhã.
 석 달 동안 아무도 빗겨 주지 않았을 텐데, 엉키기만 했을 뿐 상한 데는 한 올도 없었다. 자라지도 빠지지도 않는 머리였다. #id:d2p3_063
 @en No one could have combed it in three months, yet for all its tangles not a strand was damaged. Hair that neither grew nor fell.
 @ja 三か月、誰にも梳かされていないはずなのに、もつれているだけで傷んだ毛は一本もなかった。伸びもせず、抜けもしない髪。
+@zh 三个月来想必没人替他梳过，可除了打结，竟没有一根受损。那是既不会长、也不会掉的头发。
+@pt Ninguém devia tê-lo penteado em três meses, e no entanto, apesar dos nós, nem um fio estava danificado. Um cabelo que não crescia nem caía.
 char_rete (smile): 빗을 주시면 제가 할게요. #id:d2p3_008
 @en If you hand me the comb, I'll do it myself.
 @ja 櫛を渡してくだされば、自分でやりますね。
+@zh 把梳子给我的话，我自己来。
+@pt Se me der o pente, eu mesmo faço.
 char_rete (smile): …아니면. #id:d2p3_009
 @en …Or.
 @ja ……それとも。
+@zh ……或者。
+@pt …Ou então.
 그는 말끝을 흐린 채 의자에 앉아, 내게 등을 돌렸다. 고개를 숙이자 흰 머리카락이 등을 타고 허리께까지 쏟아졌다. #id:d2p3_010
 @en He let the words trail off, sat down on the stool and turned his back to me. When he bowed his head, his white hair poured down his back to his waist.
 @ja 彼は語尾を濁したまま椅子に座り、私に背を向けた。うつむくと、白い髪が背中を伝って腰のあたりまで流れ落ちた。
+@zh 他话没说完，便在椅子上坐下，背对着我。他一低头，白发便顺着脊背一直倾泻到腰间。
+@pt Ele deixou a frase no ar, sentou-se no banco e me deu as costas. Quando baixou a cabeça, o cabelo branco despencou pelas costas até a cintura.
 - 뒤에 앉아, 직접 빗겨 준다 #id:d2p3_c01
 @en Sit behind him and comb it yourself
 @ja 後ろに座って、自分で梳かしてやる
+@zh 坐到他身后，亲手替他梳
+@pt Sentar atrás dele e pentear você mesma
 	set {d2.comb} = 1
 	set {affection_rete} += 2
 	등 뒤의 의자에 앉자, 그가 고개를 조금 뒤로 젖혔다. 흘러내린 머리카락이 내 무릎 위로 얹혔다. #id:d2p3_011
 	@en When I sat on the stool behind him, he tipped his head back a little. The fallen hair settled across my knees.
 	@ja 背後の椅子に座ると、彼が少しだけ頭を後ろへ傾けた。流れ落ちた髪が、私の膝の上に載った。
+	@zh 我在他身后的椅子上坐下，他微微向后仰起头。垂落的头发搭在了我的膝上。
+	@pt Quando me sentei no banco atrás dele, ele inclinou um pouco a cabeça para trás. O cabelo solto se acomodou sobre os meus joelhos.
 	do ScreenFX.closeup("char_rete", 1.3, 0.6)
 	차가웠다. 비를 맞고 막 들어온 사람처럼. 이곳에는 비가 내리지 않는데. #id:d2p3_012
 	@en Cold, like someone just in from the rain. And it never rained down here.
 	@ja 冷たかった。雨の中から入ってきたばかりの人みたいに。ここに雨は降らないのに。
+	@zh 很凉。像刚淋过雨进来的人。可这里明明不会下雨。
+	@pt Estava frio. Como alguém que acabou de chegar da chuva. E aqui embaixo nunca chovia.
 	끝에서부터 빗었다. 빗살이 엉킨 데 걸릴 때마다 그의 어깨가 작게 움츠러들었다가 이내 풀렸다. #id:d2p3_013
 	@en I started from the ends. Whenever the teeth snagged on a tangle, his shoulders drew in a little, then eased.
 	@ja 毛先から梳かした。櫛の歯がもつれに引っかかるたび、彼の肩が小さくすくんでは、すぐにほどけた。
+	@zh 我从发梢开始梳。每当梳齿卡在打结处，他的肩膀就会微微一缩，随即又松开。
+	@pt Comecei pelas pontas. Sempre que os dentes prendiam num nó, os ombros dele se encolhiam de leve e logo relaxavam.
 	char_rete (blush): …마흔일곱. #id:d2p3_014
 	@en …Forty-seven.
 	@ja ……四十七。
+	@zh ……四十七。
+	@pt …Quarenta e sete.
 	“지금, 세는 거예요?” #id:d2p3_015
 	@en “Are you counting?”
 	@ja 「今、数えてるの？」
+	@zh “你现在，是在数吗？”
+	@pt “Você está contando?”
 	char_rete (blush): 들켜 버렸네요. 잊어버리기 싫어서요. #id:d2p3_016
 	@en Oh, you caught me. I don’t want to forget a single one.
 	@ja ばれてしまいましたね。忘れたくなくて。
+	@zh 被您发现了。因为我不想忘记。
+	@pt Ah, fui descoberto. Não quero esquecer nenhuma.
 	char_rete (smile): 숫자는 {mc_ad}께서 잊으셔도 남으니까요. #id:d2p3_067
 	@en Numbers stay, even when you forget, {mc_ad}.
 	@ja 数字は、{mc_ad}がお忘れになっても残りますから。
+	@zh 就算{mc_ad}忘了，数字也会留下来。
+	@pt Os números ficam, mesmo quando {mc_g:a senhora/o senhor/você} esquece, {mc_ad}.
 	그는 눈을 감은 채 웃었다. 등 뒤에서도 그걸 알 수 있었다. 어깨가 한 번, 숨을 내쉬듯 내려갔으니까. #id:d2p3_401
 	@en He smiled with his eyes closed. I could tell even from behind: his shoulders dropped once, like a breath let out.
 	@ja 彼は目を閉じたまま笑った。背中越しにもそれが分かった。肩が一度、息を吐くように下がったから。
+	@zh 他闭着眼睛笑了。就算在背后我也知道，因为他的肩膀像呼出一口气似的，沉了一下。
+	@pt Ele sorriu de olhos fechados. Dava para perceber mesmo por trás: os ombros baixaram uma vez, como um suspiro solto.
 	char_rete (blush): 열두 해 만이에요. 누가 제 머리를 만져 주는 건. …마지막도 {mc_ad}(이)셨어요. #id:d2p3_017
 	@en It’s been twelve years since anyone touched my hair. …The last time was you as well, {mc_ad}.
 	@ja 十二年ぶりなんです、誰かに髪を触ってもらうのは。……最後も、{mc_ad}でした。
+	@zh 十二年了。终于又有人碰我的头发。……上一次，也是{mc_ad}。
+	@pt Faz doze anos que ninguém toca no meu cabelo. …E a última vez também foram as suas mãos, {mc_ad}.
 	빗을 쥔 손이 멈췄다. 그런 기억은 없었다. #id:d2p3_018
 	@en The hand holding the comb stopped. I had no such memory.
 	@ja 櫛を持つ手が止まった。そんな記憶はなかった。
+	@zh 握着梳子的手停住了。我没有那样的记忆。
+	@pt A mão que segurava o pente parou. Eu não tinha nenhuma lembrança disso.
 	“…언제요?” #id:d2p3_068
 	@en “…When?”
 	@ja 「……いつ？」
+	@zh “……什么时候？”
+	@pt “…Quando?”
 	char_rete (sad): 비가 오던 날에요. 그다음은 아직 말씀드릴 수 없어요. #id:d2p3_069
 	@en On a day it rained. The rest I can’t tell you yet.
 	@ja 雨の降っていた日に。その先は、まだお話しできません。
+	@zh 下雨的那一天。再往后的，现在还不能告诉您。
+	@pt Num dia de chuva. O resto ainda não posso contar.
 	char_warden: 표본 심박 112. 상승 중입니다. #id:d2p3_019
 	@en Specimen heart rate 112. Rising.
 	@ja 標本の心拍、112。上昇中です。
+	@zh 标本心率112。正在上升。
+	@pt Frequência cardíaca do espécime: 112. Em elevação.
 	char_rete (smile): 멈추지 마세요. #id:d2p3_020
 	@en Please don’t stop.
 	@ja 止めないでください。
+	@zh 请不要停。
+	@pt Não pare, por favor.
 	char_rete (smile): …아니, 정정할게요. 저는 거짓말을 못 하니까. 오래오래, 멈추지 말아 주세요. #id:d2p3_021
 	@en …No, let me put that properly. I can’t lie, after all. Please don’t stop for a long, long time.
 	@ja ……いいえ、言い直しますね。僕は嘘がつけませんから。ずっとずっと、止めないでいてください。
+	@zh ……不，我更正一下。毕竟我不会说谎。请您久久地、久久地，不要停下。
+	@pt …Não, deixe-me corrigir. Afinal, eu não consigo mentir. Por favor, não pare por muito, muito tempo.
 	다시 빗질을 이었다. 엉킨 데가 하나씩 풀리면서, 풀린 머리칼이 형광등 빛을 받아 젖은 비단처럼 빛났다. #id:d2p3_071
 	@en I went on combing. One by one the tangles gave, and the freed hair caught the fluorescent light and shone like wet silk.
 	@ja また櫛を動かした。もつれがひとつずつほどけ、ほどけた髪が蛍光灯の光を受けて濡れた絹のように光った。
+	@zh 我继续梳下去。打结处一个个解开，散开的发丝映着日光灯，像湿润的丝绸般闪闪发亮。
+	@pt Continuei a pentear. Os nós foram cedendo um a um, e o cabelo solto, sob a luz fluorescente, brilhava como seda molhada.
 	빗살이 지날 때마다 그의 입술이 소리 없이 숫자를 셌다. #id:d2p3_072
 	@en Each time the teeth passed through, his lips counted without a sound.
 	@ja 櫛の歯が通るたび、彼の唇が声もなく数を数えた。
+	@zh 梳齿每划过一次，他的嘴唇就无声地数一个数。
+	@pt A cada passada do pente, os lábios dele contavam sem som.
 	char_rete (blush): 남은 4분 12초는 제 거예요. …백 번은 넘길 수 있겠네요. #id:d2p3_502
 	@en The four minutes and twelve seconds left are mine. …That's enough to pass a hundred.
 	@ja 残りの四分十二秒は、僕のものです。…百回は越えられますね。
+	@zh 剩下的4分12秒是我的。……足够超过一百下了。
+	@pt Os 4 minutos e 12 segundos que restam são meus. …Dá para passar de cem.
 	char_warden: 체류 종료 1분 전입니다. 담당 연구원님, 퇴실을 준비하십시오. #id:d2p3_073
 	@en One minute of your stay remaining. Researcher, please prepare to leave.
 	@ja 滞在終了、一分前です。担当研究員、退室の準備をしてください。
+	@zh 距停留结束还有1分钟。负责研究员，请准备离室。
+	@pt Falta 1 minuto para o fim da permanência. {mc_g:Pesquisadora/Pesquisador/Pesquisador}, prepare-se para sair.
 	char_rete (eerie): 방해하지 마, WARDEN. #id:d2p3_074
 	@en Don’t interrupt, WARDEN.
 	@ja 邪魔をするな、WARDEN。
+	@zh 别打扰，WARDEN。
+	@pt Não atrapalhe, WARDEN.
 	처음 듣는 반말이었다. 이 방의 바닥보다 차가운 목소리. #id:d2p3_075
 	@en The first time I had heard him drop the polite form. A voice colder than the floor of this room.
 	@ja 初めて聞くぞんざいな口調だった。この部屋の床よりも冷たい声。
+	@zh 第一次听他不用敬语说话。那声音比这房间的地板还冷。
+	@pt Era a primeira vez que eu o ouvia deixar de lado a cortesia. Uma voz mais fria que o chão desta sala.
 	char_warden: 알겠습니다. 남은 시간, 58초. #id:d2p3_076
 	@en Understood. Time remaining: fifty-eight seconds.
 	@ja 了解しました。残り時間、五十八秒。
+	@zh 明白。剩余时间：58秒。
+	@pt Entendido. Tempo restante: 58 segundos.
 	char_rete (smile): 아, 실례했습니다. {mc_ad}께 한 말은 아니에요. #id:d2p3_077
 	@en Ah, forgive me. That wasn’t meant for you, {mc_ad}.
 	@ja あ、失礼しました。{mc_ad}に言ったんじゃありませんよ。
+	@zh 啊，失礼了。那句话不是对{mc_ad}说的。
+	@pt Ah, perdão. Não era com {mc_g:a senhora/o senhor/você}, {mc_ad}.
 	백 번을 조금 넘겼을 무렵 빗을 거두려는데, 그의 손이 어깨 너머로 올라와 빗 끝을 붙잡았다. #id:d2p3_022
 	@en Just past a hundred, as I went to lift the comb away, his hand came up over his shoulder and caught the end of it.
 	@ja 百回を少し越えたころ櫛を引こうとすると、彼の手が肩越しに上がってきて、櫛の先をつかんだ。
+	@zh 刚过一百下，我正要把梳子收回，他的手从肩头伸过来，抓住了梳子的一端。
+	@pt Pouco depois de cem, quando fui afastar o pente, a mão dele subiu por cima do ombro e segurou a ponta.
 	엄지 아래, 내 것과 똑같은 자리의 흉터가 장갑 너머로 닿아 왔다. #id:d2p3_023
 	@en Below his thumb, a scar in exactly the same place as mine pressed against me through the glove.
 	@ja 親指の下、私とまったく同じ場所にある傷痕が、手袋越しに触れてきた。
+	@zh 拇指下方，与我同一处的那道伤疤，隔着手套贴了过来。
+	@pt Abaixo do polegar dele, uma cicatriz exatamente no mesmo lugar que a minha encostou em mim através da luva.
 	char_rete (blank): 백열셋. #id:d2p3_024
 	@en A hundred and thirteen.
 	@ja 百十三。
+	@zh 一百一十三。
+	@pt Cento e treze.
 	그가 손을 놓았다. 빗은 그의 손에 남았다. #id:d2p3_025
 	@en He let go. The comb stayed in his hand.
 	@ja 彼が手を離した。櫛は彼の手に残った。
+	@zh 他松开了手。梳子留在了他手里。
+	@pt Ele soltou. O pente ficou na mão dele.
 	do ScreenFX.closeup_end("char_rete", 0.5)
 - 빗만 건네준다 #id:d2p3_c02
 @en Just hand him the comb
 @ja 櫛だけ渡す
+@zh 只把梳子递给他
+@pt Só entregar o pente
 	set {d2.comb} = 0
 	빗을 건네자, 그는 의자에 앉은 채 두 손으로 받아 들었다. 서운한 기색은 없었다. #id:d2p3_026
 	@en When I held out the comb he took it in both hands, still seated on the stool. There was no hint of disappointment.
 	@ja 櫛を差し出すと、彼は椅子に座ったまま両手で受け取った。寂しそうな様子はなかった。
+	@zh 我递过梳子，他仍坐在椅子上，用双手接了过去。脸上没有半分失落。
+	@pt Quando estendi o pente, ele o recebeu com as duas mãos, ainda sentado no banco. Não havia nenhum sinal de decepção.
 	char_rete (smile): 그럼, 보고 있어 주세요. #id:d2p3_027
 	@en Then watch me, won’t you?
 	@ja じゃあ、見ていてくださいね。
+	@zh 那么，请您看着我吧。
+	@pt Então, fique me olhando, sim?
 	그는 의자를 돌려 앉아 머리를 빗기 시작했다. 자기 머리카락에는 눈길 한 번 주지 않고, 나만 보면서. #id:d2p3_028
 	@en He turned his stool round and began to comb his hair without a single glance at it, watching only me.
 	@ja 彼は椅子ごとこちらに向き直り、髪を梳かしはじめた。自分の髪には目もくれず、私だけを見ながら。
+	@zh 他转过椅子坐好，开始梳头。对自己的头发一眼也不看，只是看着我。
+	@pt Ele virou o banco e começou a pentear o cabelo sem lançar um único olhar para ele, olhando só para mim.
 	왼쪽부터 세 번 빗고 귀 뒤로 넘긴 다음 오른쪽을 두 번. 마지막으로 손가락으로 앞머리를 쓸어 넘겼다. #id:d2p3_029
 	@en Three strokes on the left, tucked behind the ear, then two on the right. Last, he swept his fringe back with his fingers.
 	@ja 左を三回梳いて耳にかけ、右を二回。最後に指で前髪をかき上げた。
+	@zh 先从左边梳三下，拢到耳后，再梳右边两下。最后用手指把刘海拨到后面。
+	@pt Três passadas do lado esquerdo, por trás da orelha, depois duas do direito. Por último, afastou a franja com os dedos.
 	그의 손이 멈췄을 때 알았다. 내 순서였다. 오늘 아침 707호 거울 앞에서, 아무도 보지 않는 줄 알고 내가 했던 그대로. #id:d2p3_030
 	@en When his hand stopped, I knew. It was my order: exactly what I had done this morning in front of the mirror in 707, thinking no one was watching.
 	@ja 彼の手が止まって、気づいた。私の順番だった。今朝、707号室の鏡の前で、誰も見ていないと思って私がしたとおりの。
+	@zh 他的手停下时，我明白了。那是我的顺序。是今早在707号房的镜子前，我以为没人看着时做的，一模一样。
+	@pt Quando a mão dele parou, eu soube. Era a minha ordem. Exatamente o que eu tinha feito esta manhã diante do espelho do 707, achando que ninguém estava vendo.
 	char_rete (smile): 틀렸어요? #id:d2p3_031
 	@en Did I get it wrong?
 	@ja 間違ってましたか？
+	@zh 我弄错了吗？
+	@pt Errei?
 	대답하지 않았지만, 그는 대답을 기다리지도 않았다. #id:d2p3_078
 	@en I didn’t answer, and he didn’t wait for me to.
 	@ja 答えなかったが、彼は答えを待ってもいなかった。
+	@zh 我没有回答，而他也没有等我回答。
+	@pt Não respondi, e ele também não esperou resposta.
 	char_rete (smile): 아니죠. 오늘 아침 여섯 시 사십 분에, {mc_ad}께서는 왼쪽부터 빗으셨어요. #id:d2p3_032
 	@en No, I didn’t. At six forty this morning, you started on the left, {mc_ad}.
 	@ja 合ってますよね。今朝の六時四十分、{mc_ad}は左から梳かされました。
+	@zh 没错吧。今天早上六点四十分，{mc_ad}是从左边开始梳的。
+	@pt Não errei. Hoje às seis e quarenta, {mc_g:a senhora/o senhor/você} começou pelo lado esquerdo, {mc_ad}.
 	set {suspicion} += 1
 	관찰 기록에는 ‘표본, 담당 연구원의 몸단장 순서를 재현’이라고만 적었다. #id:d2p3_033
 	@en In the observation record I wrote only: specimen reproduced the assigned researcher’s grooming routine.
 	@ja 観察記録には「標本、担当研究員の身支度の手順を再現」とだけ書いた。
+	@zh 我在观察记录上只写了一句：“标本重现了负责研究员的梳妆顺序。”
+	@pt No registro de observação, escrevi apenas: ‘Espécime reproduziu a rotina de arrumação do pesquisador responsável.’
 	char_rete (smile): 내일은 오른쪽부터 빗어 보셔도 돼요. 그래도 저는 알 거예요. #id:d2p3_079
 	@en You can start on the right tomorrow, if you like. I’ll still know.
 	@ja 明日は右から梳かしてみてもいいですよ。それでも、僕にはわかりますけど。
+	@zh 明天您从右边开始梳也没关系。我还是会知道的。
+	@pt Amanhã pode começar pelo lado direito, se quiser. Eu vou saber do mesmo jeito.
 그가 빗을 테이블 위에 내려놓고, 내 쪽으로 천천히 밀어 보냈다. #id:d2p3_034
 @en He laid the comb on the table and slid it slowly across to me.
 @ja 彼は櫛をテーブルに置き、私のほうへゆっくり滑らせた。
+@zh 他把梳子放到桌上，慢慢朝我这边推了过来。
+@pt Ele pousou o pente sobre a mesa e o empurrou devagar até mim.
 빗살 사이에 머리카락 한 올이 세 바퀴, 가지런히 감겨 있었다. 하얗지도 분홍빛도 아닌 머리카락이었다. #id:d2p3_035
 @en A single hair was wound neatly three times round the teeth. It was neither white nor pink.
 @ja 櫛の歯のあいだに、髪が一本、きちんと三巻きされていた。白くも桃色でもない髪だった。
+@zh 梳齿间整整齐齐地缠着一根头发，绕了三圈。既不是白色，也不是粉色。
+@pt Entre os dentes do pente, um único fio estava enrolado três vezes, com capricho. Não era branco nem cor-de-rosa.
 내 머리카락이었다. #id:d2p3_036
 @en It was mine.
 @ja 私の髪だった。
+@zh 是我的头发。
+@pt Era meu.
 char_rete (smile): 어제 식판 위에 떨어져 있었어요. #id:d2p3_037
 @en It was lying on the tray yesterday.
 @ja 昨日、トレーの上に落ちていたんです。
+@zh 昨天它掉在餐盘上了。
+@pt Estava caído na bandeja ontem.
 char_rete (blush): 하룻밤만 빌렸어요. 돌려드릴게요. #id:d2p3_038
 @en I only borrowed it for one night. Here, it’s yours.
 @ja 一晩だけお借りしました。お返ししますね。
+@zh 我只借了一个晚上。还给您。
+@pt Só peguei emprestado por uma noite. Estou devolvendo.
 하룻밤. 내가 서랍을 잠그고 누웠던 바로 그 밤이었다. #id:d2p3_039
 @en One night. The very night I had locked the drawer and lain down.
 @ja 一晩。私が引き出しに鍵をかけて横になった、あの夜だ。
+@zh 一个晚上。正是我锁好抽屉躺下的那一晚。
+@pt Uma noite. Justamente a noite em que eu tranquei a gaveta e fui me deitar.
 char_rete (smile): 볼펜도 아직 안 돌려드렸는데, 이것까지 갖고 있으면 욕심이잖아요. #id:d2p3_040
 @en I still haven’t given the pen back. Keeping this as well would be greedy, wouldn’t it?
 @ja ボールペンもまだお返ししていないのに、これまで持っていたら欲張りでしょう？
+@zh 圆珠笔都还没还给您，再留着这个，就太贪心了。
+@pt Ainda nem devolvi a caneta. Ficar com isto também seria ganância, não seria?
 char_rete (eerie): 하지만 {mc_ad}께서 가지라고 하시면, 그건 욕심이 아니게 되겠죠. #id:d2p3_041
 @en But if you told me to keep it, {mc_ad}, then it wouldn’t be greed any more.
 @ja でも、{mc_ad}が持っていていいとおっしゃるなら、それはもう欲じゃなくなりますね。
+@zh 不过，如果{mc_ad}让我留着，那就不算贪心了吧。
+@pt Mas, se {mc_g:a senhora/o senhor/você} mandasse eu ficar com ele, {mc_ad}, aí já não seria ganância.
 그의 손가락이 빗에 감긴 한 올을 가리켰다. #id:d2p3_080
 @en His finger pointed to the strand wound round the comb.
 @ja 彼の指が、櫛に巻きついた一本を指した。
+@zh 他的手指指向缠在梳子上的那根头发。
+@pt O dedo dele apontou para o fio enrolado no pente.
 - 머리카락을 빗에서 풀어, 버린다 #id:d2p3_c03
 @en Unwind the hair from the comb and throw it away
 @ja 髪を櫛からほどいて、捨てる
+@zh 把头发从梳子上解下来，扔掉
+@pt Desenrolar o fio do pente e jogá-lo fora
 	머리카락을 풀어 테이블 옆 폐기함에 넣자, 뚜껑 닫히는 소리가 격리실에 짧게 울렸다. #id:d2p3_042
 	@en I unwound the hair and dropped it into the disposal bin beside the table. The lid clicked shut, a short sound in the cell.
 	@ja 髪をほどいてテーブル脇の廃棄箱に入れると、蓋の閉まる音が隔離室に短く響いた。
+	@zh 我解下头发，扔进桌边的废弃箱。盖子合上的声音在隔离室里短促地一响。
+	@pt Desenrolei o fio e o joguei na lixeira de descarte ao lado da mesa. O clique da tampa ecoou breve pela cela.
 	char_rete (blank): …네. #id:d2p3_043
 	@en …All right.
 	@ja ……はい。
+	@zh ……好。
+	@pt …Está bem.
 	그는 6호의 빈 수조를 보던 얼굴로 폐기함을 오래 바라보았다. #id:d2p3_044
 	@en He gazed at the bin for a long time, with the face he had worn looking at No. 6’s empty tank.
 	@ja 彼は六号の空の水槽を見ていたときの顔で、廃棄箱を長いあいだ見つめていた。
+	@zh 他用望着六号那空水槽时的表情，久久地凝视着废弃箱。
+	@pt Ele ficou olhando a lixeira por muito tempo, com o mesmo rosto com que olhara o tanque vazio do Nº 6.
 - 빗째로 그의 손에 쥐여 준다 #id:d2p3_c04
 @en Put it back in his hand, comb and all
 @ja 櫛ごと彼の手に握らせる
+@zh 连同梳子一起塞回他手里
+@pt Pôr o pente, com fio e tudo, de volta na mão dele
 	set {affection_rete} += 1
 	머리카락이 감긴 그대로 빗을 그의 손에 쥐여 주었다. 손끝이 닿았다. 그는 숨을 멈췄다. #id:d2p3_045
 	@en I put the comb back in his hand with the hair still wound round it. Our fingertips touched. He stopped breathing.
 	@ja 髪が巻きついたまま、櫛を彼の手に握らせた。指先が触れた。彼は息を止めた。
+	@zh 我把缠着头发的梳子原样塞回他手里。指尖碰到了一起。他屏住了呼吸。
+	@pt Pus o pente de volta na mão dele, com o fio ainda enrolado. As pontas dos nossos dedos se tocaram. Ele prendeu a respiração.
 	char_rete (blush): …고마워요. 이번엔 빌린 게 아니네요. #id:d2p3_046
 	@en …Thank you. This time it isn’t borrowed.
 	@ja ……ありがとうございます。今度は、借りたものじゃないんですね。
+	@zh ……谢谢。这次不是借的了呢。
+	@pt …Obrigado. Desta vez, não é emprestado.
 	그는 빗에서 머리카락을 풀어 구속복 소매 안쪽, 손목 맥박이 뛰는 자리에 넣었다. #id:d2p3_047
 	@en He unwound the hair and tucked it inside the sleeve of his restraint jacket, against the place where his pulse beat.
 	@ja 彼は櫛から髪をほどき、拘束衣の袖の内側、手首の脈打つところへしまった。
+	@zh 他把头发从梳子上解下，放进拘束衣的袖口内侧，贴着手腕脉搏跳动的地方。
+	@pt Ele desenrolou o fio do pente e o guardou dentro da manga da camisa de força, no lugar onde o pulso batia.
 	char_warden: 기록합니다. 담당 연구원이 표본에게 물품을 제공. 위생 용품 1점. #id:d2p3_048
 	@en Logging. Assigned researcher provided an item to the specimen. Hygiene supplies, one item.
 	@ja 記録します。担当研究員が標本に物品を提供。衛生用品一点。
+	@zh 记录。负责研究员向标本提供物品。卫生用品1件。
+	@pt Registrando. {mc_g:Pesquisadora responsável forneceu/Pesquisador responsável forneceu/Pesquisador responsável forneceu} um item ao espécime. Artigo de higiene, 1 unidade.
 	기록에는 빗 하나만 남았다. 머리카락에 대한 항목은 어디에도 없었다. #id:d2p3_049
 	@en The log recorded a comb and nothing else. There was no entry for the hair.
 	@ja 記録に残ったのは櫛ひとつだけだった。髪についての項目は、どこにもなかった。
+	@zh 记录上只留下了一把梳子。关于头发，一个字也没有。
+	@pt O registro mencionava apenas um pente. Não havia nenhuma entrada sobre o fio de cabelo.
 	나는 관찰 기록에 ‘표본, 위생 용품에 강한 관심’이라고 적고, 그 아래 한 줄을 더 썼다가 지웠다. #id:d2p3_081
 	@en In the observation record I wrote ‘specimen shows strong interest in hygiene supplies’, added one more line beneath it, then deleted it.
 	@ja 観察記録に「標本、衛生用品に強い関心」と書き、その下にもう一行書いて、消した。
+	@zh 我在观察记录上写下“标本对卫生用品表现出强烈兴趣”，又在下面多写了一行，然后删掉了。
+	@pt No registro de observação, escrevi ‘espécime demonstra forte interesse por artigos de higiene’, acrescentei mais uma linha embaixo e depois a apaguei.
 char_warden: 위생 항목 완료. 체류 시간 14분 51초. 다음 일정은 질문 세션입니다. #id:d2p3_050
 @en Hygiene item complete. Time in the cell: fourteen minutes, fifty-one seconds. Next on the schedule: question session.
 @ja 衛生項目、完了。滞在時間、十四分五十一秒。次の日程は質問セッションです。
+@zh 卫生项目完成。停留时间14分51秒。下一项日程为提问时段。
+@pt Item de higiene concluído. Tempo de permanência: 14 minutos e 51 segundos. Próximo item da agenda: sessão de perguntas.
 char_rete (smile): 다음 위생 일정은 사흘 뒤예요. 그때까지 이 머리, 흐트러뜨리지 않을게요. #id:d2p3_082
 @en The next hygiene slot is in three days. Until then, I won't let a single hair get out of place.
 @ja 次の衛生の日程は三日後です。それまで、この髪は乱さないでおきますね。
+@zh 下次卫生日程在三天后。在那之前，这头发我一根都不会弄乱。
+@pt A próxima higiene é daqui a três dias. Até lá, não vou deixar nem um fio deste cabelo sair do lugar.
 char_rete (smile): 잘 때도 앉아서 잘게요. #id:d2p3_083
 @en I’ll even sleep sitting up.
 @ja 寝るときも、座って寝ます。
+@zh 睡觉的时候我也坐着睡。
+@pt Vou dormir até sentado.
 농담처럼 들렸다. 그런데 그 미소에는 장난기가 조금도 없었다. #id:d2p3_084
 @en It sounded like a joke. But there wasn’t a trace of mischief in that smile.
 @ja 冗談のように聞こえた。けれどその微笑みには、いたずらっぽさがかけらもなかった。
+@zh 听起来像玩笑。可那笑容里，没有一丝戏谑。
+@pt Soou como brincadeira. Mas não havia nem um pingo de travessura naquele sorriso.
 복도로 나와 돌아보니, 그는 벌써 유리에서 손가락 한 마디쯤 떨어진 자리에 서 있었다. 어제와 같은 틈, 그가 스스로 그어 둔 선이었다. #id:d2p3_051
 @en When I stepped out into the corridor and looked back, he was already standing a finger’s width from the glass. The same gap as yesterday: the line he had drawn for himself.
 @ja 廊下に出て振り返ると、彼はもうガラスから指一本分ほど離れた場所に立っていた。昨日と同じ隙間、彼が自分で引いた線だった。
+@zh 走到走廊回头一看，他已经站在离玻璃约一指节远的地方。和昨天一样的间隙，那是他自己划下的线。
+@pt Quando saí no corredor e olhei para trás, ele já estava de pé a um dedo do vidro. A mesma fresta de ontem: a linha que ele próprio havia traçado.
 빗어 넘긴 머리카락 끝의 분홍빛이 형광등 아래에서 유난히 선명했다. #id:d2p3_052
 @en Under the fluorescent lights, the pink at the ends of his combed hair stood out sharply.
 @ja 梳かしつけた髪の毛先の桃色が、蛍光灯の下でいやに鮮やかだった。
+@zh 梳顺的发梢上那抹粉色，在日光灯下格外鲜明。
+@pt Sob a luz fluorescente, o rosa nas pontas do cabelo penteado se destacava com nitidez.

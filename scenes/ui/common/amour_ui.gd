@@ -20,7 +20,7 @@ const PAPER := Color(0.90, 0.88, 0.82)         ## the rare paper thing (his note
 const PAPER_DARK := Color(0.80, 0.77, 0.69)
 const INK := Color(0.10, 0.11, 0.12)
 
-const LANGS := [["ko", "한국어", "KOREAN"], ["en", "English", "ENGLISH"], ["ja", "日本語", "JAPANESE"]]
+const LANGS := [["ko", "한국어", "KOREAN"], ["en", "English", "ENGLISH"], ["ja", "日本語", "JAPANESE"], ["zh", "简体中文", "CHINESE"], ["pt", "Português", "PORTUGUESE"]]
 
 
 static func locale() -> Node:

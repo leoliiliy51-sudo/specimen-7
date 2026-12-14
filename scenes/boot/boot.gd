@@ -3,7 +3,7 @@ extends Node
 ## tests and previews, jumps straight into a timeline.
 ##
 ## Command-line options (after `--`):
-##   --locale=ko|en|ja   force a language (not saved)
+##   --locale=ko|en|ja|zh|pt   force a language (not saved)
 ##   --timeline=NAME     start a timeline directly, skipping the title (default: day1)
 ##   --label=NAME        start at a label inside the timeline (skips the title)
 ##   --autoplay          auto-advance text and pick the first choice (CI smoke test)
@@ -13,7 +13,7 @@ extends Node
 ##
 ## Locale priority: --locale > saved Settings locale > OS language.
 
-const SUPPORTED_LOCALES := ["ko", "en", "ja"]
+const SUPPORTED_LOCALES := ["ko", "en", "ja", "zh", "pt"]
 const DEFAULT_TIMELINE := "day1"
 const TITLE_SCENE := "res://scenes/title/title_screen.tscn"
 

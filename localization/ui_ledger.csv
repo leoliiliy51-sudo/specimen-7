@@ -1,29 +1,29 @@
-keys,ko,en,ja
-ui/ledger/_owner,관찰 기록부·관찰 기록,Register & log,観察記録簿・観察記録
-ui/ledger/title,관찰 기록부,Observation Register,観察記録簿
-ui/ledger/tab_save,기록 · 저장,Record · Save,記録・セーブ
-ui/ledger/tab_load,열람 · 불러오기,Review · Load,閲覧・ロード
-ui/ledger/vacant,빈 칸,Blank,空欄
-ui/ledger/vacant_hint,빈 칸 — 여기에 기록,Blank — record here,空欄 — ここに記録
-ui/ledger/stamp,기록됨,RECORDED,記録済
-ui/ledger/confirm_overwrite,%s에 적힌 기록을 지금의 관찰로 덮어쓸까요?,Overwrite the record in %s with today's observation?,%sの記録を今の観察で上書きしますか？
-ui/ledger/confirm_load,이 기록의 날로 돌아갈까요? 저장하지 않은 진행은 사라집니다.,Return to the day in this record? Unsaved progress will be lost.,この記録の日に戻りますか？セーブしていない進行は失われます。
-ui/ledger/confirm_delete,%s의 기록을 지울까요? 되돌릴 수 없습니다.,Erase the record in %s? This cannot be undone.,%sの記録を消しますか？元には戻せません。
-ui/ledger/yes,예,Yes,はい
-ui/ledger/no,아니요,No,いいえ
-ui/ledger/hint,← → 페이지   ·   Enter 선택   ·   Del 지우기   ·   Esc 닫기,← → turn pages   ·   Enter select   ·   Del erase   ·   Esc close,← → ページ　·　Enter 決定　·　Del 削除　·　Esc 閉じる
-ui/ledger/chapter/day1,첫째 날,Day One,一日目
-ui/ledger/wonderland,지하 관찰실,Basement Ward,地下観察室
-ui/ledger/reality,애쉬포드 연구소,Ashford Institute,アシュフォード研究所
-ui/ledger/log_title,관찰 기록,Observation Log,観察記録
-ui/ledger/log_empty,아직 적힌 기록이 없습니다.,Nothing has been logged yet.,まだ何も記されていません。
-ui/ledger/log_chose,선택,Chose,選択
-ui/ledger/log_hint,휠 · 드래그로 넘기기   ·   끝에서 한 번 더 내리면 닫기   ·   Esc 닫기,Wheel or drag to scroll   ·   scroll past the end to close   ·   Esc close,ホイール・ドラッグでスクロール　·　最後でもう一度下へで閉じる　·　Esc 閉じる
-ui/ledger/before_midnight,일과 중,During hours,勤務中
-ui/ledger/auto_note,자동 기록은 장이 바뀌거나 중요한 순간마다 저절로 남습니다. 퀵 기록은 퀵 저장으로 남깁니다.,Auto records are written by themselves at chapter breaks and key moments. Quick records come from Quick Save.,オート記録は章の切り替わりや大事な場面で自動的に残ります。クイック記録はクイックセーブで残ります。
-ui/ledger/chapter/day2,둘째 날,Day Two,二日目
-ui/ledger/chapter/day3,셋째 날,Day Three,三日目
-ui/ledger/chapter/day4,넷째 날,Day Four,四日目
-ui/ledger/chapter/day5,다섯째 날,Day Five,五日目
-ui/ledger/chapter/day6,여섯째 날,Day Six,六日目
-ui/ledger/chapter/day7,마지막 날,The Last Day,最後の日
+keys,ko,en,ja,zh,pt
+ui/ledger/_owner,관찰 기록부·관찰 기록,Register & log,観察記録簿・観察記録,观察记录簿·观察记录,Registro e log
+ui/ledger/title,관찰 기록부,Observation Register,観察記録簿,观察记录簿,Livro de registros
+ui/ledger/tab_save,기록 · 저장,Record · Save,記録・セーブ,记录·保存,Salvar
+ui/ledger/tab_load,열람 · 불러오기,Review · Load,閲覧・ロード,查阅·读取,Carregar
+ui/ledger/vacant,빈 칸,Blank,空欄,空栏,Vazio
+ui/ledger/vacant_hint,빈 칸 — 여기에 기록,Blank — record here,空欄 — ここに記録,空栏 — 在此记录,Vazio — anote aqui
+ui/ledger/stamp,기록됨,RECORDED,記録済,已记录,ANOTADO
+ui/ledger/confirm_overwrite,%s에 적힌 기록을 지금의 관찰로 덮어쓸까요?,Overwrite the record in %s with today's observation?,%sの記録を今の観察で上書きしますか？,要用此刻的观察覆盖%s的记录吗？,Sobrescrever %s com a observação de hoje?
+ui/ledger/confirm_load,이 기록의 날로 돌아갈까요? 저장하지 않은 진행은 사라집니다.,Return to the day in this record? Unsaved progress will be lost.,この記録の日に戻りますか？セーブしていない進行は失われます。,要回到这份记录的那天吗？未保存的进度将会丢失。,Voltar ao dia deste registro? O que não foi salvo se perderá.
+ui/ledger/confirm_delete,%s의 기록을 지울까요? 되돌릴 수 없습니다.,Erase the record in %s? This cannot be undone.,%sの記録を消しますか？元には戻せません。,要删除%s的记录吗？此操作无法撤销。,Apagar o registro de %s? Não dá para desfazer.
+ui/ledger/yes,예,Yes,はい,是,Sim
+ui/ledger/no,아니요,No,いいえ,否,Não
+ui/ledger/hint,← → 페이지   ·   Enter 선택   ·   Del 지우기   ·   Esc 닫기,← → turn pages   ·   Enter select   ·   Del erase   ·   Esc close,← → ページ　·　Enter 決定　·　Del 削除　·　Esc 閉じる,← → 翻页　·　Enter 确定　·　Del 删除　·　Esc 关闭,← → página   ·   Enter escolher   ·   Del apagar   ·   Esc fechar
+ui/ledger/chapter/day1,첫째 날,Day One,一日目,第一天,Dia 1
+ui/ledger/wonderland,지하 관찰실,Basement Ward,地下観察室,地下观察室,Subsolo
+ui/ledger/reality,애쉬포드 연구소,Ashford Institute,アシュフォード研究所,阿什福德研究所,Instituto Ashford
+ui/ledger/log_title,관찰 기록,Observation Log,観察記録,观察记录,Histórico
+ui/ledger/log_empty,아직 적힌 기록이 없습니다.,Nothing has been logged yet.,まだ何も記されていません。,尚无任何记录。,Nada registrado ainda.
+ui/ledger/log_chose,선택,Chose,選択,选择,Opção
+ui/ledger/log_hint,휠 · 드래그로 넘기기   ·   끝에서 한 번 더 내리면 닫기   ·   Esc 닫기,Wheel or drag to scroll   ·   scroll past the end to close   ·   Esc close,ホイール・ドラッグでスクロール　·　最後でもう一度下へで閉じる　·　Esc 閉じる,滚轮·拖动翻阅　·　到底后再向下滚即关闭　·　Esc 关闭,Roda ou arraste   ·   role além do fim para fechar   ·   Esc fechar
+ui/ledger/before_midnight,일과 중,During hours,勤務中,工作中,Expediente
+ui/ledger/auto_note,자동 기록은 장이 바뀌거나 중요한 순간마다 저절로 남습니다. 퀵 기록은 퀵 저장으로 남깁니다.,Auto records are written by themselves at chapter breaks and key moments. Quick records come from Quick Save.,オート記録は章の切り替わりや大事な場面で自動的に残ります。クイック記録はクイックセーブで残ります。,自动记录会在章节切换或关键时刻自动保存。快速记录则通过快速保存留下。,Registros automáticos surgem sozinhos a cada capítulo e momento-chave. Os rápidos vêm do Salvar rápido.
+ui/ledger/chapter/day2,둘째 날,Day Two,二日目,第二天,Dia 2
+ui/ledger/chapter/day3,셋째 날,Day Three,三日目,第三天,Dia 3
+ui/ledger/chapter/day4,넷째 날,Day Four,四日目,第四天,Dia 4
+ui/ledger/chapter/day5,다섯째 날,Day Five,五日目,第五天,Dia 5
+ui/ledger/chapter/day6,여섯째 날,Day Six,六日目,第六天,Dia 6
+ui/ledger/chapter/day7,마지막 날,The Last Day,最後の日,最后一天,O último dia

@@ -13,71 +13,111 @@ do Sound.bgm("machine", 0.8)
 char_warden: 신규 담당 연구원을 등록합니다. 기록에 사용할 지칭을 선택해 주십시오. #id:d1p0_001
 @en Registering new researcher. Please select how the records should refer to you.
 @ja 新規担当研究員を登録します。記録で用いる呼称を選択してください。
+@zh 登记新任负责研究员。请选择记录中对您的称谓。
+@pt Cadastrando novo pesquisador responsável. Selecione como os registros devem se referir a você.
 - 그녀 #id:d1p0_c01
 @en she
 @ja 彼女
+@zh 她
+@pt ela
 	set {mc_gender} = 0
 - 그 #id:d1p0_c02
 @en he
 @ja 彼
+@zh 他
+@pt ele
 	set {mc_gender} = 1
 - 그것 #id:d1p0_c03
 @en it
 @ja それ
+@zh 它
+@pt isso
 	set {mc_gender} = 2
 char_warden: 등록했습니다. 지금부터 {mc_she}의 모든 것이 기록됩니다. #id:d1p0_002
 @en Registered. From now on, everything about {mc_her} will be recorded.
 @ja 登録しました。これより{mc_she}のすべてが記録されます。
+@zh 登记完毕。从此刻起，{mc_she}的一切都将被记录。
+@pt Cadastro concluído. A partir de agora, tudo sobre {mc_she} será registrado.
 do Stage.nvl(true)
 do Sound.bgm("rete", 2.5)
 [wait time="0.6"]
 사각, 사각. #id:d1n001
 @en Scritch, scritch.
 @ja カリ、カリ。
+@zh 沙沙，沙沙。
+@pt Risc, risc.
 어둠 속에서 연필이 종이를 긁는다. 한 글자도 틀리면 안 된다는 듯 느릿느릿. #id:d1n002
 @en In the dark, a pencil scrapes across paper, slow and careful, as though not a single letter may go wrong.
 @ja 暗闇の中で、鉛筆が紙を引っかいている。一文字も間違えてはいけないとでもいうように、のろのろと。
+@zh 黑暗中，铅笔刮过纸面。缓慢而谨慎，仿佛一个字也不容写错。
+@pt No escuro, um lápis arranha o papel. Devagar, com cuidado, como se nem uma letra pudesse sair errada.
 do ScreenFX.glitch(0.7, 0.6)
 [i]2XXX년 10월 3일. 맑음.[/i] #id:d1n003
 @en [i]October 3rd, 2XXX. Clear.[/i]
 @ja [i]2XXX年10月3日。晴れ。[/i]
+@zh [i]2XXX年10月3日。晴。[/i]
+@pt [i]3 de outubro de 2XXX. Céu limpo.[/i]
 [i]창문은 없지만 오늘이 맑다는 건 안다. 위층 발소리가 가볍다.[/i] #id:d1p1_001
 @en [i]There is no window here, but I know it is clear today. The footsteps upstairs are light.[/i]
 @ja [i]窓はないけれど、今日が晴れなのはわかる。上の階の足音が軽いから。[/i]
+@zh [i]这里没有窗，但我知道今天是晴天。楼上的脚步声很轻快。[/i]
+@pt [i]Não há janela aqui, mas sei que o dia está limpo. Os passos lá em cima estão leves.[/i]
 [i]4,383일째.[/i] #id:d1p1_002
 @en [i]Day 4,383.[/i]
 @ja [i]4,383日目。[/i]
+@zh [i]第4383天。[/i]
+@pt [i]Dia 4.383.[/i]
 [i]새벽에 머리를 빗고 손톱을 깎았다. 유리도 닦았다. 안쪽에서 손이 닿는 데까지만.[/i] #id:d1p1_003
 @en [i]At dawn I combed my hair and cut my nails. I wiped the glass too, as far as my hand can reach from this side.[/i]
 @ja [i]明け方に髪をとかして、爪を切った。ガラスも拭いた。内側から手の届くところまで。[/i]
+@zh [i]凌晨梳了头，剪了指甲。也擦了玻璃——只擦到从里侧伸手够得着的地方。[/i]
+@pt [i]De madrugada, penteei o cabelo e cortei as unhas. Limpei o vidro também, até onde a mão alcança deste lado.[/i]
 [i]첫마디는 정해 두었다. 나는 거짓말을 못 하니까, 말을 잘 골라야 한다.[/i] #id:d1p1_004
 @en [i]I have decided what I will say first. I cannot lie, so I have to choose my words well.[/i]
 @ja [i]最初のひと言は決めてある。僕は嘘がつけないから、言葉はよく選ばないといけない。[/i]
+@zh [i]第一句话已经想好了。我不会说谎，所以必须好好斟酌字句。[/i]
+@pt [i]Já decidi qual será minha primeira frase. Não sei mentir, então preciso escolher bem as palavras.[/i]
 do Stage.nvl_page()
 [i]{mc_she}(은)는 나를 기억하지 못할 것이다. 그래도 괜찮다. 내가 기억하고 있으니까.[/i] #id:d1p1_005
 @en [i]{mc_She} will not remember me. That is all right. I remember for both of us.[/i]
 @ja [i]{mc_she}は僕を覚えていないだろう。それでもいい。僕が覚えているから。[/i]
+@zh [i]{mc_she}不会记得我。不过没关系。因为我记得。[/i]
+@pt [i]{mc_She} não vai se lembrar de mim. Tudo bem. Eu me lembro por nós dois.[/i]
 [i]{mc_she}(이)가 들어올 문을 떠올려 본다. 전실의 안쪽 문. 그 문이 열리면, 한 걸음 안.[/i] #id:d1p1_032
 @en [i]I picture the door {mc_she} will come through. The inner door of the anteroom. When it opens, one step inside.[/i]
 @ja [i]{mc_she}が入ってくる扉を思い浮かべる。前室の内側の扉。それが開いたら、一歩だけ内側。[/i]
+@zh [i]我想象着{mc_she}将要走进来的那扇门。前室的内门。门一开，往里迈一步。[/i]
+@pt [i]Imagino a porta por onde {mc_she} vai entrar. A porta interna da antessala. Quando ela se abrir, um passo para dentro.[/i]
 [i]다들 거기서 멈춘다. 그보다 가까이 온 사람은 아직 없다.[/i] #id:d1p1_033
 @en [i]They all stop there. No one has come closer yet.[/i]
 @ja [i]みんなそこで止まる。それより近くに来た人は、まだいない。[/i]
+@zh [i]所有人都停在那里。至今还没有人走得更近。[/i]
+@pt [i]Todos param ali. Ninguém chegou mais perto ainda.[/i]
 [i]그러니 나는 문을 향해 앉아 있을 것이다. 문이 열렸을 때 {mc_she}(이)가 맨 처음 보는 게 나일 수 있도록.[/i] #id:d1p1_034
 @en [i]So I will sit facing the door. So that when it opens, the first thing {mc_she} sees is me.[/i]
 @ja [i]だから私は扉のほうを向いて座っていよう。扉が開いたとき、{mc_she}が最初に見るのが私であるように。[/i]
+@zh [i]所以我会面朝着门坐好。好让门打开时，{mc_she}第一眼看见的就是我。[/i]
+@pt [i]Então vou ficar sentado de frente para a porta. Para que, quando ela se abrir, a primeira coisa que {mc_she} veja seja eu.[/i]
 [i]{mc_she}(은)는 아침을 거르는 버릇이 있다. 오늘만큼은 뭐라도 먹고 왔으면 좋겠는데.[/i] #id:d1p1_035
 @en [i]{mc_She} has a habit of skipping breakfast. Today of all days, I hope {mc_she} eats something.[/i]
 @ja [i]{mc_she}には朝ごはんを抜く癖がある。今日くらいは、何か食べてきてくれるといいのだけれど。[/i]
+@zh [i]{mc_she}习惯不吃早饭。唯独今天，真希望能吃点什么再来。[/i]
+@pt [i]{mc_She} tem o hábito de pular o café da manhã. Logo hoje, eu queria que {mc_she} comesse alguma coisa.[/i]
 [i]그리고 만약 {mc_she}(이)가 묻는다면,[/i] #id:d1p1_036
 @en [i]And if {mc_she} asks,[/i]
 @ja [i]そしてもし{mc_she}が尋ねたら、[/i]
+@zh [i]然后，假如{mc_she}问起的话——[/i]
+@pt [i]E se {mc_she} perguntar,[/i]
 사각, 사각. 그러다 연필이 멎는다. 다음 말을 오래 고르는 모양이다. #id:d1p1_006
 @en Scritch, scritch. Then the pencil stops. It seems to be taking a long time over the next words.
 @ja カリ、カリ。そこで鉛筆が止まる。次の言葉を、長いこと選んでいるらしい。
+@zh 沙沙，沙沙。随后铅笔停住了。似乎在久久斟酌下一句话。
+@pt Risc, risc. Então o lápis para. Parece demorar muito para escolher as próximas palavras.
 [i]오늘, {mc_she}(이)가 온다.[/i] #id:d1n004
 @en [i]Today, {mc_she} comes.[/i]
 @ja [i]今日、{mc_she}が来る。[/i]
+@zh [i]今天，{mc_she}要来了。[/i]
+@pt [i]Hoje, {mc_she} vem.[/i]
 do ScreenFX.glitch(0.5, 0.4)
 do Stage.nvl_page()
 [background arg="res://assets/bg/bg_harbor_night.webp" fade="1.6" wait="true"]
@@ -85,112 +125,178 @@ do Sound.bgm("seth")
 석 달 전, 안개 자욱한 항구 도시 애쉬포드에 떠돌이 공연단이 들어왔다. #id:d1n005
 @en Three months ago, a travelling troupe rolled into Ashford, a harbour town forever wrapped in fog.
 @ja 三か月前、霧深い港町アッシュフォードに、流れの一座がやって来た。
+@zh 三个月前，一个流浪剧团来到了雾气弥漫的港口城市——阿什福德。
+@pt Três meses atrás, uma trupe itinerante chegou a Ashford, uma cidade portuária sempre envolta em névoa.
 유리병을 잔뜩 실은 낡은 트레일러와 보랏빛 천막, 그리고 무엇이든 낫게 한다는 “기적의 비약”. 처방전도 인증 마크도 없는 그 약을 사람들은 앞다투어 사 갔다. #id:d1n006
 @en A battered trailer packed with glass bottles, a violet tent, and a “Miracle Elixir” said to cure anything at all. It had no prescription and no certification mark, and people still fought each other to buy it.
 @ja ガラス瓶をどっさり積んだ古いトレーラーと、紫色の天幕。それに、何でも治すという「奇跡の霊薬」。処方箋も認証マークもないその薬を、人々は先を争って買っていった。
+@zh 满载玻璃瓶的破旧拖车，紫色的帐篷，还有号称包治百病的“奇迹灵药”。那药既无处方也无认证标志，人们却争先恐后地抢购。
+@pt Um trailer velho abarrotado de frascos, uma tenda violeta e um “Elixir Milagroso” que curava qualquer coisa. Sem receita, sem selo de nada, e mesmo assim o povo brigava para comprar.
 do Stage.nvl_page()
 그때부터 밤마다 항구 쪽에서 오르골 소리가 흘러왔다. 단조로운 여섯 음이 끝도 없이 되풀이됐다. #id:d1p1_008
 @en From then on, every night, the sound of a music box drifted up from the harbour. Six plain notes, over and over, without end.
 @ja それから毎晩、港のほうからオルゴールの音が流れてくるようになった。単調な六つの音が、果てしなく繰り返された。
+@zh 从那以后，每到夜里，港口那边就会飘来八音盒的声音。单调的六个音，无休无止地反复。
+@pt Desde então, toda noite, o som de uma caixa de música subia do porto. Seis notas simples, repetidas sem fim.
 do Stage.nvl_page()
 공연 마지막 날 밤, 야간 근무를 마치고 돌아오던 길이었다. 정신을 차리고 보니 나는 부두 공터 한가운데에 서 있었다. #id:d1p1_202
 @en On the show's last night I was walking home from my shift, and when I came to myself I was standing in the middle of the pier lot.
 @ja 公演最後の夜、夜勤を終えて帰る途中だった。気がつくと、私は埠頭の空き地の真ん中に立っていた。
+@zh 演出最后一晚，我值完夜班往回走。等回过神来，我已站在码头空地的正中央。
+@pt Na última noite do show, eu voltava para casa depois do plantão. Quando dei por mim, estava em pé no meio do terreno do cais.
 무대 위에는 단장이 서 있었다. 파란 연미복 차림에, 조끼에는 셀 수도 없을 만큼 많은 회중시계를 매단 남자였다. #id:d1p1_204
 @en The showman stood on the stage: a man in a blue tailcoat, with more pocket watches hanging from his waistcoat than I could count.
 @ja 舞台の上には座長が立っていた。青い燕尾服を着て、チョッキに数えきれないほどの懐中時計をぶら下げた男だった。
+@zh 舞台上站着团长。他身穿蓝色燕尾服，马甲上挂着数也数不清的怀表。
+@pt No palco estava o dono do show: um homem de fraque azul, com mais relógios de bolso pendurados no colete do que eu conseguia contar.
 [i]“무엇이든 낫게 해 드립니다. 대가는 아주 조금이면 충분하지요.”[/i] #id:d1p1_014
 @en [i]“I can cure anything at all. And the price? Oh, the smallest thing will do.”[/i]
 @ja [i]「何でも治してさしあげましょう。お代は、ほんの少しで十分ですとも」[/i]
+@zh [i]“无论什么病都能为您治好。代价嘛，只需一点点就够了。”[/i]
+@pt [i]“Eu curo qualquer coisa. E o preço? Ah, basta uma coisinha de nada.”[/i]
 do Stage.nvl_page()
 그러다 문득 그가 고개를 들었다. 수백 개의 머리 너머, 맨 뒤 어둠 속에 서 있던 나를 향해. #id:d1p1_207
 @en Then, quite suddenly, he looked up. Over hundreds of heads, at me, standing in the dark at the very back.
 @ja それからふと、彼が顔を上げた。何百もの頭の向こう、いちばん後ろの暗がりに立つ私のほうへ。
+@zh 就在这时，他忽然抬起头。越过数百颗脑袋，望向站在最后排黑暗中的我。
+@pt Então, de repente, ele ergueu a cabeça. Por cima de centenas de cabeças, na minha direção, lá no escuro, bem no fundo.
 그는 오래 기다리던 손님을 이제야 찾아냈다는 얼굴로 웃더니, 소리 없이 입술만 움직였다. #id:d1p1_208
 @en He smiled like a host who had finally spotted a long-awaited guest, and shaped something with his lips, without a sound.
 @ja 彼は、長いこと待っていた客をようやく見つけたような顔で笑い、声を出さずに唇だけを動かした。
+@zh 他露出终于找到久候之客般的笑容，无声地动了动嘴唇。
+@pt Ele sorriu como um anfitrião que enfim encontra o convidado mais esperado e mexeu os lábios, sem som.
 내 이름이었다. 그 사람에게 이름을 말해 준 적은 한 번도 없었다. #id:d1p1_209
 @en It was my name. I had never once told him my name.
 @ja 私の名前だった。あの人に名前を教えたことなど、一度もなかった。
+@zh 是我的名字。我从未对那个人说过自己的名字。
+@pt Era o meu nome. Eu nunca tinha dito meu nome àquele homem.
 do Stage.nvl_page()
 그리고 어느 아침, 천막은 감쪽같이 사라져 있었다. 트레일러도, 오르골 소리도. #id:d1p1_015
 @en And then one morning the tent was simply gone. The trailer too, and the music box.
 @ja そしてある朝、天幕は跡形もなく消えていた。トレーラーも、オルゴールの音も。
+@zh 然后某天早上，帐篷消失得无影无踪。拖车也好，八音盒的声音也好，全都不见了。
+@pt E então, numa manhã, a tenda tinha sumido sem deixar rastro. O trailer também, e a caixa de música.
 쇼가 떠나고 일주일 뒤, 아이들이 하나둘 열병으로 쓰러지기 시작했다. #id:d1n007
 @en A week after the show left, children began falling ill with fever, one after another.
 @ja 一座が去って一週間後、子どもたちがひとり、またひとりと熱病で倒れはじめた。
+@zh 演出离开一周后，孩子们开始接二连三地因高烧病倒。
+@pt Uma semana depois que o show foi embora, as crianças começaram a cair de febre, uma após a outra.
 아이들은 잠결에 같은 노래를 흥얼거렸다. 항구의 오르골과 똑같은, 단조로운 여섯 음이었다. #id:d1p1_018
 @en In their sleep, the children all hummed the same song: six plain notes, exactly like the music box at the harbour.
 @ja 子どもたちは眠りながら、同じ歌を口ずさんだ。港のオルゴールとそっくりな、単調な六つの音だった。
+@zh 孩子们在睡梦中哼着同一首歌。和港口的八音盒一模一样，单调的六个音。
+@pt Dormindo, as crianças cantarolavam a mesma música: seis notas simples, iguaizinhas às da caixa de música do porto.
 어떤 검사기로도 원인을 찾지 못했다. 사람들은 그 병을 “쇼의 열병”이라 불렀다. #id:d1n008
 @en No scanner could find a cause. People started calling it “the Show Fever.”
 @ja どんな検査機でも原因は見つからなかった。人々はその病を「一座の熱病」と呼んだ。
+@zh 任何检测仪都查不出病因。人们把这种病称为“秀之热病”。
+@pt Nenhum aparelho encontrou a causa. O povo passou a chamar aquilo de “a Febre do Show”.
 do Stage.nvl_page()
 그러던 어느 날, 애쉬포드 생명과학연구소에 채용 공고가 올라왔다. #id:d1p1_021
 @en Then one day, the Ashford Institute of Life Sciences posted a job notice.
 @ja そんなある日、アッシュフォード生命科学研究所に求人が出た。
+@zh 就在那时，阿什福德生命科学研究所贴出了一则招聘启事。
+@pt Até que um dia o Instituto de Ciências da Vida de Ashford publicou um anúncio de vaga.
 [i]생체 표본 관찰 연구원 1명 모집. 대상: 지하 2층 격리 표본. 특이사항: 사망하지 않음.[/i] #id:d1p1_022
 @en [i]Wanted: one researcher to observe a living specimen. Subject: isolated specimen, Basement 2. Notes: does not die.[/i]
 @ja [i]生体標本観察研究員一名募集。対象：地下二階隔離標本。特記事項：死亡しない。[/i]
+@zh [i]招募活体标本观察研究员一名。对象：地下二层隔离标本。特别事项：不会死亡。[/i]
+@pt [i]Procura-se: um pesquisador para observar espécime vivo. Objeto: espécime isolado, subsolo 2. Observação: não morre.[/i]
 석 달 전부터 도시에는 소문이 하나 돌고 있었다. 연구소 지하에 몇 번을 죽여도 다시 눈을 뜨는 남자가 갇혀 있다는. #id:d1p1_023
 @en For three months a rumour had been going round the city: that in the institute's basement they kept a man who opened his eyes again however many times he was killed.
 @ja この三か月、街にはひとつの噂が流れていた。研究所の地下に、何度殺されてもまた目を開ける男が閉じ込められている、と。
+@zh 三个月来，城里一直流传着一个传闻。说研究所地下关着一个男人，无论被杀死多少次都会再度睁开眼睛。
+@pt Fazia três meses que um boato corria pela cidade: no subsolo do instituto havia um homem preso que voltava a abrir os olhos, não importava quantas vezes o matassem.
 do Stage.nvl_page()
 공고에는 사진이 딱 한 장 붙어 있었다. 초점이 나간 누군가의 손이었다. #id:d1p1_213
 @en There was just one photograph with it: someone's hand, out of focus.
 @ja 募集には写真が一枚だけ添えられていた。ピントの外れた、誰かの手だった。
+@zh 启事上只附了一张照片。是某人失焦的手。
+@pt O anúncio trazia uma única foto: a mão de alguém, fora de foco.
 엄지 아래로, 손바닥을 비스듬히 가로지르는 오래된 흉터가 보였다. #id:d1p1_214
 @en Below the thumb, an old scar ran slantwise across the palm.
 @ja 親指の下に、手のひらを斜めに横切る古い傷痕が見えた。
+@zh 拇指下方，一道陈旧的伤疤斜斜地横过掌心。
+@pt Abaixo do polegar, uma cicatriz antiga atravessava a palma na diagonal.
 왼손을 펴서 화면 옆에 나란히 대 보았다. 각도도 길이도, 끝이 살짝 갈라진 모양까지 똑같았다. #id:d1p1_215
 @en I opened my left hand and held it beside the screen. The angle, the length, even the faint fork at the end were the same.
 @ja 左手を開いて、画面の横に並べてみた。角度も長さも、端がわずかに分かれた形まで同じだった。
+@zh 我摊开左手，与屏幕并排比对。角度、长度，连末端微微分叉的形状都一模一样。
+@pt Abri a mão esquerda e a encostei ao lado da tela. O ângulo, o comprimento, até a pontinha bifurcada no fim: era tudo igual.
 지원서를 보낸 건 새벽 세 시였다. 합격 통보는 그로부터 삼 분 뒤에 왔다. #id:d1p1_027
 @en I sent my application at three in the morning. The acceptance arrived three minutes later.
 @ja 応募書類を送ったのは午前三時。合格の通知は、その三分後に届いた。
+@zh 我在凌晨三点发出了申请。录用通知在三分钟后就到了。
+@pt Mandei a inscrição às três da manhã. A aprovação chegou três minutos depois.
 do Stage.nvl_page()
 면접도 서류 심사도 없었다. 사택 열쇠와 출근 날짜만, 오래전에 정해 둔 일이라는 듯 적혀 있었다. #id:d1p1_028
 @en No interview, no review. Just a key to staff housing and a start date, set down as though it had all been decided long ago.
 @ja 面接も書類審査もなかった。社宅の鍵と出勤日だけが、ずっと前から決まっていたことのように書かれていた。
+@zh 没有面试，也没有资料审核。只写着宿舍钥匙和入职日期，仿佛是早已定好的事。
+@pt Sem entrevista, sem análise de currículo. Só a chave de uma moradia funcional e a data de início, escritas como algo decidido havia muito tempo.
 do Stage.nvl_page()
 사흘 전, 연구소 사택으로 짐을 옮겼다. 7층 맨 끝 방, 707호. #id:d1p1_217
 @en Three days ago I moved my things into the institute's staff housing. The last room on the seventh floor: 707.
 @ja 三日前、研究所の社宅に荷物を移した。七階のいちばん奥、七〇七号室。
+@zh 三天前，我把行李搬进了研究所宿舍。七楼最里头的房间，707号房。
+@pt Três dias atrás, levei minhas coisas para a moradia do instituto. O último quarto do sétimo andar: o 707.
 문을 열자 방은 이미 다 준비되어 있었다. 침대 하나와 작은 책상, 그 옆에 선 키 큰 스탠드, 창턱에 나란히 놓인 화분들까지. #id:d1p1_218
 @en When I opened the door, the room was already made up: one bed, a small desk with a tall standing lamp beside it, and a row of potted plants along the windowsill.
 @ja ドアを開けると、部屋はもうすっかり整っていた。ベッドがひとつと小さな机、その横に立つ背の高いスタンド、窓辺に並んだ鉢植えまで。
+@zh 打开门时，房间已经全都布置好了。一张床、一张小书桌、桌旁高高的落地灯，连窗台上并排的盆栽都有。
+@pt Quando abri a porta, o quarto já estava todo arrumado: uma cama, uma escrivaninha pequena com um abajur de pé alto ao lado, e uma fileira de vasos no parapeito.
 책상 서랍에는 내가 늘 쓰는 브랜드의 새 연필이 한 다스 들어 있었다. 어떤 서류에도 적은 적 없는 브랜드였다. #id:d1p1_219
 @en In the desk drawer was a dozen new pencils of the brand I always use. I had never put that brand on any form.
 @ja 机の引き出しには、私がいつも使っている銘柄の新しい鉛筆が一ダース入っていた。どの書類にも書いたことのない銘柄だった。
+@zh 书桌抽屉里放着一打新铅笔，是我一直用的牌子。那个牌子我从没在任何文件上写过。
+@pt Na gaveta havia uma dúzia de lápis novos da marca que eu sempre uso. Uma marca que eu nunca tinha escrito em formulário nenhum.
 스탠드의 갓은 옅은 분홍빛이었다. 내가 제일 좋아하는 색. 누구에게도 말한 적 없는 색이었다. #id:d1p1_052
 @en The lampshade was a pale pink. My favourite colour, and one I had never mentioned to anyone.
 @ja スタンドの傘は淡い桃色だった。私のいちばん好きな色。誰にも話したことのない色だった。
+@zh 落地灯的灯罩是淡淡的粉色。我最喜欢的颜色。一个从未告诉过任何人的颜色。
+@pt A cúpula do abajur era rosa-clara. Minha cor preferida. Uma cor que eu nunca tinha mencionado a ninguém.
 그래서 나는 간다. 죽지 않는 남자를 만나러, 열 살의 여름에 잃어버린 것을 찾으러. #id:d1p1_220
 @en So I'm going. To meet the man who does not die, and to find what I lost the summer I was ten.
 @ja だから私は行く。死なない男に会いに。十歳の夏に失くしたものを探しに。
+@zh 所以我要去。去见那个不死的男人，去找回十岁那年夏天遗失的东西。
+@pt Por isso eu vou. Encontrar o homem que não morre e procurar o que perdi no verão dos meus dez anos.
 do Stage.nvl_page()
 [background arg="" fade="1.0" wait="true"]
 do Sound.bgm("", 2.0)
 사각, 사각. #id:d1p1_060
 @en Scritch, scritch.
 @ja カリ、カリ。
+@zh 沙沙，沙沙。
+@pt Risc, risc.
 [i]여섯 시. 지금쯤 {mc_she}(은)는 일어났을 것이다. 두 번째 알람이 울리기 전에.[/i] #id:d1p1_061
 @en [i]Six o'clock. {mc_She} will be up by now, before the second alarm.[/i]
 @ja [i]六時。今ごろ{mc_she}は起きているはずだ。二度目のアラームが鳴る前に。[/i]
+@zh [i]六点。这时候{mc_she}应该已经起床了。在第二个闹钟响起之前。[/i]
+@pt [i]Seis horas. A esta altura, {mc_she} já acordou. Antes do segundo alarme.[/i]
 [i]오늘도 그 꿈을 꾸었겠지. 비와 강, 그리고 이름을 부르는 목소리.[/i] #id:d1p1_221
 @en [i]{mc_She} will have had the dream again. The rain, the river, and a voice calling {mc_his} name.[/i]
 @ja [i]今日もあの夢を見ただろう。雨と川と、名前を呼ぶ声。[/i]
+@zh [i]今天大概又做了那个梦吧。雨、河，还有呼唤名字的声音。[/i]
+@pt [i]{mc_She} deve ter tido aquele sonho de novo. A chuva, o rio e uma voz chamando o nome {mc_his}.[/i]
 [i]{mc_she}(은)는 머리를 묶고 그 핀을 꽂을 것이다.[/i] #id:d1p1_063
 @en [i]{mc_She} will tie up {mc_his} hair and slip in that pin.[/i]
 @ja [i]{mc_she}は髪を束ねて、あのピンを挿すだろう。[/i]
+@zh [i]{mc_she}会把头发扎起来，别上那枚发卡。[/i]
+@pt [i]Sei que {mc_she} vai prender o cabelo e colocar aquele grampo.[/i]
 [i]아직 그 핀을 가지고 있다는 걸, 나는 안다.[/i] #id:d1p1_064
 @en [i]I know {mc_she} still has it.[/i]
 @ja [i]まだあのピンを持っていることを、僕は知っている。[/i]
+@zh [i]我知道，那枚发卡还在。[/i]
+@pt [i]Eu sei que {mc_she} ainda guarda o grampo.[/i]
 연필이 멈췄다. 어둠 속에서 누군가 일어서는 기척이 나고, 딱딱한 밑창이 차가운 바닥을 디뎠다. #id:d1p1_065
 @en The pencil stopped. Someone stirred and rose in the dark, and hard soles met the cold floor.
 @ja 鉛筆が止まった。暗闇の中で誰かが立ち上がる気配がして、硬い靴底が冷たい床を踏んだ。
+@zh 铅笔停了。黑暗中传来有人起身的动静，坚硬的鞋底踏上冰冷的地板。
+@pt O lápis parou. Alguém se mexeu e se levantou no escuro, e solas duras pisaram o chão frio.
 발소리는 방 한가운데, 문을 정면으로 마주한 자리에서 멈췄다. #id:d1p1_066
 @en The footsteps stopped in the middle of the room, squarely facing the door.
 @ja 足音は部屋の真ん中、扉の真正面で止まった。
+@zh 脚步声在房间正中、正对着门的位置停下。
+@pt Os passos pararam no meio do quarto, bem de frente para a porta.
 do Stage.nvl(false)
 do Stage.day_card(1)

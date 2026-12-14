@@ -63,7 +63,7 @@ func _apply_fonts() -> void:
 	if locale == null:
 		return
 	for card in _cards:
-		card.apply_fonts(locale.body_font, 32 if locale.code != "en" else 36, locale.mono_font if locale.get("mono_font") else locale.display_font)
+		card.apply_fonts(locale.body_font, 32 if not (locale.code in ["en", "pt"]) else 36, locale.mono_font if locale.get("mono_font") else locale.display_font)
 
 
 func _visible_cards() -> Array:

@@ -4,256 +4,412 @@ do Sound.bgm("dread")
 열두 시 사십 분, 일요일의 1층은 텅 비어 있었다. 접수대의 불은 꺼졌고, 회전문만 저 혼자 느릿느릿 돌고 있었다. #id:d2p5_001
 @en Twelve forty, and on a Sunday the ground floor was deserted. The reception lights were off; only the revolving door kept turning by itself, unhurried.
 @ja 十二時四十分、日曜の一階はがらんとしていた。受付の明かりは落ち、回転ドアだけがひとりでのろのろと回っていた。
+@zh 十二点四十分，星期天的一楼空荡荡的。接待台的灯熄着，只有旋转门独自慢悠悠地转着。
+@pt Meio-dia e quarenta, e o térreo num domingo estava vazio. As luzes da recepção estavam apagadas; só a porta giratória continuava girando sozinha, sem pressa.
 식당 자판기에서 샌드위치를 하나 뽑았더니, 포장지에 찍힌 날짜가 어제였다. #id:d2p5_002
 @en I bought a sandwich from the canteen vending machine. The date stamped on the wrapper was yesterday's.
 @ja 食堂の自販機でサンドイッチを買ったら、包みに印字された日付は昨日だった。
+@zh 我在食堂的自动售货机买了个三明治，包装纸上印的日期是昨天。
+@pt Tirei um sanduíche da máquina do refeitório, e a data impressa na embalagem era de ontem.
 창가 자리에 앉았다. 비는 그쳤는데 유리에는 아직 빗자국이 줄줄이 남아 있었다. #id:d2p5_003
 @en I took a seat by the window. The rain had stopped, but the glass was still streaked with it.
 @ja 窓際の席に座った。雨はやんだのに、ガラスにはまだ雨の筋が幾本も残っていた。
+@zh 我在窗边坐下。雨已经停了，玻璃上却还留着一道道雨痕。
+@pt Sentei perto da janela. A chuva tinha parado, mas o vidro ainda estava riscado de gotas.
 포장지를 벗기다가 코트 소매에 뭔가 붙어 있는 걸 발견했다. #id:d2p5_004
 @en Halfway through unwrapping it, I noticed something caught on the sleeve of my coat.
 @ja 包みをはがしかけて、コートの袖に何かがついているのに気づいた。
+@zh 剥包装纸时，我发现大衣袖子上沾着什么东西。
+@pt Enquanto tirava a embalagem, notei algo preso na manga do casaco.
 길고 하얀 머리카락 한 올이었다. 끝으로 갈수록 연한 분홍빛이 번져 있었다. #id:d2p5_005
 @en One long white hair, flushing to a pale pink towards the tip.
 @ja 長く白い髪が一本。毛先へいくほど、淡い桃色が滲んでいた。
+@zh 是一根长长的白发。越往发梢，越晕开淡淡的粉色。
+@pt Um fio de cabelo branco e comprido. Perto da ponta, espalhava-se um rosa claro.
 if {d2.comb} == 1:
 	뒤에 앉아 빗질을 하는 동안 소매가 그의 어깨를 스쳤던 게 떠올랐다. 아마 그때 옮겨 붙었겠지. #id:d2p5_006
 	@en I remembered my sleeve brushing his shoulder while I sat behind him combing. It must have caught then.
 	@ja 後ろに座って櫛を通しているあいだ、袖が彼の肩をかすめたのを思い出した。たぶん、そのとき移ったのだろう。
+	@zh 我想起坐在他身后梳头时，袖子曾擦过他的肩膀。大概是那时沾上的吧。
+	@pt Lembrei que, enquanto eu penteava {mc_g:sentada/sentado/sentado} atrás dele, minha manga tinha roçado o ombro dele. Devia ter grudado ali.
 else:
 	나는 빗만 건넸을 뿐, 그의 머리카락에는 손끝도 대지 않았다. #id:d2p5_007
 	@en I had only handed him the comb; I never laid a fingertip on his hair.
 	@ja 私は櫛を渡しただけで、彼の髪には指先ひとつ触れていない。
+	@zh 我只是递了梳子，连指尖都没碰过他的头发。
+	@pt Eu só tinha entregado o pente; nem com a ponta dos dedos encostei no cabelo dele.
 	그런데도 그 한 올은 소매 단추에 바느질이라도 한 듯 가지런히 감겨 있었다. #id:d2p5_008
 	@en And yet that single strand was wound round my cuff button as neatly as if someone had stitched it there.
 	@ja それなのにその一本は、縫い付けでもしたように袖のボタンにきちんと巻きついていた。
+	@zh 可那一根头发，却整整齐齐地缠在袖扣上，仿佛是被人缝上去的。
+	@pt Mesmo assim, aquele único fio estava enrolado no botão do punho com tanto capricho que parecia costurado.
 - 머리카락을 떼어 버린다 #id:d2p5_c01
 @en Pick the hair off and throw it away
 @ja 髪を取って捨てる
+@zh 把头发摘下来扔掉
+@pt Tirar o fio e jogar fora
 	손끝으로 집어 휴지통에 떨어뜨렸다. 검은 봉투 속에서도 그 하얀 한 올은 한참이나 눈에 띄었다. #id:d2p5_009
 	@en I pinched it off and dropped it in the bin. Even against the black liner, that white strand caught my eye for a long while.
 	@ja 指先でつまんでゴミ箱に落とした。黒い袋の中でも、その白い一本はいつまでも目についた。
+	@zh 我用指尖捏起它，丢进垃圾桶。即便在黑色垃圾袋里，那根白发也久久地显眼。
+	@pt Peguei-o com a ponta dos dedos e deixei cair no lixo. Mesmo no saco preto, aquele fio branco continuou chamando atenção por um bom tempo.
 - 그대로 둔다 #id:d2p5_c02
 @en Leave it where it is
 @ja そのままにしておく
+@zh 就这样留着
+@pt Deixar como está
 	set {affection_rete} += 1
 	떼어 내지 않았다. 소매 끝에 매달린 하얀 한 올이 숨결에도 가늘게 흔들렸다. #id:d2p5_010
 	@en I left it. The white strand clinging to my cuff trembled at the slightest breath.
 	@ja 取らずにおいた。袖の先にとまった白い一本が、息ひとつにもかすかに揺れた。
+	@zh 我没有摘下它。挂在袖口的那根白发，连一丝气息都能让它轻轻摇曳。
+	@pt Não o tirei. O fio branco pendurado no punho tremia a cada respiração.
 - 수첩 사이에 끼워 둔다 #id:d2p5_c03
 @en Tuck it between the pages of my notebook
 @ja 手帳のページに挟んでおく
+@zh 夹进记事本里
+@pt Guardar entre as páginas da caderneta
 	set {research} += 1
 	수첩을 펴서 빈 페이지 사이에 조심스럽게 끼웠다. 시료는 함부로 버리지 않는 법이다. 연구원이 되고 나서 몸에 밴 버릇이었다. #id:d2p5_011
 	@en I opened my notebook and laid it carefully between two blank pages. You don't throw a sample away lightly. It was a habit that had settled into me since I became a researcher.
 	@ja 手帳を開いて、白紙のページのあいだにそっと挟んだ。試料はむやみに捨てないもの。研究員になってから身についた癖だった。
+	@zh 我翻开记事本，小心地把它夹进空白页之间。样本不能随便丢弃。这是当上研究员后养成的习惯。
+	@pt Abri a caderneta e o guardei com cuidado entre duas páginas em branco. Amostra não se joga fora à toa. Era um hábito que eu tinha pegado desde que virei {mc_g:pesquisadora/pesquisador/pesquisador}.
 식당에는 나뿐이었다. 천장 구석에 박힌 작은 렌즈 하나를 빼면. #id:d2p5_062
 @en There was nobody in the canteen but me, unless you counted the small lens set into a corner of the ceiling.
 @ja 食堂には私しかいなかった。天井の隅に埋め込まれた小さなレンズを除けば。
+@zh 食堂里只有我一个人。除了嵌在天花板角落里的那个小小镜头。
+@pt No refeitório só havia eu. Tirando uma pequena lente encravada num canto do teto.
 손목 단말기가 울렸다. 이번에는 B2-07이 아니라 WARDEN의 목소리였다. #id:d2p5_063
 @en My wrist terminal chimed. Not B2-07 this time, but WARDEN’s voice.
 @ja 手首の端末が鳴った。今度はB2-07ではなく、WARDENの声だった。
+@zh 手腕终端响了。这次不是B2-07，而是WARDEN的声音。
+@pt O terminal de pulso tocou. Desta vez não era B2-07, mas a voz do WARDEN.
 char_warden: 소장님의 호출입니다. 담당 연구원은 3층 연구실로 이동해 주십시오. #id:d2p5_013
 @en Summons from the director. Assigned researcher, proceed to the third-floor office.
 @ja 所長からの呼び出しです。担当研究員は三階の研究室へ移動してください。
+@zh 所长传召。请负责研究员前往三楼研究室。
+@pt Chamado do diretor. {mc_g:Pesquisadora responsável/Pesquisador responsável/Pesquisador responsável}, dirija-se ao laboratório do terceiro andar.
 “소장실이 아니라 내 연구실로요?” #id:d2p5_014
 @en “Not his office—mine?”
 @ja 「所長室じゃなくて、私の研究室に？」
+@zh “不是所长室，而是我的研究室？”
+@pt “No meu laboratório, e não na sala dele?”
 char_warden: 소장님은 이미 담당 연구원의 연구실에 계십니다. #id:d2p5_015
 @en The director is already in the assigned researcher's office.
 @ja 所長はすでに担当研究員の研究室にいらっしゃいます。
+@zh 所长已在负责研究员的研究室中。
+@pt O diretor já está no laboratório {mc_g:da pesquisadora responsável/do pesquisador responsável/do pesquisador responsável}.
 [background arg="res://assets/bg/bg_study.webp" fade="1.0" wait="true"]
 연구실 문이 열려 있었고, 소장은 내 의자에 앉아 있었다. #id:d2p5_016
 @en The office door stood open, and the director was sitting in my chair.
 @ja 研究室のドアは開いていて、所長は私の椅子に座っていた。
+@zh 研究室的门开着，所长坐在我的椅子上。
+@pt A porta do laboratório estava aberta, e o diretor estava sentado na minha cadeira.
 join char_graves (blank) center [animation="fade in" length="0.5"]
 그는 일어설 생각이 없어 보였다. 노트북은 덮여 있었고, 현미경 옆 실험대 위에는 종이 한 장만 덩그러니 놓여 있었다. #id:d2p5_017
 @en He showed no sign of getting up. The laptop was shut, and a single sheet of paper lay alone on the bench beside the microscope.
 @ja 彼は立ち上がる気配もなかった。ノートパソコンは閉じられ、顕微鏡の横の実験台には紙が一枚、ぽつんと置かれていた。
+@zh 他似乎没打算起身。笔记本电脑合着，显微镜旁的实验台上孤零零地放着一张纸。
+@pt Não parecia ter intenção de se levantar. O notebook estava fechado, e sobre a bancada, ao lado do microscópio, havia apenas uma folha de papel, sozinha.
 이 건물에 와서 종이를 보는 건 처음이었다. #id:d2p5_018
 @en It was the first paper I'd seen since coming to this building.
 @ja この建物に来て、紙を見るのは初めてだった。
+@zh 来到这栋建筑后，这是我第一次看见纸。
+@pt Era a primeira vez que eu via papel desde que chegara àquele prédio.
 char_graves (blank): 앉게. 아, 의자가 하나뿐이었군. 그럼 서 있게. #id:d2p5_019
 @en Sit. Ah—there's only the one chair. Stand, then.
 @ja 座りたまえ。ああ、椅子はひとつきりだったな。では立っていたまえ。
+@zh 坐。啊，椅子只有一把。那你就站着吧。
+@pt Sente-se. Ah, só há uma cadeira. Então fique de pé.
 char_graves (blank): 오늘이 이틀째지. 내일이면 사흘이고. #id:d2p5_020
 @en Today is day two. Tomorrow makes three.
 @ja 今日で二日目だな。明日で三日だ。
+@zh 今天是第二天。明天就是第三天了。
+@pt Hoje é o segundo dia. Amanhã fecham três.
 char_graves (blank): 오늘 오전에도 질문을 세 개 했더군. 뭘 물었는지는 묻지 않겠네. 표본의 대답은 자료가 아니니까. #id:d2p5_064
 @en You asked your three questions again this morning. I shan't ask what they were. A specimen's answers are not data.
 @ja 今朝も質問を三つしたそうだな。何を訊いたかは訊かんよ。標本の答えは資料ではない。
+@zh 今天上午你又问了三个问题。问了什么我不过问。标本的回答不算数据。
+@pt Fez de novo as suas três perguntas hoje de manhã. Não vou perguntar quais foram. As respostas de um espécime não são dados.
 if {q2.note} == 1:
 	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 빗을 들고 들어갔을 때 한 번, 노래를 흥얼거렸을 때 또 한 번. #id:d2p5_065
 	@en But a heart rate is data. No. 7's went out of range twice this morning alone. Once when you walked in with a comb, and again when you hummed a tune.
 	@ja だが心拍は資料だ。今朝だけで七号の心拍が二度、基準を超えた。君が櫛を持って入ったときに一度、歌を口ずさんだときにもう一度。
+	@zh 但心率是数据。光是今天上午，七号的心率就两次超出基准值。你拿着梳子进去时一次，哼歌时又一次。
+	@pt Mas o batimento cardíaco é dado. Só hoje de manhã, o do Nº 7 passou do limite duas vezes. Uma quando você entrou com o pente, outra quando cantarolou uma música.
 else:
 	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 아침에 격리실에 들어섰을 때 한 번, 빗을 들고 들어갔을 때 또 한 번. #id:d2p5_066
 	@en But heart rate is data. This morning alone, No. 7's heart rate crossed the threshold twice. Once when you stepped into the cell first thing, and again when you walked in with a comb.
 	@ja だが心拍は資料だ。今日の午前中だけで、七号の心拍が二度基準値を超えた。朝、君が隔離室に入ったときに一度、櫛を持って入ったときにもう一度。
+	@zh 但心率是数据。光是今天上午，七号的心率就两次超出基准值。你早上踏进隔离室时一次，拿着梳子进去时又一次。
+	@pt Mas o batimento cardíaco é dado. Só hoje de manhã, o do Nº 7 passou do limite duas vezes. Uma quando você entrou na cela logo cedo, outra quando entrou com o pente.
 char_graves (displeased): 석 달 동안 꿈쩍도 않던 숫자가 이틀 새 열 번 넘게 흔들렸어. 자네 덕분에 말이야. 그게 칭찬인지는 내일 정하겠네. #id:d2p5_067
 @en A figure that didn't so much as flicker in three months has jumped more than ten times in two days. All thanks to you. Whether that's a compliment, I'll decide tomorrow.
 @ja 三か月びくともしなかった数字が、二日で十回以上揺れた。君のおかげでな。それが褒め言葉かどうかは、明日決めよう。
+@zh 三个月纹丝不动的数字，两天之内波动了十多次。多亏了你。这算不算夸奖，明天再定。
+@pt Um número que não se mexeu em três meses oscilou mais de dez vezes em dois dias. Graças a você. Se isso é um elogio, decido amanhã.
 char_graves (blank): 사흘을 버틴 연구원은 계약서대로 정규직이 되네. 다만 그 전에 형식적인 심사가 하나 있지. #id:d2p5_021
 @en A researcher who lasts three days is made permanent, as the contract says. There is one small formality first, however. A review.
 @ja 三日もった研究員は、契約書どおり正規職になる。ただしその前に、形式的な審査がひとつある。
+@zh 撑过三天的研究员，按合同转为正式员工。不过在那之前，有一项形式上的审核。
+@pt Quem aguenta três dias passa a fazer parte do quadro efetivo, como diz o contrato. Mas antes há uma formalidade. Uma avaliação.
 그가 손가락 두 개로 종이를 내 쪽으로 밀었다. 양식 한가운데에 굵은 글씨가 박혀 있었다. #id:d2p5_022
 @en He slid the paper towards me with two fingers. Heavy type sat in the middle of the form.
 @ja 彼は指二本で紙をこちらへ押しやった。書式の真ん中に、太い文字が刻まれていた。
+@zh 他用两根手指把纸推到我面前。表格正中印着粗体字。
+@pt Ele empurrou o papel na minha direção com dois dedos. No meio do formulário havia letras em negrito.
 [i]표본 7호 정기 채혈 — 기계식. 일시: 10월 5일 02:00. 채혈량: 회당 400ml, 3회. 담당 연구원 동의: ____[/i] #id:d2p5_023
 @en [i]Specimen No. 7, scheduled blood draw — mechanical. Date: 5 October, 02:00. Volume: 400 ml per draw, 3 draws. Assigned researcher's consent: ____[/i]
 @ja [i]標本七号 定期採血――機械式。日時：10月5日 02:00。採血量：一回400ml、三回。担当研究員の同意：____[/i]
+@zh [i]标本七号定期采血——机械式。时间：10月5日02:00。采血量：每次400ml，共3次。负责研究员同意：____[/i]
+@pt [i]Espécime Nº 7, coleta de sangue programada — mecânica. Data: 5 de outubro, 02h00. Volume: 400 ml por coleta, 3 coletas. Consentimento {mc_g:da pesquisadora responsável/do pesquisador responsável/do pesquisador responsável}: ____[/i]
 “내일 새벽 두 시요?” #id:d2p5_024
 @en “Two in the morning—tomorrow?”
 @ja 「明日の、午前二時ですか？」
+@zh “明天凌晨两点？”
+@pt “Duas da manhã de amanhã?”
 char_graves (blank): 정확히는 내일 밤이지. 자네가 퇴근한 뒤야. 밤에는 아무도 격리실에 들어가지 않는다. 세 번째 규칙이지. 어젯밤 같은 예외는 두 번 없네. #id:d2p5_025
 @en Tomorrow night, to be precise. Long after you've gone home. No one enters the cell at night. The third rule. There won't be another exception like last night's.
 @ja 正確には明日の夜だ。君が退勤したあとのな。夜は誰も隔離室に入らない。三つ目の規則だ。昨夜のような例外は二度とない。
+@zh 准确地说，是明天夜里。在你下班之后。夜间任何人不得进入隔离室。这是第三条规则。像昨晚那样的例外，不会有第二次。
+@pt Amanhã à noite, para ser exato. Muito depois de você ir para casa. À noite, ninguém entra na cela. É a terceira regra. Não vai haver outra exceção como a de ontem.
 char_graves (blank): 자네가 할 일은 없네. 바늘은 기계가 꽂고 기록은 WARDEN이 남기지. 자네는 여기에 이름만 적으면 돼. #id:d2p5_026
 @en There's nothing for you to do. The machine places the needle and WARDEN keeps the record. All you do is put your name here.
 @ja 君がすることは何もない。針は機械が刺し、記録はWARDENが残す。君はここに名前を書けばいい。
+@zh 你什么都不用做。针由机器来扎，记录由WARDEN来留。你只要在这里签个名就行。
+@pt Não há nada para você fazer. A máquina coloca a agulha, e o WARDEN faz o registro. Você só precisa assinar aqui.
 “양이 너무 많아요. 사람이었다면 세 번째에서—” #id:d2p5_027
 @en “That's far too much. If it were a person, by the third draw—”
 @ja 「量が多すぎます。人間だったら、三回目で――」
+@zh “量太大了。如果是人的话，到第三次就——”
+@pt “É sangue demais. Se fosse uma pessoa, na terceira coleta—”
 char_graves (displeased): 사람이었다면, 이라. #id:d2p5_028
 @en “If it were a person.”
 @ja 人間だったら、か。
+@zh “如果是人的话”，是吗。
+@pt Se fosse uma pessoa, é?
 그는 내 말을 그대로 되받아 놓고는 더 잇지 않았다. #id:d2p5_029
 @en He handed my words back to me and said nothing more.
 @ja 彼は私の言葉をそのまま返して、それ以上は続けなかった。
+@zh 他把我的话原样奉还，便不再说下去。
+@pt Ele me devolveu as minhas próprias palavras e não disse mais nada.
 char_graves (blank): 7호는 죽지 않네. 상처는 아물고 피는 다시 차오르지. 그러니 이건 상처가 아니라 수확이야. #id:d2p5_030
 @en No. 7 does not die. The wounds close and the blood comes back. So this isn't wounding him. It's a harvest.
 @ja 七号は死なんよ。傷はふさがり、血はまた満ちる。だからこれは傷ではない。収穫だ。
+@zh 七号不会死。伤口会愈合，血也会重新充盈。所以这不是伤害，是收获。
+@pt O Nº 7 não morre. As feridas fecham e o sangue volta. Então isso não é ferir. É colheita.
 char_graves (blank): 그리고 자네가 서명을 하든 말든 채혈은 하네. 하지 않으면 심사 기록에 한 줄이 남을 뿐이지. 담당 연구원, 동의 거부. #id:d2p5_031
 @en And the draw goes ahead whether you sign or not. If you don't, your review simply gains a line. Assigned researcher: consent refused.
 @ja それに、君が署名しようがしまいが採血は行う。しなければ審査記録に一行残るだけだ。担当研究員、同意拒否。
+@zh 而且不管你签不签，采血都会进行。不签的话，审核记录上不过是多一行字：负责研究员，拒绝同意。
+@pt E a coleta vai acontecer, assine você ou não. Se não assinar, sua avaliação só ganha uma linha: responsável, consentimento recusado.
 char_graves (blank): 사흘째에 그런 줄을 달고 있는 연구원한테, 7호의 기록을 열어 줄 것 같나? #id:d2p5_032
 @en Do you suppose a researcher carrying a line like that on day three will be given No. 7's file?
 @ja 三日目にそんな一行を抱えた研究員に、七号の記録を開かせると思うかね？
+@zh 第三天就背着这么一行字的研究员，你觉得会有人给你开放七号的档案吗？
+@pt Acha que alguém carregando uma linha dessas no terceiro dia vai ter acesso à ficha do Nº 7?
 빈칸은 펜을 기다리고 있었다. 정작 내 펜은 지금 격리실 안에 있었다. #id:d2p5_033
 @en The blank was waiting for a pen. My own pen, meanwhile, was down in the cell.
 @ja 空欄はペンを待っていた。肝心の私のペンは、いま隔離室の中にあった。
+@zh 空栏在等一支笔。而我自己的笔，此刻还在隔离室里。
+@pt O espaço em branco esperava uma caneta. A minha, no entanto, estava lá embaixo, na cela.
 소장이 제 만년필을 꺼내 뚜껑을 열고는, 종이 옆에 가만히 내려놓았다. #id:d2p5_034
 @en The director drew out his own fountain pen, uncapped it and laid it quietly beside the paper.
 @ja 所長が自分の万年筆を取り出し、キャップを外して、紙の横に静かに置いた。
+@zh 所长取出自己的钢笔，拔开笔帽，静静地放在纸旁。
+@pt O diretor tirou a própria caneta-tinteiro, destampou-a e a pousou em silêncio ao lado do papel.
 - 서명한다 #id:d2p5_c04
 @en Sign it
 @ja 署名する
+@zh 签字
+@pt Assinar
 	set {d2.signed} = 1
 	set {research} += 2
 	set {suspicion} -= 1
 	만년필은 손에 묵직했다. 빈칸에 이름을 적는 동안 펜촉이 종이를 긁는 소리만 들렸다. #id:d2p5_035
 	@en The fountain pen was heavy in my hand. While I wrote my name in the blank, the only sound was the nib scratching the paper.
 	@ja 万年筆は手にずしりと重かった。空欄に名前を書くあいだ、ペン先が紙を引っかく音だけがしていた。
+	@zh 钢笔在手里沉甸甸的。在空栏里写下名字时，只听得见笔尖刮过纸面的声音。
+	@pt A caneta pesava na mão. Enquanto eu escrevia meu nome no espaço em branco, só se ouvia a pena arranhando o papel.
 	잉크가 채 마르기도 전에 소장이 종이를 집어 들었다. #id:d2p5_036
 	@en The ink wasn't even dry before the director picked the sheet up.
 	@ja インクが乾ききらないうちに、所長が紙を取り上げた。
+	@zh 墨迹还没干透，所长就把纸拿了起来。
+	@pt A tinta nem tinha secado quando o diretor recolheu a folha.
 	char_graves (blank): 좋아. 그게 숫자로 일하는 사람의 손이지. #id:d2p5_037
 	@en Good. That's the hand of someone who works in numbers.
 	@ja よろしい。それが数字で仕事をする者の手だ。
+	@zh 很好。这才是用数字工作的人的手。
+	@pt Ótimo. Essa é a mão de quem trabalha com números.
 	그는 종이를 반으로 접어 안주머니에 넣었다. 내 이름도 그 안에서 함께 접혔다. #id:d2p5_038
 	@en He folded the sheet in half and put it in his inside pocket, my name folded away with it.
 	@ja 彼は紙を二つに折って内ポケットにしまった。私の名前も、その中で一緒に折りたたまれた。
+	@zh 他把纸对折，放进内袋。我的名字也一同被折了进去。
+	@pt Ele dobrou a folha ao meio e a guardou no bolso interno. Meu nome foi dobrado junto, lá dentro.
 - 내일 아침까지 미룬다 #id:d2p5_c05
 @en Put it off until tomorrow morning
 @ja 明日の朝まで保留する
+@zh 推迟到明天早上
+@pt Deixar para amanhã de manhã
 	set {d2.signed} = 0
 	set {suspicion} += 2
 	set {affection_rete} += 1
 	“동의서는 내일 아침에 한 번 더 읽어 보고 서명할게요.” #id:d2p5_039
 	@en “I'll read the consent form through once more tomorrow morning and sign it then.”
 	@ja 「同意書は、明日の朝もう一度読んでから署名します」
+	@zh “同意书我明天早上再读一遍，然后再签。”
+	@pt “Vou reler o termo de consentimento amanhã de manhã e assino então.”
 	char_graves (displeased): 다시 읽는다고 글자가 바뀌지는 않네. #id:d2p5_040
 	@en Reading it again won't change a word of it.
 	@ja 読み直したところで文字は変わらんよ。
+	@zh 再读一遍，字也不会变。
+	@pt Reler não vai mudar uma letra.
 	char_graves (blank): 내일 아침 아홉 시. 그때까지 비어 있으면 빈칸 그대로 올리겠네. #id:d2p5_041
 	@en Nine tomorrow morning. If it's still blank then, it goes up blank.
 	@ja 明日の朝九時だ。それまで空いていれば、空欄のまま上げる。
+	@zh 明天早上九点。到时候还空着的话，我就照空着交上去。
+	@pt Amanhã, às nove. Se ainda estiver em branco, sobe em branco mesmo.
 	그가 만년필 뚜껑을 닫았다. 딸깍, 하는 작은 소리가 방 안에서 유난히 크게 울렸다. #id:d2p5_042
 	@en He capped the fountain pen. The small click sounded strangely loud in the room.
 	@ja 彼が万年筆のキャップを閉めた。カチリという小さな音が、部屋の中でやけに大きく響いた。
+	@zh 他合上钢笔笔帽。咔嗒一声轻响，在房间里显得格外响亮。
+	@pt Ele tampou a caneta. O pequeno clique soou estranhamente alto na sala.
 소장이 일어서자 그와 나 사이에 남은 거리는 한 뼘도 되지 않았다. 이 좁은 방에는 물러설 자리도 없었다. #id:d2p5_043
 @en When the director stood, barely a hand's breadth was left between us. In an office this cramped there was nowhere to step back to.
 @ja 所長が立ち上がると、彼と私のあいだには手のひらひとつ分の距離も残らなかった。この狭い部屋には、退く場所もなかった。
+@zh 所长一站起来，我和他之间只剩不到一拃的距离。这间狭小的屋子里，连退后的余地都没有。
+@pt Quando o diretor se levantou, mal sobrava um palmo entre nós. Naquela sala apertada, não havia para onde recuar.
 그의 시선이 내 소매 위에서 멎었다. #id:d2p5_044
 @en His gaze came to rest on my sleeve.
 @ja 彼の視線が、私の袖の上で止まった。
+@zh 他的视线停在了我的袖子上。
+@pt O olhar dele parou na minha manga.
 if {d2.comb} == 1:
 	char_graves (blank): 표본의 머리를 빗겨 줬다더군. WARDEN의 보고는 꼼꼼하지. #id:d2p5_045
 	@en I hear you combed the specimen's hair for it. WARDEN's reports are thorough.
 	@ja 標本の髪を梳いてやったそうだな。WARDENの報告は細かい。
+	@zh 听说你给标本梳了头。WARDEN的报告很周详。
+	@pt Soube que você penteou o cabelo do espécime. Os relatórios do WARDEN são minuciosos.
 else:
 	char_graves (blank): 빗만 건넸다더군. WARDEN의 보고는 꼼꼼하지. #id:d2p5_046
 	@en I hear you only handed it a comb. WARDEN's reports are thorough.
 	@ja 櫛を渡しただけだそうだな。WARDENの報告は細かい。
+	@zh 听说你只递了梳子。WARDEN的报告很周详。
+	@pt Soube que você só lhe entregou o pente. Os relatórios do WARDEN são minuciosos.
 char_graves (blank): 머리카락 한 올이면 충분하네. 이름도 마찬가지고. 한번 쥐여 주면 그게 손잡이가 되는 거야. #id:d2p5_047
 @en A single hair is plenty. A name, likewise. Put it in its hand once and it becomes a handle.
 @ja 髪一本で十分なのだよ。名前も同じだ。一度握らせれば、それが取っ手になる。
+@zh 一根头发就够了。名字也一样。只要塞进它手里一次，那就成了把柄。
+@pt Um fio de cabelo basta. Com um nome é a mesma coisa. Ponha na mão dele uma vez, e vira maçaneta.
 char_graves (blank): 자네 이름은 아직 자네 것이겠지? #id:d2p5_048
 @en Your name is still your own, I trust?
 @ja 君の名前は、まだ君のものだろうね？
+@zh 你的名字，还是你自己的吧？
+@pt Seu nome ainda é só seu, imagino?
 - “말하지 않았습니다.” #id:d2p5_c06
 @en “I haven't told it.”
 @ja 「言っていません」
+@zh “我没有告诉它。”
+@pt “Não contei a ele.”
 	set {research} += 1
 	char_graves (blank): 그렇겠지. 7호는 자네를 이름으로 부르지 않으니까. #id:d2p5_049
 	@en So I gather. No. 7 doesn't call you by your name.
 	@ja そうだろうな。七号は君を名前で呼ばないのだから。
+	@zh 想来也是。七号不用名字叫你。
+	@pt Imagino que não. O nº 7 não chama você pelo nome.
 	묻는 말이 아니었다. 격리실 안의 그가 나를 뭐라고 부르는지까지, 소장은 이미 다 알고 있었다. #id:d2p5_050
 	@en It was not a question. The director already knew everything, down to what he called me inside the cell.
 	@ja 問いではなかった。隔離室の中の彼が私を何と呼ぶのかまで、所長はもう知っていた。
+	@zh 那不是在问我。连隔离室里的他怎么称呼我，所长都已一清二楚。
+	@pt Não era uma pergunta. O diretor já sabia de tudo, até de como ele me chamava dentro da cela.
 - “그가 무엇이라고 부르는지도, 보고받으셨겠죠.” #id:d2p5_c07
 @en “You'll have had a report on what it calls me, too.”
 @ja 「彼が私を何と呼んでいるかも、報告を受けていらっしゃるんでしょう」
+@zh “它怎么称呼我，您应该也收到报告了吧。”
+@pt “O senhor também deve ter recebido um relatório sobre como ele me chama.”
 	set {suspicion} += 1
 	set {truth} += 1
 	char_graves (displeased): {mc_ad}. #id:d2p5_051
 	@en {mc_Ad}.
 	@ja {mc_ad}。
+	@zh {mc_ad}。
+	@pt {mc_Ad}.
 	격리실 안의 그가 부를 때와 같은 말인데, 소장의 입에서 나오니 아무 온도도 없었다. #id:d2p5_052
 	@en The same words he used in the cell, but from the director’s mouth they had no temperature at all.
 	@ja 隔離室の中の彼が呼ぶときと同じ言葉なのに、所長の口から出ると何の温度もなかった。
+	@zh 和隔离室里的他叫我时是同一个词，从所长嘴里说出来，却没有一丝温度。
+	@pt Eram as mesmas palavras que ele usava na cela, mas na boca do diretor não tinham temperatura nenhuma.
 	char_graves (blank): 이름보다 나은 손잡이일세. 이름은 한 번 주면 끝이지만, 그 말은 들을 때마다 새로 손에 쥐여지거든. #id:d2p5_053
 	@en A better handle than any name. A name is handed over once; that word is pressed into your palm afresh every time you hear it.
 	@ja 名前よりいい取っ手だ。名前は一度渡せば終わりだが、その言葉は聞くたびに新しく握らされるのだからな。
+	@zh 这可是比名字更好的把柄。名字给出一次就结束了，那个词却每听一次，就重新被塞进手里一次。
+	@pt Uma maçaneta melhor que qualquer nome. Um nome se entrega uma vez; essa palavra volta para a sua mão toda vez que você a ouve.
 소장은 소매에 손을 대지도, 머리카락을 털어 내지도 않고 그저 오래 들여다보았다. 어제는 내 어깨에 얹혔던 손이 오늘은 주머니 속에 있었다. #id:d2p5_054
 @en The director neither touched my sleeve nor brushed the hair off; he simply looked at it for a long time. The hand that had rested on my shoulder yesterday stayed in his pocket today.
 @ja 所長は袖に触れもせず、髪を払いもせず、ただ長いあいだ眺めていた。昨日は私の肩に置かれた手が、今日はポケットの中にあった。
+@zh 所长既没碰我的袖子，也没把头发拂掉，只是久久地盯着看。昨天搭在我肩上的那只手，今天一直插在口袋里。
+@pt O diretor não tocou na minha manga nem tirou o fio de cabelo; só ficou olhando por muito tempo. A mão que ontem pousara no meu ombro hoje ficou no bolso.
 char_graves (blank): 지하에 오래 있으면 냄새가 배지. 퇴근하면 옷부터 빨게. #id:d2p5_055
 @en Spend too long down there and the smell gets into you. Wash your clothes as soon as you're home.
 @ja 地下に長くいると匂いが染みつく。帰ったら、まず服を洗いたまえ。
+@zh 在地下待久了，会染上气味。下班回去先洗衣服。
+@pt Quem passa muito tempo lá embaixo fica com o cheiro. Ao chegar em casa, lave a roupa primeiro.
 char_graves (blank): 그리고 오늘도 로비의 잡상인은 상대하지 말게. #id:d2p5_056
 @en And again today—have nothing to do with the hawker in the lobby.
 @ja それから今日も、ロビーの物売りには関わらんことだ。
+@zh 还有，今天也别搭理大厅里的那个小贩。
+@pt E hoje também, nada de dar atenção ao mascate do saguão.
 leave char_graves [animation="fade out" length="0.4"]
 문이 닫혔다. 의자에는 아직 그의 온기가 남아 있어서, 나는 앉지 못하고 한동안 그 자리를 내려다보기만 했다. #id:d2p5_057
 @en The door closed. The chair still held his warmth, so I didn't sit; for a while I only stood looking down at it.
 @ja ドアが閉まった。椅子にはまだ彼のぬくもりが残っていて、私は座れずに、しばらくその席を見下ろしていた。
+@zh 门关上了。椅子上还留着他的体温，我没能坐下，只是低头看了那里好一会儿。
+@pt A porta se fechou. A cadeira ainda guardava o calor dele, então não me sentei; fiquei um tempo só olhando para ela.
 이 건물에는 내 자리라는 의자가 둘 있었다. 하나는 방금 소장이 데워 놓고 갔고, 다른 하나의 모서리에는 긁힌 자국이 나 있었다. #id:d2p5_058
 @en There were two chairs in this building that were meant to be mine. The director had just left one of them warm. The other had scratches along its edge.
 @ja この建物には、私の席だという椅子がふたつあった。ひとつはたった今、所長が温めていった。もうひとつの縁には、引っかき傷がついていた。
+@zh 这栋建筑里，有两把属于我的椅子。一把刚被所长焐热，另一把的边缘留着划痕。
+@pt Havia duas cadeiras neste prédio que deviam ser minhas. Uma o diretor acabara de deixar quente. A outra tinha arranhões na borda.
 char_warden: 담당 연구원의 내일 일정을 갱신했습니다. #id:d2p5_068
 @en Assigned researcher's schedule for tomorrow updated.
 @ja 担当研究員の明日の予定を更新しました。
+@zh 已更新负责研究员明日的日程。
+@pt Agenda de amanhã {mc_g:da pesquisadora responsável/do pesquisador responsável/do pesquisador responsável} atualizada.
 [i]10월 5일 — 09:00 정규직 심사 면담. 18:00 근무 종료. 02:00 표본 7호 정기 채혈(참관: 소장). 담당 연구원 참관: 불가 — 규칙 3.[/i] #id:d2p5_069
 @en [i]5 October — 09:00 permanent-staff review interview. 18:00 end of shift. 02:00 Specimen No. 7 scheduled blood draw (observer: director). Assigned researcher observing: not permitted — Rule 3.[/i]
 @ja [i]10月5日――09:00 正規職審査面談。18:00 勤務終了。02:00 標本七号定期採血（立会：所長）。担当研究員の立会：不可――規則3。[/i]
+@zh [i]10月5日——09:00 正式员工审核面谈。18:00 下班。02:00 标本七号定期采血（见证：所长）。负责研究员见证：不可——规则3。[/i]
+@pt [i]5 de outubro — 09h00 entrevista de efetivação. 18h00 fim do expediente. 02h00 coleta de sangue programada do Espécime Nº 7 (acompanhamento: diretor). Acompanhamento {mc_g:da pesquisadora responsável/do pesquisador responsável/do pesquisador responsável}: não permitido — Regra 3.[/i]
 if {d2.signed} == 1:
 	내가 없는 밤에, 내 이름이 적힌 종이 한 장을 따라 바늘이 움직이게 된다. #id:d2p5_070
 	@en On a night I wouldn't be there for, a needle would move on the strength of a sheet of paper with my name on it.
 	@ja 私のいない夜、私の名前が書かれた紙一枚に従って、針が動くことになる。
+	@zh 在我不在的夜里，针会循着一张写有我名字的纸而移动。
+	@pt Numa noite em que eu não estaria lá, uma agulha ia se mover por causa de uma folha de papel com o meu nome.
 else:
 	서명을 하든 안 하든, 바늘은 같은 시각에 움직일 것이다. #id:d2p5_071
 	@en Signed or not, the needle would move at the same hour.
 	@ja 署名してもしなくても、針は同じ時刻に動くのだろう。
+	@zh 无论签不签字，针都会在同一时刻移动。
+	@pt Assinando ou não, a agulha se moveria na mesma hora.
 “WARDEN, 표본은 이 일정 알고 있어?” #id:d2p5_072
 @en “WARDEN, does the specimen know about this schedule?”
 @ja 「WARDEN、標本はこの予定を知ってるの？」
+@zh “WARDEN，标本知道这个日程吗？”
+@pt “WARDEN, o espécime sabe dessa agenda?”
 char_warden: 표본에게는 일정을 통지하지 않습니다. #id:d2p5_073
 @en Schedules are not communicated to the specimen.
 @ja 標本には予定を通知しません。
+@zh 不向标本通知日程。
+@pt A agenda não é comunicada ao espécime.
 char_warden: 다만 표본은 지난 석 달 동안 채혈 시각에 놀란 적이 단 한 번도 없습니다. #id:d2p5_074
 @en However, in the past three months the specimen has not once been surprised by the time of a draw.
 @ja ただし標本は、この三か月、採血の時刻に驚いたことが一度もありません。
+@zh 不过，过去三个月里，标本从未有一次因采血时间而感到意外。
+@pt No entanto, nos últimos três meses, o espécime não se surpreendeu uma única vez com o horário de uma coleta.
 창문을 열자 비에 씻긴 차가운 공기가 밀려 들어왔다. 그걸 몇 번 들이마시고 나서야 의자에 앉을 수 있었다. #id:d2p5_059
 @en I opened the window and cold, rain-washed air rushed in. Only after a few lungfuls of it could I sit down.
 @ja 窓を開けると、雨に洗われた冷たい空気が流れ込んできた。それを何度か吸い込んで、ようやく椅子に座れた。
+@zh 我打开窗，被雨洗过的冷空气涌了进来。深吸了几口之后，我才终于能在椅子上坐下。
+@pt Abri a janela, e um ar frio, lavado pela chuva, entrou de uma vez. Só depois de respirá-lo algumas vezes consegui me sentar.
