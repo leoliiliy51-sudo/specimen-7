@@ -411,7 +411,8 @@ func _relabel() -> void:
 	UI.set_font(_tagline, UI.body_font(), sizes[2])
 	_line1.text = tr("ui/menu/title_line1")
 	_line2.text = tr("ui/menu/title_line2")
-	_tagline.text = tr("ui/menu/tagline")
+	_tagline.text = ""   # no tagline on the title: it gave away the twist before the game began
+	_tagline.visible = false
 	for l in [_kicker, _line1, _line2, _tagline]:
 		l.reset_size()
 	# stack the logo
