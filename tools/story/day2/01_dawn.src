@@ -132,9 +132,6 @@ do Sound.bgm("dread")
 	char_warden: 해당 질문에 대한 답변은 담당 연구원님의 권한 밖입니다. #id:d2p1_032
 	@en The answer to that question is outside your clearance as the assigned researcher.
 	@ja その質問への回答は、担当研究員の権限外です。
-	초록 불빛이 또 깜박였다. 일곱 번째에. #id:d2p1_033
-	@en The green light blinked again. Right on seven.
-	@ja 緑の光がまた瞬いた。七つ目で。
 불을 끄고 다시 누웠다. 천장이 눈에 들어오지 않게 벽 쪽으로 돌아누웠다. #id:d2p1_034
 @en I put the light out and lay back down, turning to face the wall so the ceiling wouldn’t be in view.
 @ja 明かりを消してまた横になり、天井が目に入らないよう壁のほうを向いた。
@@ -144,7 +141,7 @@ do Sound.bgm("dread")
 [background arg="" fade="0.6" wait="true"]
 [wait time="0.8"]
 [background arg="res://assets/bg/bg_lodging.webp#dawn" fade="1.0" wait="true"]
-do Sound.bgm("lullaby")
+do Sound.bgm("room")
 do Sound.sfx("terminal")
 손목 단말기가 떨렸다. 여섯 시 삼십 분이었다. #id:d2p1_036
 @en My wrist terminal buzzed. Six thirty.
@@ -181,39 +178,9 @@ if {d2.lens} == 0:
 @en The umbrella was on the second shelf above the shoe rack, exactly as promised.
 @ja 傘は本当に、靴箱の上の二段目にあった。
 [background arg="" fade="0.8" wait="true"]
-복도로 나오니 708호 문이 열리고, 장바구니와 우산을 든 메이 아주머니가 나왔다. #id:d2p1_047
-@en As I stepped into the corridor, the door of 708 opened and Mrs May came out with a shopping bag and an umbrella.
-@ja 廊下に出ると708号室の扉が開いて、買い物袋と傘を提げたメイおばさんが出てきた。
-“어머, 일요일에도 출근이야? 그 연구소는 쉬는 날도 없나 봐.” #id:d2p1_048
-@en “Oh, working on a Sunday too? That institute never gives you a day off, does it.”
-@ja 「あら、日曜日も出勤？　あの研究所、お休みってものがないのかしらね」
-“지하는 매일 들여다봐야 하는 곳이라서요.” #id:d2p1_049
-@en “The basement needs looking in on every day.”
-@ja 「地下は、毎日様子を見ないといけないところなので」
-아주머니는 내 얼굴을 한참 들여다보았다. 간호사로 오래 일한 사람의 눈이었다. #id:d2p1_050
-@en She peered at my face for a long moment, with the eyes of someone who’d nursed for years.
-@ja おばさんは私の顔をしばらく覗き込んだ。長年看護師をしてきた人の目だった。
-“눈 밑이 시커멓네. 한숨도 못 잤지?” #id:d2p1_051
-@en “You’re all dark under the eyes. Didn’t sleep a wink, did you?”
-@ja 「目の下が真っ黒よ。一睡もしてないでしょう」
-- “방에 뭐가 있는 것 같아서요.” #id:d2p1_c04
-@en “I think there’s something in my room.”
-@ja 「部屋に、何かいる気がして」
-	“뭐가? 쥐라도 나와?” 아주머니가 눈을 동그랗게 떴다. “관리실에 얘기해. 이 건물은 전부 연구소 거라 부르면 금방 와.” #id:d2p1_052
-	@en “Something? Mice, you mean?” Her eyes went round. “Tell the management office, love. The whole building’s the institute’s; they’ll be up in no time.”
-	@ja 「何かって、ネズミでも出たの？」おばさんは目を丸くした。「管理室に言いなさいな。この建物は全部研究所のものだから、呼べばすぐ来てくれるわよ」
-	연구소 거라. 부르지 않아도 이미 와 있었다. #id:d2p1_053
-	@en The institute’s. It had come already, without anyone calling.
-	@ja 研究所のもの。呼ばなくても、とっくに来ていた。
-- “빗소리 때문에요.” #id:d2p1_c05
-@en “It was the rain.”
-@ja 「雨の音のせいです」
-	“여덟 시면 그친대. 아까 라디오에서 그러더라.” #id:d2p1_054
-	@en “Stops at eight, they reckon. It said so on the radio just now.”
-	@ja 「八時には止むんですって。さっきラジオで言ってたわ」
-	라디오와 B2-07이 말한 시각이 똑같았다. #id:d2p1_055
-	@en The radio and B2-07 had named the same hour.
-	@ja ラジオとB2-07が告げた時刻は、同じだった。
+복도로 나오니 708호 문이 열리고 메이 아주머니가 나왔다. 아주머니는 내 눈 밑을 한 번 들여다보더니, 아무것도 묻지 않았다. #id:d2p1_047
+@en As I stepped into the corridor, the door of 708 opened and Mrs May came out. She took one look under my eyes and didn’t ask a thing.
+@ja 廊下に出ると708号室の扉が開いて、メイおばさんが出てきた。おばさんは私の目の下をひと目見て、何も訊かなかった。
 아주머니는 장바구니에서 귤을 두 개 꺼내 내 코트 양쪽 주머니에 하나씩 쏙 넣어 주었다. #id:d2p1_056
 @en She fished two tangerines out of her bag and popped one into each of my coat pockets.
 @ja おばさんは買い物袋からみかんを二つ取り出して、私のコートの両ポケットにひとつずつ押し込んだ。
@@ -221,21 +188,9 @@ if {d2.lens} == 0:
 @en “Mind you eat lunch. Stuck down there, you won’t even know if the sun’s up or down.”
 @ja 「お昼はちゃんと食べるのよ。地下にいたら、お日様が出てるのか沈んだのかも分からないでしょう」
 [background arg="" fade="0.6" wait="true"]
-트램은 젖은 선로를 따라 느릿느릿 달렸다. 일요일 아침의 3번 선에 탄 사람은 나까지 셋뿐이었다. #id:d2p1_058
-@en The tram crept along the wet rails. On the No. 3 line on a Sunday morning there were only three of us, me included.
-@ja トラムは濡れた線路をのろのろと走った。日曜朝の三番線に乗っているのは、私を入れて三人だけだった。
-청소 작업복 차림의 남자와, 열이 올라 잠든 아이를 담요로 감싸 안은 할머니. #id:d2p1_059
-@en A man in cleaner’s overalls, and an old woman cradling a child wrapped in a blanket, asleep and flushed with fever.
-@ja 清掃の作業着の男と、熱で眠る子どもを毛布にくるんで抱いた老婆。
-아이가 잠결에 흥얼거렸다. 여섯 음을 올라갔다가 처음으로 돌아가는, 그 노래였다. #id:d2p1_060
-@en The child was humming in its sleep. Six notes climbing, then back to the beginning. That song.
-@ja 子どもが寝ぼけて鼻歌を歌っていた。六つの音を上って、また最初へ戻る。あの歌だった。
-여섯 번째 음이 끝나자 내 입술이 저절로 움직였다. 소리는 나오지 않았다. #id:d2p1_061
-@en When the sixth note ended, my lips moved of their own accord. No sound came.
-@ja 六つ目の音が終わると、唇が勝手に動いた。声は出なかった。
-창밖의 시계탑이 여덟 시를 쳤다. 빗줄기가 가늘어지는가 싶더니 마지막 종소리와 함께 뚝 그쳤다. #id:d2p1_062
-@en Outside, the clock tower struck eight. The rain thinned, then stopped dead on the final chime.
-@ja 窓の外で時計塔が八時を打った。雨脚が細くなったかと思うと、最後の鐘と一緒にぴたりと止んだ。
+연구소 정문 앞에서 시계탑이 여덟 시를 쳤다. 마지막 종소리와 함께, 비가 거짓말처럼 뚝 그쳤다. #id:d2p1_401
+@en At the institute gate the clock tower struck eight. On the final chime the rain stopped dead, as if it had been told to.
+@ja 研究所の正門の前で、時計塔が八時を打った。最後の鐘と一緒に、雨が嘘のようにぴたりと止んだ。
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
 do Sound.bgm("lab")
 일요일 로비는 텅 비어 있었다. 바닥에는 젖은 우산 자국만 줄지어 말라 가고 있었다. #id:d2p1_063

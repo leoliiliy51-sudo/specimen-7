@@ -21,10 +21,12 @@ Licensed under Creative Commons: By Attribution 4.0 License
 http://creativecommons.org/licenses/by/4.0/
 
 | bgm_flutter.ogg (not in this repository) | "Flutter" by かずち (Kazuchi), OpenTracks (formerly DOVA-SYNDROME), https://opentracks.com/ko/bgm/detail/1548 | Meeting No. 7 at the glass |
+| bgm_room.ogg (not in this repository) | "Slowly,gently,night" by 蒲鉾さちこ (Kamaboko Sachiko), OpenTracks | The lodging room |
 
-"Flutter" is used under OpenTracks' terms, which allow use inside a work but not
-redistribution of the file, so it lives in a private repository and is added at build
-time; without it the game plays "Darkest Child" in its place.
+"Flutter" and "Slowly,gently,night" are used under OpenTracks' terms, which allow use
+inside a work but not redistribution of the file, so they live in a private repository
+and are added at build time; without them the game plays "Darkest Child" and the
+original lullaby in their place.
 
 The game copies are re-encoded (Ogg Vorbis q5, loudness-levelled to -16 LUFS, leading and
 trailing silence trimmed); the music itself is unchanged.

@@ -21,7 +21,7 @@ const ITEMS := [
 ]
 ## Right end aligns with the textbox hairline; y sits just above it.
 const RIGHT_X := 1920.0 - 196.0
-const BAR_Y_FROM_BOTTOM := 300.0 - 72.0 + 46.0
+const BAR_Y_FROM_BOTTOM := 300.0 - 72.0 + 46.0 + 36.0   ## sits just above the notebook page
 const ITEM_H := 38.0
 
 var _bar: Control

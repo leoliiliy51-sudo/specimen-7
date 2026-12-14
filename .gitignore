@@ -19,3 +19,5 @@ content_manifest.cfg
 # and are copied in at build time (see .github/workflows/build.yml):
 assets/audio/bgm_flutter.ogg
 assets/audio/bgm_flutter.ogg.import
+assets/audio/bgm_room.ogg
+assets/audio/bgm_room.ogg.import

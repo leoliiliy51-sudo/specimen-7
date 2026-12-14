@@ -133,9 +133,6 @@ do Stage.nvl_page()
 @en [i]{mc_His} blood and mine ran together. {mc_She} didn’t cry. I did.[/i]
 @ja [i]あの子の血と僕の血が混ざった。あの子は泣かなかったのに、僕は泣いた。[/i]
 do Stage.nvl_page()
-왼손 바닥의 흉터가 욱신 하고 뛰었다. #id:d1p8_028
-@en The scar on my left palm throbbed.
-@ja 左の手のひらの傷痕が、ずきりと脈打った。
 [i]9월 14일. 쇼가 떠나는 날. 그 아이는 오지 않았다. 그 애는 너를 잊을 거라고, 단장이 웃으며 말했다.[/i] #id:d1p8_029
 @en [i]September 14th. The day the show left. {mc_She} didn’t come. “{mc_She}’ll forget you,” the director said, smiling.[/i]
 @ja [i]9月14日。一座が発つ日。あの子は来なかった。「あの子はお前を忘れるさ」と、座長が笑った。[/i]
@@ -373,7 +370,7 @@ char_warden: 표본 7호는, 여전히 같은 자리에 서 있습니다. #id:d1
 @en I opened my left hand in the rain. Water pooled over the old scar, and the sourness of a lemon sweet spread over my tongue.
 @ja 雨の中で左手を開いた。古い傷痕に雨水がたまり、舌先にレモン飴の酸っぱさが広がった。
 [background arg="res://assets/bg/bg_lodging.webp#night" fade="1.2" wait="true"]
-do Sound.bgm("lullaby")
+do Sound.bgm("room")
 집에 돌아오니 새벽 한 시가 넘어 있었다. 젖은 코트도 벗지 못하고 그대로 침대에 쓰러졌다. #id:d1p8_086
 @en It was past one in the morning when I got home. I didn’t even take off my wet coat before I collapsed onto the bed.
 @ja 家に帰ると、午前一時を回っていた。濡れたコートも脱がずに、そのままベッドに倒れ込んだ。

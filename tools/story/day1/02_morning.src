@@ -1,5 +1,5 @@
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
-do Sound.bgm("lullaby")
+do Sound.bgm("room")
 아침. 연구소 사택 7층의 좁은 원룸. #id:d1o001
 @en Morning. A cramped studio on the seventh floor of the institute's staff housing.
 @ja 朝。研究所の社宅、七階の狭いワンルーム。
@@ -16,30 +16,15 @@ do Sound.sfx("terminal")
 [i]“울지 마. 나는 괜찮아.”[/i] 소년의 목소리였다. 얼굴을 보려고 고개를 들면 꿈은 언제나 거기서 끊긴다. #id:d1p2_203
 @en [i]“Don't cry. I'm all right.”[/i] A boy's voice. Whenever I look up to see his face, the dream always breaks off there.
 @ja [i]「泣かないで。僕は平気だよ」[/i]少年の声だった。顔を見ようと見上げると、夢はいつもそこで途切れてしまう。
-창밖 하늘은 맑았다. 다만 항구에서 밀려 올라온 안개가 7층 창문 바로 아래까지 차올라서, 도시는 하얀 바다 밑에 잠겨 있었다. #id:d1p2_002
-@en The sky outside was clear, but fog had rolled up from the harbour to just below my seventh-floor window, and the whole city lay drowned beneath a white sea.
-@ja 窓の外の空は晴れていた。ただ、港から押し寄せた霧が七階の窓のすぐ下まで満ちていて、街は白い海の底に沈んでいた。
 이불 밖으로 나와 있던 왼손이 저렸다. 손바닥을 펴 보니 흉터 언저리가 희미하게 붉었다. #id:d1p2_204
 @en My left hand had been outside the covers and was tingling. When I opened it, the skin around the scar was faintly red.
 @ja 布団から出ていた左手が痺れていた。手のひらを開いてみると、傷痕のあたりがうっすら赤かった。
-손목에서 단말기를 풀어 흉터에 대 보았다. 36.9도. 흉터 한 군데만 미열이 있는 것처럼 따뜻했다. #id:d1p2_205
-@en I unstrapped the terminal and held it to the scar. 36.9 degrees. Just that one spot was warm, as if it were running a slight fever of its own.
-@ja 手首から端末を外して、傷痕に当ててみた。三十六・九度。傷痕のところだけが、微熱でもあるように温かかった。
-방은 조용했다. 냉장고가 낮게 웅웅거리는 소리뿐이었다. #id:d1p2_206
-@en The room was quiet, apart from the low hum of the fridge.
-@ja 部屋は静かだった。冷蔵庫の低い唸りが聞こえるだけだった。
-창문을 열었다. 하얀 안개 위로 건물 꼭대기들만 섬처럼 떠 있었다. #id:d1p2_207
-@en I opened the window. Only the tops of the buildings floated above the white fog, like islands.
-@ja 窓を開けた。白い霧の上に、ビルのてっぺんだけが島のように浮かんでいた。
 부엌이라고 부르기도 민망한 벽 한쪽에서 토스트를 구웠다. 이사 온 지 사흘째인데 아직 이 토스터의 성미를 모르겠다. #id:d1p2_013
 @en I made toast at the bit of wall I could barely call a kitchen. Three days since I moved in, and I still haven't worked out this toaster's temper.
 @ja 台所と呼ぶのも気が引ける壁際で、トーストを焼いた。越してきて三日になるのに、このトースターの機嫌がまだつかめない。
 가장자리가 새까맣게 탔다. 커피는 내려 두고 잊어버리는 바람에 다 식어 있었다. #id:d1p2_014
 @en The edges came out black. I'd made coffee and forgotten all about it, so it had gone cold.
 @ja 縁が真っ黒に焦げた。コーヒーは淹れたまま忘れていたせいで、すっかり冷めていた。
-첫 출근 날 아침이었다. #id:d1p2_208
-@en It was the morning of my first day.
-@ja 初出勤の朝だった。
 탄 토스트 반쪽을 식은 블랙커피로 넘기고, 나머지 반쪽은 버렸다. #id:d1p2_209
 @en I washed half a slice of burnt toast down with cold black coffee and threw the other half away.
 @ja 焦げたトーストを半分、冷めたブラックコーヒーで流し込んで、残りの半分は捨てた。
@@ -52,36 +37,21 @@ do Sound.sfx("terminal")
 끝에 작은 물방울 장식이 달린 오래된 핀이다. 언제부터 가지고 있었는지는 나도 모른다. #id:d1p2_021
 @en It's an old pin with a little teardrop ornament at the end. I couldn't tell you how long I've had it.
 @ja 先に小さな雫の飾りがついた、古いピンだ。いつから持っているのか、自分でもわからない。
-거울을 보니 핀이 조금 삐뚤어져 있었다. 고쳐 꽂는데 물방울 장식이 손끝에 차갑게 닿았다. #id:d1p2_210
-@en In the mirror, the pin sat a little crooked. When I fixed it, the teardrop touched my fingertip, cold.
-@ja 鏡を見ると、ピンが少し傾いていた。挿し直すと、雫の飾りが指先にひやりと触れた。
 고향에서 가져온 사진은 몇 장 되지 않는다. 그중 열 살 무렵 강가에서 찍은 사진에서도 나는 이 핀을 꽂고 있다. #id:d1p2_211
 @en I only brought a few photos from home. In one, taken by the river when I was about ten, I'm wearing this same pin.
 @ja 故郷から持ってきた写真は数枚しかない。そのうち十歳ごろに川辺で撮った一枚でも、私はこのピンを挿している。
-누가 준 건지 어머니는 끝내 말해 주지 않았다. 아니, 어머니도 몰랐던 것 같다. #id:d1p2_212
-@en My mother never did tell me who gave it to me. Or rather, I don't think she knew either.
-@ja 誰にもらったのか、母は最後まで教えてくれなかった。いや、母も知らなかったのだと思う。
 신발 끈을 묶다가, 내가 무언가를 흥얼거리고 있다는 걸 알아차렸다. #id:d1p2_213
 @en I was tying my shoes when I noticed I was humming.
 @ja 靴紐を結んでいて、自分が何かを口ずさんでいるのに気づいた。
 끝없이 되풀이되는 단조로운 여섯 음이었다. #id:d1p2_027
 @en Six plain notes, going round and round.
 @ja 果てしなく繰り返される、単調な六つの音だった。
-끈을 묶던 손이 멈췄다. 왼손바닥의 흉터가 또 욱신거렸다. #id:d1p2_028
-@en My hands stopped halfway through the knot. The scar on my left palm was throbbing again.
-@ja 紐を結ぶ手が止まった。左の手のひらの傷痕が、また疼いていた。
-쇼가 떠난 지 석 달. 오르골은 이제 들리지 않는데도 그 노래는 내 안에서 멈추지 않는다. #id:d1p2_214
-@en It's been three months since the show left. The music box is long gone, and still the song won't stop inside me.
-@ja ショーが去って三か月。オルゴールはもう聞こえないのに、あの歌は私の中で止まらない。
 그리고 늘 여섯 번째 음 다음에서 막힌다. 다음 음이 혀끝까지 나와 있는데도. #id:d1p2_215
 @en And it always sticks after the sixth note, with the next one right on the tip of my tongue.
 @ja そしていつも、六つ目の音の次でつかえる。次の音が舌の先まで出かかっているのに。
 단말기를 켜고 저장해 둔 공고 사진을 다시 열었다. 초점이 나간 손과, 엄지 아래의 흉터. #id:d1p2_216
 @en I switched on the terminal and opened the saved notice photo again. The blurred hand, and the scar below its thumb.
 @ja 端末をつけて、保存しておいた募集の写真をもう一度開いた。ピントの外れた手と、親指の下の傷痕。
-백 번은 넘게 본 사진이다. 내 손바닥의 흉터와, 화면 속의 흉터. #id:d1p2_217
-@en I've looked at it more than a hundred times. The scar on my palm, and the scar on the screen.
-@ja もう百回以上は見た写真だ。私の手のひらの傷痕と、画面の中の傷痕。
 - 우연이겠지. 흉터야 흔하니까. 사진을 닫는다 #id:d1p2_c201
 @en It's a coincidence. Scars are common enough. Close the photo
 @ja 偶然よ。傷痕なんてよくあるもの。写真を閉じる
@@ -89,17 +59,11 @@ do Sound.sfx("terminal")
 	나는 과학자다. 똑같이 생긴 흉터가 두 개 있다고 해서 두 사람이 이어져 있다는 증거가 되지는 않는다. #id:d1p2_218
 	@en I'm a scientist. Two scars of the same shape don't prove that two people are connected.
 	@ja 私は科学者だ。同じ形の傷痕が二つあるからといって、二人がつながっている証拠にはならない。
-	그렇게 메모해 두고 사진을 닫았다. 손바닥은 여전히 따뜻했다. #id:d1p2_219
-	@en I made a note of that and closed the photo. My palm was still warm.
-	@ja そうメモしてから、写真を閉じた。手のひらはまだ温かかった。
 - 사진 속의 손에 내 손바닥을 겹쳐 본다 #id:d1p2_c202
 @en Lay my palm over the hand in the photo
 @ja 写真の中の手に、自分の手のひらを重ねてみる
 	set {truth} += 1
 	set {affection_rete} += 1
-	왼손을 펴서 화면 위에 포갰다. 차가운 유리 너머로 흉터와 흉터가 꼭 맞게 겹쳤다. #id:d1p2_220
-	@en I spread my left hand over the screen. Through the cold glass, scar fitted over scar exactly.
-	@ja 左手を開いて、画面の上に重ねた。冷たいガラス越しに、傷痕と傷痕がぴったりと重なった。
 	그 순간, 어딘가에서 누군가 마주 손을 대 오는 것만 같았다. #id:d1p2_221
 	@en For a moment it felt as though, somewhere, someone was pressing their hand back against mine.
 	@ja その瞬間、どこかで誰かが手を合わせ返してくるような気がした。
@@ -109,12 +73,6 @@ do Sound.sfx("terminal")
 비 오는 날 강가에서 발견됐을 때 다친 곳은 왼손뿐이었다. 그리고 나는 그 사흘을 조금도 기억하지 못했다. #id:d1p2_223
 @en When they found me by the river on a rainy day, my left hand was the only thing hurt. And I couldn't remember a thing about those three days.
 @ja 雨の日に川辺で見つかったとき、怪我をしていたのは左手だけだった。そして私は、その三日間を少しも覚えていなかった。
-어머니는 그 사흘에 대해 한 번도 이야기하지 않았다. 어머니가 돌아가신 뒤로는 물어볼 사람도 없다. #id:d1p2_224
-@en My mother never spoke about those three days. And since she passed away, there's no one left to ask.
-@ja 母はその三日間のことを一度も話さなかった。母が亡くなってからは、尋ねる相手もいない。
-엄지로 손바닥의 흉터를 문질렀다. 창밖은 맑은데, 어디선가 비 냄새가 나는 것 같았다. #id:d1p2_043
-@en I rubbed the scar with my thumb. The sky outside was clear, and yet I thought I could smell rain.
-@ja 親指で手のひらの傷痕をこすった。窓の外は晴れているのに、どこからか雨の匂いがする気がした。
 현관을 나서자 옆집 문이 기다렸다는 듯이 열렸다. #id:d1p2_225
 @en As I stepped out, the door next to mine opened as if it had been waiting.
 @ja 玄関を出ると、隣のドアが待ちかねていたように開いた。
@@ -148,12 +106,6 @@ do Sound.sfx("terminal")
 무슨 뜻인지 물어보기도 전에, 아주머니는 “늦겠어요” 하고 문을 닫아 버렸다. #id:d1p2_229
 @en Before I could ask what she meant, she said, “You'll be late,” and shut the door.
 @ja どういう意味か聞く前に、おばさんは「遅れるわよ」と言ってドアを閉めてしまった。
-손에 남은 사과는 차갑고 단단했다. #id:d1p2_237
-@en The apple in my hand was cold and firm.
-@ja 手に残ったりんごは、冷たくて硬かった。
-죽지 않는 남자. 그의 손바닥에 정말로 나와 같은 흉터가 있다면. #id:d1p2_230
-@en The man who does not die. If his palm really carries the same scar as mine…
-@ja 死なない男。その手のひらに、本当に私と同じ傷痕があるのなら。
 [background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
 엘리베이터를 타고 내려가는 동안, 스테인리스 벽에 흐릿하게 비친 내가 머리핀을 한 번 더 만졌다. #id:d1p2_057
 @en On the way down in the lift, my blurred reflection in the steel wall touched the hairpin once more.
@@ -162,12 +114,6 @@ do Sound.sfx("terminal")
 사택 앞 정류장으로 3번 자율 트램이 7시 40분 정각에 미끄러져 들어왔다. #id:d1p2_058
 @en The Line 3 self-driving tram slid into the stop outside staff housing at 7:40 on the dot.
 @ja 社宅前の停留所に、三番の自動運転トラムが七時四十分きっかりに滑り込んできた。
-안개 속을 달리는 트램은 소리가 없었다. 창밖을 스치는 건물들이 하얀 물속의 그림자처럼 일렁였다. #id:d1p2_059
-@en The tram ran through the fog without a sound, and the buildings sliding past the window wavered like shadows under white water.
-@ja 霧の中を走るトラムは音を立てなかった。窓の外を過ぎていく建物が、白い水の底の影みたいに揺らめいた。
-천장 화면에서 아침 뉴스가 흘러나왔다. #id:d1p2_060
-@en The morning news was playing on the screen in the ceiling.
-@ja 天井の画面から、朝のニュースが流れていた。
 [i]“쇼의 열병 누적 환자, 오늘 오전 기준 312명. 시 보건국은 출처를 알 수 없는 약품의 복용을 삼가 달라고…”[/i] #id:d1p2_061
 @en [i]“Show Fever cases now total 312 as of this morning. The city health bureau urges residents not to take medicines of unknown origin…”[/i]
 @ja [i]「一座の熱病の累計患者数は、今朝の時点で312人。市保健局は出所不明の薬品を服用しないよう……」[/i]
@@ -195,24 +141,6 @@ do Sound.sfx("terminal")
 떠오르는가 싶던 기억은 젖은 종이처럼 금세 찢어져 사라졌다. #id:d1p2_235
 @en The memory had barely surfaced before it tore like wet paper and was gone.
 @ja 浮かびかけた記憶は、濡れた紙のようにすぐ破れて消えた。
-아이 엄마와 눈이 마주쳤다. 우리는 둘 다 아무 말도 하지 않았다. #id:d1p2_066
-@en My eyes met the mother's. Neither of us said a word.
-@ja 女の子の母親と目が合った。私たちはどちらも、何も言わなかった。
-트램이 항구 쪽 고가를 지날 때, 정류장 벽에 붙은 낡은 포스터가 눈에 들어왔다. #id:d1p2_067
-@en As the tram crossed the viaduct by the harbour, an old poster on a shelter wall caught my eye.
-@ja トラムが港側の高架を渡るとき、停留所の壁に貼られた古いポスターが目に入った。
-[i]기적의 비약쇼 — 단 사흘간의 특별 공연.[/i] 보랏빛 바탕이 비에 바래 있었다. #id:d1p2_068
-@en [i]The Miracle Elixir Show — Three Nights Only.[/i] The violet paper had faded in the rain.
-@ja [i]奇跡の霊薬ショー――三夜限りの特別公演。[/i]紫色の地が雨に褪せていた。
-누군가 날카로운 것으로 단장의 얼굴만 긁어 놓았는데, 조끼에 매달린 시계들은 이상할 만큼 선명하게 남아 있었다. #id:d1p2_069
-@en Someone had gouged out the showman's face with something sharp, yet the watches hanging from his waistcoat were still oddly vivid.
-@ja 誰かが鋭いもので座長の顔だけを引っかいていたのに、チョッキに下がった時計はやけにくっきりと残っていた。
-트램이 지나간 뒤에도 그 시계 바늘들이 눈꺼풀 안쪽에서 째깍거리는 것 같았다. #id:d1p2_070
-@en Long after we'd passed, I could still feel those watch hands ticking on the inside of my eyelids.
-@ja トラムが通り過ぎたあとも、あの時計の針がまぶたの裏で時を刻んでいるような気がした。
-[i]“다음 정류장은 애쉬포드 생명과학연구소 앞입니다.”[/i] #id:d1p2_071
-@en [i]“Next stop: Ashford Institute of Life Sciences.”[/i]
-@ja [i]「次は、アッシュフォード生命科学研究所前です」[/i]
 안개 위로 하얀 건물이 솟아 있었다. 위층은 유리로 반짝이는데, 아래쪽 몇 층에는 창문이 하나도 없었다. #id:d1p2_072
 @en A white building rose out of the fog. Its upper floors glittered with glass, but the lowest few had no windows at all.
 @ja 霧の上に白い建物がそびえていた。上の階はガラス張りできらめいているのに、下の数階には窓がひとつもなかった。
@@ -256,9 +184,6 @@ do Sound.sfx("terminal")
 “다들 그러던데요. 그 괴물 피로 약을 만들면 무슨 병이든 낫는다고. 죽지 않는 피니까.” #id:d1p2_085
 @en “Everyone says if you made medicine from that monster's blood, it'd cure anything. It's blood that doesn't die.”
 @ja 「みんな言ってるわ。あの怪物の血で薬を作れば、どんな病気だって治るって。死なない血なんだもの」
-썩지 않는 피. 검사소에서 본 샘플들이 머릿속을 스쳤다. #id:d1p2_086
-@en Blood that would not rot. The samples at the testing lab flashed through my mind.
-@ja 腐らない血。検査所で見たサンプルが頭をよぎった。
 “그런 연구는 안 해요. 저는 관찰만—” #id:d1p2_087
 @en “We don't do that kind of research. I'm only there to observe—”
 @ja 「そういう研究はしていません。私は観察するだけで――」
@@ -268,12 +193,6 @@ do Sound.sfx("terminal")
 그녀의 손가락이 하나씩, 아주 천천히 내 소매에서 떨어져 나갔다. 마지막 손가락이 떨어지기 직전까지 그녀는 나를 보고 있었다. #id:d1p2_089
 @en Her fingers came away from my sleeve one at a time, very slowly. Right until the last one let go, she kept her eyes on me.
 @ja 彼女の指が一本ずつ、ひどくゆっくりと私の袖から離れていった。最後の一本が離れる直前まで、彼女は私を見ていた。
-경비원이 다가오자 사람들은 말없이 길을 텄다. 등 뒤로 시선이 꽂혔다. 스무 쌍의 눈, 사진 속의 눈까지 치면 그 두 배였다. #id:d1p2_090
-@en When a guard came over, the crowd silently parted. I could feel their eyes on my back. Twenty pairs of them, or twice that if you counted the eyes in the photos.
-@ja 警備員が近づくと、人々は黙って道を空けた。背中に視線が突き刺さる。二十組の目、写真の中の目まで数えればその倍だった。
 그날 아침 내내, 나는 누군가에게 보여지고 있었다. #id:d1p2_091
 @en All that morning, I was being watched by someone.
 @ja その朝ずっと、私は誰かに見られていた。
-그 시선은 지하로 내려간 뒤에도 끝나지 않았다. #id:d1p2_092
-@en And that gaze didn't end, even after I went underground.
-@ja その視線は、地下へ降りたあとも終わらなかった。

@@ -22,7 +22,7 @@ const AMB_DB := -14.0
 const SFX_POOL := 8
 ## Tracks that live in the private audio repo: if a build was made without it,
 ## play this public track instead of silence.
-const FALLBACK := {"flutter": "rete"}
+const FALLBACK := {"flutter": "rete", "room": "lullaby"}
 
 var current_bgm := ""
 var current_amb := ""

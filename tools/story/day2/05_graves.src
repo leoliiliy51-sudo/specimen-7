@@ -47,32 +47,12 @@ else:
 	수첩을 펴서 빈 페이지 사이에 조심스럽게 끼웠다. 시료는 함부로 버리지 않는 법이다. 연구원이 되고 나서 몸에 밴 버릇이었다. #id:d2p5_011
 	@en I opened my notebook and laid it carefully between two blank pages. You don't throw a sample away lightly. It was a habit that had settled into me since I became a researcher.
 	@ja 手帳を開いて、白紙のページのあいだにそっと挟んだ。試料はむやみに捨てないもの。研究員になってから身についた癖だった。
-- 샌드위치를 끝까지 먹는다 #id:d2p5_c08
-@en Eat the whole sandwich
-@ja サンドイッチを最後まで食べる
-	set {affection_rete} += 1
-	어제 날짜가 찍힌 샌드위치를 끝까지 먹었다. 포장지를 접고 있는데 손목 단말기가 짧게 울렸다. #id:d2p5_075
-	@en I finished yesterday's sandwich to the last bite. I was folding up the wrapper when my wrist terminal gave a short buzz.
-	@ja 昨日の日付のサンドイッチを最後まで食べた。包み紙をたたんでいると、手首の端末が短く鳴った。
-	[i]B2-07: 다 드셨네요. 어제 날짜였지만 괜찮아요. 혹시 탈이 나면, 제가 제일 먼저 알 테니까요.[/i] #id:d2p5_076
-	@en [i]B2-07: You ate it all. It was yesterday's, but that's all right. If it does disagree with you, I'll be the first to know.[/i]
-	@ja [i]B2-07：全部召し上がりましたね。昨日の日付でしたけど、大丈夫ですよ。もしお腹を壊されたら、僕がいちばんに気づきますから。[/i]
-- 반쯤 남기고 일어선다 #id:d2p5_c09
-@en Leave half and get up
-@ja 半分残して席を立つ
-	set {suspicion} += 1
-	샌드위치는 반쯤 먹다 말았다. 손목 단말기가 짧게 울렸다. #id:d2p5_012
-	@en I gave up on the sandwich halfway. My wrist terminal buzzed.
-	@ja サンドイッチは半分で食べるのをやめた。手首の端末が短く鳴った。
-	[i]B2-07: 그 샌드위치, 어제 날짜예요. 남기신 건 잘하신 거예요.[/i] #id:d2p5_061
-	@en [i]B2-07: That sandwich is yesterday's. You were right to leave it.[/i]
-	@ja [i]B2-07：そのサンドイッチ、昨日の日付なんです。残されて正解ですよ。[/i]
 식당에는 나뿐이었다. 천장 구석에 박힌 작은 렌즈 하나를 빼면. #id:d2p5_062
 @en There was nobody in the canteen but me, unless you counted the small lens set into a corner of the ceiling.
 @ja 食堂には私しかいなかった。天井の隅に埋め込まれた小さなレンズを除けば。
-단말기가 다시 울렸는데, 이번에는 다른 목소리였다. #id:d2p5_063
-@en The terminal buzzed again, and this time it was a different voice.
-@ja 端末がまた鳴った。今度は別の声だった。
+손목 단말기가 울렸다. 이번에는 B2-07이 아니라 WARDEN의 목소리였다. #id:d2p5_063
+@en My wrist terminal chimed. Not B2-07 this time, but WARDEN’s voice.
+@ja 手首の端末が鳴った。今度はB2-07ではなく、WARDENの声だった。
 char_warden: 소장님의 호출입니다. 담당 연구원은 3층 연구실로 이동해 주십시오. #id:d2p5_013
 @en Summons from the director. Assigned researcher, proceed to the third-floor office.
 @ja 所長からの呼び出しです。担当研究員は三階の研究室へ移動してください。

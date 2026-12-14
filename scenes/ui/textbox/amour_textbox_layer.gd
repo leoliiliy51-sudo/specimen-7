@@ -20,13 +20,15 @@ const TEAL := Color(0.33, 0.92, 0.74)
 const ALARM := Color(0.96, 0.27, 0.32)
 const IVORY := Color(0.92, 0.95, 0.97)
 const NARRATION := Color(0.80, 0.85, 0.88)
+const PEN_INK := Color(0.10, 0.11, 0.13)       ## dialogue on the notebook page
+const PENCIL := Color(0.26, 0.28, 0.32)        ## narration on the notebook page
 const NVL_LEFT := 210.0
 const NVL_TOP := 120.0
 ## Height the narration page may fill before it turns by itself (stays clear of the quick menu).
 const NVL_BUDGET := 600.0
 
 var _band: Control
-var _panel: Panel
+var _panel: DeckledPanel
 var _tab: NameTab
 var _role_label: Label
 var _name_label: DialogicNode_NameLabel
@@ -140,15 +142,15 @@ func _build() -> void:
 	_name_label.name_label_root = _tab
 	_name_label.use_character_color = false
 	_name_label.position = Vector2(30, 6)
-	_name_label.add_theme_color_override(&"font_color", IVORY)
-	_name_label.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.6))
+	_name_label.add_theme_color_override(&"font_color", PEN_INK)
+	_name_label.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0))
 	_name_label.add_theme_constant_override(&"shadow_offset_y", 2)
 	_name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_tab.add_child(_name_label)
 
 	_role_label = Label.new()
 	_role_label.position = Vector2(PANEL_MARGIN + 524, 40)
-	_role_label.add_theme_color_override(&"font_color", Color(AMBER, 0.85))
+	_role_label.add_theme_color_override(&"font_color", Color(PENCIL, 0.9))
 	_role_label.add_theme_font_size_override(&"font_size", 22)
 	# never run under the quick menu on the right
 	_role_label.size = Vector2(700, 32)
@@ -161,8 +163,8 @@ func _build() -> void:
 	_text.name = "DialogText"
 	_text.textbox_root = _band
 	_text.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_text.add_theme_color_override(&"default_color", IVORY)
-	_text.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.55))
+	_text.add_theme_color_override(&"default_color", PEN_INK)
+	_text.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0))
 	_text.add_theme_constant_override(&"shadow_offset_y", 2)
 	_text.add_theme_constant_override(&"line_separation", 12)
 	_band.add_child(_text)
@@ -211,6 +213,7 @@ func _apply_fonts() -> void:
 	_name_label.add_theme_font_override(&"font", locale.title_font)
 	_name_label.add_theme_font_size_override(&"font_size", 40 if locale.code != "en" else 44)
 	_role_label.add_theme_font_override(&"font", locale.body_font)
+	_rule_page(locale.body_size())
 
 
 func _on_show() -> void:
@@ -257,7 +260,13 @@ func _on_about_to_show_text(info: Dictionary) -> void:
 			_nvl_lines = 0
 			_nvl_box.modulate.a = 0.0
 			create_tween().tween_property(_nvl_box, "modulate:a", 1.0, 0.6).set_trans(Tween.TRANS_SINE)
-	_text.add_theme_color_override(&"default_color", IVORY if character else NARRATION)
+	if _nvl:
+		_text.add_theme_color_override(&"default_color", IVORY if character else NARRATION)
+		_text.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.55))
+	else:
+		_text.add_theme_color_override(&"default_color", PEN_INK if character else PENCIL)
+		_text.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0))
+		_panel.page += 1
 	_fit_adv_text(str(info.get("text", "")))
 	if id == _speaker_id:
 		return
@@ -355,14 +364,29 @@ class FeedOverlay extends Control:
 		return loc.mono_font if loc and loc.get("mono_font") else ThemeDB.fallback_font
 
 
-## Dark glass monitor panel: teal top hairline with a soft glow, corner
-## brackets, faint scanlines, a mono status strip and a live vitals trace.
+## Notebook page: cream paper with a spiral binding down the left edge, blue
+## rules that follow the text's line height, a red margin line, a small printed
+## header, a red-pen pulse in the footer and a folded bottom-right corner.
 class DeckledPanel extends Panel:
+	const PAPER := Color(0.93, 0.91, 0.85)
+	const PAPER_SHADE := Color(0.86, 0.83, 0.75)
+	const RULE := Color(0.42, 0.56, 0.70, 0.38)
+	const MARGIN_RED := Color(0.78, 0.26, 0.28, 0.55)
+	const PEN := Color(0.12, 0.13, 0.15)
+	var rule_top := 50.0
+	var rule_pitch := 52.0
+	var rule_first := 40.0
+	var page := 1
 	var _t := 0.0
+	var _specks := PackedVector3Array()
 
 	func _init() -> void:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 		add_theme_stylebox_override(&"panel", StyleBoxEmpty.new())
+		var rng := RandomNumberGenerator.new()
+		rng.seed = 707
+		for i in 420:
+			_specks.append(Vector3(rng.randf(), rng.randf(), rng.randf()))
 
 	func _process(delta: float) -> void:
 		_t += delta
@@ -371,35 +395,43 @@ class DeckledPanel extends Panel:
 
 	func _font() -> Font:
 		var loc := get_node_or_null(^"/root/Locale")
+		return loc.body_font if loc and loc.get("body_font") else ThemeDB.fallback_font
+
+	func _mono() -> Font:
+		var loc := get_node_or_null(^"/root/Locale")
 		return loc.mono_font if loc and loc.get("mono_font") else ThemeDB.fallback_font
 
 	func _draw() -> void:
-		var r := Rect2(Vector2.ZERO, size)
-		# glass body, a touch lighter at the top edge
-		draw_rect(r, INK)
-		for i in 10:
-			draw_line(Vector2(0, i), Vector2(size.x, i), Color(TEAL, 0.05 * (1.0 - i / 10.0)), 1.0)
-		var y := 6.0
-		while y < size.y:
-			draw_line(Vector2(0, y), Vector2(size.x, y), Color(AMBER, 0.018), 1.0)
-			y += 4.0
-		# hairlines
-		draw_line(Vector2(0, 0), Vector2(size.x, 0), Color(TEAL, 0.65), 1.0)
-		draw_line(Vector2(0, size.y), Vector2(size.x, size.y), Color(AMBER, 0.18), 1.0)
-		# corner brackets
-		var L := 22.0
-		var c := Color(AMBER, 0.75)
-		for corner in [[Vector2(-6, -6), Vector2(1, 1)], [Vector2(size.x + 6, -6), Vector2(-1, 1)], [Vector2(-6, size.y + 6), Vector2(1, -1)], [Vector2(size.x + 6, size.y + 6), Vector2(-1, -1)]]:
-			var p: Vector2 = corner[0]
-			var d: Vector2 = corner[1]
-			draw_line(p, p + Vector2(L * d.x, 0), c, 2.0)
-			draw_line(p, p + Vector2(0, L * d.y), c, 2.0)
-		# status strip (top right) and a small vitals trace
-		var f := _font()
-		var by := size.y - 14.0
-		draw_string(f, Vector2(40, by), "SUBJECT-07  ·  B2 WARD  ·  CAM-07", HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color(AMBER, 0.38))
+		var w := size.x
+		var h := size.y
+		var fold := 34.0
+		# soft drop shadow under the page
+		for i in 4:
+			var o := 3.0 + i * 3.0
+			draw_rect(Rect2(Vector2(o, o + 4), size), Color(0, 0, 0, 0.10))
+		# paper, the folded corner cut off; slightly darker toward the bottom
+		var page_poly := PackedVector2Array([Vector2(0, 0), Vector2(w, 0), Vector2(w, h - fold), Vector2(w - fold, h), Vector2(0, h)])
+		draw_polygon(page_poly, PackedColorArray([PAPER, PAPER, PAPER.lerp(PAPER_SHADE, 0.5), PAPER_SHADE, PAPER_SHADE]))
+		# paper fibres
+		for s in _specks:
+			var p := Vector2(s.x * w, s.y * h)
+			if p.x > w - fold and p.y > h - fold + (w - p.x):
+				continue
+			draw_rect(Rect2(p, Vector2(1.5, 1.0)), Color(0.45, 0.40, 0.30, 0.05 + 0.07 * s.z))
+		# printed header line and rules
+		draw_line(Vector2(66, rule_first - 12), Vector2(w - 24, rule_first - 12), Color(RULE, 0.8), 2.0)
+		var y := rule_top
+		while y < h - 18.0:
+			draw_line(Vector2(48, y), Vector2(w - (fold + 4 if y > h - fold else 18.0), y), RULE, 1.0)
+			y += rule_pitch
+		# red margin (double)
+		draw_line(Vector2(78, 0), Vector2(78, h), MARGIN_RED, 1.2)
+		draw_line(Vector2(83, 0), Vector2(83, h), Color(MARGIN_RED, 0.3), 1.0)
+		# footer: printed title and a small red-pen pulse
+		var by := h - 12.0
+		draw_string(_mono(), Vector2(100, by), "OBSERVATION LOG  ·  SUBJECT 07", HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(PEN, 0.32))
 		var trace := PackedVector2Array()
-		var tx := 400.0
+		var tx := 390.0
 		for i in 41:
 			var u := i / 40.0
 			var ph := fmod(u * 2.0 + _t * 0.6, 1.0)
@@ -411,16 +443,27 @@ class DeckledPanel extends Panel:
 			elif ph > 0.5 and ph < 0.53:
 				v = -4.0
 			trace.append(Vector2(tx + u * 110.0, by - 5 + v * 0.7))
-		draw_polyline(trace, Color(TEAL, 0.6), 1.2, true)
-		# left tick scale
-		for k in 9:
-			var ky := 40.0 + k * ((size.y - 70.0) / 8.0)
-			draw_line(Vector2(14, ky), Vector2(14 + (10 if k % 4 == 0 else 5), ky), Color(AMBER, 0.28), 1.0)
+		draw_polyline(trace, Color(0.78, 0.18, 0.22, 0.6), 1.4, true)
+		# page number, as if numbered by hand
+		var f := _font()
+		draw_string(f, Vector2(560, by), "p.", HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(PEN, 0.38))
+		draw_line(Vector2(582, by + 3), Vector2(640, by + 3), Color(PEN, 0.2), 1.0)
+		draw_string(f, Vector2(588, by), str(page), HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(0.16, 0.22, 0.42, 0.75))
+		# folded corner (the underside of the page)
+		draw_colored_polygon(PackedVector2Array([Vector2(w, h - fold), Vector2(w - fold, h - fold), Vector2(w - fold, h)]), PAPER_SHADE.darkened(0.08))
+		draw_line(Vector2(w, h - fold), Vector2(w - fold, h), Color(0, 0, 0, 0.12), 1.0)
+		# spiral binding: punched holes with wire coils over the left edge
+		var hy := 22.0
+		while hy < h - 10.0:
+			draw_circle(Vector2(26, hy), 6.0, Color(0.05, 0.05, 0.06, 0.85))
+			draw_arc(Vector2(12, hy - 3), 16.0, deg_to_rad(150), deg_to_rad(400), 18, Color(0.16, 0.17, 0.19), 3.4, true)
+			draw_arc(Vector2(12, hy - 4), 16.0, deg_to_rad(200), deg_to_rad(330), 12, Color(0.80, 0.82, 0.85, 0.9), 1.2, true)
+			hy += 30.0
 
 
-## Square name tab: dark glass with a bar in the speaker colour, sliding in.
+## Masking-tape name label in the speaker's colour, unrolling as it appears.
 class NameTab extends Control:
-	var _color := AMBER
+	var _color := Color(0.93, 0.89, 0.78)
 	var _shown := 0.0:
 		set(v):
 			_shown = v
@@ -428,9 +471,10 @@ class NameTab extends Control:
 
 	func _init() -> void:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
+		rotation = deg_to_rad(-1.6)
 
 	func show_tab(c: Color) -> void:
-		_color = c.lerp(AMBER, 0.15)
+		_color = Color(0.94, 0.90, 0.80).lerp(Color(c, 1.0), 0.32)
 		modulate.a = 1.0
 		_shown = 0.0
 		create_tween().tween_property(self, "_shown", 1.0, 0.32).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
@@ -443,14 +487,30 @@ class NameTab extends Control:
 
 	func _draw() -> void:
 		var w := (size.x - 20.0) * _shown
-		var h := size.y - 8.0
-		draw_rect(Rect2(Vector2(0, 4), Vector2(w, h)), Color(0.03, 0.05, 0.06, 0.94))
-		draw_rect(Rect2(Vector2(0, 4), Vector2(w, h)), Color(_color, 0.55), false, 1.0)
-		draw_rect(Rect2(Vector2(0, 4), Vector2(8, h)), Color(_color, 0.95))
-		draw_line(Vector2(20, h + 1), Vector2(w - 10, h + 1), Color(_color, 0.35), 1.0)
+		if w < 4.0:
+			return
+		var top := 6.0
+		var bot := size.y - 4.0
+		var pts := PackedVector2Array()
+		# torn (zigzag) ends
+		var n := 6
+		for i in n + 1:
+			pts.append(Vector2(-4.0 if i % 2 == 0 else 3.0, top + (bot - top) * i / n))
+		for i in n + 1:
+			pts.append(Vector2(w + (4.0 if i % 2 == 0 else -3.0), bot - (bot - top) * i / n))
+		var shadow := PackedVector2Array()
+		for p in pts:
+			shadow.append(p + Vector2(3, 4))
+		draw_colored_polygon(shadow, Color(0, 0, 0, 0.18))
+		draw_colored_polygon(pts, Color(_color, 0.94))
+		# faint tape texture: lengthwise streaks
+		for k in 5:
+			var yy := top + 8.0 + k * (bot - top - 16.0) / 4.0
+			draw_line(Vector2(6, yy), Vector2(w - 6, yy), Color(1, 1, 1, 0.12), 1.0)
+		draw_line(Vector2(0, top), Vector2(w, top), Color(1, 1, 1, 0.25), 1.0)
 
 
-## Blinking "▶ NEXT" caret while the game waits for input.
+## A pen-drawn arrow while the game waits for input.
 class NextTag extends Control:
 	var _waiting := false
 	var _t := 0.0
@@ -463,19 +523,22 @@ class NextTag extends Control:
 
 	func _process(delta: float) -> void:
 		_t += delta
-		modulate.a = move_toward(modulate.a, (1.0 if fmod(_t, 1.0) < 0.6 else 0.25) if _waiting else 0.0, delta * 8.0)
+		modulate.a = move_toward(modulate.a, (1.0 if fmod(_t, 1.0) < 0.6 else 0.3) if _waiting else 0.0, delta * 8.0)
 		queue_redraw()
 
 	func _draw() -> void:
 		var loc := get_node_or_null(^"/root/Locale")
 		var f: Font = loc.mono_font if loc and loc.get("mono_font") else ThemeDB.fallback_font
 		var cy := size.y / 2.0
-		draw_colored_polygon(PackedVector2Array([Vector2(8, cy - 8), Vector2(20, cy), Vector2(8, cy + 8)]), TEAL)
-		draw_string(f, Vector2(30, cy + 7), "NEXT", HORIZONTAL_ALIGNMENT_LEFT, -1, 20, IVORY)
-		draw_rect(Rect2(Vector2(80, cy + 4), Vector2(10, 3)), Color(TEAL, 0.9))
+		var nudge := 3.0 * sin(_t * 4.0) if _waiting else 0.0
+		var pen := Color(0.16, 0.22, 0.42, 0.9)
+		draw_string(f, Vector2(4, cy + 7), "next", HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(0.12, 0.13, 0.15, 0.7))
+		var x0 := 60.0 + nudge
+		draw_line(Vector2(x0, cy + 1), Vector2(x0 + 30, cy), pen, 2.2, true)
+		draw_polyline(PackedVector2Array([Vector2(x0 + 21, cy - 8), Vector2(x0 + 31, cy), Vector2(x0 + 20, cy + 8)]), pen, 2.2, true)
 
 
-## Terminal badge in the corner while AUTO or SKIP is on.
+## A sticky note in the corner while AUTO or SKIP is on.
 class ModeBadge extends Control:
 	var _mode := ""
 	var _a := 0.0
@@ -486,7 +549,6 @@ class ModeBadge extends Control:
 	func set_mode(m: String) -> void:
 		if m != "":
 			_mode = m
-
 		_a = move_toward(_a, 1.0 if m != "" else 0.0, 0.08)
 		queue_redraw()
 
@@ -495,20 +557,22 @@ class ModeBadge extends Control:
 			return
 		var loc := get_node_or_null(^"/root/Locale")
 		var f: Font = loc.mono_font if loc and loc.get("mono_font") else ThemeDB.fallback_font
-		var r := Rect2(Vector2(0, 20), Vector2(150, 52))
-		draw_rect(r, Color(0.02, 0.035, 0.045, 0.85 * _a))
-		draw_rect(r, Color(AMBER, 0.6 * _a), false, 1.0)
-		draw_rect(Rect2(r.position, Vector2(5, r.size.y)), Color(TEAL, _a))
+		draw_set_transform(Vector2(0, 20), deg_to_rad(-3.0))
+		var r := Rect2(Vector2.ZERO, Vector2(150, 56))
+		draw_rect(Rect2(r.position + Vector2(3, 5), r.size), Color(0, 0, 0, 0.25 * _a))
+		draw_rect(r, Color(0.98, 0.90, 0.55, 0.96 * _a))
+		draw_rect(Rect2(r.position, Vector2(r.size.x, 10)), Color(0.93, 0.82, 0.42, 0.9 * _a))
 		var t := Time.get_ticks_msec() / 1000.0
 		var speed := 3.0 if _mode == "SKIP" else 0.8
-		draw_string(f, r.position + Vector2(20, 26), _mode, HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(IVORY, _a))
-		draw_string(f, r.position + Vector2(78, 26), ">>" if _mode == "SKIP" else ">", HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(TEAL, _a * (0.5 + 0.5 * sin(t * 6.0))))
-		var bar := Rect2(r.position + Vector2(20, 36), Vector2(116, 3))
-		draw_rect(bar, Color(AMBER, 0.15 * _a))
-		draw_rect(Rect2(bar.position, Vector2(bar.size.x * fmod(t * speed, 1.0), 3)), Color(TEAL, 0.85 * _a))
+		var ink := Color(0.12, 0.13, 0.15, _a)
+		draw_string(f, Vector2(18, 36), _mode, HORIZONTAL_ALIGNMENT_LEFT, -1, 20, ink)
+		draw_string(f, Vector2(76, 36), ">>" if _mode == "SKIP" else ">", HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(0.78, 0.18, 0.22, _a * (0.5 + 0.5 * sin(t * 6.0))))
+		var bar := Rect2(Vector2(18, 44), Vector2(114, 2))
+		draw_rect(bar, Color(ink, 0.15 * _a))
+		draw_rect(Rect2(bar.position, Vector2(bar.size.x * fmod(t * speed, 1.0), 2)), Color(0.16, 0.22, 0.42, 0.85 * _a))
+		draw_set_transform(Vector2.ZERO)
 
 
-## Rough height of `t` when wrapped into the narration column (bbcode tags stripped).
 func _estimate_height(t: String) -> float:
 	var plain := RegEx.create_from_string("\\[[^\\]]*\\]").sub(t, "", true)
 	var font: Font = _text.get_theme_font(&"normal_font")
@@ -551,6 +615,20 @@ func _fit_adv_text(t: String) -> void:
 func _set_text_size(size: int) -> void:
 	for item in [&"normal_font_size", &"italics_font_size", &"bold_font_size", &"bold_italics_font_size"]:
 		_text.add_theme_font_size_override(item, size)
+	_rule_page(size)
+
+
+## Lines on the notebook page sit just under each row of text at its current size.
+func _rule_page(size: int) -> void:
+	var locale := get_node_or_null(^"/root/Locale")
+	if locale == null or _panel == null:
+		return
+	var font: Font = locale.body_font
+	var h: float = font.get_height(size)
+	var top: float = _text.position.y - _panel.position.y
+	_panel.rule_first = top
+	_panel.rule_pitch = h + 12.0
+	_panel.rule_top = top + h + 2.0
 
 
 ## The real layout can wrap differently from the estimate (italics, quotes):

@@ -43,6 +43,15 @@ if {seth_dinner} == 1:
 	char_seth (smile): 저는 맛보다 값을 음미하는 쪽이라서요. 이 식사 값은 벌써 받았답니다. #id:d2p7_012
 	@en I savour the price rather than the taste. And this meal's been paid for already.
 	@ja 僕は味より値段を味わうたちでしてね。このお食事のお代は、もう頂戴していますよ。
+	그의 눈은 내 얼굴이 아니라 접시에 가 있었다. 포크가 생선 가시를 발라낼 때마다, 그 끝을 따라 눈동자가 천천히 움직였다. #id:d2p7_402
+	@en His eyes weren’t on my face but on my plate. Each time my fork picked a bone from the fish, his gaze followed the tines.
+	@ja 彼の目は私の顔ではなく、皿に向いていた。フォークが魚の骨を外すたび、その先を追って瞳がゆっくり動いた。
+	char_seth (sly): 왼쪽부터 드시는군요. 껍질은 끝까지 남기시고. …어릴 때도 그러셨으려나. #id:d2p7_403
+	@en Left side first, I see. And the skin saved for last. …I wonder if you did that as a child, too.
+	@ja 左側からお召し上がりになるんですね。皮は最後まで残して。……子どもの頃も、そうだったのかな。
+	char_seth (grin): 아, 실례. 관객이 뭘 먼저 집는지 보는 게 직업병이라서요. 쇼에서는 그걸 보고 오늘 밤 누구를 무대에 올릴지 정하거든요. #id:d2p7_404
+	@en Ah, forgive me. Watching what the audience reaches for first is an occupational hazard. At the show, that’s how we choose who comes up on stage tonight.
+	@ja ああ、失礼。お客さんが何から手をつけるか見るのは職業病でして。ショーでは、それで今夜誰を舞台に上げるか決めるんですよ。
 	계산서는 끝까지 나오지 않았고, 주인은 마지막까지 그와 눈 한 번 맞추지 않았다. #id:d2p7_013
 	@en No bill ever came, and to the very end the owner never once met his eye.
 	@ja 勘定書きは最後まで出てこず、店主は最後の最後まで一度も彼と目を合わせなかった。

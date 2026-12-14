@@ -88,42 +88,21 @@ do Sound.bgm("seth")
 유리병을 잔뜩 실은 낡은 트레일러와 보랏빛 천막, 그리고 무엇이든 낫게 한다는 “기적의 비약”. 처방전도 인증 마크도 없는 그 약을 사람들은 앞다투어 사 갔다. #id:d1n006
 @en A battered trailer packed with glass bottles, a violet tent, and a “Miracle Elixir” said to cure anything at all. It had no prescription and no certification mark, and people still fought each other to buy it.
 @ja ガラス瓶をどっさり積んだ古いトレーラーと、紫色の天幕。それに、何でも治すという「奇跡の霊薬」。処方箋も認証マークもないその薬を、人々は先を争って買っていった。
-천막은 문 닫은 옛 부두 앞 공터에 세워졌다. 허가를 내준 사람도 없었는데, 그걸 이상하게 여기는 사람 역시 없었다. #id:d1p1_007
-@en The tent went up on the empty lot by the old pier, long since closed. Nobody had granted a permit, and nobody thought that odd.
-@ja 天幕は、閉鎖された古い埠頭前の空き地に張られた。許可を出した者は誰もいないのに、それをおかしいと思う者もいなかった。
 do Stage.nvl_page()
 그때부터 밤마다 항구 쪽에서 오르골 소리가 흘러왔다. 단조로운 여섯 음이 끝도 없이 되풀이됐다. #id:d1p1_008
 @en From then on, every night, the sound of a music box drifted up from the harbour. Six plain notes, over and over, without end.
 @ja それから毎晩、港のほうからオルゴールの音が流れてくるようになった。単調な六つの音が、果てしなく繰り返された。
-처음 그 소리를 들은 건 설거지를 하던 중이었다. 나도 모르게 손이 멈췄다. 분명 아는 노래 같은데, 어디서 들었는지는 끝내 떠오르지 않았다. #id:d1p1_009
-@en The first time I heard it I was doing the dishes, and my hands simply stopped. I was sure I knew the song, but I never could remember where from.
-@ja 初めてその音を聞いたのは、皿を洗っている最中だった。思わず手が止まった。確かに知っている歌なのに、どこで聞いたのかはとうとう思い出せなかった。
-쇼에는 가지 않았다. 적어도 가려고 마음먹은 적은 없었다. 그 무렵 나는 시립 검사소에서 야간 근무를 이어 가고 있었다. #id:d1p1_010
-@en I didn't go to the show. At least, I never made up my mind to. I was working nights at the municipal testing lab then.
-@ja ショーには行かなかった。少なくとも、行こうと決めたことはなかった。その頃の私は、市立検査所で夜勤続きだった。
-대신 밤마다 창문을 한 뼘쯤 열어 두고 노래가 어디서 끝나는지 귀를 기울였다. 오르골은 언제나 여섯 번째 음에서 처음으로 되감겼다. #id:d1p1_201
-@en Instead, I left my window open a hand's width every night and listened for where the song ended. The music box always went back to the beginning at the sixth note.
-@ja その代わり、毎晩窓を手のひらひとつ分だけ開けて、歌がどこで終わるのかに耳を澄ませた。オルゴールはいつも、六つ目の音で頭に巻き戻った。
 do Stage.nvl_page()
 공연 마지막 날 밤, 야간 근무를 마치고 돌아오던 길이었다. 정신을 차리고 보니 나는 부두 공터 한가운데에 서 있었다. #id:d1p1_202
 @en On the show's last night I was walking home from my shift, and when I came to myself I was standing in the middle of the pier lot.
 @ja 公演最後の夜、夜勤を終えて帰る途中だった。気がつくと、私は埠頭の空き地の真ん中に立っていた。
-그리로 가겠다고 마음먹은 기억은 없었다. 발이 나보다 먼저 그 노래를 따라간 모양이었다. #id:d1p1_203
-@en I didn't remember deciding to go there. My feet must have followed the song before I did.
-@ja そこへ行こうと決めた覚えはなかった。足のほうが私より先に、あの歌を追いかけたらしかった。
 무대 위에는 단장이 서 있었다. 파란 연미복 차림에, 조끼에는 셀 수도 없을 만큼 많은 회중시계를 매단 남자였다. #id:d1p1_204
 @en The showman stood on the stage: a man in a blue tailcoat, with more pocket watches hanging from his waistcoat than I could count.
 @ja 舞台の上には座長が立っていた。青い燕尾服を着て、チョッキに数えきれないほどの懐中時計をぶら下げた男だった。
-마이크도 없는데 그 목소리는 맨 뒷줄까지 또렷하게 닿았다. #id:d1p1_205
-@en He had no microphone, yet his voice reached the back row as clearly as if he stood beside you.
-@ja マイクもないのに、その声はいちばん後ろの列まではっきりと届いた。
 [i]“무엇이든 낫게 해 드립니다. 대가는 아주 조금이면 충분하지요.”[/i] #id:d1p1_014
 @en [i]“I can cure anything at all. And the price? Oh, the smallest thing will do.”[/i]
 @ja [i]「何でも治してさしあげましょう。お代は、ほんの少しで十分ですとも」[/i]
 do Stage.nvl_page()
-비약을 건네기 전, 그는 꼭 이름부터 물었다. 맨 앞줄 아이들부터 한 명씩. #id:d1p1_206
-@en Before he handed over a single bottle, he always asked for a name. One by one, beginning with the children in the front row.
-@ja 霊薬を渡す前、彼は必ず名前から尋ねた。最前列の子どもたちから、ひとりずつ。
 그러다 문득 그가 고개를 들었다. 수백 개의 머리 너머, 맨 뒤 어둠 속에 서 있던 나를 향해. #id:d1p1_207
 @en Then, quite suddenly, he looked up. Over hundreds of heads, at me, standing in the dark at the very back.
 @ja それからふと、彼が顔を上げた。何百もの頭の向こう、いちばん後ろの暗がりに立つ私のほうへ。
@@ -133,61 +112,19 @@ do Stage.nvl_page()
 내 이름이었다. 그 사람에게 이름을 말해 준 적은 한 번도 없었다. #id:d1p1_209
 @en It was my name. I had never once told him my name.
 @ja 私の名前だった。あの人に名前を教えたことなど、一度もなかった。
-그다음 기억은 집 앞 계단에서 이어진다. 왼손의 오래된 흉터만이 열이라도 오른 듯 화끈거렸다. #id:d1p1_210
-@en The next thing I remember is the steps outside my flat. Only the old scar on my left hand was burning, as though it had a fever.
-@ja 次の記憶は、アパートの前の階段から続いている。左手の古い傷痕だけが、熱でも出たようにほてっていた。
 do Stage.nvl_page()
 그리고 어느 아침, 천막은 감쪽같이 사라져 있었다. 트레일러도, 오르골 소리도. #id:d1p1_015
 @en And then one morning the tent was simply gone. The trailer too, and the music box.
 @ja そしてある朝、天幕は跡形もなく消えていた。トレーラーも、オルゴールの音も。
-천막이 섰던 자리에는 풀이 동그랗게 말라 죽어 있었다. #id:d1p1_016
-@en Where it had stood, the grass had withered in a perfect circle.
-@ja 天幕の立っていた場所には、草が丸く枯れていた。
 쇼가 떠나고 일주일 뒤, 아이들이 하나둘 열병으로 쓰러지기 시작했다. #id:d1n007
 @en A week after the show left, children began falling ill with fever, one after another.
 @ja 一座が去って一週間後、子どもたちがひとり、またひとりと熱病で倒れはじめた。
-열은 사십 도 가까이 치솟은 채 내려오지 않았다. 어떤 해열제도 소용없었다. #id:d1p1_017
-@en Their temperatures shot up close to forty degrees and stayed there. No fever medicine made the slightest difference.
-@ja 熱は四十度近くまで跳ね上がったまま、下がらなかった。どんな解熱剤も効かなかった。
 아이들은 잠결에 같은 노래를 흥얼거렸다. 항구의 오르골과 똑같은, 단조로운 여섯 음이었다. #id:d1p1_018
 @en In their sleep, the children all hummed the same song: six plain notes, exactly like the music box at the harbour.
 @ja 子どもたちは眠りながら、同じ歌を口ずさんだ。港のオルゴールとそっくりな、単調な六つの音だった。
 어떤 검사기로도 원인을 찾지 못했다. 사람들은 그 병을 “쇼의 열병”이라 불렀다. #id:d1n008
 @en No scanner could find a cause. People started calling it “the Show Fever.”
 @ja どんな検査機でも原因は見つからなかった。人々はその病を「一座の熱病」と呼んだ。
-do Stage.nvl_page()
-학교가 문을 닫았고, 거리에는 마스크와 격리 안내문이 늘어 갔다. 아침 뉴스는 날마다 새 환자 수를 읽어 내려갔다. #id:d1p1_019
-@en The schools closed, and the streets filled up with masks and quarantine notices. Every morning the news read out a new count of the sick.
-@ja 学校は閉まり、通りにはマスクと隔離の案内が増えていった。朝のニュースは毎日、新しい患者数を読み上げた。
-그런데도 사람들은 뒷골목을 뒤져 남은 비약을 찾아다녔다. 병을 옮긴 게 그 약일지도 모른다는 걸 알면서도, 그 약만이 고쳐 줄 것 같아서. #id:d1p1_020
-@en And still people searched the back alleys for any elixir that was left, knowing it might be the very thing that had spread the sickness, because it felt like the only thing that could cure it.
-@ja それでも人々は、裏通りを探し回って残った霊薬を求めた。病を運んだのはあの薬かもしれないと知りながら、あの薬だけが治してくれる気がして。
-검사소에도 날마다 아이들의 혈액 샘플이 밀려들었다. 나는 밤새도록 샘플을 기계에 넣고 또 넣었다. #id:d1p1_038
-@en At the testing lab, children's blood samples poured in every day. I spent whole nights feeding them into the machines, one after another.
-@ja 検査所にも、毎日子どもたちの血液サンプルが押し寄せた。私は夜通し、サンプルを機械にかけ続けた。
-do Stage.nvl_page()
-결과는 언제나 같았다. 감염원 없음. 독성 물질 없음. 이상 소견 없음. #id:d1p1_039
-@en The results were always the same. No pathogen. No toxin. No abnormal findings.
-@ja 結果はいつも同じだった。感染源なし。毒性物質なし。異常所見なし。
-다만 기계가 잡아내지 못한 게 하나 있었다. 나만 알고 있던 사실이. #id:d1p1_040
-@en There was just one thing the machines never caught, and only I knew it.
-@ja ただひとつ、機械が拾えなかったことがあった。私だけが知っていたことが。
-열병에 걸린 아이들의 샘플은 상온에 며칠을 두어도 상하지 않았다. #id:d1p1_041
-@en Samples from the feverish children didn't spoil, even after days at room temperature.
-@ja 熱病の子どもたちのサンプルは、常温に何日置いても傷まなかった。
-do Stage.nvl_page()
-그 피는 마치 썩는 법을 잊어버린 것 같았다. #id:d1p1_042
-@en It was as if the blood had forgotten how to decay.
-@ja その血は、まるで腐り方を忘れてしまったかのようだった。
-보고서에 적어 올렸지만 다시 묻는 사람은 없었다. 병상이 모자란 도시에서 썩지 않는 피 따위에 신경 쓸 여유는 누구에게도 없었다. #id:d1p1_043
-@en I put it in my report, and nobody asked about it again. In a city that was running out of hospital beds, no one had time to care about blood that wouldn't rot.
-@ja 報告書に書いて上げたが、聞き返してくる人はいなかった。病床の足りない街で、腐らない血なんかにかまっている余裕は誰にもなかった。
-그 무렵부터 나는 같은 꿈을 꾸기 시작했다. #id:d1p1_211
-@en That was when I started having the same dream.
-@ja その頃から、私は同じ夢を見るようになった。
-비 내리는 강가와 물에 잠긴 돌. 그리고 어디선가 내 이름을 부르는 소년의 목소리. #id:d1p1_212
-@en A riverbank in the rain, stones under the water, and from somewhere, a boy's voice calling my name.
-@ja 雨の降る川辺と、水に沈んだ石。そしてどこからか、私の名前を呼ぶ少年の声。
 do Stage.nvl_page()
 그러던 어느 날, 애쉬포드 생명과학연구소에 채용 공고가 올라왔다. #id:d1p1_021
 @en Then one day, the Ashford Institute of Life Sciences posted a job notice.
@@ -199,9 +136,6 @@ do Stage.nvl_page()
 @en For three months a rumour had been going round the city: that in the institute's basement they kept a man who opened his eyes again however many times he was killed.
 @ja この三か月、街にはひとつの噂が流れていた。研究所の地下に、何度殺されてもまた目を開ける男が閉じ込められている、と。
 do Stage.nvl_page()
-그 소문을 진지하게 들은 적은 없었다. 공고를 보기 전까지는. #id:d1p1_024
-@en I had never taken the rumour seriously. Not until I saw the notice.
-@ja その噂を本気にしたことはなかった。募集を見るまでは。
 공고에는 사진이 딱 한 장 붙어 있었다. 초점이 나간 누군가의 손이었다. #id:d1p1_213
 @en There was just one photograph with it: someone's hand, out of focus.
 @ja 募集には写真が一枚だけ添えられていた。ピントの外れた、誰かの手だった。
@@ -218,21 +152,6 @@ do Stage.nvl_page()
 면접도 서류 심사도 없었다. 사택 열쇠와 출근 날짜만, 오래전에 정해 둔 일이라는 듯 적혀 있었다. #id:d1p1_028
 @en No interview, no review. Just a key to staff housing and a start date, set down as though it had all been decided long ago.
 @ja 面接も書類審査もなかった。社宅の鍵と出勤日だけが、ずっと前から決まっていたことのように書かれていた。
-왜 하필 나인지는 계약서 어디에도 적혀 있지 않았다. #id:d1p1_029
-@en Why it had to be me, the contract never said.
-@ja なぜよりによって私なのかは、契約書のどこにも書かれていなかった。
-통보를 읽는 동안 왼손바닥의 오래된 흉터가 까닭 없이 욱신거렸다. #id:d1p1_046
-@en As I read the message, the old scar on my left palm throbbed for no reason at all.
-@ja 通知を読んでいるあいだ、左の手のひらの古い傷痕がわけもなく疼いた。
-언제 생긴 상처인지는 나도 모른다. 열 살 무렵 어느 여름이었다고, 어머니가 한 번 말해 준 게 전부다. #id:d1p1_047
-@en I don't know how I got it. Some summer when I was about ten, my mother told me once, and that was all.
-@ja いつできた傷なのかは、自分でも知らない。十歳ぐらいのある夏だったと、母が一度だけ教えてくれた。それきりだ。
-그 여름의 일은 하나도 기억나지 않는다. 고향 강가에서 맡던 비 냄새만 빼고. #id:d1p1_048
-@en I remember nothing of that summer. Nothing except the smell of rain by the river back home.
-@ja あの夏のことは何も覚えていない。故郷の川辺で嗅いだ、雨の匂いのほかは。
-그 여름에 무슨 일이 있었는지, 그 남자라면 알고 있을지도 모른다. #id:d1p1_216
-@en Whatever happened that summer, that man might know.
-@ja あの夏に何があったのか。あの男なら、知っているかもしれない。
 do Stage.nvl_page()
 사흘 전, 연구소 사택으로 짐을 옮겼다. 7층 맨 끝 방, 707호. #id:d1p1_217
 @en Three days ago I moved my things into the institute's staff housing. The last room on the seventh floor: 707.
@@ -246,9 +165,6 @@ do Stage.nvl_page()
 스탠드의 갓은 옅은 분홍빛이었다. 내가 제일 좋아하는 색. 누구에게도 말한 적 없는 색이었다. #id:d1p1_052
 @en The lampshade was a pale pink. My favourite colour, and one I had never mentioned to anyone.
 @ja スタンドの傘は淡い桃色だった。私のいちばん好きな色。誰にも話したことのない色だった。
-연필도 스탠드도 그대로 두었다. 그리고 첫날 밤, 나는 그 방에서 잠들었다. #id:d1p1_053
-@en I left the pencils and the lamp as they were. And that first night, I slept in that room.
-@ja 鉛筆もスタンドも、そのままにしておいた。そして最初の夜、私はその部屋で眠った。
 그래서 나는 간다. 죽지 않는 남자를 만나러, 내가 잃어버린 사흘을 찾으러. #id:d1p1_220
 @en So I'm going. To meet the man who does not die, and to find the three days I lost.
 @ja だから私は行く。死なない男に会いに。私が失くした三日間を探しに。

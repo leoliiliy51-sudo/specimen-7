@@ -41,84 +41,24 @@
 char_warden: 담당 연구원과 관련된 항목만 표시합니다. #id:d2p6_009
 @en Displaying entries relating to the assigned researcher only.
 @ja 担当研究員に関連する項目のみ表示します。
-화면이 한 줄씩 채워졌다. 똑같은 문장이, 자로 잰 듯한 간격으로. #id:d2p6_010
-@en The screen filled one line at a time—the same sentence over and over, spaced as if with a ruler.
-@ja 画面が一行ずつ埋まっていく。まったく同じ文が、定規で測ったような間隔で。
-do Stage.nvl(true)
+화면에 첫 줄이 떴다. #id:d2p6_010
+@en The first line appeared on the screen.
+@ja 画面に、最初の一行が浮かんだ。
 [i]9월 30일 22:00 · B2-07 요청: 사택 707 환경 센서 열람 — 승인[/i] #id:d2p6_011
 @en [i]30 Sep 22:00 · B2-07 request: Staff housing 707 environment sensor access — approved[/i]
 @ja [i]9月30日 22:00・B2-07要求：社宅707 環境センサー閲覧――承認[/i]
-[i]10월 1일 06:30 · B2-07 요청: 사택 707 환경 센서 열람 — 승인[/i] #id:d2p6_012
-@en [i]1 Oct 06:30 · B2-07 request: Staff housing 707 environment sensor access — approved[/i]
-@ja [i]10月1日 06:30・B2-07要求：社宅707 環境センサー閲覧――承認[/i]
-[i]…… (같은 요청, 06:30과 22:00. 하루도 빠짐없이.)[/i] #id:d2p6_013
-@en [i]…… (The same request, 06:30 and 22:00. Not a day missed.)[/i]
-@ja [i]……（同じ要求、06:30と22:00。一日も欠かさず。）[/i]
-[i]10월 3일 06:30 · B2-07 요청: 사택 707 환경 센서 열람 — 승인[/i] #id:d2p6_014
-@en [i]3 Oct 06:30 · B2-07 request: Staff housing 707 environment sensor access — approved[/i]
-@ja [i]10月3日 06:30・B2-07要求：社宅707 環境センサー閲覧――承認[/i]
-[i]10월 3일 22:00 · B2-07 요청: 사택 707 환경 센서 열람 — 승인[/i] #id:d2p6_015
-@en [i]3 Oct 22:00 · B2-07 request: Staff housing 707 environment sensor access — approved[/i]
-@ja [i]10月3日 22:00・B2-07要求：社宅707 環境センサー閲覧――承認[/i]
-[i]10월 4일 04:02 · B2-07 요청: 사택 707 환경 센서 열람 — 승인[/i] #id:d2p6_016
-@en [i]4 Oct 04:02 · B2-07 request: Staff housing 707 environment sensor access — approved[/i]
-@ja [i]10月4日 04:02・B2-07要求：社宅707 環境センサー閲覧――承認[/i]
-[i]10월 4일 06:30 · B2-07 요청: 사택 707 환경 센서 열람 — 승인[/i] #id:d2p6_017
-@en [i]4 Oct 06:30 · B2-07 request: Staff housing 707 environment sensor access — approved[/i]
-@ja [i]10月4日 06:30・B2-07要求：社宅707 環境センサー閲覧――承認[/i]
-do Stage.nvl_page()
+그 아래로 같은 문장이 자로 잰 듯한 간격을 두고, 하루도 빠짐없이 이어졌다. #id:d2p6_401
+@en Below it, the same sentence repeated at measured intervals, without missing a single day.
+@ja その下に、同じ一文が定規で測ったような間隔で、一日も欠かさず続いていた。
 맨 첫 줄의 날짜는 9월 30일, 내가 707호에서 이삿짐을 풀던 날이었다. 첫 출근보다 사흘이나 앞선 날. #id:d2p6_018
 @en The very first entry was dated the thirtieth of September—the day I unpacked my boxes in 707, three whole days before my first shift.
 @ja いちばん最初の行の日付は9月30日。私が707号室で荷解きをしていた日で、初出勤より三日も前だった。
 그는 나를 만나기도 전부터, 밤 열 시와 아침 여섯 시 반이면 어김없이 내 방을 들여다보고 있었다. #id:d2p6_019
 @en Before we'd ever met, he had been looking in on my room without fail at ten each night and half past six each morning.
 @ja 彼は私と出会う前から、夜十時と朝六時半になると欠かさず、私の部屋を覗いていたのだ。
-딱 한 줄만 시각이 달랐다. 04시 02분. 그 메시지가 단말기에 도착한 건 바로 그 직후였다. #id:d2p6_020
-@en Only one entry had a different time: 04:02. The message had arrived on my terminal moments after.
-@ja 一行だけ、時刻が違っていた。04時02分。あのメッセージが端末に届いたのは、その直後だった。
-do Stage.nvl(false)
-“이거, 누가 승인했어?” #id:d2p6_021
-@en “Who approved these?”
-@ja 「これ、誰が承認したの？」
-char_warden: 해당 요청은 상시 요청으로 등록되어 있습니다. 매회 자동 승인됩니다. #id:d2p6_022
-@en The request is registered as a standing request. It is approved automatically each time.
-@ja 当該要求は常時要求として登録されています。毎回自動で承認されます。
-“그럼 그 상시 요청은 누가 등록했는데?” #id:d2p6_023
-@en “Then who registered the standing request?”
-@ja 「じゃあ、その常時要求は誰が登録したの？」
-char_warden: 등록 근거 조항: 열람 권한이 없습니다. #id:d2p6_024
-@en Clause authorising registration: you do not have access.
-@ja 登録根拠条項：閲覧権限がありません。
-“담당 연구원 권한으로 거부할 수는 있어?” #id:d2p6_025
-@en “Can I refuse it on the assigned researcher's authority?”
-@ja 「担当研究員の権限で拒否はできる？」
-char_warden: 해당 요청은 담당 연구원의 권한으로 변경할 수 없습니다. #id:d2p6_026
-@en That request cannot be changed on the assigned researcher's authority.
-@ja 当該要求は担当研究員の権限では変更できません。
-char_warden: 참고로, 사택 관리 단말은 영상을 저장하지 않습니다. 열람은 실시간으로만 가능합니다. #id:d2p6_027
-@en For reference, the housing unit does not store footage. Access is live only.
-@ja 参考までに、社宅管理端末は映像を保存しません。閲覧はリアルタイムでのみ可能です。
-저장을 하지 않는다면, 그는 어젯밤 그 시각에 정말로 나를 보고 있었다는 얘기였다. #id:d2p6_028
-@en If nothing was stored, then last night, at that very hour, he really had been watching me.
-@ja 保存しないのなら、彼は昨夜その時刻に、本当に私を見ていたということになる。
-if {d2.lens} == 0:
-	아침에 붙인 반창고가 떠올랐다. 렌즈는 가렸지만, 기록에 적힌 항목은 ‘영상’이 아니라 ‘환경 센서’였다. #id:d2p6_029
-	@en I thought of the plaster I'd put up that morning. I'd covered the lens—but the log didn't say “camera”. It said “environment sensor”.
-	@ja 朝に貼った絆創膏を思い出した。レンズはふさいだけれど、記録の項目は「映像」ではなく「環境センサー」だった。
-	온도, 습도, 조도, 그리고 움직임. 반창고가 막은 건 그중 하나뿐이었다. #id:d2p6_030
-	@en Temperature, humidity, light and movement. The plaster had covered only one of them.
-	@ja 温度、湿度、照度、そして動き。絆創膏がふさいだのは、そのうちのひとつだけだった。
-elif {d2.lens} == 2:
-	아침에 WARDEN은 영상을 저장하는 기능이 없다고 했다. 거짓말은 아니었다. 내가 물어야 할 걸 묻지 않았을 뿐. #id:d2p6_031
-	@en That morning WARDEN had told me the unit couldn't store footage. That wasn't a lie. I simply hadn't asked the right question.
-	@ja 朝、WARDENは映像を保存する機能はないと言った。嘘ではない。私が訊くべきことを訊かなかっただけだ。
-else:
-	지금 이 순간에도 707호 천장의 렌즈는 아무도 없는 방을 향해 초록 불을 깜박이고 있을 것이다. #id:d2p6_032
-	@en Even now, the lens on the ceiling of 707 would be blinking its green light at an empty room.
-	@ja 今この瞬間も、707号室の天井のレンズは、誰もいない部屋に向かって緑の光を点滅させているのだろう。
-손목에 손가락을 대 보니 맥이 빨랐다. 고개를 들자, 이 연구실 천장 구석에도 똑같이 생긴 단말이 붙어 있었다. #id:d2p6_033
-@en When I pressed a finger to my wrist, my pulse was quick. I looked up. In a corner of this office's ceiling was a unit exactly like it.
-@ja 手首に指を当てると、脈が速かった。顔を上げると、この研究室の天井の隅にも同じ形の端末が取りつけられていた。
+맨 마지막 줄만 시각이 달랐다. 오늘 새벽 04시 02분. 그 메시지가 도착하기 직전이었다. #id:d2p6_020
+@en Only the last line had a different time. Four-oh-two this morning. Just before that message arrived.
+@ja 最後の一行だけ、時刻が違った。今朝の四時二分。あのメッセージが届く直前だった。
 이 기록을 어떻게 할지 정해야 했다. #id:d2p6_034
 @en I had to decide what to do with this log.
 @ja この記録をどうするか、決めなければならなかった。
@@ -127,9 +67,9 @@ else:
 @ja 所長に報告する
 	set {research} += 2
 	set {suspicion} += 1
-	보고서 양식을 열어 기록 아홉 줄을 그대로 붙여 넣고, 제목을 ‘표본의 비인가 정보 접근’이라고 달았다. #id:d2p6_035
-	@en I opened a report form, pasted all nine entries in as they were, and titled it “Unauthorised information access by the specimen.”
-	@ja 報告書の様式を開いて記録の九件をそのまま貼りつけ、件名を「標本による無許可の情報アクセス」とした。
+	보고서 양식을 열어 그 기록을 그대로 붙여 넣고, 제목을 ‘표본의 비인가 정보 접근’이라고 달았다. #id:d2p6_035
+	@en I opened a report form, pasted the log in as it was, and titled it “Unauthorised information access by the specimen.”
+	@ja 報告書の様式を開いてその記録をそのまま貼り付け、件名を「標本による無許可の情報アクセス」とした。
 	전송을 누르자마자 수신 확인이 떴고, 소장의 답장은 딱 한 줄이었다. #id:d2p6_036
 	@en The read receipt came the instant I pressed send. The director's reply was a single line.
 	@ja 送信を押した途端に既読がつき、所長の返信はたった一行だった。
@@ -154,12 +94,12 @@ else:
 @en Leave it as it is
 @ja そのままにしておく
 	set {research} += 1
-	창을 닫지도 지우지도 않았다. 아홉 줄은 화면 한구석에 그대로 떠 있었다. #id:d2p6_041
-	@en I neither closed it nor deleted it. The nine lines stayed up in a corner of the screen.
-	@ja ウィンドウは閉じも消しもしなかった。九件は画面の片隅に浮かんだままだった。
-	오늘 밤 열 시가 되면 열 번째 줄이 생길 것이다. 어제와 다른 건, 이제 내가 그걸 안다는 것 하나였다. #id:d2p6_042
-	@en At ten tonight there would be a tenth. The only difference from yesterday was that now I knew.
-	@ja 今夜十時になれば十件目ができる。昨日と違うのは、今の私がそれを知っているということだけだった。
+	창을 닫지도 지우지도 않았다. 그 줄들은 화면 한구석에 그대로 떠 있었다. #id:d2p6_041
+	@en I neither closed the window nor deleted anything. The lines stayed there in a corner of the screen.
+	@ja ウィンドウを閉じも消しもしなかった。その行は、画面の隅にそのまま浮かんでいた。
+	오늘 밤 열 시가 되면 새 줄이 하나 더 생길 것이다. 어제와 다른 건, 이제 내가 그걸 안다는 것 하나였다. #id:d2p6_042
+	@en At ten tonight there would be one more line. The only difference from yesterday was that now I knew.
+	@ja 今夜十時になれば、また一行増えるだろう。昨日と違うのは、今はそれを私が知っているということだけだった。
 확인할 게 하나 더 남아 있었다. #id:d2p6_043
 @en There was one more thing to check.
 @ja 確かめることが、もうひとつ残っていた。
@@ -265,9 +205,6 @@ char_warden: 17시 50분입니다. 담당 연구원의 근무 종료까지 10분
 단말기를 끄자 까만 화면에 내 얼굴이 떠올랐다. 그 어깨 너머로, 천장 구석의 작은 불빛도 함께 비쳤다. #id:d2p6_075
 @en When I shut the terminal down, my face surfaced in the black screen—and over its shoulder, the small light in the corner of the ceiling.
 @ja 端末を落とすと、黒い画面に自分の顔が浮かんだ。その肩越しに、天井の隅の小さな光も一緒に映っていた。
-불빛은 일곱을 세는 박자로 꾸준히 깜박였다. #id:d2p6_076
-@en It went on blinking, steady as a count of seven.
-@ja その光は、七つ数えるような拍子で、規則正しく点滅していた。
 코트를 걸치고 연구실을 나섰다. 로비로 내려가는 엘리베이터 안에서 손목 단말기를 한참 들여다보았지만, 메시지는 오지 않았다. #id:d2p6_077
 @en I put on my coat and left the office. In the lift down to the lobby I kept looking at my wrist terminal, but no message came.
 @ja コートを羽織って研究室を出た。ロビーへ降りるエレベーターの中でしばらく手首の端末を見つめていたが、メッセージは来なかった。

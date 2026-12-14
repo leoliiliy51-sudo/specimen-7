@@ -70,21 +70,6 @@ char_rete (smile): 그리고 발소리가 전임자분이랑 달랐어요. 더 �
 문 앞에서 멈춘 건 그 노래가 들렸기 때문이었다. 나는 그 말을 삼켰다. #id:d1p4_016
 @en I had stopped at the door because I’d heard that song. I kept that to myself.
 @ja 扉の前で立ち止まったのは、あの歌が聞こえたからだった。私はその言葉を飲み込んだ。
-char_rete (smile): 안개 냄새가 나요. 트램 타고 오셨네요. 창가 자리에 앉아서. #id:d1p4_017
-@en You smell of fog. You came by tram. In a window seat.
-@ja 霧の匂いがします。トラムでいらしたんですね。窓際の席で。
-“그것도 소리로 알았어요?” #id:d1p4_018
-@en “Did you hear that too?”
-@ja 「それも音でわかったんですか？」
-char_rete (smile): 오른쪽 어깨만 젖어 있으니까요. 창틈으로 안개가 스며드는 건 3번 노선의 낡은 차량뿐이거든요. #id:d1p4_019
-@en Only your right shoulder is damp. The only cars that let fog in through the window seals are the old ones on Line 3.
-@ja 右肩だけ湿っていますから。窓の隙間から霧が染み込むのは、三番線の古い車両だけなんです。
-나도 모르게 어깨를 내려다보았다. 오른쪽만 축축했다. #id:d1p4_020
-@en Without thinking, I looked down. Only my right shoulder was damp.
-@ja 思わず肩を見下ろした。右側だけが湿っていた。
-석 달 동안 이 방을 한 번도 나간 적 없는 사람이 바깥의 트램 노선까지 알고 있었다. #id:d1p4_021
-@en A man who hadn’t once left this room in three months knew the tram lines outside.
-@ja 三か月、一度もこの部屋を出たことのない人が、外のトラムの路線まで知っていた。
 콘솔에 그의 기록을 띄웠다. 입소일은 석 달 전. 나이 미상, 출신 미상. #id:d1p4_115
 @en I brought up his file on the console. Admitted three months ago. Age unknown. Origin unknown.
 @ja コンソールに彼の記録を出した。入所日は三か月前。年齢不明、出身不明。
@@ -100,6 +85,9 @@ char_rete (smile): 오른쪽 어깨만 젖어 있으니까요. 창틈으로 안�
 char_rete (smile): 그 사진, 잘 안 나왔죠. 그날 비가 와서 머리 말릴 틈이 없었거든요. #id:d1p4_119
 @en That photo didn’t come out well, did it? It was raining that day, and I had no time to dry my hair.
 @ja その写真、あまりよく写っていないでしょう。あの日は雨で、髪を乾かす暇がなかったんです。
+char_rete (blush): 다시 찍을 수 있으면 좋겠어요. 이번엔 새벽부터 머리를 빗고 기다릴게요. #id:d1p4_405
+@en I wish they’d take it again. This time I’d comb my hair from dawn and wait.
+@ja 撮り直せたらいいのに。今度は夜明けから髪をとかして、待っていますから。
 화면은 분명 내 쪽을 향해 있었다. 그런데도 그는 유리 너머에서 그 작은 화면 속 사진까지 읽어 내고 있었다. #id:d1p4_120
 @en The screen was facing me. And yet from behind the glass, he could make out even the photo on that small display.
 @ja 画面は確かにこちらを向いていた。それなのに彼は、ガラスの向こうから、その小さな画面の写真まで見て取っていた。
@@ -284,6 +272,15 @@ char_rete (smile): 내일은 꼭 드시고 오세요. {mc_ad}(이)가 배고픈 
 표본이 담당 연구원의 아침밥을 걱정하고 있었다. #id:d1p4_061
 @en The specimen was fussing over his researcher’s breakfast.
 @ja 標本が、担当研究員の朝ごはんを心配していた。
+char_rete (blank): 그런데 {mc_ad}. 바깥에서는 빵을 일부러 태워서 드시는 거예요? 냄새가 좋아서, 저는 그게 맞는 방법인 줄 알았어요. #id:d1p4_402
+@en But, {mc_ad}… do people outside burn their bread on purpose? It smelled so nice, I thought that was the proper way.
+@ja ところで、{mc_ad}。外では、パンはわざと焦がして食べるものなんですか？いい匂いだったので、僕はそれが正しい食べ方なのかと。
+“…아니에요. 토스터가 말을 안 들었을 뿐이에요.” #id:d1p4_403
+@en “…No. The toaster just wouldn’t behave.”
+@ja 「……違います。トースターが言うことを聞かなかっただけです」
+char_rete (smile): 아. 그럼 나쁜 토스터네요. …기록해 둘게요. #id:d1p4_404
+@en Ah. Then it’s a bad toaster. …I’ll make a note of it.
+@ja ああ。じゃあ、悪いトースターですね。……記録しておきます。
 char_warden: 기록합니다. 표본, 식사 완료. 섭취량 100퍼센트. 석 달 만의 최고 수치입니다. #id:d1p4_062
 @en Recording. Specimen meal complete. Intake: one hundred percent. The highest figure in three months.
 @ja 記録します。標本、食事完了。摂取量百パーセント。この三か月で最高の数値です。

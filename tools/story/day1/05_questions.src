@@ -112,9 +112,6 @@ if {asked} >= 3:
 	char_rete (blank): 거기서 더는 묻지 않으시는 게 좋아요. 저는 대답할 수밖에 없고, 그 대답은 {mc_ad}(을)를 아프게 할 테니까요. #id:d1o029
 	@en It’s better not to ask any further. I’d have no choice but to answer, and the answer would hurt you, {mc_ad}.
 	@ja そこから先は、聞かないほうがいいですよ。僕は答えるしかありませんし、その答えは{mc_ad}を傷つけてしまいますから。
-	char_warden: 표본의 심박, 변화 없음. #id:d1p5_015
-	@en Specimen heart rate: no change.
-	@ja 標本の心拍、変化なし。
 	거짓말하는 사람의 심장은 빨라진다고 배웠다. 그의 심장은 한 박자도 서두르지 않았다. #id:d1p5_016
 	@en I had been taught that a liar's heart speeds up. His did not quicken in the slightest.
 	@ja 嘘をつく人の心臓は速くなると教わった。彼の心臓は、少しも速くならなかった。
@@ -272,26 +269,10 @@ char_warden: 질문 세션 종료. 다음 일정은 오후 두 시, 생체 측�
 @en Question session closed. Next on the schedule: biometric check at two p.m.
 @ja 質問セッション終了。次の予定は午後二時、生体測定です。
 leave char_rete [animation="fade out" length="0.5"]
-[background arg="res://assets/bg/bg_cafeteria.webp" fade="1.0" wait="true"]
 do Sound.bgm("lab")
 점심은 매점 샌드위치로 때웠다. 엘리베이터를 기다리는 동안, 그의 대답들을 머릿속에서 몇 번이고 되감았다. #id:d1p5_035
 @en Lunch was a sandwich from the kiosk. Waiting for the lift, I ran his answers back in my head again and again.
 @ja 昼食は売店のサンドイッチで済ませた。エレベーターを待つ間、彼の答えを頭の中で何度も巻き戻した。
-그는 한 번도 머뭇거리지 않았다. 대답하지 않을 때조차, 대답하지 않겠다고 분명히 말했다. #id:d1p5_036
-@en He never once hesitated. Even when he wouldn't answer, he said plainly that he wouldn't.
-@ja 彼は一度もためらわなかった。答えない時でさえ、答えないとはっきり言った。
-매점 앞 테이블에서는 다른 층 연구원 둘이 커피를 마시고 있었다. 내 출입증의 B2 표시를 보자, 둘의 대화가 뚝 끊겼다. #id:d1p5_114
-@en Two researchers from another floor were drinking coffee at a table by the kiosk. When they saw the B2 mark on my badge, their conversation stopped dead.
-@ja 売店の前のテーブルで、別の階の研究員が二人コーヒーを飲んでいた。私の入館証のB2の表示を見ると、二人の会話がぴたりと止んだ。
-“…7호 담당이세요?” 한 사람이 조심스럽게 물었다. 고개를 끄덕이자, 그는 뭔가 말하려다 동료와 눈이 마주치고는 입을 다물었다. #id:d1p5_115
-@en “…You're on No. 7?” one of them asked carefully. When I nodded, he started to say something, caught his colleague's eye, and shut his mouth.
-@ja 「……七号の担当ですか？」一人が恐る恐る聞いた。うなずくと、彼は何か言いかけて、同僚の目配せに口を閉じた。
-“밥은 꼭 챙겨 드세요.” 결국 그가 한 말은 그것뿐이었다. 위로인지 경고인지 모를 목소리였다. #id:d1p5_116
-@en “Make sure you eat properly.” That was all he said in the end, in a voice that could have been comfort or warning.
-@ja 「ご飯は、ちゃんと食べてくださいね」結局、彼が口にしたのはそれだけだった。慰めとも警告ともつかない声だった。
-샌드위치는 반쯤 남겼다. 오후의 측정이 기다리고 있었다. #id:d1p5_117
-@en I left half the sandwich. The afternoon check was waiting.
-@ja サンドイッチは半分残した。午後の測定が待っていた。
 [background arg="res://assets/bg/bg_b2_corridor.webp" fade="1.0" wait="true"]
 지하 2층으로 돌아가는 길, 아침에 지나쳤던 수조의 명판을 하나씩 세었다. 1호, 2호, 3호, 4호, 5호. #id:d1p5_128
 @en On the way back down to B2, I counted the plates on the tanks I had passed that morning, one by one. No. 1, No. 2, No. 3, No. 4, No. 5.
@@ -399,9 +380,6 @@ char_warden: 바깥 덮개를 여시면, 안쪽 덮개는 자동으로 잠깁니
 	@en It wasn’t a lie. It just wasn’t the whole answer.
 	@ja 嘘ではなかった。ただ、答えのすべてでもなかった。
 	do ScreenFX.closeup_end("char_rete", 0.5)
-	손바닥의 흉터가, 또 따끔거렸다. #id:d1p5_054
-	@en The scar on my palm stung again.
-	@ja 手のひらの傷痕が、またちくりと疼いた。
 	char_warden: 표본이 손을 거두었습니다. 수기 측정값, 분당 63회. 기록합니다. #id:d1p5_121
 	@en The specimen has withdrawn his hand. Manual reading: 63 per minute. Recording.
 	@ja 標本が手を引きました。手動測定値、毎分六十三回。記録します。
@@ -441,12 +419,6 @@ char_warden: 바깥 덮개를 여시면, 안쪽 덮개는 자동으로 잠깁니
 	그가 담요를 어깨에 두르는 모습을, 어디선가 본 적이 있었다. 아주 오래전에. #id:d1p5_063
 	@en I had seen him draw a blanket around his shoulders before, somewhere. A very long time ago.
 	@ja 彼が毛布を肩に巻く姿を、どこかで見たことがあった。ずっと昔に。
-	char_warden: 표본의 심박, 분당 41회에서 52회로 상승. 원인 불명. #id:d1p5_123
-	@en Specimen heart rate rising, from 41 to 52 per minute. Cause unknown.
-	@ja 標本の心拍、毎分四十一回から五十二回へ上昇。原因不明。
-	원인 불명. 그 말이 오늘 이 방에서 몇 번째 나오는지 세어 보다가 그만두었다. 세는 건 그의 몫이었다. #id:d1p5_124
-	@en Cause unknown. I started to count how many times that had come up in this room today, then gave up. Counting was his department.
-	@ja 原因不明。その言葉が今日この部屋で何度目なのか数えかけて、やめた。数えるのは彼の役目だった。
 char_rete (blank): {mc_ad}. 저도 하나만 여쭤봐도 될까요? #id:d1p5_064
 @en {mc_Ad}. Could I ask you just one thing, too?
 @ja {mc_ad}。僕からも、ひとつだけ聞いてもいいですか？
@@ -527,10 +499,16 @@ char_rete (smile): 내일도 와 주실 거죠, {mc_ad}? #id:d1o033
 char_rete (smile): 오늘 밤엔 비가 와요. 트램이 늦을 거예요. 우산, 잊지 마세요. #id:d1p5_160
 @en It’s going to rain tonight. The trams will be late. Don’t forget your umbrella.
 @ja 今夜は雨になりますよ。トラムも遅れます。傘、忘れないでくださいね。
+“…비가 온다는 건 어떻게 알아요?” #id:d1p5_402
+@en “…How do you know it’s going to rain?”
+@ja 「……雨が降るって、どうしてわかるんですか？」
+char_rete (smile): 소장님이 아침에 우산을 두 개 들고 내려오셨거든요. 소장님은 틀린 적이 없어요. 우산에 관해서만은요. #id:d1p5_403
+@en The director came down this morning carrying two umbrellas. He’s never been wrong. About umbrellas, at least.
+@ja 所長が今朝、傘を二本持って降りていらしたので。所長は外れたことがないんです。傘のことに関しては、ですけど。
 char_rete (blank): {mc_ad}께서 가시고 나면 이 층은 다시 조용해져요. 6호처럼요. #id:d1p5_161
 @en Once you’ve gone, {mc_ad}, this floor goes quiet again. Like No. 6.
 @ja {mc_ad}が帰ってしまうと、この階はまた静かになるんです。六号みたいに。
-char_rete (eerie): 저는 조용한 게 싫어요. 그러니까 꼭 돌아와 주세요. #id:d1p5_162
+char_rete (sad): 저는 조용한 게 싫어요. 그러니까 꼭 돌아와 주세요. #id:d1p5_162
 @en I don’t like the quiet. So please, do come back.
 @ja 僕、静かなのは嫌いなんです。だから、必ず戻ってきてくださいね。
 char_rete (eerie): 안 돌아오시면… 제가 찾으러 갈게요. 어디에 계시든. #id:d1p5_163

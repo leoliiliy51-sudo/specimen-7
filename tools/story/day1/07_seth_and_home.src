@@ -226,30 +226,12 @@ do Sound.bgm("", 2.0)
 무인 트램은 빗속을 미끄러지듯 달렸다. 승객은 나 하나였다. #id:d1p7_050
 @en The driverless tram glided through the rain. I was the only passenger.
 @ja 無人トラムは雨の中を滑るように走った。乗客は私ひとりだった。
-창밖으로 정류장 벽의 공연 포스터가 스쳐 지나갔다. 비에 젖어 반쯤 벗겨진 보랏빛 천막 그림이었다. #id:d1p7_051
-@en A show poster on a shelter wall slid past the window: a violet tent, rain-soaked and half peeled away.
-@ja 窓の外を、停留所の壁の公演ポスターが流れていった。雨に濡れて半分剥がれた、紫の天幕の絵だった。
-[i]기적의 비약쇼 — 무엇이든, 낫게 해 드립니다.[/i] #id:d1p7_052
-@en [i]The Miracle Elixir Show — We Cure Anything.[/i]
-@ja [i]奇跡の霊薬ショー――どんな病も、治してみせます。[/i]
-포스터 속 단장의 얼굴만은 젖지도 않고 선명했다. #id:d1p7_053
-@en Only the director's face on the poster stayed dry and sharp.
-@ja ポスターの座長の顔だけが、濡れもせずくっきりとしていた。
-석 달 전 그 밤이 떠올랐다. 보랏빛 천막 아래에서, 단장은 모자 속에서 유리병을 끝도 없이 꺼내 보였다. #id:d1p7_095
-@en I remembered that night three months ago: under the violet tent, the director pulling bottle after bottle from his hat, never running out.
-@ja 三か月前のあの夜を思い出した。紫の天幕の下、座長は帽子からガラス瓶を果てしなく取り出してみせた。
-나는 우산도 없이 맨 뒷줄에 서 있었다. 그때 단장이 객석 맨 뒤를 향해 딱 한 번 웃어 보였다. #id:d1p7_096
-@en I stood in the back row with no umbrella. And the showman smiled, just once, toward the very back of the crowd.
-@ja 私は傘もささずに最後列に立っていた。そのとき座長が、客席のいちばん後ろへ向けて、一度だけ微笑んでみせた。
-그날 밤 그가 입 모양으로만 부른 내 이름. 잘못 본 거라고 믿으려 했는데, 이제는 그럴 수가 없었다. #id:d1p7_097
-@en That night he had mouthed my name without a sound. I'd tried to believe I'd imagined it. Now I couldn't.
-@ja あの夜、彼が口の形だけで呼んだ私の名前。見間違いだと思い込もうとしてきたけれど、もうそれもできなかった。
+석 달 전 그 밤, 단장이 입 모양으로만 부른 내 이름. 잘못 본 거라고 믿으려 했는데, 이제는 그럴 수가 없었다. #id:d1p7_097
+@en Three months ago, that night, the ringmaster had mouthed my name without a sound. I'd tried to believe I'd imagined it. Now I couldn't.
+@ja 三か月前のあの夜、団長が口の形だけで呼んだ私の名前。見間違いだと思い込もうとしてきたけれど、もうそれもできなかった。
 손목 단말기에 알림이 하나 와 있었다. 발신자는 B2-07. [i]퇴근 확인. 조심히 들어가세요.[/i] #id:d1p7_054
 @en A notification was waiting on my wrist terminal. Sender: B2-07. [i]Departure confirmed. Get home safe.[/i]
 @ja 手首の端末に通知がひとつ届いていた。送信者はB2-07。[i]退勤を確認。気をつけて帰ってくださいね。[/i]
-옆집 메이 아주머니의 메시지도 있었다. [i]저녁은 먹었어요? 국 끓였어. 이따 갖다줄게.[/i] #id:d1p7_055
-@en There was a message from Mrs May next door, too. [i]Have you eaten? I made soup. I'll bring some round.[/i]
-@ja 隣のメイおばさんからのメッセージもあった。[i]夕飯は食べた？スープ作ったの。あとで持っていくね。[/i]
 창에 비친 내 얼굴 너머로 문득 다른 얼굴이 겹쳐 보였다. 깜박이지 않는 자홍색 눈이었다. #id:d1p7_056
 @en Past my own reflection in the window, another face seemed to overlap it for a moment. Magenta eyes that never blinked.
 @ja 窓に映る自分の顔の向こうに、ふと別の顔が重なって見えた。瞬きをしない赤紫の目だった。
@@ -257,7 +239,7 @@ do Sound.bgm("", 2.0)
 @en I turned my head, but of course the tram was empty.
 @ja 振り向いてみたが、トラムの中にはやはり誰もいなかった。
 [background arg="res://assets/bg/bg_lodging.webp#evening" fade="1.2" wait="true"]
-do Sound.bgm("lullaby")
+do Sound.bgm("room")
 불 꺼진 원룸은 아침에 나설 때와 한 치도 다르지 않았다. 혼자 사는 방이 다 그렇듯이. #id:d1o048
 @en The dark studio was exactly as I'd left it that morning, the way a room you live in alone always is.
 @ja 明かりの消えたワンルームは、朝出たときと寸分違わなかった。ひとりで暮らす部屋は、どこもそういうものだ。
@@ -317,9 +299,6 @@ do Sound.bgm("lullaby")
 여섯 음이 오르다가 마지막 하나가 반음 내려앉는 선율이 머릿속에서 떠나지 않았다. 그 끝에서 또 비 냄새가 났다. #id:d1p7_068
 @en The melody of six rising notes and one that sinks a half step wouldn't leave my head. At the end of it, I smelled rain again.
 @ja 六つの音が上がって、最後のひとつが半音沈む旋律が、頭から離れなかった。その終わりで、また雨の匂いがした。
-나도 모르게 왼손의 오래된 흉터를 엄지로 문지르고 있었다. #id:d1p7_069
-@en Without meaning to, I was rubbing the old scar on my left hand with my thumb.
-@ja 知らず知らず、左手の古い傷痕を親指でこすっていた。
 세스가 말한 사흘. 그리고 유리 너머에서 본 손, 나와 같은 자리에 흉터가 있던 그 손. #id:d1p7_212
 @en The three days Seth spoke of. And the hand beyond the glass, scarred in the very same place as mine.
 @ja セスの言った三日間。それから、ガラスの向こうで見た手。私と同じ場所に傷痕のある、あの手。
