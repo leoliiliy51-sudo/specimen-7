@@ -305,9 +305,9 @@ char_warden: 오후 생체 측정입니다. 체류 허가, 15분. #id:d1p5_502
 @en Afternoon vitals check. Permitted stay: fifteen minutes.
 @ja 午後の生体測定です。滞在許可、十五分。
 do Sound.sfx("gate")
-보급품을 안고 안쪽 문을 지나자, 그가 그제야 일어섰다. #id:d1p5_503
-@en When I came through the inner door with the supplies in my arms, he finally stood.
-@ja 補給品を抱えて内側の扉をくぐると、彼はようやく立ち上がった。
+보급품을 안고 안쪽 문을 지나자, 그가 천천히 일어섰다. #id:d1p5_503
+@en When I came through the inner door with the supplies in my arms, he rose slowly to his feet.
+@ja 補給品を抱えて内側の扉をくぐると、彼はゆっくりと立ち上がった。
 char_rete (smile): 다시 와 주셨네요. 한 시간 오십이 분 만이에요. #id:d1p5_131
 @en You came back. An hour and fifty-two minutes.
 @ja また来てくださったんですね。一時間五十二分ぶりです。
@@ -355,9 +355,9 @@ char_warden: 측정 중 표본이 연구원님의 손을 붙잡을 경우, 즉�
 @ja 手袋を外し、素手で脈を測る
 	set {care_touch} = 1
 	set {affection_rete} += 2
-	그는 말없이 긴 소매를 걷고, 왼쪽 손목을 탁자 위로 내밀었다. 손바닥을 위로 하고. #id:d1p5_043
-	@en Without a word he pushed back his long sleeve and offered his left wrist across the table, palm up.
-	@ja 彼は黙って長い袖をまくり、左の手首を机の上に差し出した。手のひらを上にして。
+	그는 말없이 긴 소매를 걷고, 손바닥이 위로 오도록 왼쪽 손목을 돌려 놓았다. #id:d1p5_043
+	@en Without a word he pushed back his long sleeve and turned his left wrist palm up on the table.
+	@ja 彼は黙って長い袖をまくり、手のひらが上を向くように左の手首を返した。
 	do ScreenFX.closeup("char_rete", 1.3, 0.6)
 	손목 안쪽에 손가락 끝을 댔다. 방금 물에서 건져 낸 것 같은 차가움이 맨 손끝으로 스며들었다. #id:d1p5_044
 	@en I set my fingertips on the inside of his wrist. A chill like something just lifted out of water seeped into my bare fingers.
@@ -408,9 +408,9 @@ char_warden: 측정 중 표본이 연구원님의 손을 붙잡을 경우, 즉�
 	char_warden: 수기 측정 생략을 기록합니다. 센서 측정값, 분당 41회. #id:d1p5_056
 	@en Logging omission of the manual check. Sensor reading: 41 per minute.
 	@ja 手動測定の省略を記録します。センサー測定値、毎分四十一回。
-	그는 담요를 받아 들고는 펼치지도 않은 채 한참을 내려다보았다. 이런 물건은 처음 본다는 얼굴이었다. #id:d1p5_057
-	@en He took the blanket and looked down at it for a long time without unfolding it, as though he had never seen such a thing.
-	@ja 彼は毛布を受け取ると、広げもせずに長いこと見下ろしていた。こんな物は初めて見る、という顔だった。
+	그는 무릎 위의 담요를 펼치지도 않은 채 한참을 내려다보았다. 이런 물건은 처음 본다는 얼굴이었다. #id:d1p5_057
+	@en He looked down at the blanket on his knees for a long time without unfolding it, as though he had never seen such a thing.
+	@ja 彼は膝の上の毛布を広げもせずに、長いこと見下ろしていた。こんな物は初めて見る、という顔だった。
 	그리고 담요에 얼굴을 묻었다. #id:d1p5_058
 	@en Then he buried his face in it.
 	@ja そして、毛布に顔をうずめた。
@@ -491,9 +491,9 @@ char_rete (sad): 꿈에서 누군가의 손을 놓친 사람이 그렇게 해요
 	소장의 조언. 표본의 말을 믿지 말 것. #id:d1p5_080
 	@en The director’s advice. Do not believe what the specimen says.
 	@ja 所長の助言。標本の言葉を信じないこと。
-그는 자리로 돌아가 앉아 두 손을 무릎 위에 가지런히 모았다. 아침과 같은 자세였는데, 어딘가 달라 보였다. #id:d1p5_125
-@en He went back to his seat and folded his hands neatly on his knees. The same pose as that morning, and yet somehow different.
-@ja 彼は席に戻り、両手を膝の上にきちんと揃えた。朝と同じ姿勢なのに、どこか違って見えた。
+그는 의자에 등을 붙이고 앉아 두 손을 무릎 위에 가지런히 모았다. 아침과 같은 자세였는데, 어딘가 달라 보였다. #id:d1p5_125
+@en He sat back in his chair and folded his hands neatly on his knees. The same pose as that morning, and yet somehow different.
+@ja 彼は椅子に背をあずけ、両手を膝の上にきちんと揃えた。朝と同じ姿勢なのに、どこか違って見えた。
 무엇이 달라졌는지는 한참 뒤에야 알았다. 이제 그는 웃지 않아도 편안해 보였다. #id:d1p5_126
 @en It was a while before I saw what had changed. Now he looked at ease even without smiling.
 @ja 何が違うのかは、しばらくしてやっと分かった。彼はもう、笑っていなくても穏やかに見えた。
@@ -527,15 +527,15 @@ char_rete (sad): 저는 조용한 게 싫어요. 그러니까 꼭 돌아와 주�
 char_rete (eerie): 안 돌아오시면… 제가 찾으러 갈게요. 어디에 계시든. #id:d1p5_163
 @en And if you don’t… I’ll come and find you. Wherever you are.
 @ja 戻ってこなかったら……僕が探しに行きます。どこにいても。
-석 달 동안 저 방에서 한 걸음도 나온 적 없는 남자의 말이었다. 그리고 그는 거짓말을 하지 못한다. #id:d1p5_164
-@en These were the words of a man who hadn’t set foot outside that room in three months. And he could not lie.
-@ja 三か月のあいだ、あの部屋から一歩も出たことのない男の言葉だった。そして彼は、嘘をつけない。
+석 달 동안 이 방에서 한 걸음도 나간 적 없는 남자의 말이었다. 그리고 그는 거짓말을 하지 못한다. #id:d1p5_164
+@en These were the words of a man who hadn’t set foot outside this room in three months. And he could not lie.
+@ja 三か月のあいだ、この部屋から一歩も出たことのない男の言葉だった。そして彼は、嘘をつけない。
 char_warden: 체류 시간이 종료되었습니다. #id:d1p5_504
 @en Stay time has ended.
 @ja 滞在時間が終了しました。
-엘리베이터 문이 닫힐 때까지 그는 유리 앞에 서서 나를 보았다. 손을 흔들지도, 웃지도 않고 그저 보고만 있었다. #id:d1p5_082
-@en Until the lift doors closed he stood at the glass and watched me. No wave, no smile. He only watched.
-@ja エレベーターの扉が閉まるまで、彼はガラスの前に立って私を見ていた。手を振るでも、笑うでもなく、ただ見ていた。
+전실을 나와 엘리베이터에 오를 때까지 그는 유리 앞에 서서 나를 보았다. 손을 흔들지도, 웃지도 않고 그저 보고만 있었다. #id:d1p5_082
+@en From the anteroom all the way into the lift, he stood at the glass and watched me. No wave, no smile. He only watched.
+@ja 前室を出てエレベーターに乗るまで、彼はガラスの前に立って私を見ていた。手を振るでも、笑うでもなく、ただ見ていた。
 문이 닫혔다. 매끈한 철문 위에, 유리 앞에 서 있던 그의 잔상이 잠깐 어렸다. #id:d1p5_127
 @en The doors closed. For a moment his after-image, standing at the glass, hung on the smooth steel.
 @ja 扉が閉まった。滑らかな鉄の扉に、ガラスの前に立つ彼の残像が一瞬だけ浮かんだ。

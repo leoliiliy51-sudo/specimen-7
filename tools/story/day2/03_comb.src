@@ -17,9 +17,9 @@ WARDEN이 자기 부탁이라면 들어준다던 말이 아직 귓가를 맴돌�
 셋째 날 칸은 비어 있었다. #id:d2p3_062
 @en The box for the third day was empty.
 @ja 三日目の欄は空白だった。
-지침서를 덮고, 다시 안쪽 문 앞에 섰다. #id:d2p3_503
-@en I closed the manual and stood at the inner door again.
-@ja 指針書を閉じて、もう一度内扉の前に立った。
+지침서를 덮고, 다시 전실을 지나 안쪽 문 앞에 섰다. #id:d2p3_503
+@en I closed the manual, went back through the anteroom and stood at the inner door again.
+@ja 指針書を閉じて、もう一度前室を抜け、内扉の前に立った。
 char_warden: 체류 허가 15분. 위생 관리 세션, 계측을 시작합니다. #id:d2p3_501
 @en Permitted stay: fifteen minutes. Hygiene session; timing begins now.
 @ja 滞在許可、十五分。衛生管理セッション、計測を開始します。
@@ -41,9 +41,9 @@ char_rete (smile): 빗을 주시면 제가 할게요. #id:d2p3_008
 char_rete (smile): …아니면. #id:d2p3_009
 @en …Or.
 @ja ……それとも。
-그는 말끝을 흐린 채 의자에 앉아, 내게 등을 돌렸다. 고개를 숙이자 흰 머리카락이 등을 타고 바닥 가까이까지 쏟아졌다. #id:d2p3_010
-@en He let the words trail off, sat down on the stool and turned his back to me. When he bowed his head, his white hair poured down his back almost to the floor.
-@ja 彼は語尾を濁したまま椅子に座り、私に背を向けた。うつむくと、白い髪が背中を伝って床近くまで流れ落ちた。
+그는 말끝을 흐린 채 의자에 앉아, 내게 등을 돌렸다. 고개를 숙이자 흰 머리카락이 등을 타고 허리께까지 쏟아졌다. #id:d2p3_010
+@en He let the words trail off, sat down on the stool and turned his back to me. When he bowed his head, his white hair poured down his back to his waist.
+@ja 彼は語尾を濁したまま椅子に座り、私に背を向けた。うつむくと、白い髪が背中を伝って腰のあたりまで流れ落ちた。
 - 뒤에 앉아, 직접 빗겨 준다 #id:d2p3_c01
 @en Sit behind him and comb it yourself
 @ja 後ろに座って、自分で梳かしてやる
@@ -71,9 +71,9 @@ char_rete (smile): …아니면. #id:d2p3_009
 	char_rete (smile): 숫자는 {mc_ad}께서 잊으셔도 남으니까요. #id:d2p3_067
 	@en Numbers stay, even when you forget, {mc_ad}.
 	@ja 数字は、{mc_ad}がお忘れになっても残りますから。
-	그는 눈을 감은 채 웃었다. 등 너머로도 그게 보였다. 어깨가 한 번, 숨을 내쉬듯 내려갔다. #id:d2p3_401
-	@en He smiled with his eyes closed. I could see it even from behind: his shoulders dropped once, like a breath let out.
-	@ja 彼は目を閉じたまま笑った。背中越しにもそれが分かった。肩が一度、息を吐くように下がった。
+	그는 눈을 감은 채 웃었다. 등 뒤에서도 그걸 알 수 있었다. 어깨가 한 번, 숨을 내쉬듯 내려갔으니까. #id:d2p3_401
+	@en He smiled with his eyes closed. I could tell even from behind: his shoulders dropped once, like a breath let out.
+	@ja 彼は目を閉じたまま笑った。背中越しにもそれが分かった。肩が一度、息を吐くように下がったから。
 	char_rete (blush): 열두 해 만이에요. 누가 제 머리를 만져 주는 건. …마지막도 {mc_ad}(이)셨어요. #id:d2p3_017
 	@en It’s been twelve years since anyone touched my hair. …The last time was you as well, {mc_ad}.
 	@ja 十二年ぶりなんです、誰かに髪を触ってもらうのは。……最後も、{mc_ad}でした。
@@ -142,9 +142,9 @@ char_rete (smile): …아니면. #id:d2p3_009
 	char_rete (smile): 그럼, 보고 있어 주세요. #id:d2p3_027
 	@en Then watch me, won’t you?
 	@ja じゃあ、見ていてくださいね。
-	그는 머리를 빗기 시작했다. 자기 머리카락에는 눈길 한 번 주지 않고, 테이블 건너편의 나만 보면서. #id:d2p3_028
-	@en He began to comb his hair without a single glance at it, watching only me across the table.
-	@ja 彼は髪を梳かしはじめた。自分の髪には目もくれず、テーブルの向こうの私だけを見ながら。
+	그는 의자를 돌려 앉아 머리를 빗기 시작했다. 자기 머리카락에는 눈길 한 번 주지 않고, 나만 보면서. #id:d2p3_028
+	@en He turned his stool round and began to comb his hair without a single glance at it, watching only me.
+	@ja 彼は椅子ごとこちらに向き直り、髪を梳かしはじめた。自分の髪には目もくれず、私だけを見ながら。
 	왼쪽부터 세 번 빗고 귀 뒤로 넘긴 다음 오른쪽을 두 번. 마지막으로 손가락으로 앞머리를 쓸어 넘겼다. #id:d2p3_029
 	@en Three strokes on the left, tucked behind the ear, then two on the right. Last, he swept his fringe back with his fingers.
 	@ja 左を三回梳いて耳にかけ、右を二回。最後に指で前髪をかき上げた。
@@ -231,12 +231,6 @@ char_rete (eerie): 하지만 {mc_ad}께서 가지라고 하시면, 그건 욕심
 char_warden: 위생 항목 완료. 체류 시간 14분 51초. 다음 일정은 질문 세션입니다. #id:d2p3_050
 @en Hygiene item complete. Time in the cell: fourteen minutes, fifty-one seconds. Next on the schedule: question session.
 @ja 衛生項目、完了。滞在時間、十四分五十一秒。次の日程は質問セッションです。
-전실로 나와 돌아보니, 그는 벌써 유리에서 손가락 한 마디쯤 떨어진 자리에 서 있었다. 어제와 같은 틈, 그가 스스로 그어 둔 선이었다. #id:d2p3_051
-@en When I stepped into the anteroom and looked back, he was already standing a finger’s width from the glass. The same gap as yesterday: the line he had drawn for himself.
-@ja 前室に出て振り返ると、彼はもうガラスから指一本分ほど離れた場所に立っていた。昨日と同じ隙間、彼が自分で引いた線だった。
-빗어 넘긴 머리카락 끝의 분홍빛이 형광등 아래에서 유난히 선명했다. #id:d2p3_052
-@en Under the fluorescent lights, the pink at the ends of his combed hair stood out sharply.
-@ja 梳かしつけた髪の毛先の桃色が、蛍光灯の下でいやに鮮やかだった。
 char_rete (smile): 다음 위생 일정은 사흘 뒤예요. 그때까지 이 머리, 흐트러뜨리지 않을게요. #id:d2p3_082
 @en The next hygiene slot is in three days. Until then, I won't let a single hair get out of place.
 @ja 次の衛生の日程は三日後です。それまで、この髪は乱さないでおきますね。
@@ -246,3 +240,9 @@ char_rete (smile): 잘 때도 앉아서 잘게요. #id:d2p3_083
 농담처럼 들렸다. 그런데 그 미소에는 장난기가 조금도 없었다. #id:d2p3_084
 @en It sounded like a joke. But there wasn’t a trace of mischief in that smile.
 @ja 冗談のように聞こえた。けれどその微笑みには、いたずらっぽさがかけらもなかった。
+복도로 나와 돌아보니, 그는 벌써 유리에서 손가락 한 마디쯤 떨어진 자리에 서 있었다. 어제와 같은 틈, 그가 스스로 그어 둔 선이었다. #id:d2p3_051
+@en When I stepped out into the corridor and looked back, he was already standing a finger’s width from the glass. The same gap as yesterday: the line he had drawn for himself.
+@ja 廊下に出て振り返ると、彼はもうガラスから指一本分ほど離れた場所に立っていた。昨日と同じ隙間、彼が自分で引いた線だった。
+빗어 넘긴 머리카락 끝의 분홍빛이 형광등 아래에서 유난히 선명했다. #id:d2p3_052
+@en Under the fluorescent lights, the pink at the ends of his combed hair stood out sharply.
+@ja 梳かしつけた髪の毛先の桃色が、蛍光灯の下でいやに鮮やかだった。

@@ -21,9 +21,9 @@ if {d2.comb} == 1:
 	@en I remembered my sleeve brushing his shoulder while I sat behind him combing. It must have caught then.
 	@ja 後ろに座って櫛を通しているあいだ、袖が彼の肩をかすめたのを思い出した。たぶん、そのとき移ったのだろう。
 else:
-	나는 빗만 건넸을 뿐 그의 머리카락에는 손도 대지 않았다. 테이블 너머로 빗을 돌려받을 때를 빼면. #id:d2p5_007
-	@en I had only handed him the comb; I never touched his hair. Except when he slid the comb back across the table.
-	@ja 私は櫛を渡しただけで、彼の髪には触れてもいない。テーブル越しに櫛を返してもらったときを除けば。
+	나는 빗만 건넸을 뿐, 그의 머리카락에는 손끝도 대지 않았다. #id:d2p5_007
+	@en I had only handed him the comb; I never laid a fingertip on his hair.
+	@ja 私は櫛を渡しただけで、彼の髪には指先ひとつ触れていない。
 	그런데도 그 한 올은 소매 단추에 바느질이라도 한 듯 가지런히 감겨 있었다. #id:d2p5_008
 	@en And yet that single strand was wound round my cuff button as neatly as if someone had stitched it there.
 	@ja それなのにその一本は、縫い付けでもしたように袖のボタンにきちんと巻きついていた。
@@ -83,13 +83,13 @@ char_graves (blank): 오늘 오전에도 질문을 세 개 했더군. 뭘 물었
 @en You asked your three questions again this morning. I shan't ask what they were. A specimen's answers are not data.
 @ja 今朝も質問を三つしたそうだな。何を訊いたかは訊かんよ。標本の答えは資料ではない。
 if {q2.note} == 1:
-	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 노래를 흥얼거렸을 때 한 번, 빗을 건넸을 때 또 한 번. #id:d2p5_065
-	@en But a heart rate is data. No. 7's went out of range twice this morning alone. Once when you hummed a tune, and again when you handed over a comb.
-	@ja だが心拍は資料だ。今朝だけで七号の心拍が二度、基準を超えた。君が歌を口ずさんだときに一度、櫛を渡したときにもう一度。
+	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 빗을 들고 들어갔을 때 한 번, 노래를 흥얼거렸을 때 또 한 번. #id:d2p5_065
+	@en But a heart rate is data. No. 7's went out of range twice this morning alone. Once when you walked in with a comb, and again when you hummed a tune.
+	@ja だが心拍は資料だ。今朝だけで七号の心拍が二度、基準を超えた。君が櫛を持って入ったときに一度、歌を口ずさんだときにもう一度。
 else:
-	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 격리실에 들어섰을 때 한 번, 빗을 건넸을 때 또 한 번. #id:d2p5_066
-	@en But heart rate is data. This morning alone, No. 7's heart rate crossed the threshold twice. Once when you stepped into the cell, and again when you handed him the comb.
-	@ja だが心拍は資料だ。今日の午前中だけで、七号の心拍が二度基準値を超えた。君が隔離室に入ったときに一度、櫛を渡したときにもう一度。
+	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 아침에 격리실에 들어섰을 때 한 번, 빗을 들고 들어갔을 때 또 한 번. #id:d2p5_066
+	@en But heart rate is data. This morning alone, No. 7's heart rate crossed the threshold twice. Once when you stepped into the cell first thing, and again when you walked in with a comb.
+	@ja だが心拍は資料だ。今日の午前中だけで、七号の心拍が二度基準値を超えた。朝、君が隔離室に入ったときに一度、櫛を持って入ったときにもう一度。
 char_graves (displeased): 석 달 동안 꿈쩍도 않던 숫자가 이틀 새 열 번 넘게 흔들렸어. 자네 덕분에 말이야. 그게 칭찬인지는 내일 정하겠네. #id:d2p5_067
 @en A figure that didn't so much as flicker in three months has jumped more than ten times in two days. All thanks to you. Whether that's a compliment, I'll decide tomorrow.
 @ja 三か月びくともしなかった数字が、二日で十回以上揺れた。君のおかげでな。それが褒め言葉かどうかは、明日決めよう。
@@ -105,9 +105,9 @@ char_graves (blank): 사흘을 버틴 연구원은 계약서대로 정규직이 
 “내일 새벽 두 시요?” #id:d2p5_024
 @en “Two in the morning—tomorrow?”
 @ja 「明日の、午前二時ですか？」
-char_graves (blank): 정확히는 내일 밤이지. 자네가 퇴근한 뒤야. 밤에는 아무도 격리실에 들어가지 않는다. 규칙, 잊지 않았겠지. #id:d2p5_025
-@en Tomorrow night, to be precise. Long after you've gone home. No one enters the cell at night. The rule. You haven't forgotten it.
-@ja 正確には明日の夜だ。君が退勤したあとのな。夜は誰も隔離室に入らない。規則だ、忘れてはおるまい。
+char_graves (blank): 정확히는 내일 밤이지. 자네가 퇴근한 뒤야. 밤에는 아무도 격리실에 들어가지 않는다. 세 번째 규칙이지. 어젯밤 같은 예외는 두 번 없네. #id:d2p5_025
+@en Tomorrow night, to be precise. Long after you've gone home. No one enters the cell at night. The third rule. There won't be another exception like last night's.
+@ja 正確には明日の夜だ。君が退勤したあとのな。夜は誰も隔離室に入らない。三つ目の規則だ。昨夜のような例外は二度とない。
 char_graves (blank): 자네가 할 일은 없네. 바늘은 기계가 꽂고 기록은 WARDEN이 남기지. 자네는 여기에 이름만 적으면 돼. #id:d2p5_026
 @en There's nothing for you to do. The machine places the needle and WARDEN keeps the record. All you do is put your name here.
 @ja 君がすることは何もない。針は機械が刺し、記録はWARDENが残す。君はここに名前を書けばいい。
@@ -182,9 +182,9 @@ if {d2.comb} == 1:
 	@en I hear you combed the specimen's hair for it. WARDEN's reports are thorough.
 	@ja 標本の髪を梳いてやったそうだな。WARDENの報告は細かい。
 else:
-	char_graves (blank): 빗을 건넸다더군. 손은 닿지 않게. WARDEN의 보고는 꼼꼼하지. #id:d2p5_046
-	@en I hear you handed it a comb. Careful not to touch. WARDEN's reports are thorough.
-	@ja 櫛を渡したそうだな。手は触れないように。WARDENの報告は細かい。
+	char_graves (blank): 빗만 건넸다더군. WARDEN의 보고는 꼼꼼하지. #id:d2p5_046
+	@en I hear you only handed it a comb. WARDEN's reports are thorough.
+	@ja 櫛を渡しただけだそうだな。WARDENの報告は細かい。
 char_graves (blank): 머리카락 한 올이면 충분하네. 이름도 마찬가지고. 한번 쥐여 주면 그게 손잡이가 되는 거야. #id:d2p5_047
 @en A single hair is plenty. A name, likewise. Put it in its hand once and it becomes a handle.
 @ja 髪一本で十分なのだよ。名前も同じだ。一度握らせれば、それが取っ手になる。
@@ -228,9 +228,9 @@ leave char_graves [animation="fade out" length="0.4"]
 문이 닫혔다. 의자에는 아직 그의 온기가 남아 있어서, 나는 앉지 못하고 한동안 그 자리를 내려다보기만 했다. #id:d2p5_057
 @en The door closed. The chair still held his warmth, so I didn't sit; for a while I only stood looking down at it.
 @ja ドアが閉まった。椅子にはまだ彼のぬくもりが残っていて、私は座れずに、しばらくその席を見下ろしていた。
-이 건물에는 내 자리라는 의자가 둘 있었다. 하나는 방금 소장이 데워 놓고 갔고, 다른 하나의 팔걸이에는 손톱자국이 나 있었다. #id:d2p5_058
-@en There were two chairs in this building that were meant to be mine. The director had just left one of them warm. The other had claw marks on its armrest.
-@ja この建物には、私の席だという椅子がふたつあった。ひとつはたった今、所長が温めていった。もうひとつの肘掛けには、爪の跡がついていた。
+이 건물에는 내 자리라는 의자가 둘 있었다. 하나는 방금 소장이 데워 놓고 갔고, 다른 하나의 모서리에는 긁힌 자국이 나 있었다. #id:d2p5_058
+@en There were two chairs in this building that were meant to be mine. The director had just left one of them warm. The other had scratches along its edge.
+@ja この建物には、私の席だという椅子がふたつあった。ひとつはたった今、所長が温めていった。もうひとつの縁には、引っかき傷がついていた。
 char_warden: 담당 연구원의 내일 일정을 갱신했습니다. #id:d2p5_068
 @en Assigned researcher's schedule for tomorrow updated.
 @ja 担当研究員の明日の予定を更新しました。

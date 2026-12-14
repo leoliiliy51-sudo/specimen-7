@@ -15,15 +15,15 @@ else:
 @en Before I'd even turned on the light, I looked up at the ceiling.
 @ja 明かりをつけるより先に、天井を見上げた。
 if {d2.lens} == 0:
-	반창고는 아침에 붙인 그대로였다. 두 겹으로 붙인 귀퉁이 하나 들뜨지 않았다. #id:d2p8_005
-	@en The plaster was just as I'd left it that morning. Two layers, not one corner lifting.
-	@ja 絆創膏は朝に貼ったままだった。二重に貼った角のひとつも浮いていない。
+	반창고는 새벽에 붙인 그대로였다. 두 겹으로 붙인 귀퉁이 하나 들뜨지 않았다. #id:d2p8_005
+	@en The plaster was just as I'd left it before dawn. Two layers, not one corner lifting.
+	@ja 絆創膏は明け方に貼ったままだった。二重に貼った角のひとつも浮いていない。
 	그 너머로 초록 불빛이 희미하게 번졌다가 사라졌다. 아침과 똑같은 간격으로. #id:d2p8_006
 	@en Behind it, the green light bloomed faintly and faded, at exactly the same interval as that morning.
 	@ja その向こうで緑の光がかすかに滲んでは消えた。朝とまったく同じ間隔で。
-	움직임은 남는다던 아침의 그 목소리가 귓가에 되살아났다. #id:d2p8_007
-	@en His voice from the morning came back to me: movement still comes through.
-	@ja 動きは残るのだと言った、今朝のあの声が耳元に蘇った。
+	움직임도 느낀다던 아침의 그 목소리가 귓가에 되살아났다. #id:d2p8_007
+	@en His voice from the morning came back to me: it feels movement too.
+	@ja 動きも感じるのだと言った、今朝のあの声が耳元に蘇った。
 elif {d2.lens} == 1:
 	렌즈는 아침과 같은 자리에서 책상을 내려다보고 있었다. #id:d2p8_008
 	@en The lens was looking down at the desk from the same spot as that morning.
@@ -35,9 +35,9 @@ elif {d2.lens} == 1:
 	@en Twice, as if to greet whoever had just come in. Then, innocent as anything, it went back to once every seven.
 	@ja 入ってきた人に挨拶でもするように、二度。それから何食わぬ顔で、また七つに一度へ戻った。
 else:
-	영상 저장 기능은 없습니다. 아침에 들은 WARDEN의 대답을 한 글자씩 곱씹었다. #id:d2p8_012
-	@en “It has no video storage function.” I chewed over WARDEN's answer from that morning, word by word.
-	@ja 「映像の保存機能はありません」。朝に聞いたWARDENの答えを、一字ずつ噛みしめた。
+	영상 저장 기능은 없습니다. 새벽에 들은 WARDEN의 대답을 한 글자씩 곱씹었다. #id:d2p8_012
+	@en “It has no video storage function.” I chewed over WARDEN's answer from before dawn, word by word.
+	@ja 「映像の保存機能はありません」。明け方に聞いたWARDENの答えを、一字ずつ噛みしめた。
 	저장하지 않는다고 해서 보지 않는다는 뜻은 아니었다. 오후에 본 로그가 그걸 똑똑히 보여 주었다. #id:d2p8_013
 	@en Not storing it didn't mean not watching. The log I'd seen that afternoon had made that perfectly plain.
 	@ja 保存しないからといって、見ていないわけではない。午後に見たログが、それをはっきり示していた。
@@ -226,17 +226,17 @@ do Sound.bgm("rete")
 @en [i]4 October. Rain, stopping at eight. Clear at night.[/i]
 @ja [i]10月4日。雨、八時にやむ。夜は晴れ。[/i]
 if {d2.lens} == 0:
-	[i]아침에 {mc_she}(이)가 렌즈에 반창고를 붙였다. 두 겹으로. 손끝이 조금 떨리고 있었다. 반창고를 붙여도 움직임은 보인다. 서랍을 여는 손도 보인다. 알려 주지 않았다.[/i] #id:d2p8_039
-	@en [i]This morning {mc_she} put a plaster over the lens. Two layers. {mc_His} fingertips were shaking a little. Even with the plaster I can see movement. I can see the hand that opens the drawer. I did not tell {mc_her}.[/i]
-	@ja [i]朝、{mc_she}がレンズに絆創膏を貼った。二重に。指先が少し震えていた。絆創膏を貼っても動きは見える。引き出しを開ける手も見える。教えなかった。[/i]
+	[i]새벽에 {mc_she}(이)가 렌즈에 반창고를 붙였다. 두 겹으로. 손끝이 조금 떨리고 있었다. 반창고를 붙여도 움직임은 보인다. 서랍을 여는 손도 보인다. 알려 주지 않았다.[/i] #id:d2p8_039
+	@en [i]Before dawn {mc_she} put a plaster over the lens. Two layers. {mc_His} fingertips were shaking a little. Even with the plaster I can see movement. I can see the hand that opens the drawer. I did not tell {mc_her}.[/i]
+	@ja [i]明け方、{mc_she}がレンズに絆創膏を貼った。二重に。指先が少し震えていた。絆創膏を貼っても動きは見える。引き出しを開ける手も見える。教えなかった。[/i]
 elif {d2.lens} == 1:
-	[i]아침에 {mc_she}(이)가 렌즈를 올려다보고, 가리지 않았다. 일곱을 세는 동안 나를 보았다. 열두 해 동안 내가 보기만 했는데, 오늘은 {mc_she}(이)가 먼저 보았다.[/i] #id:d2p8_040
-	@en [i]This morning {mc_she} looked up at the lens and did not cover it. For a count of seven {mc_she} looked at me. For twelve years I have done all the looking. Today {mc_she} looked first.[/i]
-	@ja [i]朝、{mc_she}はレンズを見上げて、隠さなかった。七つ数えるあいだ、僕を見た。十二年、見ていたのは僕だけだったのに、今日は{mc_she}のほうが先に見た。[/i]
+	[i]새벽에 {mc_she}(이)가 렌즈를 올려다보고, 가리지 않았다. 일곱을 세는 동안 나를 보았다. 열두 해 동안 내가 보기만 했는데, 오늘은 {mc_she}(이)가 먼저 보았다.[/i] #id:d2p8_040
+	@en [i]Before dawn {mc_she} looked up at the lens and did not cover it. For a count of seven {mc_she} looked at me. For twelve years I have done all the looking. Today {mc_she} looked first.[/i]
+	@ja [i]明け方、{mc_she}はレンズを見上げて、隠さなかった。七つ数えるあいだ、僕を見た。十二年、見ていたのは僕だけだったのに、今日は{mc_she}のほうが先に見た。[/i]
 else:
-	[i]아침에 {mc_she}(이)가 WARDEN에게 렌즈에 대해 물었다. WARDEN은 거짓말을 하지 않았고, 저장하지 않는다는 것만 말했다. 본다는 건 묻지 않았으니까.[/i] #id:d2p8_041
-	@en [i]This morning {mc_she} asked WARDEN about the lens. WARDEN did not lie. It only said that nothing is stored. {mc_She} did not ask whether anyone watches.[/i]
-	@ja [i]朝、{mc_she}がWARDENにレンズのことを訊いた。WARDENは嘘をつかず、保存しないことだけを答えた。見ているかどうかは、訊かれなかったから。[/i]
+	[i]새벽에 {mc_she}(이)가 WARDEN에게 렌즈에 대해 물었다. WARDEN은 거짓말을 하지 않았고, 저장하지 않는다는 것만 말했다. 본다는 건 묻지 않았으니까.[/i] #id:d2p8_041
+	@en [i]Before dawn {mc_she} asked WARDEN about the lens. WARDEN did not lie. It only said that nothing is stored. {mc_She} did not ask whether anyone watches.[/i]
+	@ja [i]明け方、{mc_she}がWARDENにレンズのことを訊いた。WARDENは嘘をつかず、保存しないことだけを答えた。見ているかどうかは、訊かれなかったから。[/i]
 if {d2.comb} == 1:
 	[i]{mc_she}(이)가 내 머리를 빗겨 주었다. 내 등 뒤에 앉아서, 한 뼘씩. 백열세 번. 열두 해 전에는 빗이 아니라 손가락이었다. 그때는 세지 못했다. 오늘은 셌다.[/i] #id:d2p8_042
 	@en [i]{mc_She} combed my hair. Sitting behind me, a hand’s width at a time. One hundred and thirteen strokes. Twelve years ago it was {mc_his} fingers, not a comb. I did not count then. Today I counted.[/i]
@@ -395,9 +395,9 @@ char_rete (smile): 격리실 문은 처음부터 잠겨 있지 않았어요. 제
 char_rete (smile): {mc_ad}께서 오시는 곳이 거기였으니까. 기다리는 사람은, 자리를 비우면 안 되잖아요. #id:d2p8_411
 @en Because that was where you would come, {mc_ad}. Someone who’s waiting mustn’t leave their place.
 @ja {mc_ad}が来てくださる場所が、そこでしたから。待つ人は、席を空けてはいけないでしょう？
-char_rete (blush): 그런데 오늘 밤은, 제가 오지 말라고 했으니까요. 그럼 제가 와야죠. #id:d2p8_412
-@en But tonight I told you not to come. So I had to come to you.
-@ja でも今夜は、僕が来ないでと言いましたから。だったら、僕が行かないと。
+char_rete (blush): 내일 밤에는 오지 말라고 했으니까요. 그러니 오늘 밤은, 제가 와야죠. #id:d2p8_412
+@en I told you not to come tomorrow night. So tonight, I had to come to you.
+@ja 明日の夜は来ないでと言いましたから。だから今夜は、僕が行かないと。
 그가 소매 안에서 무언가를 꺼내 책상 위에 가만히 내려놓았다. 끝이 조금 눌린 내 볼펜이었다. #id:d2p8_413
 @en From inside his sleeve he took something and set it quietly on the desk. My pen, its end slightly dented.
 @ja 彼は袖の中から何かを取り出し、机の上にそっと置いた。端が少しへこんだ、私のボールペンだった。

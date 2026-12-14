@@ -54,9 +54,9 @@ do Sound.bgm("dread")
 낮에는 하얗던 복도가 지금은 핏줄 속처럼 붉었고, 양옆 수조 안에서 무언가가 느리게 몸을 뒤척였다. #id:d1p8_016
 @en The corridor, white by day, was red now, like the inside of a vein, and in the tanks on either side something turned over sluggishly.
 @ja 昼は白かった廊下が今は血管の内側のように赤く、両脇の水槽の中で何かがのろのろと身じろぎした。
-WARDEN 말대로라면 그는 안쪽 문 앞에 서 있어야 했다. 그런데 유리 너머에는 어둠밖에 없었다. #id:d1p8_017
-@en By WARDEN’s account he should have been standing at the inner door. But beyond the glass there was only darkness.
-@ja WARDENの言うとおりなら、彼は内側の扉の前に立っているはずだった。けれどガラスの向こうには闇しかなかった。
+WARDEN 말대로라면 그는 안쪽 문 앞에 서 있어야 했다. 그런데 유리 너머에는 빛기둥과 어둠뿐, 아무도 보이지 않았다. #id:d1p8_017
+@en If WARDEN was right, he should have been standing at the inner door. But beyond the glass there was only the column of light and the dark. No one.
+@ja WARDENの言うとおりなら、彼は内側の扉の前に立っているはずだった。けれどガラスの向こうには光の柱と闇があるだけで、誰の姿もなかった。
 “WARDEN, 그 사람 원래도 밤새 이렇게 서 있어?” #id:d1p8_065
 @en “WARDEN, does he always stand up all night like this?”
 @ja 「WARDEN、あの人っていつもこうして一晩中立ってるの？」
@@ -192,9 +192,9 @@ do Stage.nvl_page()
 [i]내가 말할 때마다 펜을 쥔 손에 힘이 들어갔다. 무서웠던 거겠지. 그래도 도망치지 않았다. 그때처럼.[/i] #id:d1p8_037
 @en [i]Each time I spoke, {mc_his} grip on the pen tightened. {mc_She} must have been frightened. Still, {mc_she} didn’t run. Just like back then.[/i]
 @ja [i]僕が話すたびに、ペンを握る手に力がこもった。怖かったんだろう。それでも逃げなかった。あの時と同じだ。[/i]
-[i]오늘도 내 이름은 묻지 않았다. 내일은 물어봐 주면 좋겠다.[/i] #id:d1n017
-@en [i]{mc_She} didn’t ask my name today, either. I hope {mc_she} asks tomorrow.[/i]
-@ja [i]今日も、僕の名前は聞いてくれなかった。明日は聞いてくれるといい。[/i]
+[i]내 이름은 묻지 않았다. 내일은 물어봐 주면 좋겠다.[/i] #id:d1n017
+@en [i]{mc_She} didn’t ask my name. I hope {mc_she} asks tomorrow.[/i]
+@ja [i]僕の名前は聞いてくれなかった。明日は聞いてくれるといい。[/i]
 do GameState.unlock_keepsake("rete_2")
 do Stage.nvl(false)
 do ScreenFX.glitch(0.6, 0.5)
@@ -343,9 +343,9 @@ char_rete (smile): 오늘 질문 시간은 끝났지만… 남은 이십구 초 
 	char_rete (blush): 그러니까… 내일도 와 주세요. 그리고 이번에는, 제 이름을요. #id:d1p8_057
 	@en So… please come tomorrow, too. And this time, ask me my name.
 	@ja だから……明日も来てください。それと今度こそ、僕の名前を。
-	이름을 물어 달라는 뜻이었다. 나는 대답하지 못한 채 공책을 탁자에 내려놓고 안쪽 문을 나섰다. #id:d1p8_058
-	@en He meant for me to ask his name. Unable to answer, I set the notebook on the table and went out through the inner door.
-	@ja 名前を尋ねてほしいという意味だった。私は答えられないまま、ノートを机に置いて内側の扉を出た。
+	이름을 물어 달라는 뜻이었다. 나는 대답하지 못한 채 공책을 탁자에 내려놓고, 태블릿만 끌어안고 안쪽 문을 나섰다. #id:d1p8_058
+	@en He meant for me to ask his name. Unable to answer, I set the notebook on the table, clutched my tablet to my chest and went out through the inner door.
+	@ja 名前を尋ねてほしいという意味だった。私は答えられないまま、ノートを机に置き、タブレットだけを抱えて内側の扉を出た。
 	전실 문이 닫히고 돌아보았다. 유리 너머의 그는 고개를 숙이고 있었다. 엘리베이터 문이 닫힐 때까지, 손님을 배웅하는 집사 같은 모습으로. #id:d1p8_082
 	@en When the anteroom door closed, I looked back. Beyond the glass, he stood with his head bowed, like a butler seeing a guest off, until the elevator doors shut.
 	@ja 前室の扉が閉まってから振り返った。ガラスの向こうの彼は頭を下げていた。エレベーターの扉が閉まるまで、客を見送る執事のような姿で。

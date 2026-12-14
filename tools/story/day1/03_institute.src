@@ -34,9 +34,9 @@ char_warden: 기록한다는 뜻입니다. 이 건물에서 일어나는 일은 
 @en Footsteps came up behind me, neither hurried nor hesitant.
 @ja 背後から革靴の音が近づいてきた。急ぎもせず、ためらいもしない足取りだった。
 join char_graves (blank) center [animation="fade in up" length="0.6"]
-회색 머리를 단정하게 빗어 넘긴 남자였다. 그가 지나가는 자리마다 직원들이 알아서 길을 비켰다. #id:d1p3_014
-@en A man with grey hair combed neatly back. Wherever he walked, the staff made way without being asked.
-@ja 灰色の髪をきちんと撫でつけた男だった。彼の行く先々で、職員たちが自然と道を空けた。
+흰 가운을 걸친 남자였다. 그가 지나가는 자리마다 직원들이 알아서 길을 비켰다. #id:d1p3_014
+@en A man in a white lab coat. Wherever he walked, the staff made way without being asked.
+@ja 白衣を羽織った男だった。彼の行く先々で、職員たちが自然と道を空けた。
 그레이브스 소장. 연구소 홈페이지 사진으로만 보던 얼굴이었다. #id:d1p3_015
 @en Director Graves. I had only ever seen his face in a photo on the institute’s website.
 @ja グレイブス所長。研究所のホームページの写真でしか見たことのない顔だった。
@@ -124,9 +124,9 @@ char_graves (blank): 그리고 하나 더. 이건 규칙이 아니라 조언일�
 char_graves (displeased): 표본이 하는 말을 믿지 말게. 그것이 무슨 말을 하든. #id:d1p3_043
 @en Don’t believe what the specimen tells you. Whatever it says.
 @ja 標本の言うことを信じるな。何を言われてもだ。
-char_warden: 덧붙여, 격리실 체류는 1회 15분으로 제한됩니다. 모든 관찰은 여섯 대의 카메라로 녹화되며, 연구원님의 음성과 생체 신호도 함께 기록됩니다. #id:d1p3_046
-@en In addition, each stay inside the cell is limited to fifteen minutes. Every observation is recorded by six cameras, along with your voice and vital signs.
-@ja 補足します。隔離室への滞在は一回十五分に制限されます。すべての観察は六台のカメラで録画され、研究員さまの音声と生体信号も記録されます。
+char_warden: 덧붙여, 모든 관찰은 여섯 대의 카메라로 녹화되며, 연구원님의 음성과 생체 신호도 함께 기록됩니다. #id:d1p3_046
+@en In addition, every observation is recorded by six cameras, along with your voice and vital signs.
+@ja 補足します。すべての観察は六台のカメラで録画され、研究員さまの音声と生体信号も記録されます。
 “제 생체 신호까지요?” #id:d1p3_047
 @en “My vital signs too?”
 @ja 「私の生体信号まで？」

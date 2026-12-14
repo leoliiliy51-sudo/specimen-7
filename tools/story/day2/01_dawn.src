@@ -196,9 +196,9 @@ do Sound.bgm("lab")
 일요일 로비는 텅 비어 있었다. 바닥에는 젖은 우산 자국만 줄지어 말라 가고 있었다. #id:d2p1_063
 @en The Sunday lobby was deserted, nothing on the floor but a line of wet umbrella marks slowly drying.
 @ja 日曜のロビーはがらんとしていた。床には濡れた傘の跡が、列になって乾きかけているだけだった。
-정문 앞에는 오늘도 부모들이 와 있었다. 어제보다 몇 사람 늘었고, 그들이 든 사진 속 아이들도 그만큼 늘어 있었다. #id:d2p1_064
-@en The parents were at the main gate again. A few more than yesterday, and as many more children in the photographs they held.
-@ja 正門の前には今日も親たちが来ていた。昨日より何人か増えていて、彼らの掲げる写真の子どもたちも、そのぶん増えていた。
+돌아보니 회전문 너머 정문 앞에는 오늘도 부모들이 서 있었다. 어제보다 몇 사람 늘었고, 그들이 든 사진 속 아이들도 그만큼 늘어 있었다. #id:d2p1_064
+@en Looking back through the revolving door, I saw the parents at the main gate again. A few more than yesterday, and as many more children in the photographs they held.
+@ja 振り返ると、回転扉の向こうの正門前には今日も親たちが立っていた。昨日より何人か増えていて、彼らの掲げる写真の子どもたちも、そのぶん増えていた。
 do Sound.sfx("gate")
 [background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
 출입증을 대자 엘리베이터 문이 저 혼자 스르륵 닫혔다. #id:d2p1_065
@@ -222,6 +222,6 @@ char_warden: 지금까지 거부된 요청은 없습니다. #id:d2p1_070
 엘리베이터가 지하 2층에 닿기 직전 한 번 덜컹했다. 어제와 같은 곳에서였다. #id:d2p1_071
 @en Just before B2, the lift gave a single jolt, at the same spot as yesterday.
 @ja 地下二階に着く直前、エレベーターが一度がくんと揺れた。昨日と同じところだった。
-그는 오늘도 그 소리를 들었겠지. #id:d2p1_072
-@en He’d have heard that today, too.
-@ja 彼は今日も、あの音を聞いたのだろう。
+그는 오늘도 이 흔들림을 느꼈겠지. 소리는 들리지 않는 방이라도, 바닥은 울리니까. #id:d2p1_072
+@en He’d have felt that jolt today, too. His room might be soundproof, but the floor still shakes.
+@ja 彼は今日も、この揺れを感じたのだろう。音の届かない部屋でも、床は震えるから。

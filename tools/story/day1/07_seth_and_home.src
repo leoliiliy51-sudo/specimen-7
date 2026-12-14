@@ -156,9 +156,9 @@ char_seth (serious): 오래된 친구예요. 아주, 아주 오래된. #id:d1p7_
 char_seth (smile): 그 애, 밥은 잘 먹던가요? 원래 입이 짧아서요. 누가 봐 줘야 겨우 숟가락을 든다니까. #id:d1p7_039
 @en Is he eating? He's always been fussy. Won't lift a spoon unless someone's watching him.
 @ja あの子、ちゃんと食べてました？昔から食が細くてね。誰かが見ていてやらないと、匙ひとつ持たないんだから。
-오늘 아침, 내가 볼 때까지 식판에 손도 대지 않던 하얀 손이 떠올랐다. #id:d1p7_040
-@en I thought of his pale hand that morning, not touching the tray until I looked.
-@ja 今朝、私が見るまでトレーに手もつけなかった白い手が浮かんだ。
+오늘, 내가 지켜보고 있을 때에야 블록을 집어 들던 하얀 손이 떠올랐다. #id:d1p7_040
+@en I thought of his pale hand today, picking up the food only while I was watching.
+@ja 今日、私が見ているときにだけブロックを手に取った白い手が浮かんだ。
 char_seth (sly): 그 애가 무슨 말을 하든 너무 믿지는 마세요. 정직한 거랑 위험하지 않은 건, 전혀 다른 얘기거든요. #id:d1p7_041
 @en Whatever he tells you, don't trust him too far. Honest and harmless are two very different things.
 @ja あの子が何を言っても、信じすぎないことです。正直なのと危なくないのとは、まるで別の話ですから。
@@ -311,9 +311,9 @@ do Sound.bgm("room")
 묻고 싶은 게 산더미였다. 나를 아느냐고, 그 여름에 무슨 일이 있었느냐고. 오늘은 묻지 않았다. #id:d1p7_076
 @en There were mountains of things I wanted to ask. Whether he knew me. What happened that summer. Today I didn't ask.
 @ja 訊きたいことは山ほどあった。私を知っているのか、あの夏に何があったのか。今日は訊かなかった。
-“내일은 물어봐야지.” 혼잣말을 하며 가방을 열었다가, 관찰용 태블릿이 없다는 걸 알았다. 관찰실에 두고 온 것이다. #id:d1o050
-@en “Tomorrow I'll ask,” I said to no one, and opened my bag. My observation tablet wasn't there. I'd left it in the observation room.
-@ja 「明日は聞かなきゃ」ひとりごとを言いながら鞄を開けて、観察用のタブレットがないことに気づいた。観察室に置いてきたのだ。
+“내일은 물어봐야지.” 혼잣말을 하며 가방을 열었다가, 관찰용 태블릿이 없다는 걸 알았다. 격리실 탁자 위에 두고 온 것이다. #id:d1o050
+@en “Tomorrow I'll ask,” I said to no one, and opened my bag. My observation tablet wasn't there. I'd left it on the table in the cell.
+@ja 「明日は聞かなきゃ」ひとりごとを言いながら鞄を開けて、観察用のタブレットがないことに気づいた。隔離室の机の上に置いてきたのだ。
 오늘의 관찰 기록과 바이탈 그래프, 내가 남긴 메모가 전부 그 안에 들어 있었다. 연구소 밖으로 가지고 나가서도 안 되는 자료였다. #id:d1p7_077
 @en Today's observation records, the vital-sign graphs, every note I'd made, all of it was on there. Data that was never supposed to leave the institute.
 @ja 今日の観察記録もバイタルのグラフも、私の残したメモも、全部その中に入っている。研究所の外へ持ち出してもいけない資料だった。

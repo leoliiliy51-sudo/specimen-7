@@ -165,9 +165,9 @@ do Stage.nvl_page()
 스탠드의 갓은 옅은 분홍빛이었다. 내가 제일 좋아하는 색. 누구에게도 말한 적 없는 색이었다. #id:d1p1_052
 @en The lampshade was a pale pink. My favourite colour, and one I had never mentioned to anyone.
 @ja スタンドの傘は淡い桃色だった。私のいちばん好きな色。誰にも話したことのない色だった。
-그래서 나는 간다. 죽지 않는 남자를 만나러, 내가 잃어버린 사흘을 찾으러. #id:d1p1_220
-@en So I'm going. To meet the man who does not die, and to find the three days I lost.
-@ja だから私は行く。死なない男に会いに。私が失くした三日間を探しに。
+그래서 나는 간다. 죽지 않는 남자를 만나러, 열 살의 여름에 잃어버린 것을 찾으러. #id:d1p1_220
+@en So I'm going. To meet the man who does not die, and to find what I lost the summer I was ten.
+@ja だから私は行く。死なない男に会いに。十歳の夏に失くしたものを探しに。
 do Stage.nvl_page()
 [background arg="" fade="1.0" wait="true"]
 do Sound.bgm("", 2.0)

@@ -16,9 +16,9 @@ char_warden: 체류 허가 15분. 계측을 시작합니다. #id:d2p2_501
 char_rete (smile): 좋은 아침이에요, {mc_ad}. 비, 그쳤죠? #id:d2p2_003
 @en Good morning, {mc_ad}. The rain’s stopped, hasn’t it?
 @ja おはようございます、{mc_ad}。雨、止みましたね。
-char_rete (smile): 딱 여덟 시에요. 우산은 찾으셨어요? #id:d2p2_004
-@en Right on eight. Did you find your umbrella?
-@ja ちょうど八時に。傘は見つかりましたか？
+char_rete (smile): 딱 여덟 시였죠. 우산은 찾으셨어요? #id:d2p2_004
+@en Right at eight. Did you find your umbrella?
+@ja ちょうど八時でしたね。傘は見つかりましたか？
 그의 눈이 내 코트 주머니로 내려갔다. 메이 아주머니가 넣어 준 귤 때문에 양쪽이 동그랗게 불룩했다. #id:d2p2_401
 @en His eyes dropped to my coat pockets, both bulging round with the tangerines Mrs May had pushed on me.
 @ja 彼の目が私のコートのポケットに落ちた。メイおばさんが入れてくれたみかんで、両方とも丸く膨らんでいた。
@@ -31,7 +31,7 @@ char_rete (smile): 귤이죠? 그림책에서 봤어요. 사과처럼 껍질째 
 char_rete (blank): ……그림책이 거짓말을 했네요. 저는 그림책은 거짓말을 못 하는 줄 알았어요. 저처럼. #id:d2p2_404
 @en ……The picture book lied, then. I thought picture books couldn’t lie. Like me.
 @ja ……絵本が嘘をついたんですね。絵本は嘘をつけないものだと思っていました。僕みたいに。
-웃어야 할지 몰라서, 그냥 강철 테이블 앞 의자에 앉았다. 그는 맞은편 의자 대신 테이블 건너편에 선 채였다. 그가 정해 둔 거리였다. #id:d2p2_005
+웃어야 할지 몰라서, 그냥 강철 테이블 앞 의자에 앉았다. 그는 맞은편 의자에 앉지 않고, 테이블 건너편에 선 채였다. 그가 정해 둔 거리였다. #id:d2p2_005
 @en Not sure whether to laugh, I just sat down on the stool at the steel table. He didn't take the other stool; he stayed standing across the table. That was the distance he had set.
 @ja 笑っていいのか分からず、私はただ鋼のテーブルの前の椅子に座った。彼は向かいの椅子には座らず、テーブルの向こうに立ったままだった。彼が決めた距離だった。
 char_warden: 표본 7호, 야간 기록을 보고합니다. 수면 0분. 유리 앞 기립, 7시간 12분. 섭취 없음. #id:d2p2_070
@@ -157,9 +157,9 @@ if {d2.lens} == 0:
 	char_rete (smile): 반창고는 오늘 밤에도 붙여 두셔도 괜찮아요. #id:d2p2_041
 	@en You can leave the plaster on tonight too, if you like.
 	@ja 絆創膏は、今夜も貼っておいて大丈夫ですよ。
-	char_rete (smile): 그 눈은 빛만 보는 게 아니라서요. 움직임은 남거든요. #id:d2p2_042
-	@en That eye doesn’t only see light, you see. Movement still gets through.
-	@ja あの目は、光だけを見ているわけじゃないので。動きは、ちゃんと届くんです。
+	char_rete (smile): 그 눈은 빛만 보는 게 아니라서요. 움직임도 느끼거든요. #id:d2p2_042
+	@en That eye doesn’t only see light, you see. It feels movement too.
+	@ja あの目は、光だけを見ているわけじゃないので。動きも感じるんです。
 elif {d2.lens} == 2:
 	char_rete (blank): WARDEN한테 물어보셨죠. 저장 기능은 없다고 했을 거예요. #id:d2p2_043
 	@en You asked WARDEN, didn’t you. It’ll have told you there’s no storage.
@@ -238,9 +238,9 @@ char_rete (smile): 오십구 초 남았네요. 펜 돌려드리는 데는 안 �
 char_warden: 오전 9시. 오전 돌봄 항목을 안내합니다. 위생 관리, 모발. #id:d2p2_061
 @en 9 a.m. Announcing this morning’s care item. Hygiene. Hair.
 @ja 午前九時。午前のケア項目をご案内します。衛生管理、毛髪。
-전실 선반의 작은 서랍이 저절로 열렸다. 멸균 봉투에 든 빗이 하나 들어 있었다. #id:d2p2_062
-@en The small drawer under the anteroom shelf slid open by itself. Inside was a comb in a sterile pouch.
-@ja 前室の棚の小さな引き出しが、ひとりでに開いた。滅菌袋に入った櫛がひとつ入っていた。
+전실 바깥문 옆, 벽에 붙은 작은 서랍이 저절로 열렸다. 멸균 봉투에 든 빗이 하나 들어 있었다. #id:d2p2_062
+@en Beside the anteroom's outer door, a small drawer in the wall slid open by itself. Inside was a comb in a sterile pouch.
+@ja 前室の外扉の横、壁に埋め込まれた小さな引き出しが、ひとりでに開いた。滅菌袋に入った櫛がひとつ入っていた。
 유리 너머에서 그가 천천히 머리카락을 쓸어 넘겼다. 분홍빛 머리끝이 손가락 사이로 흘러내렸다. #id:d2p2_063
 @en Behind the glass, he swept his hair back slowly, the pink ends slipping through his fingers.
 @ja ガラスの向こうで、彼がゆっくり髪をかき上げた。桃色の毛先が、指のあいだを滑り落ちた。

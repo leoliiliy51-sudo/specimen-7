@@ -6,9 +6,9 @@ set {q2.why} = 0
 set {q2.pen} = 0
 set {q2.pred} = 0
 set {q2.night} = 0
-다시 전실을 지나 안쪽 문 앞에 서자, 유리 너머의 그가 어제처럼 눈을 가늘게 떴다. 문이 열렸다. #id:d2p4_001
-@en When I went back through the anteroom and stood at the inner door, he narrowed his eyes behind the glass, just as yesterday. The door opened.
-@ja もう一度前室を抜けて内扉の前に立つと、ガラスの向こうの彼が昨日のように目を細めた。扉が開いた。
+다시 전실을 지나 안쪽 문 앞에 섰다. 문이 열리자, 그가 어제처럼 눈을 가늘게 뜨고 나를 맞았다. #id:d2p4_001
+@en I went back through the anteroom and stood at the inner door. When it opened, he met me with narrowed eyes, just as yesterday.
+@ja もう一度前室を抜けて内扉の前に立った。扉が開くと、彼が昨日のように目を細めて私を迎えた。
 char_warden: 질문 세션을 시작합니다. 체류 허가 15분. 모든 대화는 기록됩니다. #id:d2p4_002
 @en Beginning the question session. Permitted stay: fifteen minutes. All conversation is recorded.
 @ja 質問セッションを開始します。滞在許可、十五分。すべての会話は記録されます。
@@ -22,16 +22,16 @@ char_rete (smile): 어제보다 하나만 더 많으면 좋을 텐데, 소장님
 @en I’d love just one more than yesterday, but it’s the director’s number. While you choose, I’ll be looking at your face, {mc_ad}.
 @ja 昨日よりひとつだけ多いと嬉しいんですけど、所長が決めた数ですから。選んでいるあいだ、僕は{mc_ad}のお顔を見ていますね。
 if {care_touch} == 1:
-	char_rete (blush): 어제 오후에 장갑을 벗고 제 맥박을 재 주셨죠. 그때 그렇게 해 주셔서, 밤새 이 손목을 이렇게 쥐고 있었어요. #id:d2p4_401
-	@en Yesterday afternoon you took off your glove to take my pulse. Because you did, I held this wrist like this all night.
-	@ja 昨日の午後、手袋を外して脈を測ってくださいましたよね。あのときそうしてくださったから、一晩中この手首をこうして握っていたんです。
+	char_rete (blush): 어제 장갑을 벗고 제 맥박을 재 주셨죠. 그래서 밤새, 이 손목을 이렇게 쥐고 있었어요. #id:d2p4_401
+	@en Yesterday you took off your glove to take my pulse. So all night, I held this wrist like this.
+	@ja 昨日、手袋を外して脈を測ってくださいましたよね。だから一晩中、この手首をこうして握っていたんです。
 	그가 오른손으로 왼쪽 손목을 감싸 보였다. 어제 내 손가락이 닿았던 바로 그 자리였다. #id:d2p4_402
 	@en He showed me, his right hand closed round his left wrist. The exact place my fingers had touched yesterday.
 	@ja 彼は右手で左の手首を包んでみせた。昨日、私の指が触れたまさにその場所だった。
 elif {care_blanket} == 1:
-	char_rete (smile): 어제 어깨에 둘러 주신 담요, 그때 그렇게 해 주셨죠. 밤새 어깨에 두르고 서 있었어요. 따뜻했어요. 16도인데도요. #id:d2p4_403
-	@en The blanket you put round my shoulders yesterday. You did that. I stood all night with it on. It was warm. Even at sixteen degrees.
-	@ja 昨日、肩にかけてくださった毛布。あのとき、そうしてくださいましたよね。一晩じゅう肩にかけて立っていました。温かかったです。十六度なのに。
+	char_rete (smile): 어제 무릎에 올려 주신 담요, 밤새 어깨에 두르고 서 있었어요. 따뜻했어요. 16도인데도요. #id:d2p4_403
+	@en The blanket you laid on my knees yesterday. I stood all night with it round my shoulders. It was warm. Even at sixteen degrees.
+	@ja 昨日、膝にかけてくださった毛布。一晩じゅう肩にかけて立っていました。温かかったです。十六度なのに。
 label questions2
 if {asked} >= 3:
 	jump after_questions2
@@ -128,15 +128,15 @@ if {asked} >= 3:
 	char_rete (blank): 네. #id:d2p4_040
 	@en Yes.
 	@ja はい。
-	망설임 없는 대답이었다. 비 냄새 이야기를 하던 때와 똑같은 목소리로. #id:d2p4_041
-	@en He didn’t hesitate. It was the same voice he had used to talk about the smell of rain.
-	@ja ためらいのない答えだった。雨の匂いの話をしていたときと、同じ声で。
+	망설임 없는 대답이었다. 좋은 아침이라고 인사하던 때와 똑같은 목소리로. #id:d2p4_041
+	@en He didn’t hesitate. It was the same voice he had used to wish me good morning.
+	@ja ためらいのない答えだった。おはようと言ったときと、同じ声で。
 	char_rete (blank): 어제 아침, 6호는 {mc_ad}(을)를 보았습니다. 빛 쪽으로, {mc_ad} 쪽으로 몸을 돌려서요. 너무 오래. #id:d2p4_042
 	@en Yesterday morning, No. 6 looked at you, {mc_ad}. It turned toward the light, toward you. For far too long.
 	@ja 昨日の朝、六号は{mc_ad}を見ました。光のほうへ、{mc_ad}のほうへ体を向けて。長すぎるほど。
-	char_rete (blank): 그래서 {mc_ad}께서 점심을 드시는 동안, 6호 쪽 벽에 손바닥을 대고 있었습니다. 그것이 멈출 때까지요. #id:d2p4_043
-	@en So while you were at lunch, {mc_ad}, I kept my palm on the wall on No. 6’s side. Until it stopped.
-	@ja ですから{mc_ad}が昼食を召し上がっているあいだ、六号側の壁に手のひらを当てていました。あれが止まるまで。
+	char_rete (blank): 그래서 아침에 {mc_ad}께서 이 방을 나가신 뒤로, 6호 쪽 벽에 손바닥을 대고 있었습니다. 정오에, 그것이 멈출 때까지요. #id:d2p4_043
+	@en So after you left this room in the morning, {mc_ad}, I kept my palm on the wall on No. 6’s side. Until noon, when it stopped.
+	@ja ですから朝、{mc_ad}がこの部屋を出られてから、六号側の壁に手のひらを当てていました。正午に、あれが止まるまで。
 	“벽에 손만… 댔다고요?” #id:d2p4_044
 	@en “You only… put your hand on the wall?”
 	@ja 「壁に……手を当てただけ？」
@@ -212,9 +212,9 @@ if {asked} >= 3:
 	그것만은. 다른 건 다 보여 준다는 뜻이었다. #id:d2p4_071
 	@en That one thing. Which meant it showed him everything else.
 	@ja それだけは。ほかのものは全部見せてくれる、ということだ。
-	char_rete (blank): 그래도 그분이 마지막으로 쓴 줄은 알아요. 제 앞에서 쓰셨으니까요. 셋째 날 새벽에, 그 의자에 앉아서. #id:d2p4_072
-	@en But I know the last line he wrote. He wrote it in front of me, before dawn on the third day, sitting in that chair.
-	@ja でも、あの方が最後に書いた一行は知っています。僕の前で書かれましたから。三日目の明け方、その椅子に座って。
+	char_rete (blank): 그래도 그분이 마지막으로 쓴 줄은 알아요. 제 앞에서 쓰셨으니까요. 셋째 날 아침에, 그 의자에 앉아서. #id:d2p4_072
+	@en But I know the last line he wrote. He wrote it in front of me, on the morning of the third day, sitting in that chair.
+	@ja でも、あの方が最後に書いた一行は知っています。僕の前で書かれましたから。三日目の朝、その椅子に座って。
 	char_rete (blank): “7호는 기다리고 있다. 내가 아닌 누군가를.” #id:d2p4_073
 	@en “No. 7 is waiting. For someone who isn’t me.”
 	@ja 「七号は待っている。私ではない誰かを」
@@ -255,9 +255,9 @@ if {asked} >= 3:
 	@ja おやすみなさいの言葉と、数えていますという言葉が、彼の口からは少しのぎこちなさもなく続いた。
 	jump questions2
 label after_questions2
-char_warden: 체류 종료 1분 전. 질문 세션을 종료합니다. 다음 일정: 오후 한 시, 소장실 면담. #id:d2p4_090
-@en One minute of your stay remaining. Ending the question session. Next on the schedule: 1 p.m., meeting in the director’s office.
-@ja 滞在終了、一分前。質問セッションを終了します。次の日程：午後一時、所長室にて面談。
+char_warden: 체류 종료 1분 전입니다. 다음 일정: 오후 한 시, 소장실 면담. #id:d2p4_090
+@en One minute of your stay remaining. Next on the schedule: 1 p.m., meeting in the director’s office.
+@ja 滞在終了、一分前です。次の日程：午後一時、所長室にて面談。
 소장이라는 말에 그의 눈이 아주 조금 가늘어졌다. 어젯밤 내 왼쪽 어깨의 냄새를 말하던 그 눈이었다. #id:d2p4_091
 @en At the word ‘director’, his eyes narrowed a fraction: the same eyes as last night, when he had talked about the smell on my left shoulder.
 @ja 所長という言葉に、彼の目がわずかに細くなった。昨夜、私の左肩の匂いを口にしたときの目だった。

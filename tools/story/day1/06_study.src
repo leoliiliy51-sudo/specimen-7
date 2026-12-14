@@ -23,9 +23,9 @@ B2 출입증은 생각보다 눈에 띄었다. 문틈으로 흘끔거리는 시�
 빈 입력창 위에서 커서가 깜박였다. 그걸 보고 있자니 한 번도 눈을 깜박이지 않던 그 얼굴이 떠올랐다. #id:d1p6_004
 @en The cursor blinked in the empty field. Watching it, I thought of the face that hadn't blinked once.
 @ja 空の入力欄でカーソルが点滅している。見ているうちに、一度も瞬きをしなかったあの顔が浮かんだ。
-- “표본 7호. 맥박 분당 41회. 체온 낮음. 한 시간 동안 거의 움직이지 않음.” #id:d1c011
-@en “Specimen No. 7. Pulse 41 per minute. Temperature low. Barely moved in an hour.”
-@ja 「標本七号。脈拍毎分四十一。体温低め。一時間ほぼ動かず」
+- “표본 7호. 맥박 분당 41회. 체온 낮음. 관찰 15분 동안 거의 움직이지 않음.” #id:d1c011
+@en “Specimen No. 7. Pulse 41 bpm. Low body temperature. Barely moved during the fifteen-minute observation.”
+@ja 「標本七号。脈拍毎分四十一回。体温低め。観察中の十五分間、ほとんど動かず」
 	set {research} += 2
 	숫자만 적었다. 연구원이라면 그래야 하니까. #id:d1o036
 	@en I wrote down only numbers. That's what a researcher is meant to do.
@@ -64,9 +64,9 @@ B2 출입증은 생각보다 눈에 띄었다. 문틈으로 흘끔거리는 시�
 	심박 기록을 첨부했다. 그가 대답하는 동안에는 숫자가 한 번도 흔들리지 않았다. #id:d1p6_010
 	@en I attached the heart-rate record. While he was answering, the numbers never wavered.
 	@ja 心拍の記録を添付した。彼が答えているあいだ、数字は一度も揺れなかった。
-	흔들린 건 내가 그의 손목을 잡았을 때와 무언가를 건넸을 때뿐이었다. #id:d1p6_011
-	@en They had only jumped when I held his wrist, or passed him something.
-	@ja 揺れたのは、私が彼の手首に触れた時と、何かを手渡した時だけだった。
+	흔들린 건 대답과는 상관없는 순간들뿐이었다. 내가 소리를 냈을 때, 그리고 그에게 손을 뻗었을 때. #id:d1p6_011
+	@en They had only jumped at moments that had nothing to do with his answers: when I made a sound, and when I reached out to him.
+	@ja 揺れたのは、答えとは関係のない瞬間だけだった。私が声を立てた時と、彼に手を伸ばした時。
 - “표본은 쇼의 열병의 치료법을 안다고 주장함.” | [if {q.fever} == 1] [else="hide"] #id:d1p6_c03
 @en “The specimen claims to know a cure for the Show Fever.”
 @ja 「標本は一座の熱病の治療法を知っていると主張」
@@ -108,9 +108,9 @@ char_warden: 열람 권한이 없습니다. 소장님의 승인이 필요합니�
 권한이 없다는 말이 유난히 길게 남았다. 지하의 문은 내 출입증으로 다 열리는데, 그 안에서 무슨 일이 있었는지는 볼 수 없었다. #id:d1p6_110
 @en ‘No access’ lingered oddly long. My pass opened every door in the basement, yet I couldn't see what had happened behind any of them.
 @ja 権限がない、という言葉がやけに長く耳に残った。地下の扉は私の入館証で全部開くのに、その奥で何があったのかは見られない。
-R. 그 글자를 손끝으로 따라 그려 보았다. 그 사람도 첫날엔 이 자리에 앉아 같은 영상을 봤을까. #id:d1p6_111
-@en R. I traced the letter with a fingertip. Had he sat in this same chair on his first day, watching the same footage?
-@ja R。指先でその文字をなぞってみる。その人も初日には、この席で同じ映像を見たのだろうか。
+R. 그 글자를 손끝으로 따라 그려 보았다. 그 사람도 첫날엔 이 자리에 앉아, 같은 빈칸을 앞에 두고 무엇을 적을지 망설였을까. #id:d1p6_111
+@en R. I traced the letter with a fingertip. Had he sat in this same chair on his first day, staring at the same blank field, unsure what to write?
+@ja R。指先でその文字をなぞってみる。その人も初日にはこの席で、同じ空欄を前に、何を書くか迷ったのだろうか。
 그때 노크도 없이 연구실 문이 열렸다. #id:d1p6_047
 @en Just then the door swung open without a knock.
 @ja そのとき、ノックもなしに研究室の扉が開いた。
@@ -216,9 +216,9 @@ char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 �
 	@en The door shut. Three days. The number wouldn't leave me.
 	@ja 扉が閉まった。三日という数字が、頭から離れなかった。
 leave char_graves [animation="fade out" length="0.4"]
-그 병을 고치는 방법도 안다던 목소리가, 지워진 한 줄보다 또렷하게 남아 있었다. #id:d1p6_122
-@en His voice saying he knew how to cure it stayed with me, clearer than the line that had been deleted.
-@ja あの病を治す方法も知っている、と言った声が、消された一行よりもはっきり残っていた。
+지하에서 들은 그의 대답들이, 지워진 줄들보다 또렷하게 남아 있었다. #id:d1p6_122
+@en The answers he’d given me underground stayed with me, clearer than any of the lines that had been blacked out.
+@ja 地下で聞いた彼の答えのほうが、消された行よりもはっきりと残っていた。
 거짓말을 못 하는 남자와, 그를 믿지 말라는 조언. 둘 중 하나는 틀렸다. #id:d1p6_123
 @en A man who couldn't lie, and advice not to believe him. One of the two was wrong.
 @ja 嘘をつけない男と、彼を信じるなという助言。どちらかが間違っている。
@@ -261,9 +261,9 @@ char_warden: 확인했습니다. 담당 연구원 부재 시간, 12시 06분부�
 “빨리 감기.” #id:d1p6_020
 @en “Fast forward.”
 @ja 「早送りして」
-화면 속 시간이 빠르게 흘렀다. 조명이 가늘게 떨리고, 수조의 기포가 몇 번이고 피어올랐다. #id:d1p6_021
-@en Time raced across the screen. The lights flickered faintly; again and again, bubbles rose in the tanks.
-@ja 画面の中の時間が早回しで流れていく。照明がかすかに揺れ、水槽の泡が何度も立ちのぼった。
+화면 속 시간이 빠르게 흘렀다. 조명이 가늘게 떨리고, 유리 너머 복도의 수조 불빛이 몇 번이고 일렁였다. #id:d1p6_021
+@en Time raced across the screen. The lights flickered faintly; beyond the glass, the glow of the corridor tanks wavered again and again.
+@ja 画面の中の時間が早回しで流れていく。照明がかすかに揺れ、ガラスの向こうで廊下の水槽の光が何度も揺らいだ。
 그동안 그는 한 걸음도 움직이지 않았다. 한 시간 오십 분 내내. #id:d1p6_022
 @en He didn't move a step. Not once in an hour and fifty minutes.
 @ja そのあいだ、彼は一歩も動かなかった。一時間五十分、ずっと。
@@ -291,21 +291,21 @@ char_rete: …오천사백이십일. 오천사백이십이. 오천사백이십�
 char_warden: 표본은 초를 세고 있습니다. 12시 06분부터 일 초도 어긋나지 않았습니다. #id:d1p6_027
 @en The specimen is counting seconds. He has not been off by a single second since 12:06.
 @ja 標本は秒を数えています。十二時六分から、一秒も狂っていません。
-오전에 그는 내가 오기 전에는 아무것도 세지 않았다고 했다. #id:d1p6_028
-@en That morning he'd told me he never counted anything before I came.
-@ja 午前中、彼は私が来るまで何も数えていなかったと言った。
-그런데 내가 자리를 비우자마자, 내가 돌아올 때까지의 초를 세고 있었다. #id:d1p6_029
-@en Yet the moment I left, he had started counting the seconds until I came back.
-@ja それなのに私が席を外したとたん、戻ってくるまでの秒を数えはじめていた。
+아무도 듣지 않는 방에서, 센서에도 남지 않을 숫자였다. #id:d1p6_028
+@en Numbers in a room where no one was listening, numbers no sensor would ever record.
+@ja 誰も聞いていない部屋で、どのセンサーにも残らない数字だった。
+그는 내가 자리를 비우자마자, 내가 돌아올 때까지의 초를 세고 있었다. #id:d1p6_029
+@en The moment I left, he had started counting the seconds until I came back.
+@ja 私が席を外したとたん、彼は私が戻るまでの秒を数えはじめていた。
 13시 57분 57초, 화면 속 그가 몸을 돌려 의자로 돌아가 앉았다. 두 손을 무릎 위에 가지런히 올려 두고. #id:d1p6_030
 @en 13:57:57. On the screen he turned, went back to his chair and sat, hands folded neatly on his knees.
 @ja 十三時五十七分五十七秒、画面の中の彼が身を翻し、椅子に戻って腰を下ろした。両手を膝の上にきちんと揃えて。
 그리고 3초 뒤, 엘리베이터 문이 열리며 화면 구석으로 내가 걸어 들어왔다. #id:d1p6_031
 @en Three seconds later the lift doors opened and I walked into the corner of the frame.
 @ja その三秒後、エレベーターの扉が開いて、画面の隅に私が入ってきた。
-“WARDEN, 엘리베이터 도착음이 B2 안에서도 들려?” #id:d1p6_032
-@en “WARDEN, can the lift's arrival chime be heard inside B2?”
-@ja 「WARDEN、エレベーターの到着音ってB2の中でも聞こえる？」
+“WARDEN, 엘리베이터 도착음이 격리실 안에서도 들려?” #id:d1p6_032
+@en “WARDEN, can the lift's arrival chime be heard inside the cell?”
+@ja 「WARDEN、エレベーターの到着音って隔離室の中でも聞こえる？」
 char_warden: 아니요. 격리실은 방음 구역입니다. 표본은 엘리베이터의 소리를 들을 수 없습니다. #id:d1p6_033
 @en No. The cell is a soundproofed area. The specimen cannot hear the lift.
 @ja いいえ。隔離室は防音区域です。標本はエレベーターの音を聞くことができません。

@@ -68,12 +68,12 @@ char_rete (smile): 네, 알아요. 오늘 오신다는 거. #id:d1p4_012
 “…누가 알려 줬죠?” #id:d1p4_013
 @en “…Who told you?”
 @ja 「……誰から聞いたんですか？」
-char_rete (blank): 아무도요. 엘리베이터가 B2 앞에서 한 번 멈칫하는 소리가 들렸거든요. 새로 등록된 카드일 때만 그런 소리가 나요. #id:d1p4_014
-@en No one. I heard the lift hesitate just before B2. It only makes that sound for a newly registered card.
-@ja 誰からも。エレベーターがB2の手前で一度ためらう音が聞こえたんです。新しく登録されたカードのときだけ、あの音がするんですよ。
-char_rete (smile): 그리고 발소리가 전임자분이랑 달랐어요. 더 가볍고… 문 앞에서 한 번 멈추셨죠. #id:d1p4_015
-@en And your footsteps weren’t like your predecessor’s. Lighter… and you stopped once outside the door, didn’t you?
-@ja それに、足音が前任の方とは違いました。もっと軽くて……扉の前で一度、立ち止まられましたよね。
+char_rete (blank): 아무도요. 엘리베이터가 B2 앞에서 한 번 멈칫하는 게 바닥으로 전해졌거든요. 새로 등록된 카드일 때만 그렇게 흔들려요. #id:d1p4_014
+@en No one. I felt the lift hesitate just before B2, through the floor. It only shudders like that for a newly registered card.
+@ja 誰からも。エレベーターがB2の手前で一度ためらうのが、床から伝わってきたんです。新しく登録されたカードのときだけ、ああやって揺れるんですよ。
+char_rete (smile): 그리고 걸음이 전임자분이랑 달랐어요. 더 가볍고… 문 앞에서 한 번 멈추셨죠. #id:d1p4_015
+@en And your step wasn’t like your predecessor’s. Lighter… and you stopped once outside the door, didn’t you?
+@ja それに、歩き方が前任の方とは違いました。もっと軽くて……扉の前で一度、立ち止まられましたよね。
 문 앞에서 멈춘 건 그 노래가 들렸기 때문이었다. 나는 그 말을 삼켰다. #id:d1p4_016
 @en I had stopped at the door because I’d heard that song. I kept that to myself.
 @ja 扉の前で立ち止まったのは、あの歌が聞こえたからだった。私はその言葉を飲み込んだ。
@@ -113,9 +113,9 @@ char_warden: 연구원님. 관찰 프로토콜에 따라, 첫 관찰 세션을 �
 화면에 숫자 세 줄이 떠올랐다. 맥박 41, 호흡 분당 6회, 체온 34.8도. #id:d1p4_024
 @en Three lines of numbers came up on the screen. Pulse 41. Respiration 6 per minute. Temperature 34.8 degrees.
 @ja 画面に三行の数字が浮かんだ。脈拍41、呼吸は毎分6回、体温34.8度。
-사람이라면 당장 응급실로 실려 갈 숫자였다. 그는 그런 숫자를 몸에 담은 채 태연하게 서 있었다. #id:d1p4_025
-@en In a human, those numbers would mean an ambulance to A&E. He stood there carrying them as if nothing were wrong.
-@ja 人間なら即座に救急へ運ばれる数字だった。彼はそんな数字を抱えたまま、平然と立っていた。
+사람이라면 당장 응급실로 실려 갈 숫자였다. 그는 그런 숫자를 몸에 담은 채 태연하게 앉아 있었다. #id:d1p4_025
+@en In a human, those numbers would mean an ambulance to A&E. He sat there carrying them as if nothing were wrong.
+@ja 人間なら即座に救急へ運ばれる数字だった。彼はそんな数字を抱えたまま、平然と座っていた。
 그 뒤로 그는 거의 움직이지 않았다. 눈 깜박이는 법을 잊어버린 사람처럼, 내 얼굴에서 한 번도 시선을 떼지 않았다. #id:d1o022
 @en After that he barely moved. Like someone who had forgotten how to blink, he never once took his eyes off my face.
 @ja それから彼はほとんど動かなかった。まばたきの仕方を忘れた人のように、一度も私の顔から目を離さなかった。
@@ -226,9 +226,9 @@ do Sound.sfx("gate")
 	char_rete (smile): 고마워요. {mc_ad}(이)가 보시는 앞에서 먹을게요. #id:d1o019
 	@en Thank you. I’ll eat where you can see me, {mc_ad}.
 	@ja ありがとうございます。{mc_ad}の見ている前で、いただきますね。
-	그는 식판을 받아 들고도 내가 고개를 들 때까지 손대지 않았다. 눈이 마주치고 나서야 블록 하나를 집었다. #id:d1p4_043
-	@en Even with the tray in his hands, he didn’t touch it until I looked up. Only when our eyes met did he pick up a block.
-	@ja 彼はトレーを受け取っても、私が顔を上げるまで手をつけなかった。目が合ってから、ようやくブロックをひとつ手に取った。
+	그는 식판을 앞에 두고도 내가 고개를 들 때까지 손대지 않았다. 눈이 마주치고 나서야 블록 하나를 집었다. #id:d1p4_043
+	@en Even with the tray in front of him, he didn’t touch it until I looked up. Only when our eyes met did he pick up a block.
+	@ja 彼はトレーを前にしても、私が顔を上げるまで手をつけなかった。目が合ってから、ようやくブロックをひとつ手に取った。
 - 식판을 건네고, 그가 다 먹을 때까지 지켜본다 #id:d1c006
 @en Hand him the tray and watch until he finishes
 @ja トレーを渡し、彼が食べ終わるまで見守る
@@ -346,9 +346,9 @@ char_rete (sad): 그건… 질문 세션이 시작되면 다시 물어봐 주세
 char_rete (smile): 남은 시간은 사 분 이십 초예요. …다음 세션에도 다시 들어와 주시는 거죠? #id:d1p4_508
 @en Four minutes and twenty seconds left. …You’ll come back in for the next session, won’t you?
 @ja 残りは四分二十秒です。……次のセッションにも、また入ってきてくださるんですよね？
-빈 식판을 들고 일어섰다. 가장자리가 비어 있다는 건 그때는 눈에 들어오지 않았다. 등 뒤에서 안쪽 문이 닫혔다. #id:d1p4_066
-@en I picked up the empty tray and stood. I didn’t notice then that its edge was bare. The inner door closed behind me.
-@ja 空のトレーを持って立ち上がった。縁が空いていることには、そのときは気づかなかった。背後で内側の扉が閉まった。
+빈 식판을 들고 일어섰다. 가장자리에 올려 두었던 볼펜이 없어졌다는 건 그때는 눈치채지 못했다. 등 뒤에서 안쪽 문이 닫혔다. #id:d1p4_066
+@en I picked up the empty tray and stood. I didn’t notice then that the pen I’d left on its edge was gone. The inner door closed behind me.
+@ja 空のトレーを持って立ち上がった。縁に置いたボールペンが消えていることには、そのときは気づかなかった。背後で内側の扉が閉まった。
 생각해 보니 그는 아직 내 이름을 묻지 않았다. 소장이 가장 먼저 경고했던 그 이름을. #id:d1p4_122
 @en Come to think of it, he still hadn’t asked my name. The very thing the director had warned me about first.
 @ja 考えてみれば、彼はまだ私の名前を訊いていなかった。所長が真っ先に釘を刺した、その名前を。

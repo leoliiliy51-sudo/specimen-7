@@ -17,9 +17,9 @@
 	써 놓고 보니 문장이 너무 얌전했다. 오늘 아침 격리실 안에서 들은 말은 이보다 훨씬 구체적이었는데. #id:d2p6_004
 	@en Written down, the sentence was far too tame. What I had heard inside the cell this morning was much more specific.
 	@ja 書いてみると、文があまりにおとなしかった。今朝、隔離室の中で聞いた言葉は、これよりずっと具体的だったのに。
-- “표본은 담당 연구원의 머리를 빗겨 달라고 요청하지 않았음. 연구원이 먼저 빗을 넣었음.” #id:d2p6_c02
-@en “The specimen did not ask to have its hair combed. The researcher put the comb through first.”
-@ja 「標本は髪を梳くよう求めなかった。研究員が先に櫛を入れた。」
+- “표본은 담당 연구원의 머리를 빗겨 달라고 요청하지 않았음. 연구원이 먼저 빗을 가지고 들어갔음.” #id:d2p6_c02
+@en “The specimen did not ask to have its hair combed. The researcher brought the comb in first.”
+@ja 「標本は髪を梳くよう求めなかった。研究員が先に櫛を持って入った。」
 	set {research} += 1
 	틀린 말은 아니었다. 돌봄 지침서의 순서를 따랐을 뿐이니까. 그런데 막상 적어 놓으니 변명처럼 읽혔다. #id:d2p6_005
 	@en It wasn't untrue. I'd only followed the order on the care sheet. Yet once it was written, it read like an excuse.
@@ -56,9 +56,9 @@ char_warden: 담당 연구원과 관련된 항목만 표시합니다. #id:d2p6_0
 그는 나를 만나기도 전부터, 밤 열 시와 아침 여섯 시 반이면 어김없이 내 방을 들여다보고 있었다. #id:d2p6_019
 @en Before we'd ever met, he had been looking in on my room without fail at ten each night and half past six each morning.
 @ja 彼は私と出会う前から、夜十時と朝六時半になると欠かさず、私の部屋を覗いていたのだ。
-맨 마지막 줄만 시각이 달랐다. 오늘 새벽 04시 02분. 그 메시지가 도착하기 직전이었다. #id:d2p6_020
-@en Only the last line had a different time. Four-oh-two this morning. Just before that message arrived.
-@ja 最後の一行だけ、時刻が違った。今朝の四時二分。あのメッセージが届く直前だった。
+맨 마지막 줄만 시각이 달랐다. 오늘 새벽 04시 02분. 내가 의자에 올라서서 천장의 렌즈를 찾아낸 무렵이었다. #id:d2p6_020
+@en Only the last line had a different time. Four-oh-two this morning. Around the time I'd climbed onto the chair and found the lens in the ceiling.
+@ja 最後の一行だけ、時刻が違った。今朝の四時二分。私が椅子に上って、天井のレンズを見つけた頃だった。
 이 기록을 어떻게 할지 정해야 했다. #id:d2p6_034
 @en I had to decide what to do with this log.
 @ja この記録をどうするか、決めなければならなかった。
@@ -112,30 +112,30 @@ char_warden: 확인했습니다. 담당 연구원 퇴근, 18시 02분. 재생합
 흑백 화면 속에서 엘리베이터 문이 닫히자, 그가 어제 점심때처럼 자리에서 일어나 유리 앞으로 걸어왔다. #id:d2p6_046
 @en In the black-and-white picture the lift doors closed, and he rose just as he had at lunchtime yesterday and walked up to the glass.
 @ja 白黒の画面の中でエレベーターの扉が閉まると、彼は昨日の昼と同じように立ち上がり、ガラスの前まで歩いてきた。
-그러고는 엘리베이터 쪽을 바라보고 섰다. #id:d2p6_047
-@en Then he stood there, facing the lift.
-@ja そして、エレベーターのほうを向いて立った。
+그러고는 엘리베이터 쪽을 바라보고 섰다. 꼭 12분 동안. #id:d2p6_047
+@en Then he stood there, facing the lift. For exactly twelve minutes.
+@ja そして、エレベーターのほうを向いて立った。きっかり十二分間。
 “빨리 감기.” #id:d2p6_048
 @en “Fast forward.”
 @ja 「早送り」
-열아홉 시, 스무 시, 스물한 시. 조명이 야간 모드로 바뀌면서 화면이 한층 어두워졌는데도 그는 꼼짝하지 않았다. #id:d2p6_049
-@en Seven, eight, nine. The lights went over to night mode and the picture darkened a shade, and still he didn't move.
-@ja 十九時、二十時、二十一時。照明が夜間モードに切り替わって画面が一段暗くなっても、彼はぴくりとも動かなかった。
-21시 14분에야 그가 처음으로 움직였다. 몸을 돌려 의자로 돌아가 앉았다. #id:d2p6_050
-@en At 21:14 he moved for the first time, turning away and going back to sit in his chair.
-@ja 21時14分になって、彼は初めて動いた。身を翻して椅子に戻り、腰を下ろした。
-char_warden: 표본이 유리 앞에 서 있던 시간, 3시간 12분입니다. #id:d2p6_051
-@en Time the specimen spent standing at the glass: 3 hours 12 minutes.
-@ja 標本がガラスの前に立っていた時間、3時間12分です。
-거기서 딱 멈춘 이유는 알 수 없었다. 더 기다리지 않기로 정해 두었던 건지, 더는 견딜 수 없었던 건지. #id:d2p6_052
-@en There was no telling why he'd stopped right there—whether he'd decided beforehand not to wait any longer, or simply couldn't bear to.
-@ja なぜそこできっかりやめたのかは分からない。それ以上待たないと決めていたのか、それ以上は耐えられなかったのか。
+그다음은 WARDEN에게 들은 그대로였다. 열아홉 시, 스무 시, 스물한 시. 조명이 야간 모드로 바뀌어 화면이 한층 어두워지는 동안, 그는 침대 끝에 앉아 무릎 위의 공책에 무언가를 적고 또 적었다. #id:d2p6_049
+@en After that it was just as WARDEN had told me. Seven, eight, nine. While the lights went over to night mode and the picture darkened a shade, he sat on the end of the bed, writing and writing in the notebook on his knees.
+@ja そこから先は、WARDENに聞いたとおりだった。十九時、二十時、二十一時。照明が夜間モードに切り替わって画面が一段暗くなるあいだ、彼はベッドの端に座り、膝の上のノートに何かを書きつづけていた。
+21시 14분, 펜 끝이 처음으로 멈췄다. 그는 공책을 무릎에 덮어 둔 채 한참을 그대로 앉아 있었다. #id:d2p6_050
+@en At 21:14 the pen stopped for the first time. He sat on, the notebook closed on his knees, for a long while.
+@ja 21時14分、ペン先が初めて止まった。彼はノートを膝の上で閉じたまま、長いあいだそのまま座っていた。
+char_warden: 표본이 쉬지 않고 필기한 시간, 3시간 정각입니다. #id:d2p6_051
+@en Time the specimen spent writing without a break: exactly 3 hours.
+@ja 標本が休まず筆記していた時間、ちょうど3時間です。
+거기서 딱 멈춘 이유는 알 수 없었다. 쓸 말이 다 떨어진 건지, 더 쓰면 견딜 수 없을 것 같았던 건지. #id:d2p6_052
+@en There was no telling why he'd stopped right there—whether he'd run out of things to write, or couldn't have borne to write any more.
+@ja なぜそこできっかりやめたのかは分からない。書くことが尽きたのか、それ以上書けば耐えられなかったのか。
 “계속.” #id:d2p6_054
 @en “Keep going.”
 @ja 「続けて」
-의자에 앉은 그는 줄곧 움직이지 않다가, 열 시 정각이 되자 고개를 아주 조금 들어 천장 어딘가를 올려다보았다. #id:d2p6_055
-@en He sat motionless in his chair until, at ten exactly, he raised his head the smallest amount and looked up at somewhere in the ceiling.
-@ja 椅子に座った彼はずっと動かずにいたが、十時ちょうどになると、ほんの少しだけ顔を上げて天井のどこかを見上げた。
+그는 다시 펜을 들었다가, 열 시 정각이 되자 고개를 아주 조금 들어 천장 어딘가를 올려다보았다. #id:d2p6_055
+@en He picked up the pen again, and at ten exactly he raised his head the smallest amount and looked up at somewhere in the ceiling.
+@ja 彼はまたペンを取ったが、十時ちょうどになると、ほんの少しだけ顔を上げて天井のどこかを見上げた。
 로그 창을 보았다. [i]10월 3일 22:00 · B2-07 요청 — 승인.[/i] 같은 시각이었다. #id:d2p6_056
 @en I looked at the log window. [i]3 Oct 22:00 · B2-07 request — approved.[/i] The same minute.
 @ja ログのウィンドウを見た。[i]10月3日 22:00・B2-07要求――承認。[/i]同じ時刻だった。
@@ -145,9 +145,9 @@ char_warden: 표본이 유리 앞에 서 있던 시간, 3시간 12분입니다. 
 22시 51분. #id:d2p6_058
 @en 22:51.
 @ja 22時51分。
-그가 다시 일어섰다. 이번에는 엘리베이터가 아니라 유리 바깥, 아무도 앉지 않은 내 의자 쪽으로 몸을 돌렸다. #id:d2p6_059
-@en He got up again. This time he turned not towards the lift but to the other side of the glass, towards my empty chair.
-@ja 彼がまた立ち上がった。今度はエレベーターではなくガラスの外、誰も座っていない私の椅子のほうへ身を向けた。
+그가 다시 일어섰다. 이번에는 엘리베이터 쪽이 아니라, 아무도 앉지 않은 탁자 건너편의 내 의자 쪽으로 몸을 돌렸다. #id:d2p6_059
+@en He got up again. This time he turned not towards the lift but towards my empty stool across the table.
+@ja 彼がまた立ち上がった。今度はエレベーターではなく、テーブルの向こうの、誰も座っていない私の椅子のほうへ身を向けた。
 그리고 입을 열었다. #id:d2p6_060
 @en And opened his mouth.
 @ja そして、口を開いた。
@@ -183,12 +183,12 @@ char_warden: 해당 시각, 음성 입력은 감지되지 않았습니다. #id:d
 22시 51분이라는 시각을 어디서 봤는지는 한참 지나서야 떠올랐다. 어젯밤, 태블릿이 없다는 걸 알아차린 바로 그때였다. #id:d2p6_068
 @en It was a while before I remembered where I'd seen 22:51 before. Last night—the very moment I realised my tablet was gone.
 @ja 22時51分という時刻をどこで見たのか、しばらく経ってからやっと思い出した。昨夜、タブレットがないと気づいた、ちょうどそのときだった。
-그다음은 내가 아는 장면이었다. 비에 젖은 내가 엘리베이터에서 내렸고, 화면 속의 그는 벌써 유리 앞에 나와 서 있었다. #id:d2p6_069
-@en What came next I already knew. A rain-soaked me stepped out of the lift, and on the screen he was already waiting at the glass.
-@ja その先は、私の知っている場面だった。雨に濡れた私がエレベーターを降り、画面の中の彼はもうガラスの前に出て立っていた。
-나는 영상을 껐다. 세 번째 규칙을 어긴 그 밤이 이 건물 어딘가에 고스란히 저장되어 있다는 걸 알면서. #id:d2p6_070
-@en I switched the footage off, knowing the night I'd broken the third rule was saved whole somewhere in this building.
-@ja 私は映像を消した。三つ目の規則を破ったあの夜が、この建物のどこかにそっくり保存されていると知りながら。
+그다음은 내가 아는 장면이었다. 그는 빛기둥 밖으로 걸어 나가 안쪽 문 앞의 어둠 속에 섰고, 한참 뒤 비에 젖은 내가 엘리베이터에서 내렸다. #id:d2p6_069
+@en What came next I already knew. He walked out of the column of light and stood in the dark by the inner door, and a long while later a rain-soaked me stepped out of the lift.
+@ja その先は、私の知っている場面だった。彼は光の柱の外へ歩いていき、内扉の前の暗がりに立った。しばらくして、雨に濡れた私がエレベーターを降りた。
+나는 영상을 껐다. 세 번째 규칙에 예외가 찍힌 그 밤이 이 건물 어딘가에 고스란히 저장되어 있다는 걸 알면서. #id:d2p6_070
+@en I switched the footage off, knowing the night stamped as an exception to the third rule was saved whole somewhere in this building.
+@ja 私は映像を消した。三つ目の規則の例外と記されたあの夜が、この建物のどこかにそっくり保存されていると知りながら。
 char_warden: 참고로, 해당 영상의 열람 기록은 소장님께 자동으로 공유됩니다. #id:d2p6_071
 @en For reference, access records for this footage are shared automatically with the director.
 @ja 参考までに、当該映像の閲覧記録は所長へ自動的に共有されます。
