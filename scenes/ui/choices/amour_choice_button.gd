@@ -1,15 +1,14 @@
 extends DialogicNode_ChoiceButton
-## A choice drawn as an entry on the observation terminal: a dark glass bar
-## with a mono entry code ("[A]  ENTRY 07-A"), a thin cyan bar on the left, and
-## on hover a scanning sweep and a ▶ cursor. The layer stacks the entries; the
-## entry handles its own hover slide.
+## A choice drawn as a sticky note stuck slightly askew: a pastel note with a
+## glue strip, a lifted corner and a pen-written letter. On hover it straightens,
+## lifts and gets a pen underline. The layer stacks the notes.
 
 const TAG_SIZE := Vector2(920, 96)
 const GLASS := Color(0.025, 0.040, 0.050, 0.90)
 const CYAN := Color(0.62, 0.86, 0.93)
 const TEAL := Color(0.33, 0.92, 0.74)
 const IVORY := Color(0.92, 0.95, 0.97)
-const INK := IVORY  ## text colour (name kept for the layer's ghost)
+const INK := Color(0.10, 0.11, 0.13)  ## text colour on the note (also the layer's ghost)
 const RED := Color(0.96, 0.27, 0.32)
 const LETTERS := ["A", "B", "C", "D", "E", "F", "G", "H"]
 
@@ -40,14 +39,14 @@ func _init() -> void:
 		add_theme_stylebox_override(s, StyleBoxEmpty.new())
 	_label = Label.new()
 	_label.set_anchors_preset(Control.PRESET_FULL_RECT)
-	_label.offset_left = 250
+	_label.offset_left = 120
 	_label.offset_right = -60
-	_label.offset_top = 6
+	_label.offset_top = 14
 	_label.offset_bottom = -6
 	_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
 	_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_label.add_theme_color_override(&"font_color", IVORY)
+	_label.add_theme_color_override(&"font_color", INK)
 	_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(_label)
 	text_node = _label
@@ -84,7 +83,7 @@ func apply_fonts(font: Font, font_size: int, code_font: Font = null) -> void:
 ## Long entries step the font down until they fit the tag (two lines at most).
 func _fit_text() -> void:
 	var font: Font = _label.get_theme_font(&"font")
-	var w := TAG_SIZE.x - 250.0 - 60.0
+	var w := TAG_SIZE.x - 120.0 - 60.0
 	var room := TAG_SIZE.y - 22.0
 	var fs := _base_font_size
 	while fs > 22:
@@ -113,7 +112,7 @@ func _apply_hover() -> void:
 	z_index = 10 if hover > 0.5 else 0
 	if intro_lock:
 		return
-	position = base_position + Vector2(22.0 * hover, 0)
+	position = base_position + Vector2(10.0 * hover, -6.0 * hover)
 	rotation = lerp(base_rotation, 0.0, hover)
 
 
@@ -121,60 +120,66 @@ var _sweep := 0.0
 
 
 func _process(delta: float) -> void:
-	if hover > 0.02:
-		_sweep = fmod(_sweep + delta * 0.9, 1.0)
-		queue_redraw()
+	pass
 
 
 func _draw() -> void:
 	draw_tag(self, Rect2(Vector2.ZERO, size), index, hover, disabled, _code_font, false, _sweep)
 
 
-## Shared entry painter (also used by the "logged" ghost that slides off).
-static func draw_tag(ci: CanvasItem, rect: Rect2, idx: int, glow: float, is_disabled := false, code_font: Font = null, stamped := false, sweep := -1.0) -> void:
+## Sticky-note colours, one per entry (yellow, pink, mint, blue, lilac, peach).
+const NOTE_COLORS := [Color(0.99, 0.91, 0.52), Color(0.98, 0.76, 0.80), Color(0.74, 0.93, 0.80),
+		Color(0.72, 0.86, 0.97), Color(0.86, 0.80, 0.96), Color(0.99, 0.82, 0.63)]
+const PEN := Color(0.10, 0.11, 0.13)
+const BLUE_PEN := Color(0.16, 0.22, 0.42)
+const RED_PEN := Color(0.78, 0.18, 0.22)
+
+
+## Shared painter (also used by the "chosen" note that slides off): a sticky
+## note with a darker glue strip on top, a lifted bottom-right corner and a
+## handwritten-looking letter. Hover lifts it (bigger shadow, pen underline).
+static func draw_tag(ci: CanvasItem, rect: Rect2, idx: int, glow: float, is_disabled := false, code_font: Font = null, stamped := false, _sweep := -1.0) -> void:
 	var letter: String = LETTERS[idx % LETTERS.size()]
 	var g := clampf(glow, 0.0, 1.0)
-	# glass body
-	ci.draw_rect(rect, Color(GLASS, GLASS.a * (0.85 + 0.15 * g)))
-	if g > 0.0:
-		ci.draw_rect(rect, Color(TEAL, 0.07 * g))
-	# scanlines
-	var y := rect.position.y + 3.0
-	while y < rect.end.y:
-		ci.draw_line(Vector2(rect.position.x, y), Vector2(rect.end.x, y), Color(CYAN, 0.025), 1.0)
-		y += 4.0
-	# hover sweep: a soft vertical band crossing left to right
-	if sweep >= 0.0 and g > 0.05:
-		var sx := rect.position.x + rect.size.x * sweep
-		for k in 24:
-			var a := (1.0 - k / 24.0) * 0.06 * g
-			ci.draw_line(Vector2(sx - k * 3.0, rect.position.y + 1), Vector2(sx - k * 3.0, rect.end.y - 1), Color(TEAL, a), 3.0)
-	# frame: hairline, brighter on hover; left bar
-	ci.draw_rect(rect, Color(CYAN, 0.22 + 0.5 * g), false, 1.0)
-	ci.draw_rect(Rect2(rect.position, Vector2(4.0 + 3.0 * g, rect.size.y)), Color(TEAL if g > 0.5 or stamped else CYAN, 0.55 + 0.45 * g))
-	# corner ticks
-	var L := 12.0
-	var c := Color(CYAN, 0.5 + 0.5 * g)
-	ci.draw_line(rect.end - Vector2(0, L), rect.end, c, 2.0)
-	ci.draw_line(rect.end - Vector2(L, 0), rect.end, c, 2.0)
-	ci.draw_line(Vector2(rect.end.x - L, rect.position.y), Vector2(rect.end.x, rect.position.y), c, 2.0)
-	ci.draw_line(Vector2(rect.end.x, rect.position.y), Vector2(rect.end.x, rect.position.y + L), c, 2.0)
-	# entry code column
-	var cx := rect.position.x + 26.0
-	var cy := rect.get_center().y
-	if code_font:
-		ci.draw_string(code_font, Vector2(cx, cy - 8), "[%s]" % letter, HORIZONTAL_ALIGNMENT_LEFT, -1, 30, Color(IVORY if g > 0.5 else CYAN, 0.9))
-		ci.draw_string(code_font, Vector2(cx, cy + 22), "ENTRY 07-%s" % letter, HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color(CYAN, 0.5))
-	ci.draw_line(Vector2(rect.position.x + 200, rect.position.y + 16), Vector2(rect.position.x + 200, rect.end.y - 16), Color(CYAN, 0.25), 1.0)
-	# ▶ cursor
-	if g > 0.02 or stamped:
-		var a2 := 1.0 if stamped else g
-		var px := rect.position.x + 214.0 + 4.0 * a2
-		ci.draw_colored_polygon(PackedVector2Array([Vector2(px, cy - 9), Vector2(px + 14, cy), Vector2(px, cy + 9)]), Color(TEAL, a2))
-	if stamped and code_font:
-		ci.draw_string(code_font, Vector2(rect.end.x - 120, rect.position.y + 26), "LOGGED", HORIZONTAL_ALIGNMENT_LEFT, -1, 16, TEAL)
+	var base: Color = NOTE_COLORS[idx % NOTE_COLORS.size()]
 	if is_disabled:
-		ci.draw_line(Vector2(rect.position.x + 250, cy), Vector2(rect.end.x - 40, cy), Color(CYAN, 0.4), 1.5)
+		base = base.lerp(Color(0.80, 0.80, 0.78), 0.6)
+	var p := rect.position
+	var w := rect.size.x
+	var h := rect.size.y
+	var curl := 22.0
+	# shadow: soft, longer under the lifted corner and when hovered
+	var lift := 4.0 + 6.0 * g
+	for k in 3:
+		var o := lift * (k + 1) / 3.0
+		ci.draw_colored_polygon(PackedVector2Array([p + Vector2(o * 0.6, o), p + Vector2(w + o * 0.4, o), p + Vector2(w + o * 0.9, h + o * 1.4), p + Vector2(o * 0.5, h + o)]), Color(0, 0, 0, 0.09))
+	# note body (bottom-right corner turned up)
+	var body := PackedVector2Array([p, p + Vector2(w, 0), p + Vector2(w, h - curl), p + Vector2(w - curl * 1.6, h), p + Vector2(0, h)])
+	var lo := base.darkened(0.06)
+	ci.draw_polygon(body, PackedColorArray([base, base, lo, lo, lo]))
+	# glue strip along the top
+	ci.draw_rect(Rect2(p, Vector2(w, 14)), Color(base.darkened(0.10), 0.9))
+	ci.draw_line(p + Vector2(0, 14), p + Vector2(w, 14), Color(0, 0, 0, 0.04), 1.0)
+	# the lifted corner's underside
+	ci.draw_colored_polygon(PackedVector2Array([p + Vector2(w, h - curl), p + Vector2(w - curl * 1.6, h), p + Vector2(w - curl * 1.25, h - curl * 0.75)]), base.darkened(0.18))
+	# letter, as if written with a pen
+	var cy := rect.get_center().y + 7.0
+	if code_font:
+		ci.draw_string(code_font, Vector2(p.x + 34, cy + 12), letter + ".", HORIZONTAL_ALIGNMENT_LEFT, -1, 34, Color(BLUE_PEN, 0.85))
+	# pencil margin line
+	ci.draw_line(p + Vector2(96, 24), p + Vector2(96, h - 12), Color(PEN, 0.14), 1.0)
+	# hover: a quick pen underline under the text
+	if g > 0.02 and not stamped:
+		var x0 := p.x + 120.0
+		var x1 := x0 + (w - 200.0) * g
+		ci.draw_line(Vector2(x0, p.y + h - 16), Vector2(x1, p.y + h - 18), Color(BLUE_PEN, 0.6 * g), 2.0, true)
+	# chosen: a red pen circle round the letter and a tick
+	if stamped:
+		ci.draw_arc(Vector2(p.x + 50, cy), 30.0, 0.3, TAU + 0.6, 40, Color(RED_PEN, 0.85), 2.4, true)
+		var t := Vector2(w - 70, h / 2.0) + p
+		ci.draw_polyline(PackedVector2Array([t + Vector2(-14, 0), t + Vector2(-4, 11), t + Vector2(16, -14)]), Color(RED_PEN, 0.9), 3.0, true)
+	if is_disabled:
+		ci.draw_line(Vector2(p.x + 120, cy - 7), Vector2(p.x + w - 60, cy - 9), Color(PEN, 0.5), 2.0)
 
 
 ## Kept for older callers (the log): a small red ink tick instead of a card suit.

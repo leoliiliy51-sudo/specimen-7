@@ -95,7 +95,7 @@ func _on_question_shown(_info: Dictionary) -> void:
 		card.base_scale = card_scale
 		card.scale = Vector2.ONE * card_scale
 		card.base_position = Vector2(center_x - card.size.x * card_scale / 2.0, top + i * (h + GAP))
-		card.base_rotation = 0.0
+		card.base_rotation = deg_to_rad([-1.4, 1.0, -0.6, 1.3, -1.1, 0.7][i % 6])
 		card.intro_lock = true
 		card.hover = 0.0
 		card.position = card.base_position + Vector2(-260, 0)
@@ -188,7 +188,7 @@ class CardGhost extends Control:
 	func _draw() -> void:
 		ChoiceCard.draw_tag(self, Rect2(Vector2.ZERO, size), index, 1.0, false, code_font, true)
 		if font:
-			var w := size.x - 310
+			var w := size.x - 180
 			var lines := font.get_multiline_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, w, font_size)
 			var y := (size.y - lines.y) / 2.0 + font.get_ascent(font_size) + 2.0
-			draw_multiline_string(font, Vector2(250, y), text, HORIZONTAL_ALIGNMENT_LEFT, w, font_size, -1, ChoiceCard.IVORY)
+			draw_multiline_string(font, Vector2(120, y + 7), text, HORIZONTAL_ALIGNMENT_LEFT, w, font_size, -1, ChoiceCard.INK)

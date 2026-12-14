@@ -108,8 +108,6 @@ def main() -> None:
     d.rectangle((x0 + 812, 664, x0 + 822, 674), fill=TEAL)
     en = font("DMSans-Variable.ttf", 26, 500)
     spaced(d, (x0, 700), "OBSERVATION LOG  ·  SUBJECT No. 07", en, (*ICE, 220), 5)
-    tag = font("CormorantGaramond-Variable.ttf", 40, 500)
-    d.text((x0 + 2, 760), "I observe him. He has been observing me for twelve years.", font=tag, fill=(*IVORY, 215))
 
     # loading caption, centred above the web progress bar (bottom 12%)
     cap = font("DMSans-Variable.ttf", 22, 500)
