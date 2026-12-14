@@ -17,13 +17,13 @@ do Sound.bgm("dread")
 @en One long white hair, flushing to a pale pink towards the tip.
 @ja 長く白い髪が一本。毛先へいくほど、淡い桃色が滲んでいた。
 if {d2.comb} == 1:
-	급식구 너머로 빗을 넣었을 때 소매가 그의 어깨를 스쳤던 게 떠올랐다. 아마 그때 옮겨 붙었겠지. #id:d2p5_006
-	@en I remembered my sleeve brushing his shoulder as I reached through the hatch with the comb. It must have come across then.
-	@ja 給食口越しに櫛を入れたとき、袖が彼の肩をかすめたのを思い出した。たぶん、そのとき移ったのだろう。
+	뒤에 앉아 빗질을 하는 동안 소매가 그의 어깨를 스쳤던 게 떠올랐다. 아마 그때 옮겨 붙었겠지. #id:d2p5_006
+	@en I remembered my sleeve brushing his shoulder while I sat behind him combing. It must have caught then.
+	@ja 後ろに座って櫛を通しているあいだ、袖が彼の肩をかすめたのを思い出した。たぶん、そのとき移ったのだろう。
 else:
-	나는 빗만 건넸을 뿐 그의 머리카락에는 손도 대지 않았다. 급식구에서 빗을 돌려받을 때를 빼면. #id:d2p5_007
-	@en All I'd done was hand him the comb; I never touched his hair. Not unless you counted taking the comb back through the hatch.
-	@ja 私は櫛を渡しただけで、彼の髪には触れてもいない。給食口から櫛を受け取ったときを別にすれば。
+	나는 빗만 건넸을 뿐 그의 머리카락에는 손도 대지 않았다. 테이블 너머로 빗을 돌려받을 때를 빼면. #id:d2p5_007
+	@en I had only handed him the comb; I never touched his hair. Except when he slid the comb back across the table.
+	@ja 私は櫛を渡しただけで、彼の髪には触れてもいない。テーブル越しに櫛を返してもらったときを除けば。
 	그런데도 그 한 올은 소매 단추에 바느질이라도 한 듯 가지런히 감겨 있었다. #id:d2p5_008
 	@en And yet that single strand was wound round my cuff button as neatly as if someone had stitched it there.
 	@ja それなのにその一本は、縫い付けでもしたように袖のボタンにきちんと巻きついていた。
@@ -87,9 +87,9 @@ if {q2.note} == 1:
 	@en But a heart rate is data. No. 7's went out of range twice this morning alone. Once when you hummed a tune, and again when you handed over a comb.
 	@ja だが心拍は資料だ。今朝だけで七号の心拍が二度、基準を超えた。君が歌を口ずさんだときに一度、櫛を渡したときにもう一度。
 else:
-	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 유리 앞에 오래 서 있었을 때 한 번, 빗을 건넸을 때 또 한 번. #id:d2p5_066
-	@en But a heart rate is data. No. 7's went out of range twice this morning alone. Once when you stood at the glass for a long while, and again when you handed over a comb.
-	@ja だが心拍は資料だ。今朝だけで七号の心拍が二度、基準を超えた。君がガラスの前に長く立っていたときに一度、櫛を渡したときにもう一度。
+	char_graves (blank): 하지만 심박은 자료지. 오늘 오전에만 7호의 심박이 두 번 기준치를 넘었네. 자네가 격리실에 들어섰을 때 한 번, 빗을 건넸을 때 또 한 번. #id:d2p5_066
+	@en But heart rate is data. This morning alone, No. 7's heart rate crossed the threshold twice. Once when you stepped into the cell, and again when you handed him the comb.
+	@ja だが心拍は資料だ。今日の午前中だけで、七号の心拍が二度基準値を超えた。君が隔離室に入ったときに一度、櫛を渡したときにもう一度。
 char_graves (displeased): 석 달 동안 꿈쩍도 않던 숫자가 이틀 새 열 번 넘게 흔들렸어. 자네 덕분에 말이야. 그게 칭찬인지는 내일 정하겠네. #id:d2p5_067
 @en A figure that didn't so much as flicker in three months has jumped more than ten times in two days. All thanks to you. Whether that's a compliment, I'll decide tomorrow.
 @ja 三か月びくともしなかった数字が、二日で十回以上揺れた。君のおかげでな。それが褒め言葉かどうかは、明日決めよう。
@@ -105,9 +105,9 @@ char_graves (blank): 사흘을 버틴 연구원은 계약서대로 정규직이 
 “내일 새벽 두 시요?” #id:d2p5_024
 @en “Two in the morning—tomorrow?”
 @ja 「明日の、午前二時ですか？」
-char_graves (blank): 정확히는 내일 밤이지. 자네가 퇴근한 뒤야. 밤에는 관찰실에 들어가지 않는다. 세 번째 규칙, 잊지 않았겠지. #id:d2p5_025
-@en Tomorrow night, to be precise. Long after you've gone home. No one enters the observation room at night. The third rule. You haven't forgotten it.
-@ja 正確には明日の夜だ。君が退勤したあとのな。夜は観察室に入らない。三つ目の規則だ、忘れてはおるまい。
+char_graves (blank): 정확히는 내일 밤이지. 자네가 퇴근한 뒤야. 밤에는 아무도 격리실에 들어가지 않는다. 규칙, 잊지 않았겠지. #id:d2p5_025
+@en Tomorrow night, to be precise. Long after you've gone home. No one enters the cell at night. The rule. You haven't forgotten it.
+@ja 正確には明日の夜だ。君が退勤したあとのな。夜は誰も隔離室に入らない。規則だ、忘れてはおるまい。
 char_graves (blank): 자네가 할 일은 없네. 바늘은 기계가 꽂고 기록은 WARDEN이 남기지. 자네는 여기에 이름만 적으면 돼. #id:d2p5_026
 @en There's nothing for you to do. The machine places the needle and WARDEN keeps the record. All you do is put your name here.
 @ja 君がすることは何もない。針は機械が刺し、記録はWARDENが残す。君はここに名前を書けばいい。
@@ -129,9 +129,9 @@ char_graves (blank): 그리고 자네가 서명을 하든 말든 채혈은 하�
 char_graves (blank): 사흘째에 그런 줄을 달고 있는 연구원한테, 7호의 기록을 열어 줄 것 같나? #id:d2p5_032
 @en Do you suppose a researcher carrying a line like that on day three will be given No. 7's file?
 @ja 三日目にそんな一行を抱えた研究員に、七号の記録を開かせると思うかね？
-빈칸은 펜을 기다리고 있었다. 정작 내 펜은 지금 유리 너머에 있었다. #id:d2p5_033
-@en The blank was waiting for a pen. Mine, as it happened, was on the other side of the glass.
-@ja 空欄はペンを待っていた。肝心の私のペンは、今ガラスの向こうにある。
+빈칸은 펜을 기다리고 있었다. 정작 내 펜은 지금 격리실 안에 있었다. #id:d2p5_033
+@en The blank was waiting for a pen. My own pen, meanwhile, was down in the cell.
+@ja 空欄はペンを待っていた。肝心の私のペンは、いま隔離室の中にあった。
 소장이 제 만년필을 꺼내 뚜껑을 열고는, 종이 옆에 가만히 내려놓았다. #id:d2p5_034
 @en The director drew out his own fountain pen, uncapped it and laid it quietly beside the paper.
 @ja 所長が自分の万年筆を取り出し、キャップを外して、紙の横に静かに置いた。
@@ -198,9 +198,9 @@ char_graves (blank): 자네 이름은 아직 자네 것이겠지? #id:d2p5_048
 	char_graves (blank): 그렇겠지. 7호는 자네를 이름으로 부르지 않으니까. #id:d2p5_049
 	@en So I gather. No. 7 doesn't call you by your name.
 	@ja そうだろうな。七号は君を名前で呼ばないのだから。
-	묻는 말이 아니었다. 유리 너머의 그가 나를 뭐라고 부르는지까지, 소장은 이미 다 알고 있었다. #id:d2p5_050
-	@en It wasn't a question. The director already knew everything, down to what the man behind the glass called me.
-	@ja 問いではなかった。ガラスの向こうの彼が私を何と呼ぶのかまで、所長はとうに知っていた。
+	묻는 말이 아니었다. 격리실 안의 그가 나를 뭐라고 부르는지까지, 소장은 이미 다 알고 있었다. #id:d2p5_050
+	@en It was not a question. The director already knew everything, down to what he called me inside the cell.
+	@ja 問いではなかった。隔離室の中の彼が私を何と呼ぶのかまで、所長はもう知っていた。
 - “그가 무엇이라고 부르는지도, 보고받으셨겠죠.” #id:d2p5_c07
 @en “You'll have had a report on what it calls me, too.”
 @ja 「彼が私を何と呼んでいるかも、報告を受けていらっしゃるんでしょう」
@@ -209,9 +209,9 @@ char_graves (blank): 자네 이름은 아직 자네 것이겠지? #id:d2p5_048
 	char_graves (displeased): {mc_ad}. #id:d2p5_051
 	@en {mc_Ad}.
 	@ja {mc_ad}。
-	유리 너머의 그가 부를 때와 같은 말인데, 소장의 입에서 나오니 아무 온도도 없었다. #id:d2p5_052
-	@en The same word he used behind the glass—yet from the director's mouth it had no warmth at all.
-	@ja ガラスの向こうの彼が呼ぶのと同じ言葉なのに、所長の口から出ると、まるで温度がなかった。
+	격리실 안의 그가 부를 때와 같은 말인데, 소장의 입에서 나오니 아무 온도도 없었다. #id:d2p5_052
+	@en The same words he used in the cell, but from the director’s mouth they had no temperature at all.
+	@ja 隔離室の中の彼が呼ぶときと同じ言葉なのに、所長の口から出ると何の温度もなかった。
 	char_graves (blank): 이름보다 나은 손잡이일세. 이름은 한 번 주면 끝이지만, 그 말은 들을 때마다 새로 손에 쥐여지거든. #id:d2p5_053
 	@en A better handle than any name. A name is handed over once; that word is pressed into your palm afresh every time you hear it.
 	@ja 名前よりいい取っ手だ。名前は一度渡せば終わりだが、その言葉は聞くたびに新しく握らされるのだからな。

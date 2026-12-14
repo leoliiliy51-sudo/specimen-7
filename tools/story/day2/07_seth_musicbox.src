@@ -76,9 +76,9 @@ else:
 char_seth (sly): 그건 그렇고… 지하 냄새가 나네요. #id:d2p7_019
 @en That aside… you smell of the basement.
 @ja それはさておき……地下の匂いがしますねえ。
-그가 고개를 살짝 기울이고 숨을 들이켰다. 어젯밤 유리 너머의 누군가도 꼭 저렇게 했었다. #id:d2p7_020
-@en He tilted his head a fraction and breathed in. Last night someone behind the glass had done exactly that.
-@ja 彼は小首をかしげ、すっと息を吸い込んだ。昨夜、ガラスの向こうの誰かもまったく同じことをしていた。
+그가 고개를 살짝 기울이고 숨을 들이켰다. 어젯밤 격리실의 어둠 속에서 누군가도 꼭 저렇게 했었다. #id:d2p7_020
+@en He tilted his head slightly and breathed in. Last night, in the dark of the cell, someone else had done exactly that.
+@ja 彼は少し首を傾けて、息を吸い込んだ。昨夜、隔離室の暗がりで、誰かもちょうどそうしていた。
 if {d2.comb} == 1:
 	char_seth (sly): 소매에서도 손끝에서도 나요. 그 애 머리를 만졌군요. 얌전히 굴던가요? #id:d2p7_021
 	@en It's on your sleeve, on your fingertips. You've touched his hair. Did he behave himself?
@@ -87,9 +87,9 @@ if {d2.comb} == 1:
 	@en I didn't answer, and he didn't seem to have asked for one.
 	@ja 答えなかったけれど、彼のほうも答えが欲しくて訊いたわけではなさそうだった。
 else:
-	char_seth (sly): 오늘은 꽤 가까이 갔었나 봐요. 유리 한 장만 사이에 두고. #id:d2p7_023
-	@en You got rather close today, I see. Just the one pane of glass between you.
-	@ja 今日はずいぶん近くまで行ったようですねえ。ガラス一枚きりを挟んで。
+	char_seth (sly): 오늘은 꽤 가까이 갔었나 봐요. 유리 한 장도 없이. #id:d2p7_023
+	@en You got rather close today, didn’t you. Without even a pane of glass between you.
+	@ja 今日はずいぶん近くまで行ったようですね。ガラス一枚もなしに。
 char_seth (smile): 걱정 마세요. 그 애는 착한 아이예요. 자기 걸 아주, 아주 소중히 여기죠. #id:d2p7_024
 @en Don't worry. He's a good boy. He takes very, very good care of what's his.
 @ja ご心配なく。あの子はいい子ですよ。自分のものを、それはそれは大事にする。
@@ -197,9 +197,9 @@ else:
 그가 오르골을 내 쪽으로 내밀었다. 뚜껑 틈새에서 방금 멎은 선율이 아직도 떨고 있는 것 같았다. #id:d2p7_055
 @en He held the music box out to me. In the gap beneath the lid, the melody that had just stopped still seemed to be trembling.
 @ja 彼がオルゴールをこちらへ差し出した。蓋の隙間で、いま止んだばかりの旋律がまだ震えているような気がした。
-어젯밤 유리 너머에서 들은 목소리가 떠올랐다. 누구든 내게서 무언가를 가져가려 하면 되찾아 오겠다던, 그 상냥한 목소리. #id:d2p7_056
-@en I remembered the voice behind the glass last night—so gentle—promising that if anyone took anything from me, he would take it back.
-@ja 昨夜ガラスの向こうで聞いた声が蘇った。誰であれ私から何かを奪おうとするなら取り戻す、と言った、あの優しい声。
+어젯밤 어둠 속에서 들은 목소리가 떠올랐다. 누구든 내게서 무언가를 가져가려 하면 되찾아 오겠다던, 그 상냥한 목소리. #id:d2p7_056
+@en I remembered the voice from the dark last night: the gentle voice that said if anyone tried to take something from me, he would bring it back.
+@ja 昨夜、暗がりで聞いた声を思い出した。誰かが私から何かを奪おうとしたら取り戻してくると言った、あの優しい声。
 지금 이건 빼앗기는 걸까, 돌려받는 걸까. #id:d2p7_057
 @en Was this something being taken from me, or given back?
 @ja これは奪われることなのか、返してもらうことなのか。

@@ -182,9 +182,9 @@ do Journal.open(2)
 마지막으로, 내일의 나에게— #id:d2p8_034
 @en Last, to myself tomorrow—
 @ja 最後に、明日の私へ――
-- 세 번째 밤에는 관찰실에 가지 말 것. #id:d2p8_c25
-@en On the third night, do not go to the observation room.
-@ja 三日目の夜は、観察室へ行かないこと。
+- 세 번째 밤에는 격리실에 가지 말 것. #id:d2p8_c25
+@en On the third night, do not go into the cell.
+@ja 三日目の夜は、隔離室へ行かないこと。
 	do Journal.write("note", "d2p8_c25")
 - 세 번째 밤, 무슨 일이 일어나는지 내 눈으로 볼 것. #id:d2p8_c26
 @en On the third night, see for myself what happens.
@@ -238,9 +238,9 @@ else:
 	@en [i]This morning {mc_she} asked WARDEN about the lens. WARDEN did not lie. It only said that nothing is stored. {mc_She} did not ask whether anyone watches.[/i]
 	@ja [i]朝、{mc_she}がWARDENにレンズのことを訊いた。WARDENは嘘をつかず、保存しないことだけを答えた。見ているかどうかは、訊かれなかったから。[/i]
 if {d2.comb} == 1:
-	[i]{mc_she}(이)가 내 머리를 빗겨 주었다. 급식구 너머로, 한 뼘씩. 백열세 번. 열두 해 전에는 빗이 아니라 손가락이었다. 그때는 세지 못했다. 오늘은 셌다.[/i] #id:d2p8_042
-	@en [i]{mc_She} combed my hair. Through the hatch, a hand's width at a time. One hundred and thirteen strokes. Twelve years ago it was {mc_his} fingers, not a comb. I did not count then. Today I counted.[/i]
-	@ja [i]{mc_she}が僕の髪を梳いてくれた。給食口越しに、ひと握りずつ。百十三回。十二年前は櫛ではなく指だった。あのときは数えられなかった。今日は数えた。[/i]
+	[i]{mc_she}(이)가 내 머리를 빗겨 주었다. 내 등 뒤에 앉아서, 한 뼘씩. 백열세 번. 열두 해 전에는 빗이 아니라 손가락이었다. 그때는 세지 못했다. 오늘은 셌다.[/i] #id:d2p8_042
+	@en [i]{mc_She} combed my hair. Sitting behind me, a hand’s width at a time. One hundred and thirteen strokes. Twelve years ago it was {mc_his} fingers, not a comb. I did not count then. Today I counted.[/i]
+	@ja [i]{mc_she}が僕の髪を梳いてくれた。僕の後ろに座って、ひと握りずつ。百十三回。十二年前は櫛ではなく指だった。あのときは数えられなかった。今日は数えた。[/i]
 else:
 	[i]{mc_she}(은)는 빗만 건넸다. 괜찮다. 손잡이에 {mc_her} 손의 온기가 남아 있었다. 식을 때까지 쥐고 있었다. 사십 분쯤 걸렸다.[/i] #id:d2p8_043
 	@en [i]{mc_She} only handed me the comb. That is all right. The warmth of {mc_his} hand was on the handle. I held it until it went cold. It took about forty minutes.[/i]
@@ -373,13 +373,13 @@ char_rete (blush): …깨우고 싶지 않았는데. 숨소리가 바뀌는 걸,
 - 말없이 그를 올려다본다 #id:d2p8_c42
 @en Look up at him without a word
 @ja 黙って彼を見上げる
-	char_rete (blush): 그렇게 보시면… 곤란해요. 유리가 없으니까, 숨을 데가 없잖아요. #id:d2p8_407
-	@en If you look at me like that… it’s difficult. There’s no glass, so I’ve nowhere to hide.
-	@ja そんなふうに見られると……困ります。ガラスがないから、隠れる場所がないじゃないですか。
+	char_rete (blush): 그렇게 보시면… 곤란해요. 여기엔 남은 시간을 세는 목소리가 없으니까, 숨을 데가 없잖아요. #id:d2p8_407
+	@en If you look at me like that… it's difficult. There's no voice counting down the time here. Nowhere to hide.
+	@ja そんなふうに見られると…困ります。ここには残り時間を数える声がないから、隠れる場所がないじゃないですか。
 	set {affection_rete} += 1
-유리 없이 보는 그는 생각보다 가까웠고, 생각보다 따뜻해 보였다. 구속복의 긴 소매가 이불 끝에 닿아 있었다. #id:d2p8_408
-@en Without the glass he was closer than I’d imagined, and looked warmer. The long sleeve of his restraint jacket rested on the edge of my blanket.
-@ja ガラスのない彼は、思っていたよりずっと近く、思っていたより温かそうに見えた。拘束衣の長い袖が、布団の端に触れていた。
+카운트 없이 보는 그는 생각보다 가까웠고, 생각보다 따뜻해 보였다. 구속복의 긴 소매가 이불 끝에 닿아 있었다. #id:d2p8_408
+@en Seen without a countdown he was closer than I had thought, and looked warmer than I had thought. The long sleeve of his restraint jacket touched the edge of the blanket.
+@ja カウントなしで見る彼は思ったより近く、思ったより温かそうだった。拘束衣の長い袖が、布団の端に触れていた。
 그의 시선이 책상 위에서 멎었다. 메이 아주머니가 준 귤 두 개가 나란히 놓여 있었다. #id:d2p8_430
 @en His gaze stopped on the desk, where Mrs May’s two tangerines sat side by side.
 @ja 彼の視線が机の上で止まった。メイおばさんにもらったみかんが二つ、並んで置いてあった。
@@ -389,9 +389,9 @@ char_rete (blush): 아직 안 드셨네요. …껍질은 벗기는 거죠. 오�
 “그 방, 나올 수 있었어요?” #id:d2p8_409
 @en “You could leave that room?”
 @ja 「あの部屋、出られたの？」
-char_rete (smile): 유리문은 처음부터 잠겨 있지 않았어요. 제가 나오지 않았을 뿐이에요. #id:d2p8_410
-@en The glass door was never locked. I just never came out.
-@ja ガラスの扉は、最初から鍵なんてかかっていませんでした。僕が出なかっただけです。
+char_rete (smile): 격리실 문은 처음부터 잠겨 있지 않았어요. 제가 나오지 않았을 뿐이에요. #id:d2p8_410
+@en The cell door was never locked, not from the very beginning. I just never came out.
+@ja 隔離室の扉は、最初から鍵がかかっていませんでした。僕が出なかっただけです。
 char_rete (smile): {mc_ad}께서 오시는 곳이 거기였으니까. 기다리는 사람은, 자리를 비우면 안 되잖아요. #id:d2p8_411
 @en Because that was where you would come, {mc_ad}. Someone who’s waiting mustn’t leave their place.
 @ja {mc_ad}が来てくださる場所が、そこでしたから。待つ人は、席を空けてはいけないでしょう？

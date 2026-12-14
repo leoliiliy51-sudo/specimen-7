@@ -57,15 +57,15 @@ do Stage.nvl_page()
 [i]{mc_she}(은)는 나를 기억하지 못할 것이다. 그래도 괜찮다. 내가 기억하고 있으니까.[/i] #id:d1p1_005
 @en [i]{mc_She} will not remember me. That is all right. I remember for both of us.[/i]
 @ja [i]{mc_she}は僕を覚えていないだろう。それでもいい。僕が覚えているから。[/i]
-[i]{mc_she}(이)가 설 자리를 떠올려 본다. 유리 앞, 바닥에 그어진 노란 선에서 한 걸음 물러난 곳.[/i] #id:d1p1_032
-@en [i]I picture where {mc_she} will stand. In front of the glass, one step back from the yellow line on the floor.[/i]
-@ja [i]{mc_she}が立つ場所を思い浮かべる。ガラスの前、床に引かれた黄色い線から一歩下がったところ。[/i]
-[i]다들 거기에 선다. 그보다 가까이 온 사람은 아직 없다.[/i] #id:d1p1_033
-@en [i]Everyone stands there. No one has come any closer yet.[/i]
-@ja [i]みんなそこに立つ。それより近くへ来た人は、まだいない。[/i]
-[i]그러니 나는 그 정면에 서 있을 것이다. {mc_she}(이)가 고개를 들었을 때 맨 처음 보는 게 나일 수 있도록.[/i] #id:d1p1_034
-@en [i]So I will stand directly opposite that spot, so that when {mc_she} looks up, the first thing {mc_she} sees is me.[/i]
-@ja [i]だから僕はその真正面に立っていよう。{mc_she}が顔を上げたとき、最初に目に入るのが僕であるように。[/i]
+[i]{mc_she}(이)가 들어올 문을 떠올려 본다. 전실의 안쪽 문. 그 문이 열리면, 한 걸음 안.[/i] #id:d1p1_032
+@en [i]I picture the door {mc_she} will come through. The inner door of the anteroom. When it opens, one step inside.[/i]
+@ja [i]{mc_she}が入ってくる扉を思い浮かべる。前室の内側の扉。それが開いたら、一歩だけ内側。[/i]
+[i]다들 거기서 멈춘다. 그보다 가까이 온 사람은 아직 없다.[/i] #id:d1p1_033
+@en [i]They all stop there. No one has come closer yet.[/i]
+@ja [i]みんなそこで止まる。それより近くに来た人は、まだいない。[/i]
+[i]그러니 나는 문을 향해 앉아 있을 것이다. 문이 열렸을 때 {mc_she}(이)가 맨 처음 보는 게 나일 수 있도록.[/i] #id:d1p1_034
+@en [i]So I will sit facing the door. So that when it opens, the first thing {mc_she} sees is me.[/i]
+@ja [i]だから私は扉のほうを向いて座っていよう。扉が開いたとき、{mc_she}が最初に見るのが私であるように。[/i]
 [i]{mc_she}(은)는 아침을 거르는 버릇이 있다. 오늘만큼은 뭐라도 먹고 왔으면 좋겠는데.[/i] #id:d1p1_035
 @en [i]{mc_She} has a habit of skipping breakfast. Today of all days, I hope {mc_she} eats something.[/i]
 @ja [i]{mc_she}には朝ごはんを抜く癖がある。今日くらいは、何か食べてきてくれるといいのだけれど。[/i]
@@ -189,8 +189,8 @@ do Sound.bgm("", 2.0)
 연필이 멈췄다. 어둠 속에서 누군가 일어서는 기척이 나고, 딱딱한 밑창이 차가운 바닥을 디뎠다. #id:d1p1_065
 @en The pencil stopped. Someone stirred and rose in the dark, and hard soles met the cold floor.
 @ja 鉛筆が止まった。暗闇の中で誰かが立ち上がる気配がして、硬い靴底が冷たい床を踏んだ。
-발소리는 유리 앞 꼭 한 걸음 거리에서 멈췄다. #id:d1p1_066
-@en The footsteps stopped exactly one step from the glass.
-@ja 足音は、ガラスのちょうど一歩手前で止まった。
+발소리는 방 한가운데, 문을 정면으로 마주한 자리에서 멈췄다. #id:d1p1_066
+@en The footsteps stopped in the middle of the room, squarely facing the door.
+@ja 足音は部屋の真ん中、扉の真正面で止まった。
 do Stage.nvl(false)
 do Stage.day_card(1)

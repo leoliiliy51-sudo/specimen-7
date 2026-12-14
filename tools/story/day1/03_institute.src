@@ -92,6 +92,9 @@ char_graves (blank): 석 달 전 비 오던 밤에 저 회전문으로 들어와
 char_graves (displeased): 계약서에 서명까지 했지. 대가로 요구한 건… 자네가 알 필요 없네. #id:d1p3_037
 @en It even signed a contract. What it asked for in return… is no concern of yours.
 @ja 契約書に署名までしたよ。見返りに求めたのは……君が知る必要はない。
+char_graves (blank): 격리실 안에는 한 번에 15분. 카운트가 끝나면 WARDEN이 문을 열 걸세. 그래도 나오지 않으면, 그 기록은 내 책상으로 오고. #id:d1p3_501
+@en Fifteen minutes inside the cell at a time. When the count runs out, WARDEN opens the door. If you still don’t come out, that record lands on my desk.
+@ja 隔離室の中には一回十五分。カウントが尽きればWARDENが扉を開ける。それでも出てこなければ、その記録は私の机に届く。
 char_graves (displeased): 규칙은 세 가지. 표본에게 자네 이름을 알려 주지 말 것. 질문은 하루 세 개까지. 밤에는 관찰실에 들어가지 말 것. #id:d1o011
 @en Three rules. Do not tell the specimen your name. No more than three questions a day. Never enter the observation room at night.
 @ja 規則は三つ。標本に君の名前を教えないこと。質問は一日三つまで。夜は観察室に入らないこと。
@@ -121,9 +124,9 @@ char_graves (blank): 그리고 하나 더. 이건 규칙이 아니라 조언일�
 char_graves (displeased): 표본이 하는 말을 믿지 말게. 그것이 무슨 말을 하든. #id:d1p3_043
 @en Don’t believe what the specimen tells you. Whatever it says.
 @ja 標本の言うことを信じるな。何を言われてもだ。
-char_warden: 덧붙여, 모든 관찰은 여섯 대의 카메라로 녹화되며, 연구원님의 음성과 생체 신호도 함께 기록됩니다. #id:d1p3_046
-@en In addition: every observation is recorded by six cameras, and your voice and vital signs will be logged as well.
-@ja 補足します。すべての観察は六台のカメラで録画され、研究員様の音声と生体信号もあわせて記録されます。
+char_warden: 덧붙여, 격리실 체류는 1회 15분으로 제한됩니다. 모든 관찰은 여섯 대의 카메라로 녹화되며, 연구원님의 음성과 생체 신호도 함께 기록됩니다. #id:d1p3_046
+@en In addition, each stay inside the cell is limited to fifteen minutes. Every observation is recorded by six cameras, along with your voice and vital signs.
+@ja 補足します。隔離室への滞在は一回十五分に制限されます。すべての観察は六台のカメラで録画され、研究員さまの音声と生体信号も記録されます。
 “제 생체 신호까지요?” #id:d1p3_047
 @en “My vital signs too?”
 @ja 「私の生体信号まで？」
@@ -144,9 +147,9 @@ leave --All-- [animation="fade out" length="0.4"]
 “WARDEN, 전임자는 왜 그만둔 거예요? 전부 기록한다면서요.” #id:d1p3_113
 @en “WARDEN, why did my predecessor quit? You said you record everything.”
 @ja 「WARDEN、前任者はどうして辞めたんですか？全部記録してるんですよね」
-char_warden: 사직 사유는 공란입니다. 표본은 유리 너머에서 전임자에게 손가락 하나 대지 않았습니다. #id:d1p3_404
-@en The reason for resignation was left blank. The specimen never laid a finger on your predecessor from behind the glass.
-@ja 辞職理由は空欄です。標本はガラス越しに、前任者に指一本触れていません。
+char_warden: 사직 사유는 공란입니다. 표본은 전임자에게 손가락 하나 대지 않았습니다. 체류 시간 내내, 한 번도. #id:d1p3_404
+@en The reason for resignation is blank. The specimen never laid a finger on your predecessor. Not once, in any stay.
+@ja 退職理由は空欄です。標本は前任者に指一本触れていません。滞在時間中、一度も。
 char_warden: 해당 기간의 관찰 기록은 소장 권한으로 봉인되어 있습니다. #id:d1p3_114
 @en The observation records for that period are sealed under the director’s authority.
 @ja 該当期間の観察記録は、所長の権限で封印されています。

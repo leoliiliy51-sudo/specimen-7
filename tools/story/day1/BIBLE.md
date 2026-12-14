@@ -11,8 +11,13 @@ the source text; every `#id` line is followed by `@en` and `@ja`.
   terminals, tablets, keycards, scanners, cameras everywhere, self-driving trams.
 - **Ashford Institute of Life Sciences** (애쉬포드 생명과학연구소). Basement 2 =
   **B2 Observation Ward**: a white corridor of specimen tanks and one glass cell,
-  **CELL 07**, behind a thick glass wall with a **feeding hatch** (급식구) and an
-  intercom. Red emergency lights at night. Cameras record everything.
+  **CELL 07**. An observation room with a console looks into the cell through a
+  thick glass wall; a small **anteroom** (전실) with two doors leads inside. The MC
+  **goes into the cell for every session** (observation, meals, questions, vitals);
+  each stay is limited to **15 minutes**, counted by WARDEN (warnings at 1:00 /
+  0:30, the inner door opens at 0:00). The glass is where she watches him before
+  going in and looks back at him after leaving. The old feeding hatch is not used.
+  Red emergency lights at night. Cameras record everything. See ../ISOLATION_ROOM.md.
 - **WARDEN** (`char_warden`): the ward's management AI. Calm, polite, literal,
   slightly uncanny. Speaks in short system phrasing (“확인했습니다.”, “기록합니다.”).
   It is NOT a villain on Day 1; it is a quiet witness that notices odd data.
@@ -55,10 +60,16 @@ the source text; every `#id` line is followed by `@en` and `@ja`.
   property and data. Expressions: blank, displeased.
 
 ## Rules of the cell (Graves states them in part 3)
-1. Never open the glass. Food and objects only through the feeding hatch.
-2. Do not tell the specimen your name.
-3. Do not believe what the specimen says. (Irony: he cannot lie.)
-(Add a 4th small protocol if useful: all sessions are recorded by WARDEN.)
+- Facility limit (Graves, then WARDEN): **one stay inside = 15 minutes**. When the
+  count runs out WARDEN opens the inner door; overstays go to Graves. Rete always
+  knows the exact seconds left and never asks her to break it.
+1. Do not tell the specimen your name.
+2. Three questions a day.
+3. Do not enter the cell at night. (Day 1 night: WARDEN grants a 5-minute
+   after-hours check, logged as an exception to rule 3.)
+Advice, not a rule: do not believe what the specimen says. (Irony: he cannot lie.)
+All sessions are recorded by WARDEN. If the specimen touches the researcher first,
+an alarm sounds; he keeps a finger-joint gap unless she offers her hand.
 
 ## Tone
 Gothic-romance yandere, slow-burn dread. **Observation, not violence**: no

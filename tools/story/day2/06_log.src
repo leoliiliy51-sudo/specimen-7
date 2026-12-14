@@ -14,9 +14,9 @@
 @ja 「標本は担当研究員の社宅内部の状況を把握している。経路の確認が必要。」
 	set {research} += 1
 	set {truth} += 1
-	써 놓고 보니 문장이 너무 얌전했다. 오늘 아침 유리 너머에서 들은 말은 이보다 훨씬 구체적이었는데. #id:d2p6_004
-	@en Written down, it looked far too tame. What I'd heard through the glass this morning had been a great deal more specific.
-	@ja 書いてみると、文章はあまりにおとなしかった。今朝ガラス越しに聞いた言葉は、これよりずっと具体的だったのに。
+	써 놓고 보니 문장이 너무 얌전했다. 오늘 아침 격리실 안에서 들은 말은 이보다 훨씬 구체적이었는데. #id:d2p6_004
+	@en Written down, the sentence was far too tame. What I had heard inside the cell this morning was much more specific.
+	@ja 書いてみると、文があまりにおとなしかった。今朝、隔離室の中で聞いた言葉は、これよりずっと具体的だったのに。
 - “표본은 담당 연구원의 머리를 빗겨 달라고 요청하지 않았음. 연구원이 먼저 빗을 넣었음.” #id:d2p6_c02
 @en “The specimen did not ask to have its hair combed. The researcher put the comb through first.”
 @ja 「標本は髪を梳くよう求めなかった。研究員が先に櫛を入れた。」
@@ -87,9 +87,9 @@ char_warden: 담당 연구원과 관련된 항목만 표시합니다. #id:d2p6_0
 	표시 설정에서 B2-07 항목을 숨겼다. 화면은 말끔해졌지만, 기록은 어디로도 사라지지 않았다. 내 눈에만 안 보일 뿐이었다. #id:d2p6_039
 	@en I hid the B2-07 entries in the display settings. The screen was spotless, but the log hadn't gone anywhere. I just couldn't see it any more.
 	@ja 表示設定でB2-07の項目を非表示にした。画面はすっきりしたけれど、記録はどこへも消えていない。私の目に見えなくなっただけだ。
-	유리 너머의 그는 보이지 않는 것까지 들여다보는데, 나는 보이는 것을 덮어 버렸다. #id:d2p6_040
-	@en Behind the glass he looked even into what couldn't be seen, and here I was covering up what could.
-	@ja ガラスの向こうの彼は見えないものまで覗き込むのに、私は見えるものに蓋をした。
+	격리실 안의 그는 보이지 않는 것까지 들여다보는데, 나는 보이는 것을 덮어 버렸다. #id:d2p6_040
+	@en He, inside the cell, looked into even what could not be seen, and I had covered up what could.
+	@ja 隔離室の中の彼は見えないものまで覗き込むのに、私は見えるものを覆ってしまった。
 - 그대로 둔다 #id:d2p6_c06
 @en Leave it as it is
 @ja そのままにしておく

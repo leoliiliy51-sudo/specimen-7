@@ -15,18 +15,18 @@ char_warden: {mc_name} 연구원. 업무 시간 외 출입입니다. #id:d1p8_00
 char_warden: 이 시간의 출입은 기록됩니다. 방문 목적을 말씀해 주십시오. #id:d1p8_005
 @en Entries at this hour are recorded. Please state the purpose of your visit.
 @ja この時間の入館は記録されます。訪問の目的をお話しください。
-“관찰실에 태블릿을 두고 왔어요. 그것만 가지고 바로 나올게요.” #id:d1p8_006
-@en “I left my tablet in the observation room. I’ll just grab it and go.”
-@ja 「観察室にタブレットを忘れたんです。取ったらすぐ出ます」
-char_warden: 확인했습니다. 지하 2층까지의 출입을 일시 허가합니다. #id:d1p8_007
-@en Confirmed. Temporary access to B2 granted.
-@ja 確認しました。地下二階までの入館を一時的に許可します。
+“격리실 탁자에 태블릿을 두고 왔어요. 그것만 가지고 바로 나올게요.” #id:d1p8_006
+@en “I left my tablet on the table in the cell. I’ll just get it and come straight out.”
+@ja 「隔離室の机にタブレットを置いてきたんです。それだけ取って、すぐ出ます」
+char_warden: 확인했습니다. 야간 점검 명목으로, 격리실 체류 5분을 허가합니다. 세 번째 규칙의 예외로 기록됩니다. #id:d1p8_007
+@en Confirmed. A five-minute stay in the cell is granted as an after-hours check. It will be logged as an exception to the third rule.
+@ja 確認しました。夜間点検の名目で、隔離室への滞在を五分許可します。第三の規則の例外として記録されます。
 철컥 소리와 함께 잠금이 풀렸다. 문이 열리기 직전, 시스템이 한마디를 덧붙였다. #id:d1p8_008
 @en The lock gave with a clunk. Just before the door opened, the system added something.
 @ja ガチャリと音を立ててロックが外れた。扉が開く直前、システムがひと言付け加えた。
-char_warden: 참고로, 표본 7호는 22시 51분부터 같은 자세로 관찰실 유리벽 앞에 서 있습니다. #id:d1p8_009
-@en For your information, Specimen No. 7 has been standing at the glass wall of the observation room in the same posture since 22:51.
-@ja 参考までに、標本七号は二十二時五十一分から、同じ姿勢で観察室のガラス壁の前に立っています。
+char_warden: 참고로, 표본 7호는 22시 51분부터 같은 자세로 격리실 안쪽 문 앞에 서 있습니다. #id:d1p8_009
+@en For reference, Specimen No. 7 has been standing in the same position at the inner door of the cell since 22:51.
+@ja 参考までに、標本7号は22時51分から同じ姿勢で隔離室の内側の扉の前に立っています。
 스물두 시 오십일 분이면, 내가 태블릿이 없다는 걸 알아챈 바로 그때였다. #id:d1p8_010
 @en Ten fifty-one. The very minute I had realised the tablet was gone.
 @ja 二十二時五十一分といえば、私がタブレットがないと気づいた、まさにその時刻だった。
@@ -48,15 +48,15 @@ char_warden: 판단은 연구원의 권한입니다. 저는 기록할 뿐입니�
 @ja 扉が開くと、赤い光がなだれ込んできた。
 [background arg="res://assets/bg/bg_lab_night.webp" fade="1.6" wait="true"]
 do Sound.bgm("dread")
-비상등만 켜진 복도 끝, 관찰실에는 천장 조명 하나만 남아 유리벽 위로 창백한 빛기둥을 드리우고 있었다. 그 너머의 침대는 비어 있었다. #id:d1o052
-@en At the end of the corridor, lit only by emergency lights, the observation room had a single ceiling lamp left on, casting a pale cone of light down the glass. The bed beyond it was empty.
-@ja 非常灯だけが点いた廊下の突き当たり、観察室には天井の照明がひとつだけ残り、ガラスの壁に青白い光の柱を落としていた。その向こうのベッドは空だった。
+비상등만 켜진 복도 끝, 관찰실에는 천장 조명 하나만 남아 격리실 바닥에 창백한 빛기둥을 드리우고 있었다. 그 옆의 침대는 비어 있었다. #id:d1o052
+@en At the end of the corridor, lit only by emergency lights, a single ceiling lamp remained in the observation room, dropping a pale column of light onto the cell floor. The bed beside it was empty.
+@ja 非常灯だけが点いた廊下の突き当たり、観察室には天井の照明がひとつだけ残り、隔離室の床に青白い光の柱を落としていた。その横のベッドは空だった。
 낮에는 하얗던 복도가 지금은 핏줄 속처럼 붉었고, 양옆 수조 안에서 무언가가 느리게 몸을 뒤척였다. #id:d1p8_016
 @en The corridor, white by day, was red now, like the inside of a vein, and in the tanks on either side something turned over sluggishly.
 @ja 昼は白かった廊下が今は血管の内側のように赤く、両脇の水槽の中で何かがのろのろと身じろぎした。
-WARDEN 말대로라면 그는 유리벽 앞에 서 있어야 했다. 그런데 유리 너머에는 어둠밖에 없었다. #id:d1p8_017
-@en If WARDEN was right, he ought to be standing at the glass. But there was nothing beyond it but dark.
-@ja WARDENの言うとおりなら、彼はガラスの前に立っているはずだった。なのに、ガラスの向こうには闇しかなかった。
+WARDEN 말대로라면 그는 안쪽 문 앞에 서 있어야 했다. 그런데 유리 너머에는 어둠밖에 없었다. #id:d1p8_017
+@en By WARDEN’s account he should have been standing at the inner door. But beyond the glass there was only darkness.
+@ja WARDENの言うとおりなら、彼は内側の扉の前に立っているはずだった。けれどガラスの向こうには闇しかなかった。
 “WARDEN, 그 사람 원래도 밤새 이렇게 서 있어?” #id:d1p8_065
 @en “WARDEN, does he always stand up all night like this?”
 @ja 「WARDEN、あの人っていつもこうして一晩中立ってるの？」
@@ -75,12 +75,19 @@ char_warden: 덧붙여, 연구원이 퇴근한 18시 2분부터 22시 51분까�
 char_warden: 필기입니다. 카메라 각도상 내용은 판독할 수 없었습니다. #id:d1p8_070
 @en Writing. The content could not be read from the camera's angle.
 @ja 筆記です。カメラの角度上、内容は判読できませんでした。
-태블릿은 급식구 옆 선반 위에 있었다. 그 곁에 낯선 공책이 한 권. 이 건물에 와서 종이를 본 건 처음이었다. #id:d1o053
-@en My tablet was on the shelf beside the hatch, and next to it lay a notebook I didn’t recognise. It was the first paper I’d come across in the whole building.
-@ja タブレットは給食口の横の棚にあった。その隣に、見覚えのないノートが一冊。この建物に来て、紙を見たのは初めてだった。
-급식구 안쪽 덮개는 유리 안에서만 열린다. 이쪽 선반에 물건을 내놓을 수 있는 사람은 그밖에 없었다. #id:d1p8_018
-@en The hatch’s inner cover only opens from behind the glass. No one but him could have set anything out on this side.
-@ja 給食口の内側の蓋は、ガラスの中からしか開かない。こちらの棚に物を置けるのは、彼しかいなかった。
+do Sound.sfx("gate")
+전실을 지나 안쪽 문이 열리자, 차가운 공기에 섞여 연필심 냄새가 났다. #id:d1p8_501
+@en When I passed the anteroom and the inner door opened, the cold air carried a smell of pencil lead.
+@ja 前室を抜けて内側の扉が開くと、冷たい空気に鉛筆の芯の匂いが混じっていた。
+char_warden: 야간 점검. 카운트를 시작합니다. 남은 시간, 5분. #id:d1p8_502
+@en After-hours check. Starting the count. Time remaining: five minutes.
+@ja 夜間点検。カウントを開始します。残り時間、五分。
+태블릿은 강철 탁자 위에 있었다. 그 곁에 낯선 공책이 한 권. 이 건물에 와서 종이를 본 건 처음이었다. #id:d1o053
+@en The tablet was on the steel table. Beside it lay a notebook I didn’t know. It was the first paper I had seen in this building.
+@ja タブレットはスチールの机の上にあった。その横に、見知らぬノートが一冊。この建物に来て紙を見たのは初めてだった。
+이 방에 물건을 두고 간 사람은 나였고, 그 옆에 무언가를 놓아 둘 수 있는 사람은 그밖에 없었다. #id:d1p8_018
+@en I was the one who had left something in this room, and only he could have set anything beside it.
+@ja この部屋に物を置いていったのは私で、その横に何かを置けるのは彼しかいなかった。
 낡은 천 표지는 모서리가 닳아 둥글었다. 몇 년이고 손에 쥐고 다닌 물건 같았다. #id:d1p8_019
 @en The cloth cover was worn, its corners rubbed round, like something carried in someone’s hand for years.
 @ja 古びた布の表紙は、角がすり減って丸くなっていた。何年も持ち歩かれてきたもののようだった。
@@ -195,9 +202,9 @@ join char_rete (eerie) center [animation="fade in" length="1.4"]
 char_rete (eerie): 읽으셨네요, {mc_ad}. #id:d1o054
 @en You read it, {mc_ad}.
 @ja 読んでしまわれたんですね、{mc_ad}。
-유리 바로 너머, 어둠 속에 그가 서 있었다. 언제부터 거기 있었는지 알 수 없었다. #id:d1o055
-@en He was standing just behind the glass, in the dark. I couldn’t tell how long he had been there.
-@ja ガラスのすぐ向こう、闇の中に彼が立っていた。いつからそこにいたのか、わからなかった。
+바로 등 뒤, 어둠 속에 그가 서 있었다. 손을 뻗으면 닿을 거리였다. 언제부터 거기 있었는지 알 수 없었다. #id:d1o055
+@en He was standing right behind me, in the dark, close enough to touch. I couldn’t tell how long he had been there.
+@ja すぐ背後、闇の中に彼が立っていた。手を伸ばせば届く距離だった。いつからそこにいたのか、わからなかった。
 천장에서 떨어지는 창백한 빛이 흰 머리카락을 더 하얗게 비췄고, 머리끝의 분홍만 그 아래서 피처럼 짙어 보였다. 자홍색 눈만이 빛 바깥의 어둠 속에서 젖은 듯 반짝였다. #id:d1p8_038
 @en The pale light falling from the ceiling made his white hair whiter still, and only the pink at the ends looked as dark as blood beneath it. His magenta eyes alone glinted in the dark beyond the light, as though wet.
 @ja 天井から落ちる青白い光が白い髪をいっそう白く照らし、毛先の桃色だけがその下で血のように濃く見えた。赤紫の目だけが、光の外の闇の中で濡れたように光っていた。
@@ -222,9 +229,9 @@ char_rete (blank): 두고 가신 걸 봤어요. 그냥 치우지 않았을 뿐�
 char_rete (blank): 그리고 제 일지를 그 옆에 놓아 뒀어요. {mc_ad}께서 돌아오실 테니까요. #id:d1p8_045
 @en And I put my journal next to it. I knew you’d come back, {mc_ad}.
 @ja それから、僕の日誌をその隣に置いておきました。{mc_ad}は戻ってこられると思って。
-그제야 공책 밑에 깔린 볼펜이 눈에 들어왔다. 아침에 식판과 함께 넣었다가 돌려받지 못한 내 볼펜이었다. 끝에는 이로 깨문 자국이 나 있었다. #id:d1p8_310
-@en Only then did I notice the pen tucked under the notebook: mine, the one I’d sent in on the tray that morning and never got back. There were tooth marks in its end.
-@ja そこでようやく、ノートの下に敷かれたボールペンが目に入った。朝トレーと一緒に入れて、返ってこなかった私のボールペンだ。端には歯形がついていた。
+그제야 공책 밑에 깔린 볼펜이 눈에 들어왔다. 아침에 식판 위에 두었다가 돌려받지 못한 내 볼펜이었다. 끝에는 이로 깨문 자국이 나 있었다. #id:d1p8_310
+@en Only then did I notice the ballpoint under the notebook. My pen, the one I had left on the tray that morning and never got back. Its end bore tooth marks.
+@ja そこでようやく、ノートの下のボールペンが目に入った。朝トレーの上に置いたまま返ってこなかった私のボールペンだった。端には歯で噛んだ跡があった。
 char_rete (blush): 그건… 돌려 드리지 않아도 될까요? 하나쯤은요. #id:d1p8_311
 @en That one… may I keep it? Just the one.
 @ja それは……返さなくても、いいですか。ひとつくらいは。
@@ -240,12 +247,12 @@ char_warden: 원인 불명. 계속 기록합니다. #id:d1p8_049
 char_rete (blush): …기계는 눈치가 없네요. #id:d1p8_050
 @en …Machines have no sense of timing.
 @ja ……機械って、空気が読めないんですね。
-그가 처음으로 내 시선을 피했다. 유리에 닿은 손끝이 살짝 오므라들었다. #id:d1p8_051
-@en For the first time, he looked away. His fingertips on the glass curled in slightly.
-@ja 彼が初めて、私から目を逸らした。ガラスに触れた指先が、少しだけ丸まった。
-그러다 그가 유리에 이마를 기대고, 숨을 깊이 들이쉬었다. #id:d1p8_312
-@en Then he leaned his forehead against the glass and drew a long breath.
-@ja それから彼はガラスに額を預け、深く息を吸った。
+그가 처음으로 내 시선을 피했다. 늘어진 소매 끝에서 손가락이 살짝 오므라들었다. #id:d1p8_051
+@en For the first time, he looked away from me. At the end of his trailing sleeve, his fingers curled slightly.
+@ja 彼が初めて私の視線を避けた。垂れた袖の先で、指がわずかに丸まった。
+그러다 그가 한 걸음 다가와, 내 머리 위 어딘가에서 숨을 깊이 들이쉬었다. 닿지는 않았다. #id:d1p8_312
+@en Then he took one step closer and breathed in deeply somewhere above my head. He didn’t touch me.
+@ja そして彼が一歩近づき、私の頭の上のどこかで深く息を吸った。触れはしなかった。
 char_rete (blank): …시계 기름 냄새가 나요. 오래된 태엽 냄새. 그 사람 옆에 한참 서 계셨네요. #id:d1p8_313
 @en …You smell of clock oil. Old clockwork. You stood next to that man for quite some time.
 @ja ……時計の油の匂いがします。古いぜんまいの。あの男の隣に、ずいぶん長く立っていたんですね。
@@ -264,9 +271,9 @@ char_rete (eerie): {mc_ad}. 저는 거짓말을 하지 못합니다. 그러니 �
 char_rete (eerie): 누구든 {mc_ad}에게서 무언가를 가져가려 한다면, 저는 그것을 되찾아 오겠습니다. 어떤 방법을 쓰더라도요. {mc_ad}(을)를 너무 오래 쳐다본 6호에게 그랬던 것처럼. #id:d1p8_318
 @en If anyone tries to take anything from you, {mc_ad}, I will take it back. However I have to. The way I did with No. 6, for looking at you too long.
 @ja 誰かが{mc_ad}から何かを奪おうとするなら、僕はそれを取り戻します。どんな手を使ってでも。{mc_ad}を長く見すぎた六号に、そうしたように。
-유리를 누른 그의 손끝이 하얗게 질려 있었다. #id:d1p8_319
-@en Where his fingertips pressed the glass, they had turned white.
-@ja ガラスを押す彼の指先が、白く血の気を失っていた。
+탁자 모서리를 짚은 그의 손끝이 하얗게 질려 있었다. #id:d1p8_319
+@en His fingertips, pressed to the corner of the table, had gone white.
+@ja 机の角をついた彼の指先が、白くなっていた。
 char_rete (smile): …놀라셨죠. 미안해요. 다음엔 그 사람들한테서 조금만 떨어져 서 주세요. 네? #id:d1p8_320
 @en …I startled you, didn’t I. I’m sorry. Next time, just stand a little further away from them. Will you?
 @ja ……驚かせちゃいましたね。ごめんなさい。次は、あの人たちから少しだけ離れて立ってください。ね？
@@ -291,19 +298,19 @@ char_rete (sad): 그 상처는 저 때문에 생긴 겁니다. 죄송합니다. 
 그의 목소리가 갈라졌다. 흉터가 다시 욱신거렸다. 기억은 없는데, 몸은 먼저 알아보는 것 같았다. #id:d1p8_055
 @en His voice broke. The scar throbbed again. I didn’t remember, and yet my body seemed to recognise it before I did.
 @ja 彼の声がかすれた。傷痕がまた疼いた。記憶はないのに、体のほうが先に覚えているようだった。
-- 흉터가 있는 손바닥을 유리에 가만히 댄다 #id:d1p8_c03
-@en Rest my scarred palm quietly against the glass
-@ja 傷のある手のひらを、そっとガラスに当てる
+- 흉터가 있는 손바닥을 그에게 내민다 #id:d1p8_c03
+@en Hold out your scarred palm to him
+@ja 傷痕のある手のひらを、彼に差し出す
 	set {affection_rete} += 2
-	유리는 차가웠다. 그 너머로 그의 손바닥이 천천히 겹쳐졌다. 흉터가 있는 자리에, 꼭 맞게. #id:d1p8_075
-	@en The glass was cold. On the other side, his palm settled slowly over mine, fitted exactly to the scar.
-	@ja ガラスは冷たかった。その向こうで、彼の手のひらがゆっくりと重なった。傷痕のある場所に、ぴったりと。
-	char_rete (blush): …따뜻해요. 유리 너머인데도. #id:d1p8_076
-	@en …It’s warm. Even through the glass.
-	@ja ……温かいです。ガラス越しなのに。
-	char_warden: 표본 7호의 심박수, 분당 131회. #id:d1p8_077
-	@en Specimen No. 7's heart rate: 131 beats per minute.
-	@ja 標本七号の心拍数、毎分百三十一回。
+	그는 한참을 망설이다가, 내 손바닥 위에 자기 손바닥을 천천히 겹쳤다. 흉터가 있는 자리에, 꼭 맞게. 차가웠다. #id:d1p8_075
+	@en He hesitated for a long time, then slowly laid his palm over mine, fitted exactly to the scar. It was cold.
+	@ja 彼は長いあいだためらってから、私の手のひらに自分の手のひらをゆっくりと重ねた。傷痕のある場所に、ぴったりと。冷たかった。
+	char_rete (blush): …따뜻해요. 이런 거였네요. #id:d1p8_076
+	@en …It’s warm. So this is what it’s like.
+	@ja ……温かいです。こういうものだったんですね。
+	char_warden: 접촉을 기록합니다. 표본 7호의 심박수, 분당 131회. #id:d1p8_077
+	@en Contact logged. Specimen No. 7’s heart rate: 131 per minute.
+	@ja 接触を記録します。標本7号の心拍数、毎分131回。
 	그는 말없이 눈을 감았다. 그가 눈을 감는 걸 본 건 오늘 하루 중 처음이었다. #id:d1p8_078
 	@en He closed his eyes without a word. It was the first time all day I had seen him close them.
 	@ja 彼は黙って目を閉じた。彼が目を閉じるのを見たのは、今日一日で初めてだった。
@@ -311,15 +318,18 @@ char_rete (sad): 그 상처는 저 때문에 생긴 겁니다. 죄송합니다. 
 @en Take a step back
 @ja 一歩下がる
 	set {suspicion} += 1
-	내가 물러선 만큼 그의 손이 유리를 따라 미끄러졌다. 닿지 않는 거리를 손끝으로 재 보듯이. #id:d1p8_079
-	@en As far as I stepped back, his hand slid after me along the glass, as if measuring with his fingertips the distance he couldn’t close.
-	@ja 私が下がった分だけ、彼の手がガラスを伝って滑った。届かない距離を、指先で測るように。
+	내가 물러선 만큼 그의 손이 허공을 따라오다가, 한 뼘 앞에서 멈췄다. 닿지 않는 거리를 손끝으로 재 보듯이. #id:d1p8_079
+	@en As I stepped back, his hand followed through the air and stopped a hand’s width away, as if measuring with his fingertips a distance he could not cross.
+	@ja 私が下がったぶん、彼の手が宙を追ってきて、ひと手幅手前で止まった。届かない距離を指先で測るように。
 	char_rete (sad): 괜찮아요. 열두 해도 기다렸는걸요. 한 걸음쯤이야, 얼마든지 기다릴 수 있어요. #id:d1p8_080
 	@en It’s all right. I waited twelve years. One step is nothing; I can wait as long as you like.
 	@ja 大丈夫です。十二年も待ったんですから。一歩くらい、いくらでも待てます。
-char_rete (smile): 오늘 질문 시간은 끝났지만… 하나쯤은 대답해 드릴게요. #id:d1o056
-@en Question time is over for today, but… I’ll answer one more.
-@ja 今日の質問の時間は終わりましたけど……ひとつくらいなら、お答えしますよ。
+char_warden: 남은 체류 시간, 30초. #id:d1p8_503
+@en Stay time remaining: thirty seconds.
+@ja 残り滞在時間、三十秒。
+char_rete (smile): 오늘 질문 시간은 끝났지만… 남은 이십구 초 동안, 하나쯤은 대답해 드릴게요. #id:d1o056
+@en Question time is over for today, but… in the twenty-nine seconds left, I’ll answer one more.
+@ja 今日の質問の時間は終わりましたけど……残りの二十九秒で、ひとつくらいならお答えしますよ。
 - “…당신, 나를 알아요?” #id:d1c015
 @en “…Do you know me?”
 @ja 「……あなた、私を知っているの？」
@@ -333,19 +343,19 @@ char_rete (smile): 오늘 질문 시간은 끝났지만… 하나쯤은 대답�
 	char_rete (blush): 그러니까… 내일도 와 주세요. 그리고 이번에는, 제 이름을요. #id:d1p8_057
 	@en So… please come tomorrow, too. And this time, ask me my name.
 	@ja だから……明日も来てください。それと今度こそ、僕の名前を。
-	이름을 물어 달라는 뜻이었다. 나는 대답하지 못한 채 공책을 급식구 선반에 내려놓았다. #id:d1p8_058
-	@en He wanted me to ask his name. I couldn’t answer; I set the notebook down on the hatch shelf.
-	@ja 名前を聞いてほしい、という意味だった。私は答えられないまま、ノートを給食口の棚に置いた。
-	엘리베이터 문이 닫힐 때까지 그는 유리 앞에서 고개를 숙이고 있었다. 손님을 배웅하는 집사 같은 모습으로. #id:d1p8_082
-	@en Until the lift doors closed, he stood at the glass with his head bowed, like a butler seeing a guest out.
-	@ja エレベーターの扉が閉まるまで、彼はガラスの前で頭を下げていた。客を見送る執事のような姿で。
+	이름을 물어 달라는 뜻이었다. 나는 대답하지 못한 채 공책을 탁자에 내려놓고 안쪽 문을 나섰다. #id:d1p8_058
+	@en He meant for me to ask his name. Unable to answer, I set the notebook on the table and went out through the inner door.
+	@ja 名前を尋ねてほしいという意味だった。私は答えられないまま、ノートを机に置いて内側の扉を出た。
+	전실 문이 닫히고 돌아보았다. 유리 너머의 그는 고개를 숙이고 있었다. 엘리베이터 문이 닫힐 때까지, 손님을 배웅하는 집사 같은 모습으로. #id:d1p8_082
+	@en When the anteroom door closed, I looked back. Beyond the glass, he stood with his head bowed, like a butler seeing a guest off, until the elevator doors shut.
+	@ja 前室の扉が閉まってから振り返った。ガラスの向こうの彼は頭を下げていた。エレベーターの扉が閉まるまで、客を見送る執事のような姿で。
 - 대답을 듣지 않고, 돌아서서 비상계단으로 뛰어간다 #id:d1c016
 @en Don’t wait for an answer: turn and run for the emergency stairs
 @ja 答えを聞かずに、背を向けて非常階段へ駆け出す
 	set {suspicion} += 1
-	공책을 선반에 내던지고 돌아섰다. 비상계단 철문을 밀어젖히는데, 등 뒤로 그의 목소리가 따라왔다. #id:d1p8_059
-	@en I tossed the notebook onto the shelf and turned. As I shoved open the steel door to the stairs, his voice followed me.
-	@ja ノートを棚に放り出して背を向けた。非常階段の鉄扉を押し開けると、背中に彼の声が追いかけてきた。
+	공책을 탁자에 내던지고 돌아섰다. 전실을 빠져나와 비상계단 철문을 밀어젖히는데, 등 뒤로 그의 목소리가 따라왔다. #id:d1p8_059
+	@en I threw the notebook onto the table and turned. As I got out through the anteroom and shoved open the steel door to the emergency stairs, his voice followed me.
+	@ja ノートを机に放り出して背を向けた。前室を抜けて非常階段の鉄の扉を押し開けると、背後から彼の声が追ってきた。
 	char_rete (sad): 내일 봬요, {mc_ad}. 여덟 시 사십 분에 오시겠죠? 오늘처럼요. #id:d1o058
 	@en See you tomorrow, {mc_ad}. You’ll come at eight forty, won’t you? Like today.
 	@ja また明日、{mc_ad}。八時四十分にいらっしゃるんでしょう？ 今日みたいに。
@@ -421,9 +431,9 @@ do Journal.open(1)
 오늘, 가장 오래 남은 것— #id:d1p8_303
 @en What stayed with me longest today—
 @ja 今日、いちばん長く残ったもの——
-- 유리 너머의 손. 내 것과 같은 자리에 있던 흉터. #id:d1p8_c53
-@en The hand behind the glass. The scar in the same place as mine.
-@ja ガラスの向こうの手。私と同じ場所にあった傷痕。
+- 맞닿은 손. 내 것과 같은 자리에 있던 흉터. #id:d1p8_c53
+@en The hand against mine. The scar in the same place as mine.
+@ja 重なった手。私と同じ場所にあった傷痕
 	do Journal.write("kept", "d1p8_c53")
 - 레몬 사탕의 신맛. #id:d1p8_c54
 @en The sourness of a lemon sweet.

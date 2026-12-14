@@ -6,12 +6,12 @@ set {q2.why} = 0
 set {q2.pen} = 0
 set {q2.pred} = 0
 set {q2.night} = 0
-인터폰 버튼에 엄지를 올리자 초록 불이 들어왔고, 그가 어제처럼 눈을 가늘게 떴다. #id:d2p4_001
-@en I put my thumb on the intercom button. The green light came on, and he narrowed his eyes as he had yesterday.
-@ja インターホンのボタンに親指を載せると緑のランプが灯り、彼は昨日と同じように目を細めた。
-char_warden: 질문 세션을 시작합니다. 모든 대화는 기록됩니다. #id:d2p4_002
-@en Beginning question session. All conversation will be recorded.
-@ja 質問セッションを開始します。すべての会話は記録されます。
+다시 전실을 지나 안쪽 문 앞에 서자, 유리 너머의 그가 어제처럼 눈을 가늘게 떴다. 문이 열렸다. #id:d2p4_001
+@en When I went back through the anteroom and stood at the inner door, he narrowed his eyes behind the glass, just as yesterday. The door opened.
+@ja もう一度前室を抜けて内扉の前に立つと、ガラスの向こうの彼が昨日のように目を細めた。扉が開いた。
+char_warden: 질문 세션을 시작합니다. 체류 허가 15분. 모든 대화는 기록됩니다. #id:d2p4_002
+@en Beginning the question session. Permitted stay: fifteen minutes. All conversation is recorded.
+@ja 質問セッションを開始します。滞在許可、十五分。すべての会話は記録されます。
 어제는 그저 규칙으로 들리던 말인데, 오늘은 그 기록을 누가 읽는지부터 떠올랐다. #id:d2p4_003
 @en Yesterday it had sounded like nothing more than a rule. Today my first thought was who read those records.
 @ja 昨日はただの規則に聞こえたその言葉に、今日はまず、誰がその記録を読むのかが頭をよぎった。
@@ -29,9 +29,9 @@ if {care_touch} == 1:
 	@en He showed me, his right hand closed round his left wrist. The exact place my fingers had touched yesterday.
 	@ja 彼は右手で左の手首を包んでみせた。昨日、私の指が触れたまさにその場所だった。
 elif {care_blanket} == 1:
-	char_rete (smile): 어제 급식구로 넣어 주신 담요, 그때 그렇게 해 주셨죠. 밤새 어깨에 두르고 서 있었어요. 따뜻했어요. 16도인데도요. #id:d2p4_403
-	@en The blanket you passed through the hatch yesterday. You did that for me. I wore it round my shoulders all night, standing. It was warm. Even at sixteen degrees.
-	@ja 昨日、給食口から入れてくださった毛布。あのとき、そうしてくださいましたよね。一晩中、肩に掛けて立っていました。暖かかったです。十六度なのに。
+	char_rete (smile): 어제 어깨에 둘러 주신 담요, 그때 그렇게 해 주셨죠. 밤새 어깨에 두르고 서 있었어요. 따뜻했어요. 16도인데도요. #id:d2p4_403
+	@en The blanket you put round my shoulders yesterday. You did that. I stood all night with it on. It was warm. Even at sixteen degrees.
+	@ja 昨日、肩にかけてくださった毛布。あのとき、そうしてくださいましたよね。一晩じゅう肩にかけて立っていました。温かかったです。十六度なのに。
 label questions2
 if {asked} >= 3:
 	jump after_questions2
@@ -47,9 +47,9 @@ if {asked} >= 3:
 	“그럼 밖에서는요?” #id:d2p4_011
 	@en “And outside it?”
 	@ja 「じゃあ、外では？」
-	그는 대답 대신 유리 쪽으로 반 걸음 다가왔다. 스스로 그어 둔 선 바로 앞까지. #id:d2p4_012
-	@en Instead of answering he came half a step closer to the glass, right up to the line he had drawn for himself.
-	@ja 彼は答える代わりに、ガラスのほうへ半歩近づいた。自分で引いた線のすぐ手前まで。
+	그는 대답 대신 테이블 너머로 반 걸음 다가왔다. 스스로 그어 둔 선 바로 앞까지. #id:d2p4_012
+	@en Instead of answering, he came half a step closer across the table. Right up to the line he had drawn for himself.
+	@ja 彼は答える代わりに、テーブル越しに半歩近づいた。自分で引いた線の、すぐ手前まで。
 	char_rete (smile): 이름은 있어요. 딱 하나, 누가 지어 준 게. #id:d2p4_013
 	@en I do have a name. Just the one. Someone gave it to me.
 	@ja 名前はありますよ。ひとつだけ、ある人がつけてくれたものが。
@@ -78,9 +78,9 @@ if {asked} >= 3:
 	char_rete (smile): 불러 주실래요? 아시는 데까지만. #id:d2p4_021
 	@en Would you sing it for me? Just as far as you know.
 	@ja 歌ってくれませんか。ご存じのところまででいいので。
-	버튼을 누른 채 낮게 흥얼거렸다. 오르는 음 하나, 또 하나. #id:d2p4_022
-	@en Holding the button down, I hummed low. One rising note, then another.
-	@ja ボタンを押したまま、低く口ずさんだ。上がっていく音をひとつ、またひとつ。
+	나는 낮게 흥얼거렸다. 오르는 음 하나, 또 하나. #id:d2p4_022
+	@en I hummed under my breath. One rising note, then another.
+	@ja 私は低く口ずさんだ。上がっていく音がひとつ、またひとつ。
 	그가 눈을 감았다. 음이 오를 때마다 그의 입술도 소리 없이 같은 모양을 그렸다. #id:d2p4_023
 	@en He closed his eyes. With each rising note, his lips silently shaped the same one.
 	@ja 彼が目を閉じた。音が上がるたび、彼の唇も声を出さずに同じ形を描いた。
@@ -94,15 +94,15 @@ if {asked} >= 3:
 	@en Half of it slipped out between my lips.
 	@ja その音が、唇のあいだから半分こぼれた。
 	do ScreenFX.flash("ffffff", 0.35, 0.2)
-	관찰실 천장의 형광등이 일제히 한 번 깜박였다. #id:d2p4_027
-	@en Every fluorescent tube on the observation-room ceiling flickered at once.
-	@ja 観察室の天井の蛍光灯が、いっせいに一度瞬いた。
+	격리실 천장의 형광등이 일제히 한 번 깜박였다. #id:d2p4_027
+	@en Every fluorescent tube in the cell ceiling flickered at once.
+	@ja 隔離室の天井の蛍光灯が、一斉に一度またたいた。
 	char_warden: 표본 심박 148. 경고 기준을 초과했습니다. 전력 계통 이상 없음. #id:d2p4_028
 	@en Specimen heart rate 148. Warning threshold exceeded. No fault in the power supply.
 	@ja 標本の心拍、148。警告基準を超過しました。電力系統に異常なし。
-	그는 어느새 유리 앞에 한쪽 무릎을 꿇은 채, 자홍색 눈으로 나를 똑바로 올려다보고 있었다. #id:d2p4_029
-	@en Somehow he had dropped to one knee before the glass, and his magenta eyes were looking straight up at me.
-	@ja 彼はいつの間にかガラスの前に片膝をつき、赤紫の目でまっすぐ私を見上げていた。
+	그는 어느새 내 의자 앞에 한쪽 무릎을 꿇은 채, 자홍색 눈으로 나를 똑바로 올려다보고 있었다. 손끝 하나 닿지 않는 거리였다. #id:d2p4_029
+	@en Before I knew it he was down on one knee in front of my stool, looking straight up at me with his magenta eyes. Not a fingertip touched me.
+	@ja いつの間にか彼は私の椅子の前で片膝をつき、マゼンタの目でまっすぐ私を見上げていた。指先ひとつ触れない距離だった。
 	char_rete (eerie): 아직은, 안 됩니다. #id:d2p4_030
 	@en Not yet. You mustn’t.
 	@ja まだ、いけません。
@@ -115,9 +115,9 @@ if {asked} >= 3:
 	char_rete (smile): 처음 들었어요. 열두 해 전에는 끝까지 듣지 못했으니까요. …고마워요. 반만이라도. #id:d2p4_033
 	@en That’s the first time I’ve heard it. Twelve years ago I never got to the end. …Thank you. Even for half of it.
 	@ja 初めて聞きました。十二年前は、最後まで聞けなかったので。……ありがとうございます。半分だけでも。
-	이 방에서 그 음을 들을 사람이 또 누가 있다는 걸까. 관찰실에는 그와 나, 그리고 모든 걸 기록하는 기계뿐이었다. #id:d2p4_034
+	이 방에서 그 음을 들을 사람이 또 누가 있다는 걸까. 격리실에는 그와 나, 그리고 모든 걸 기록하는 기계뿐이었다. #id:d2p4_034
 	@en Who else was there in this room to hear it? Only him, me, and the machine that recorded everything.
-	@ja この部屋で、ほかに誰がその音を聞くというのだろう。観察室にいるのは彼と私、そしてすべてを記録する機械だけだった。
+	@ja この部屋で、ほかに誰がその音を聞くというのだろう。隔離室にいるのは彼と私、そしてすべてを記録する機械だけだった。
 	jump questions2
 - “6호는… 정말 당신이 그랬어요?” | [if {q2.six} == 0] [else="hide"] #id:d2p4_c03
 @en “No. 6… was it really you?”
@@ -149,9 +149,9 @@ if {asked} >= 3:
 	char_rete (smile): 무서워요? …대답 안 하셔도 돼요. 숨소리로 다 들리니까. #id:d2p4_047
 	@en Are you frightened? …You needn’t answer. I can hear it in your breathing.
 	@ja 怖いですか？……答えなくていいですよ。息づかいで、ちゃんと聞こえますから。
-	인터폰 버튼에서 엄지를 떼자 초록 불이 꺼졌다. 그런데도 그는 다 들었다는 듯이 고개를 끄덕였다. #id:d2p4_048
-	@en I took my thumb off the intercom button and the green light went out. He nodded anyway, as if he had heard every word.
-	@ja インターホンのボタンから親指を離すと、緑のランプが消えた。それでも彼は、すべて聞こえたというようにうなずいた。
+	나는 입을 다물었다. 숨소리까지 죽였는데도, 그는 다 들었다는 듯이 고개를 끄덕였다. #id:d2p4_048
+	@en I closed my mouth. I held even my breathing still, and still he nodded as if he had heard every word.
+	@ja 私は口をつぐんだ。息の音まで殺したのに、彼は全部聞こえたというようにうなずいた。
 	jump questions2
 - “왜 나예요?” | [if {q2.why} == 0] [else="hide"] #id:d2p4_c04
 @en “Why me?”
@@ -184,9 +184,9 @@ if {asked} >= 3:
 	char_rete (smile): 대답 안 하셨죠. 대답하지 않으신 건 허락으로 알게요. #id:d2p4_061
 	@en You didn’t answer. I’ll take that as a yes.
 	@ja お答えになりませんでしたよね。お答えがないのは、お許しだと思うことにします。
-	그가 구속복 소매 안에서 종이 한 장을 꺼내 유리에 댔다. 볼펜 글씨가 빼곡했다. #id:d2p4_062
-	@en He drew a sheet of paper from the sleeve of his restraint jacket and held it to the glass. It was crammed with ballpoint writing.
-	@ja 彼は拘束衣の袖から紙を一枚取り出して、ガラスに当てた。ボールペンの字がびっしりと並んでいた。
+	그가 구속복 소매 안에서 종이 한 장을 꺼내 테이블 위에 펼쳤다. 볼펜 글씨가 빼곡했다. #id:d2p4_062
+	@en From inside the sleeve of his restraint jacket he took a sheet of paper and spread it on the table. It was crowded with ballpoint writing.
+	@ja 彼は拘束衣の袖の中から紙を一枚取り出し、テーブルの上に広げた。ボールペンの字がびっしりと並んでいた。
 	{mc_ad}. {mc_ad}. {mc_ad}. 같은 말이 줄을 바꿔 가며 종이 끝까지 이어져 있었다. #id:d2p4_063
 	@en {mc_Ad}. {mc_Ad}. {mc_Ad}. The same word, line after line, all the way to the bottom of the page.
 	@ja {mc_ad}。{mc_ad}。{mc_ad}。同じ言葉が行を変えながら、紙の端まで続いていた。
@@ -221,9 +221,9 @@ if {asked} >= 3:
 	char_rete (smile): 그분 말이 틀리진 않았어요. 미워하지도 않았고요. 그냥… 그 의자에 앉아 계신 게 싫었을 뿐이에요. #id:d2p4_074
 	@en He wasn’t wrong. And I didn’t hate him. I just… didn’t like him sitting in that chair.
 	@ja あの方は間違っていませんでした。憎んでもいません。ただ……あの椅子に座っていらっしゃるのが、嫌だっただけです。
-	장갑 낀 손가락 끝에 의자 팔걸이의 긁힌 자국이 걸렸다. #id:d2p4_075
-	@en My gloved fingertips caught on the scratches in the armrest.
-	@ja 手袋の指先に、椅子の肘掛けの引っかき傷が触れた。
+	장갑 낀 손가락 끝에 의자 모서리의 긁힌 자국이 걸렸다. #id:d2p4_075
+	@en My gloved fingertips caught on the scratches along the edge of the stool.
+	@ja 手袋の指先に、椅子の縁の引っかき傷が触れた。
 	jump questions2
 - “밤에는 뭐 해요?” | [if {q2.night} == 0] [else="hide"] #id:d2p4_c07
 @en “What do you do at night?”
@@ -255,9 +255,9 @@ if {asked} >= 3:
 	@ja おやすみなさいの言葉と、数えていますという言葉が、彼の口からは少しのぎこちなさもなく続いた。
 	jump questions2
 label after_questions2
-char_warden: 질문 세션 종료. 다음 일정: 오후 한 시, 소장실 면담. #id:d2p4_090
-@en Question session ended. Next on the schedule: 1 p.m., meeting in the director’s office.
-@ja 質問セッション終了。次の日程：午後一時、所長室にて面談。
+char_warden: 체류 종료 1분 전. 질문 세션을 종료합니다. 다음 일정: 오후 한 시, 소장실 면담. #id:d2p4_090
+@en One minute of your stay remaining. Ending the question session. Next on the schedule: 1 p.m., meeting in the director’s office.
+@ja 滞在終了、一分前。質問セッションを終了します。次の日程：午後一時、所長室にて面談。
 소장이라는 말에 그의 눈이 아주 조금 가늘어졌다. 어젯밤 내 왼쪽 어깨의 냄새를 말하던 그 눈이었다. #id:d2p4_091
 @en At the word ‘director’, his eyes narrowed a fraction: the same eyes as last night, when he had talked about the smell on my left shoulder.
 @ja 所長という言葉に、彼の目がわずかに細くなった。昨夜、私の左肩の匂いを口にしたときの目だった。
@@ -270,4 +270,7 @@ char_rete (smile): 점심은 꼭 드세요. 오늘은 남기지 않고 다 드�
 char_rete (eerie): 그리고 소장님하고는 문 가까이에 서 계세요. 사 초보다 짧게요. #id:d2p4_094
 @en And with the director, stand near the door. For less than four seconds.
 @ja それから所長とは、扉の近くに立っていてください。四秒より短く。
+전실 문이 닫히기 전에 돌아보았다. 그는 벌써 유리 앞에 서서, 내가 나간 문을 보고 있었다. #id:d2p4_501
+@en I looked back before the anteroom door closed. He was already at the glass, watching the door I had gone out by.
+@ja 前室の扉が閉まる前に振り返った。彼はもうガラスの前に立って、私が出ていった扉を見ていた。
 leave char_rete [animation="fade out" length="0.5"]

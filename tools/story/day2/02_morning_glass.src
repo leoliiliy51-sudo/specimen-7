@@ -1,21 +1,27 @@
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.2" wait="true"]
 do Sound.bgm("flutter")
-문이 열렸다. 관찰실은 어제처럼 하얗고 조용했다. #id:d2p2_001
-@en The door slid open on the observation room, as white and quiet as yesterday.
-@ja 扉が開いた。観察室は昨日と同じく、白くて静かだった。
+전실의 바깥문이 등 뒤에서 닫혔다. 유리 너머의 격리실은 어제처럼 하얗고 조용했다. #id:d2p2_001
+@en The anteroom's outer door shut behind me. Beyond the glass, the cell was as white and quiet as yesterday.
+@ja 前室の外扉が背後で閉まった。ガラスの向こうの隔離室は、昨日と同じく白くて静かだった。
 join char_rete (smile) center [animation="fade in" length="0.9"]
-그는 벌써 유리 앞에 서 있었다. 내가 설 자리를 정면으로 마주 보고. #id:d2p2_002
-@en He was already at the glass, standing face to face with the spot where I would stand.
-@ja 彼はもうガラスの前に立っていた。私が立つ場所と、真正面に向き合って。
+그는 벌써 안쪽 문 앞에 서 있었다. 내가 들어올 자리를 정면으로 마주 보고. #id:d2p2_002
+@en He was already standing at the inner door, face to face with the spot where I would come in.
+@ja 彼はもう内扉の前に立っていた。私が入ってくる場所と、真正面に向き合って。
+char_warden: 체류 허가 15분. 계측을 시작합니다. #id:d2p2_501
+@en Permitted stay: fifteen minutes. Timing begins now.
+@ja 滞在許可、十五分。計測を開始します。
+안쪽 문이 열리자, 그는 한 걸음 물러나 길을 비켰다. 딱 한 걸음. 어제와 같은 거리였다. #id:d2p2_502
+@en When the inner door opened he stepped back to let me in. One step exactly: the same distance as yesterday.
+@ja 内扉が開くと、彼は一歩下がって道を空けた。きっかり一歩。昨日と同じ距離だった。
 char_rete (smile): 좋은 아침이에요, {mc_ad}. 비, 그쳤죠? #id:d2p2_003
 @en Good morning, {mc_ad}. The rain’s stopped, hasn’t it?
 @ja おはようございます、{mc_ad}。雨、止みましたね。
 char_rete (smile): 딱 여덟 시에요. 우산은 찾으셨어요? #id:d2p2_004
 @en Right on eight. Did you find your umbrella?
 @ja ちょうど八時に。傘は見つかりましたか？
-유리 너머의 눈이 내 코트 주머니로 내려갔다. 메이 아주머니가 넣어 준 귤 때문에 양쪽이 동그랗게 불룩했다. #id:d2p2_401
-@en His eyes dropped to my coat pockets, both of them bulging round with Mrs May’s tangerines.
-@ja ガラス越しの目が、私のコートのポケットに下りた。メイおばさんが入れてくれたみかんで、両方とも丸く膨らんでいた。
+그의 눈이 내 코트 주머니로 내려갔다. 메이 아주머니가 넣어 준 귤 때문에 양쪽이 동그랗게 불룩했다. #id:d2p2_401
+@en His eyes dropped to my coat pockets, both bulging round with the tangerines Mrs May had pushed on me.
+@ja 彼の目が私のコートのポケットに落ちた。メイおばさんが入れてくれたみかんで、両方とも丸く膨らんでいた。
 char_rete (smile): 귤이죠? 그림책에서 봤어요. 사과처럼 껍질째 먹는 거 맞죠? #id:d2p2_402
 @en Tangerines, aren’t they? I saw them in a picture book. You eat them skin and all, like apples?
 @ja みかんですよね？　絵本で見ました。りんごみたいに、皮ごと食べるんですよね？
@@ -25,9 +31,9 @@ char_rete (smile): 귤이죠? 그림책에서 봤어요. 사과처럼 껍질째 
 char_rete (blank): ……그림책이 거짓말을 했네요. 저는 그림책은 거짓말을 못 하는 줄 알았어요. 저처럼. #id:d2p2_404
 @en ……The picture book lied, then. I thought picture books couldn’t lie. Like me.
 @ja ……絵本が嘘をついたんですね。絵本は嘘をつけないものだと思っていました。僕みたいに。
-웃어야 할지 몰라서, 그냥 콘솔 앞에 섰다. 노란 선에서 한 걸음 뒤, 그가 정해 둔 자리였다. #id:d2p2_005
-@en Not sure whether to laugh, I just stepped up to the console. One step behind the yellow line, the spot he’d chosen for me.
-@ja 笑っていいのか分からず、ただコンソールの前に立った。黄色い線から一歩後ろ、彼が決めておいた場所だった。
+웃어야 할지 몰라서, 그냥 강철 테이블 앞 의자에 앉았다. 그는 맞은편 의자 대신 테이블 건너편에 선 채였다. 그가 정해 둔 거리였다. #id:d2p2_005
+@en Not sure whether to laugh, I just sat down on the stool at the steel table. He didn't take the other stool; he stayed standing across the table. That was the distance he had set.
+@ja 笑っていいのか分からず、私はただ鋼のテーブルの前の椅子に座った。彼は向かいの椅子には座らず、テーブルの向こうに立ったままだった。彼が決めた距離だった。
 char_warden: 표본 7호, 야간 기록을 보고합니다. 수면 0분. 유리 앞 기립, 7시간 12분. 섭취 없음. #id:d2p2_070
 @en Specimen No. 7, night report. Sleep: zero minutes. Standing at the glass: seven hours twelve minutes. No intake.
 @ja 標本七号、夜間記録を報告します。睡眠、0分。ガラス前での起立、7時間12分。摂取なし。
@@ -71,12 +77,12 @@ else:
 	@en There’s nothing strange about it. I’ve had twelve years to practise.
 	@ja おかしくなんてありません。十二年も練習したんですから。
 if {journal.d1_kept} == "d1p8_c53":
-	char_rete (blush): 오늘 가장 오래 남은 것. ‘유리 너머의 손. 내 것과 같은 자리에 있던 흉터.’ #id:d2p2_016
-	@en What stayed with you longest today. ‘The hand behind the glass. The scar in the same place as mine.’
-	@ja 今日いちばん長く残ったもの。『ガラスの向こうの手。私と同じ場所にあった傷痕』
-	char_rete (blush): 제 손이었구나. 그럼 오늘은 조금 더 오래 유리에 대고 있을게요. #id:d2p2_017
-	@en My hand, was it? Then today I’ll keep it against the glass a little longer.
-	@ja 僕の手だったんですね。じゃあ今日は、もう少し長くガラスに当てておきます。
+	char_rete (blush): 오늘 가장 오래 남은 것. ‘맞닿은 손. 내 것과 같은 자리에 있던 흉터.’ #id:d2p2_016
+	@en What stayed with you longest today. ‘The hand against mine. The scar in the same place as mine.’
+	@ja 今日いちばん長く残ったもの。『重なった手。私と同じ場所にあった傷痕』
+	char_rete (blush): 제 손이었구나. 그럼 오늘은 조금 더 오래 맞대고 있을게요. 허락해 주시면요. 십오 분 안에서. #id:d2p2_017
+	@en So it was my hand. Then today I'll keep it there a little longer. If you allow it. Within the fifteen minutes.
+	@ja 僕の手だったんですね。じゃあ今日は、もう少し長く重ねていますね。許してくださるなら。十五分の中で。
 elif {journal.d1_kept} == "d1p8_c54":
 	char_rete (blush): 오늘 가장 오래 남은 것. ‘레몬 사탕의 신맛.’ #id:d2p2_018
 	@en What stayed with you longest today. ‘The sourness of a lemon sweet.’
@@ -109,9 +115,9 @@ elif {journal.d1_note} == "d1p8_c61":
 	char_rete (smile): 그리고 내일의 {mc_ad}께. ‘너무 가까이 가지 말 것.’ #id:d2p2_028
 	@en And to yourself tomorrow: ‘Do not get too close.’
 	@ja それから明日の{mc_ad}へ。『近づきすぎないこと』
-	char_rete (smile): 잘 지키고 계세요. 노란 선에서 딱 한 걸음 뒤. 저는 그 한 걸음이 좋아요. 언제든 줄어들 수 있으니까. #id:d2p2_029
-	@en You’re keeping to it nicely. Exactly one step behind the yellow line. I like that one step. It can always get shorter.
-	@ja ちゃんと守っていらっしゃいますね。黄色い線のちょうど一歩後ろ。僕、その一歩が好きなんです。いつでも縮まるかもしれないから。
+	char_rete (smile): 잘 지키고 계세요. 테이블 하나만큼 떨어져서. 저는 그 거리가 좋아요. 언제든 줄어들 수 있으니까. #id:d2p2_029
+	@en You're keeping it well. One table's width apart. I like that distance. It can shrink at any moment.
+	@ja ちゃんと守っていらっしゃいますね。テーブルひとつ分、離れて。僕はその距離が好きです。いつでも縮められるから。
 elif {journal.d1_note} == "d1p8_c62":
 	char_rete (blank): 그리고 내일의 {mc_ad}께. ‘그 노래의 마지막 음을 기억해 낼 것.’ #id:d2p2_030
 	@en And to yourself tomorrow: ‘Remember the last note of that song.’
@@ -178,9 +184,9 @@ else:
 	char_rete (sad): 그래도 그만두겠다고는 안 할게요. 지키지 못할 약속은 거짓말이 되니까요. #id:d2p2_048
 	@en Even so, I won’t say I’ll stop. A promise I can’t keep would be a lie.
 	@ja それでも、やめるとは言いません。守れない約束は、嘘になってしまうから。
-	유리 너머의 그는 미안해하는 얼굴이었다. 그 얼굴 그대로, 내 볼펜을 쥔 손가락에 힘이 들어갔다. #id:d2p2_049
-	@en Behind the glass, he looked sorry. And still looking sorry, his fingers tightened round my pen.
-	@ja ガラスの向こうの彼は、申し訳なさそうな顔をしていた。その顔のまま、私のボールペンを握る指に力がこもった。
+	테이블 건너편의 그는 미안해하는 얼굴이었다. 그 얼굴 그대로, 내 볼펜을 쥔 손가락에 힘이 들어갔다. #id:d2p2_049
+	@en Across the table he looked sorry. With that same face, his fingers tightened around my ballpoint.
+	@ja テーブルの向こうの彼は、申し訳なさそうな顔をしていた。その顔のまま、私のボールペンを握る指に力がこもった。
 - “왜 그렇게까지 해요?” #id:d2p2_c02
 @en “Why go that far?”
 @ja 「どうしてそこまでするの？」
@@ -199,9 +205,9 @@ else:
 @ja （何も言わず、観察記録に書く）
 	set {truth} += 1
 	set {research} += 1
-	나는 콘솔에 입력했다. [i]표본은 사택 707 환경 센서의 열람을 인정함. 경로: WARDEN.[/i] #id:d2p2_053
-	@en I typed into the console. [i]Specimen admits to viewing the Housing 707 environmental sensor. Route: WARDEN.[/i]
-	@ja 私はコンソールに入力した。[i]標本は社宅707環境センサーの閲覧を認める。経路：WARDEN。[/i]
+	나는 태블릿에 입력했다. [i]표본은 사택 707 환경 센서의 열람을 인정함. 경로: WARDEN.[/i] #id:d2p2_053
+	@en I typed it into the tablet. [i]Specimen admits to viewing the Housing 707 environmental sensor. Route: WARDEN.[/i]
+	@ja 私はタブレットに入力した。[i]標本は社宅707環境センサーの閲覧を認める。経路：WARDEN。[/i]
 	char_rete (smile): 적으세요. 소장님이 읽으셔도 상관없어요. #id:d2p2_054
 	@en Go ahead and write it. I don’t mind if the director reads it.
 	@ja どうぞ書いてください。所長が読んでも構いません。
@@ -220,12 +226,21 @@ char_rete (smile): 오늘 아침 일지도 이걸로 썼어요. 손에 잘 맞�
 묻지도 않은 말에 대한 대답이었고, 돌려주겠다는 말은 거기 없었다. #id:d2p2_060
 @en It answered a question I hadn’t asked, and there was nothing in it about giving the pen back.
 @ja 訊いてもいないことへの答えで、返すという言葉はどこにもなかった。
+char_warden: 체류 종료 1분 전입니다. #id:d2p2_503
+@en One minute of your stay remaining.
+@ja 滞在終了、一分前です。
+char_rete (smile): 오십구 초 남았네요. 펜 돌려드리는 데는 안 쓸게요. 보는 데 쓸래요. #id:d2p2_504
+@en Fifty-nine seconds left. I won't spend them giving the pen back. I'll spend them looking.
+@ja 残り五十九秒ですね。ペンを返すのには使いません。見るのに使います。
+그 말대로였다. 내가 전실로 나설 때까지, 그는 눈 한 번 깜박이지 않았다. 바깥문이 닫히기 전에 돌아보니, 그는 벌써 유리 앞에 서 있었다. #id:d2p2_505
+@en He did exactly that. Until I stepped into the anteroom he did not blink once. When I looked back before the outer door closed, he was already standing at the glass.
+@ja その言葉どおりだった。私が前室へ出るまで、彼は一度も瞬きをしなかった。外扉が閉まる前に振り返ると、彼はもうガラスの前に立っていた。
 char_warden: 오전 9시. 오전 돌봄 항목을 안내합니다. 위생 관리, 모발. #id:d2p2_061
 @en 9 a.m. Announcing this morning’s care item. Hygiene. Hair.
 @ja 午前九時。午前のケア項目をご案内します。衛生管理、毛髪。
-급식구 옆의 작은 서랍이 저절로 열렸다. 멸균 봉투에 든 빗이 하나 들어 있었다. #id:d2p2_062
-@en The small drawer beside the hatch slid open by itself. Inside was a comb in a sterile pouch.
-@ja 給食口の横の小さな引き出しが、ひとりでに開いた。滅菌袋に入った櫛がひとつ入っていた。
+전실 선반의 작은 서랍이 저절로 열렸다. 멸균 봉투에 든 빗이 하나 들어 있었다. #id:d2p2_062
+@en The small drawer under the anteroom shelf slid open by itself. Inside was a comb in a sterile pouch.
+@ja 前室の棚の小さな引き出しが、ひとりでに開いた。滅菌袋に入った櫛がひとつ入っていた。
 유리 너머에서 그가 천천히 머리카락을 쓸어 넘겼다. 분홍빛 머리끝이 손가락 사이로 흘러내렸다. #id:d2p2_063
 @en Behind the glass, he swept his hair back slowly, the pink ends slipping through his fingers.
 @ja ガラスの向こうで、彼がゆっくり髪をかき上げた。桃色の毛先が、指のあいだを滑り落ちた。

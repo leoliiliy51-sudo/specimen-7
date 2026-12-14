@@ -17,6 +17,12 @@ WARDEN이 자기 부탁이라면 들어준다던 말이 아직 귓가를 맴돌�
 셋째 날 칸은 비어 있었다. #id:d2p3_062
 @en The box for the third day was empty.
 @ja 三日目の欄は空白だった。
+지침서를 덮고, 다시 안쪽 문 앞에 섰다. #id:d2p3_503
+@en I closed the manual and stood at the inner door again.
+@ja 指針書を閉じて、もう一度内扉の前に立った。
+char_warden: 체류 허가 15분. 위생 관리 세션, 계측을 시작합니다. #id:d2p3_501
+@en Permitted stay: fifteen minutes. Hygiene session; timing begins now.
+@ja 滞在許可、十五分。衛生管理セッション、計測を開始します。
 char_rete (blank): 빗이네요. #id:d2p3_005
 @en A comb.
 @ja 櫛ですね。
@@ -29,23 +35,23 @@ char_rete (blank): 빗이네요. #id:d2p3_005
 석 달 동안 아무도 빗겨 주지 않았을 텐데, 엉키기만 했을 뿐 상한 데는 한 올도 없었다. 자라지도 빠지지도 않는 머리였다. #id:d2p3_063
 @en No one could have combed it in three months, yet for all its tangles not a strand was damaged. Hair that neither grew nor fell.
 @ja 三か月、誰にも梳かされていないはずなのに、もつれているだけで傷んだ毛は一本もなかった。伸びもせず、抜けもしない髪。
-char_rete (smile): 빗을 넣어 주시면 제가 할게요. #id:d2p3_008
-@en If you slip the comb through, I’ll do it myself.
-@ja 櫛を入れてくだされば、自分でやりますね。
+char_rete (smile): 빗을 주시면 제가 할게요. #id:d2p3_008
+@en If you hand me the comb, I'll do it myself.
+@ja 櫛を渡してくだされば、自分でやりますね。
 char_rete (smile): …아니면. #id:d2p3_009
 @en …Or.
 @ja ……それとも。
-그는 말끝을 흐린 채 급식구 앞에 무릎을 꿇었다. 고개를 숙이자 흰 머리카락이 급식구 바로 앞까지 쏟아졌다. #id:d2p3_010
-@en He let the words trail off and knelt before the hatch. As he bowed his head, his white hair spilled down to its very edge.
-@ja 彼は言葉を濁したまま、給食口の前に膝をついた。頭を垂れると、白い髪が給食口のすぐ手前まで流れ落ちた。
-- 급식구 너머로 손을 넣어, 직접 빗겨 준다 #id:d2p3_c01
-@en Reach through the hatch and comb it yourself
-@ja 給食口から手を入れて、自分で梳かしてやる
+그는 말끝을 흐린 채 의자에 앉아, 내게 등을 돌렸다. 고개를 숙이자 흰 머리카락이 등을 타고 바닥 가까이까지 쏟아졌다. #id:d2p3_010
+@en He let the words trail off, sat down on the stool and turned his back to me. When he bowed his head, his white hair poured down his back almost to the floor.
+@ja 彼は語尾を濁したまま椅子に座り、私に背を向けた。うつむくと、白い髪が背中を伝って床近くまで流れ落ちた。
+- 뒤에 앉아, 직접 빗겨 준다 #id:d2p3_c01
+@en Sit behind him and comb it yourself
+@ja 後ろに座って、自分で梳かしてやる
 	set {d2.comb} = 1
 	set {affection_rete} += 2
-	급식구 덮개를 밀어 올리자, 그가 유리에 이마를 댔다. 흘러내린 머리카락이 좁은 틈을 넘어와 내 손등에 얹혔다. #id:d2p3_011
-	@en When I pushed up the hatch cover, he rested his forehead against the glass. His hair slid through the narrow gap and settled on the back of my hand.
-	@ja 給食口の蓋を押し上げると、彼がガラスに額をつけた。流れ落ちた髪が狭い隙間を越えて、私の手の甲にかかった。
+	등 뒤의 의자에 앉자, 그가 고개를 조금 뒤로 젖혔다. 흘러내린 머리카락이 내 무릎 위로 얹혔다. #id:d2p3_011
+	@en When I sat on the stool behind him, he tipped his head back a little. The fallen hair settled across my knees.
+	@ja 背後の椅子に座ると、彼が少しだけ頭を後ろへ傾けた。流れ落ちた髪が、私の膝の上に載った。
 	do ScreenFX.closeup("char_rete", 1.3, 0.6)
 	차가웠다. 비를 맞고 막 들어온 사람처럼. 이곳에는 비가 내리지 않는데. #id:d2p3_012
 	@en Cold, like someone just in from the rain. And it never rained down here.
@@ -65,9 +71,9 @@ char_rete (smile): …아니면. #id:d2p3_009
 	char_rete (smile): 숫자는 {mc_ad}께서 잊으셔도 남으니까요. #id:d2p3_067
 	@en Numbers stay, even when you forget, {mc_ad}.
 	@ja 数字は、{mc_ad}がお忘れになっても残りますから。
-	그는 눈을 감은 채 웃었다. 유리에 닿은 숨이 하얗게 번졌다가 사라졌다. #id:d2p3_401
-	@en He smiled with his eyes closed. His breath bloomed white on the glass, then faded.
-	@ja 彼は目を閉じたまま笑った。ガラスに触れた吐息が白く広がって、消えた。
+	그는 눈을 감은 채 웃었다. 등 너머로도 그게 보였다. 어깨가 한 번, 숨을 내쉬듯 내려갔다. #id:d2p3_401
+	@en He smiled with his eyes closed. I could see it even from behind: his shoulders dropped once, like a breath let out.
+	@ja 彼は目を閉じたまま笑った。背中越しにもそれが分かった。肩が一度、息を吐くように下がった。
 	char_rete (blush): 열두 해 만이에요. 누가 제 머리를 만져 주는 건. …마지막도 {mc_ad}(이)셨어요. #id:d2p3_017
 	@en It’s been twelve years since anyone touched my hair. …The last time was you as well, {mc_ad}.
 	@ja 十二年ぶりなんです、誰かに髪を触ってもらうのは。……最後も、{mc_ad}でした。
@@ -95,47 +101,50 @@ char_rete (smile): …아니면. #id:d2p3_009
 	빗살이 지날 때마다 그의 입술이 소리 없이 숫자를 셌다. #id:d2p3_072
 	@en Each time the teeth passed through, his lips counted without a sound.
 	@ja 櫛の歯が通るたび、彼の唇が声もなく数を数えた。
-	char_warden: 표본 심박 131. 담당 연구원님, 세션을 계속하시겠습니까? #id:d2p3_073
-	@en Specimen heart rate 131. Researcher, do you wish to continue the session?
-	@ja 標本の心拍、131。担当研究員、セッションを継続しますか。
+	char_rete (blush): 남은 4분 12초는 제 거예요. …백 번은 넘길 수 있겠네요. #id:d2p3_502
+	@en The four minutes and twelve seconds left are mine. …That's enough to pass a hundred.
+	@ja 残りの四分十二秒は、僕のものです。…百回は越えられますね。
+	char_warden: 체류 종료 1분 전입니다. 담당 연구원님, 퇴실을 준비하십시오. #id:d2p3_073
+	@en One minute of your stay remaining. Researcher, please prepare to leave.
+	@ja 滞在終了、一分前です。担当研究員、退室の準備をしてください。
 	char_rete (eerie): 방해하지 마, WARDEN. #id:d2p3_074
 	@en Don’t interrupt, WARDEN.
 	@ja 邪魔をするな、WARDEN。
-	처음 듣는 반말이었다. 유리보다 차가운 목소리. #id:d2p3_075
-	@en I had never heard him speak so bluntly. A voice colder than the glass.
-	@ja 初めて聞く、ぞんざいな口調だった。ガラスより冷たい声。
-	char_warden: 알겠습니다. #id:d2p3_076
-	@en Understood.
-	@ja 了解しました。
+	처음 듣는 반말이었다. 이 방의 바닥보다 차가운 목소리. #id:d2p3_075
+	@en The first time I had heard him drop the polite form. A voice colder than the floor of this room.
+	@ja 初めて聞くぞんざいな口調だった。この部屋の床よりも冷たい声。
+	char_warden: 알겠습니다. 남은 시간, 58초. #id:d2p3_076
+	@en Understood. Time remaining: fifty-eight seconds.
+	@ja 了解しました。残り時間、五十八秒。
 	char_rete (smile): 아, 실례했습니다. {mc_ad}께 한 말은 아니에요. #id:d2p3_077
 	@en Ah, forgive me. That wasn’t meant for you, {mc_ad}.
 	@ja あ、失礼しました。{mc_ad}に言ったんじゃありませんよ。
-	백 번을 조금 넘겼을 무렵 빗을 거두려는데, 그의 손가락이 빗 끝을 붙잡았다. #id:d2p3_022
-	@en A little past a hundred strokes, as I went to draw the comb back, his fingers caught hold of its end.
-	@ja 百回を少し過ぎたころ、櫛を引こうとすると、彼の指が櫛の先をつかんだ。
+	백 번을 조금 넘겼을 무렵 빗을 거두려는데, 그의 손이 어깨 너머로 올라와 빗 끝을 붙잡았다. #id:d2p3_022
+	@en Just past a hundred, as I went to lift the comb away, his hand came up over his shoulder and caught the end of it.
+	@ja 百回を少し越えたころ櫛を引こうとすると、彼の手が肩越しに上がってきて、櫛の先をつかんだ。
 	엄지 아래, 내 것과 똑같은 자리의 흉터가 장갑 너머로 닿아 왔다. #id:d2p3_023
 	@en Below his thumb, a scar in exactly the same place as mine pressed against me through the glove.
 	@ja 親指の下、私とまったく同じ場所にある傷痕が、手袋越しに触れてきた。
 	char_rete (blank): 백열셋. #id:d2p3_024
 	@en A hundred and thirteen.
 	@ja 百十三。
-	그가 손을 놓았다. 빗은 그의 쪽에 남았다. #id:d2p3_025
-	@en He let go. The comb stayed on his side.
-	@ja 彼が手を離した。櫛は彼の側に残った。
+	그가 손을 놓았다. 빗은 그의 손에 남았다. #id:d2p3_025
+	@en He let go. The comb stayed in his hand.
+	@ja 彼が手を離した。櫛は彼の手に残った。
 	do ScreenFX.closeup_end("char_rete", 0.5)
 - 빗만 건네준다 #id:d2p3_c02
-@en Just pass him the comb
-@ja 櫛だけを渡す
+@en Just hand him the comb
+@ja 櫛だけ渡す
 	set {d2.comb} = 0
-	급식구에 빗을 올려 밀어 넣자, 그는 무릎을 꿇은 채 빗을 받아 들었다. 서운한 기색은 없었다. #id:d2p3_026
-	@en I set the comb in the hatch and pushed it through. Still kneeling, he took it, with no sign of disappointment.
-	@ja 給食口に櫛を載せて押し込むと、彼は膝をついたまま受け取った。がっかりした様子はなかった。
+	빗을 건네자, 그는 의자에 앉은 채 두 손으로 받아 들었다. 서운한 기색은 없었다. #id:d2p3_026
+	@en When I held out the comb he took it in both hands, still seated on the stool. There was no hint of disappointment.
+	@ja 櫛を差し出すと、彼は椅子に座ったまま両手で受け取った。寂しそうな様子はなかった。
 	char_rete (smile): 그럼, 보고 있어 주세요. #id:d2p3_027
 	@en Then watch me, won’t you?
 	@ja じゃあ、見ていてくださいね。
-	그는 머리를 빗기 시작했다. 자기 머리카락에는 눈길 한 번 주지 않고, 유리 너머의 나만 보면서. #id:d2p3_028
-	@en He began to comb his hair without a glance at it, his eyes on me beyond the glass.
-	@ja 彼は髪を梳かしはじめた。自分の髪には目もくれず、ガラスの向こうの私だけを見ながら。
+	그는 머리를 빗기 시작했다. 자기 머리카락에는 눈길 한 번 주지 않고, 테이블 건너편의 나만 보면서. #id:d2p3_028
+	@en He began to comb his hair without a single glance at it, watching only me across the table.
+	@ja 彼は髪を梳かしはじめた。自分の髪には目もくれず、テーブルの向こうの私だけを見ながら。
 	왼쪽부터 세 번 빗고 귀 뒤로 넘긴 다음 오른쪽을 두 번. 마지막으로 손가락으로 앞머리를 쓸어 넘겼다. #id:d2p3_029
 	@en Three strokes on the left, tucked behind the ear, then two on the right. Last, he swept his fringe back with his fingers.
 	@ja 左を三回梳いて耳にかけ、右を二回。最後に指で前髪をかき上げた。
@@ -158,9 +167,9 @@ char_rete (smile): …아니면. #id:d2p3_009
 	char_rete (smile): 내일은 오른쪽부터 빗어 보셔도 돼요. 그래도 저는 알 거예요. #id:d2p3_079
 	@en You can start on the right tomorrow, if you like. I’ll still know.
 	@ja 明日は右から梳かしてみてもいいですよ。それでも、僕にはわかりますけど。
-그가 급식구 안쪽 덮개를 열어 빗을 돌려보냈다. #id:d2p3_034
-@en He opened the inner cover of the hatch and sent the comb back.
-@ja 彼が給食口の内側の蓋を開けて、櫛を返してきた。
+그가 빗을 테이블 위에 내려놓고, 내 쪽으로 천천히 밀어 보냈다. #id:d2p3_034
+@en He laid the comb on the table and slid it slowly across to me.
+@ja 彼は櫛をテーブルに置き、私のほうへゆっくり滑らせた。
 빗살 사이에 머리카락 한 올이 세 바퀴, 가지런히 감겨 있었다. 하얗지도 분홍빛도 아닌 머리카락이었다. #id:d2p3_035
 @en A single hair was wound neatly three times round the teeth. It was neither white nor pink.
 @ja 櫛の歯のあいだに、髪が一本、きちんと三巻きされていた。白くも桃色でもない髪だった。
@@ -182,28 +191,28 @@ char_rete (smile): 볼펜도 아직 안 돌려드렸는데, 이것까지 갖고 
 char_rete (eerie): 하지만 {mc_ad}께서 가지라고 하시면, 그건 욕심이 아니게 되겠죠. #id:d2p3_041
 @en But if you told me to keep it, {mc_ad}, then it wouldn’t be greed any more.
 @ja でも、{mc_ad}が持っていていいとおっしゃるなら、それはもう欲じゃなくなりますね。
-유리 너머의 손가락이 빗에 감긴 한 올을 가리켰다. #id:d2p3_080
-@en Beyond the glass, his finger pointed at the single hair wound round the comb.
-@ja ガラスの向こうの指が、櫛に巻かれた一本の髪を指した。
+그의 손가락이 빗에 감긴 한 올을 가리켰다. #id:d2p3_080
+@en His finger pointed to the strand wound round the comb.
+@ja 彼の指が、櫛に巻きついた一本を指した。
 - 머리카락을 빗에서 풀어, 버린다 #id:d2p3_c03
 @en Unwind the hair from the comb and throw it away
 @ja 髪を櫛からほどいて、捨てる
-	머리카락을 풀어 폐기함에 넣자, 뚜껑 닫히는 소리가 지하 2층에 짧게 울렸다. #id:d2p3_042
-	@en I unwound the hair and dropped it into the disposal bin. The lid clicked shut, a short sound in the quiet of B2.
-	@ja 髪をほどいて廃棄箱に入れると、蓋の閉まる音が地下二階に短く響いた。
+	머리카락을 풀어 테이블 옆 폐기함에 넣자, 뚜껑 닫히는 소리가 격리실에 짧게 울렸다. #id:d2p3_042
+	@en I unwound the hair and dropped it into the disposal bin beside the table. The lid clicked shut, a short sound in the cell.
+	@ja 髪をほどいてテーブル脇の廃棄箱に入れると、蓋の閉まる音が隔離室に短く響いた。
 	char_rete (blank): …네. #id:d2p3_043
 	@en …All right.
 	@ja ……はい。
 	그는 6호의 빈 수조를 보던 얼굴로 폐기함을 오래 바라보았다. #id:d2p3_044
 	@en He gazed at the bin for a long time, with the face he had worn looking at No. 6’s empty tank.
 	@ja 彼は六号の空の水槽を見ていたときの顔で、廃棄箱を長いあいだ見つめていた。
-- 빗째로 다시 급식구에 넣는다 #id:d2p3_c04
-@en Put it back through the hatch, comb and all
-@ja 櫛ごと、もう一度給食口に入れる
+- 빗째로 그의 손에 쥐여 준다 #id:d2p3_c04
+@en Put it back in his hand, comb and all
+@ja 櫛ごと彼の手に握らせる
 	set {affection_rete} += 1
-	머리카락이 감긴 그대로 빗을 다시 급식구에 넣었다. #id:d2p3_045
-	@en I put the comb back through the hatch, the hair still wound round it.
-	@ja 髪が巻かれたまま、櫛をもう一度給食口に入れた。
+	머리카락이 감긴 그대로 빗을 그의 손에 쥐여 주었다. 손끝이 닿았다. 그는 숨을 멈췄다. #id:d2p3_045
+	@en I put the comb back in his hand with the hair still wound round it. Our fingertips touched. He stopped breathing.
+	@ja 髪が巻きついたまま、櫛を彼の手に握らせた。指先が触れた。彼は息を止めた。
 	char_rete (blush): …고마워요. 이번엔 빌린 게 아니네요. #id:d2p3_046
 	@en …Thank you. This time it isn’t borrowed.
 	@ja ……ありがとうございます。今度は、借りたものじゃないんですね。
@@ -219,17 +228,17 @@ char_rete (eerie): 하지만 {mc_ad}께서 가지라고 하시면, 그건 욕심
 	나는 관찰 기록에 ‘표본, 위생 용품에 강한 관심’이라고 적고, 그 아래 한 줄을 더 썼다가 지웠다. #id:d2p3_081
 	@en In the observation record I wrote ‘specimen shows strong interest in hygiene supplies’, added one more line beneath it, then deleted it.
 	@ja 観察記録に「標本、衛生用品に強い関心」と書き、その下にもう一行書いて、消した。
-char_warden: 위생 항목 완료. 소요 시간 십구 분. 다음 일정은 질문 세션입니다. #id:d2p3_050
-@en Hygiene item complete. Time taken: nineteen minutes. Next on the schedule: question session.
-@ja 衛生項目、完了。所要時間十九分。次の日程は質問セッションです。
-그는 일어나 유리에서 손가락 한 마디쯤 떨어진 자리로 돌아갔다. 어제와 같은 틈, 그가 스스로 그어 둔 선이었다. #id:d2p3_051
-@en He rose and went back to his place, a finger’s width from the glass. The same gap as yesterday: the line he had drawn for himself.
-@ja 彼は立ち上がり、ガラスから指一本分ほど離れた場所へ戻った。昨日と同じ隙間、彼が自分で引いた線だった。
+char_warden: 위생 항목 완료. 체류 시간 14분 51초. 다음 일정은 질문 세션입니다. #id:d2p3_050
+@en Hygiene item complete. Time in the cell: fourteen minutes, fifty-one seconds. Next on the schedule: question session.
+@ja 衛生項目、完了。滞在時間、十四分五十一秒。次の日程は質問セッションです。
+전실로 나와 돌아보니, 그는 벌써 유리에서 손가락 한 마디쯤 떨어진 자리에 서 있었다. 어제와 같은 틈, 그가 스스로 그어 둔 선이었다. #id:d2p3_051
+@en When I stepped into the anteroom and looked back, he was already standing a finger’s width from the glass. The same gap as yesterday: the line he had drawn for himself.
+@ja 前室に出て振り返ると、彼はもうガラスから指一本分ほど離れた場所に立っていた。昨日と同じ隙間、彼が自分で引いた線だった。
 빗어 넘긴 머리카락 끝의 분홍빛이 형광등 아래에서 유난히 선명했다. #id:d2p3_052
 @en Under the fluorescent lights, the pink at the ends of his combed hair stood out sharply.
 @ja 梳かしつけた髪の毛先の桃色が、蛍光灯の下でいやに鮮やかだった。
 char_rete (smile): 다음 위생 일정은 사흘 뒤예요. 그때까지 이 머리, 흐트러뜨리지 않을게요. #id:d2p3_082
-@en The next hygiene slot is in three days. Until then, I won’t let a single hair get out of place.
+@en The next hygiene slot is in three days. Until then, I won't let a single hair get out of place.
 @ja 次の衛生の日程は三日後です。それまで、この髪は乱さないでおきますね。
 char_rete (smile): 잘 때도 앉아서 잘게요. #id:d2p3_083
 @en I’ll even sleep sitting up.

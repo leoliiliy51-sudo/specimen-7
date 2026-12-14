@@ -1,3 +1,7 @@
+> 2026-12-14: every Rete session now happens INSIDE Cell 07 via the anteroom, with a
+> 15-minute permitted stay counted by WARDEN (see ../ISOLATION_ROOM.md). The glass is
+> where she sees him before entering and looks back after leaving.
+
 # DAY 2 · 이름 — beat sheet (approved by the author 2026-12-12)
 
 Date: 2XXX년 10월 4일 · 일요일 (weekend shift; the institute runs every day).
@@ -61,10 +65,10 @@ graves blank/displeased; char_warden (no portrait).
    읽었어요?" → "네." He explains WARDEN/sensors calmly; if d2.lens==0 he adds
    "테이프는 오늘 밤에도 붙여 두셔도 괜찮습니다. 소리는, 남으니까요." Choice: angry /
    ask why / silently record it. He returns nothing; he is writing with HER pen.
-3. **03_comb** (care). Grooming order from the care sheet: hair. She passes a comb
-   through the hatch; choice d2.comb: comb his hair herself through the hatch (he
-   kneels, rests his forehead on the glass, intimate, his pink-tipped hair) / hand
-   the comb only. The comb comes back with one of HER long hairs wound neatly round
+3. **03_comb** (care). Grooming order from the care sheet: hair. She takes the comb
+   into the cell (15-minute stay); choice d2.comb: sit on the stool behind him and comb
+   his hair herself (he counts strokes; at the 1:00 warning "방해하지 마, WARDEN") /
+   hand him the comb only. The comb comes back with one of HER long hairs wound neatly round
    its teeth: he found it on the tray yesterday and kept it overnight; he gives it
    back, "하룻밤 빌렸습니다." Creepy-sweet.
 4. **04_questions** (label questions2; 3 questions from a menu of up to 8, like Day 1):

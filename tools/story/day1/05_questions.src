@@ -4,33 +4,33 @@ set {q.song} = 0
 set {care_touch} = 0
 set {care_blanket} = 0
 set {told_dream} = 0
-유리벽 오른쪽 아래에 손바닥만 한 인터폰 패널이 붙어 있었다. 버튼을 누르고 있는 동안에만 내 목소리가 저쪽으로 건너간다. #id:d1p5_001
-@en A palm-sized intercom panel sat at the lower right of the glass. My voice would cross to the other side only while I held the button down.
-@ja ガラスの右下に、手のひらほどのインターホンパネルがついていた。ボタンを押している間だけ、私の声が向こうへ渡る。
+탁자 위에서 WARDEN의 녹음 표시등이 붉게 깜박였다. 이 방에서 오가는 말은 한 마디도 빠짐없이 저장된다. #id:d1p5_001
+@en On the table, WARDEN’s recording light blinked red. Every word spoken in this room would be saved.
+@ja 机の上でWARDENの録音ランプが赤く点滅していた。この部屋で交わす言葉は、ひとつ残らず保存される。
 char_warden: 질문 세션을 시작합니다. 모든 대화는 기록됩니다. #id:d1p5_002
 @en Beginning question session. All conversation will be recorded.
 @ja 質問セッションを開始します。すべての会話は記録されます。
-char_warden: 안내합니다. 표본과의 대화는 인터폰으로만 가능합니다. 표본이 유리벽에 접촉할 경우, 경고음이 울립니다. #id:d1p5_101
-@en Notice. Conversation with the specimen is possible only through the intercom. If the specimen touches the glass, an alarm will sound.
-@ja ご案内します。標本との会話はインターホンでのみ可能です。標本がガラスの壁に接触した場合、警告音が鳴ります。
-경고음이라는 말에서 뒤늦게 걸리는 게 있었다. 아침에 그가 유리에 손바닥을 댔을 때, 아무 소리도 나지 않았었다. #id:d1p5_102
-@en The word ‘alarm’ snagged on something, belatedly. This morning, when he had laid his palm on the glass, there had been no sound at all.
-@ja 警告音という言葉に、遅れて引っかかるものがあった。今朝、彼がガラスに手のひらを当てたとき、音は何ひとつ鳴らなかった。
-그 뒤로 그는 유리 바로 앞에 서 있을 때도 손가락 한 마디만큼의 틈을 꼭 남겨 두었다. 누가 정한 규칙이라기보다 스스로 그어 둔 선 같았다. #id:d1p5_103
-@en Since then, even standing right at the glass, he had always left a finger’s width of space. It looked less like a rule someone had set than a line he’d drawn for himself.
-@ja それからの彼は、ガラスのすぐ前に立つときも、指一本分の隙間を必ず残していた。誰かが決めた規則というより、自分で引いた線のようだった。
-버튼을 누르자 패널에 초록 불이 들어왔다. 내 숨소리가 저쪽에 닿았다는 건, 불빛보다 그의 얼굴을 보고 먼저 알았다. #id:d1p5_104
-@en When I pressed the button, a green light came on. I knew my breathing had reached him from his face, before I even saw the light.
-@ja ボタンを押すと、パネルに緑の灯りがともった。私の息づかいが向こうに届いたことは、灯りより先に彼の顔でわかった。
+char_warden: 안내합니다. 표본이 연구원님께 먼저 접촉할 경우, 경고음이 울립니다. #id:d1p5_101
+@en Notice. If the specimen touches you first, an alarm will sound.
+@ja ご案内します。標本が研究員さまに先に接触した場合、警告音が鳴ります。
+경고음이라는 말에서 뒤늦게 걸리는 게 있었다. 아침에 그가 손바닥을 펴 보였을 때, 그 손은 내 얼굴 한 뼘 앞에서 멈췄었다. #id:d1p5_102
+@en The word alarm snagged on something. This morning, when he showed me his palm, his hand had stopped a hand’s width from my face.
+@ja 警告音という言葉に、遅れて引っかかるものがあった。今朝彼が手のひらを開いてみせたとき、その手は私の顔のひと手幅手前で止まっていた。
+그 뒤로도 그는 내 곁에 설 때마다 손가락 한 마디만큼의 틈을 꼭 남겨 두었다. 누가 정한 규칙이라기보다 스스로 그어 둔 선 같았다. #id:d1p5_103
+@en Since then, whenever he stood near me, he always left a gap of one finger joint. It seemed less a rule someone had set than a line he had drawn for himself.
+@ja それからも彼は私のそばに立つたび、指一節ぶんの隙間を必ず残していた。誰かが決めた規則というより、自分で引いた線のようだった。
+내가 의자에 앉자 그도 맞은편에 앉았다. 내 숨소리가 저쪽에 닿는 거리라는 건, 그의 얼굴을 보고 먼저 알았다. #id:d1p5_104
+@en When I sat, he sat across from me. That my breathing reached him, I knew from his face before anything else.
+@ja 私が椅子に座ると、彼も向かいに座った。私の息づかいが向こうに届く距離だということは、彼の顔を見て先に知った。
 그는 좋아하는 곡의 첫 음이라도 들은 듯 눈을 가늘게 감았다. #id:d1p5_105
 @en He half closed his eyes, the way someone does at the first note of a song they love.
 @ja 彼は、好きな曲の最初の一音でも聴いたように、目を細めた。
 질문은 세 개. 소장이 정한 숫자였는데, 그의 입을 거치고 나니 우리 둘만의 약속처럼 들렸다. #id:d1p5_003
 @en Three questions. The director’s number, yet once it had passed his lips it sounded like a promise between the two of us.
 @ja 質問は三つ。所長が決めた数なのに、彼の口を通ると、私たち二人だけの約束のように聞こえた。
-버튼 위에 엄지를 올린 채, 첫 질문을 골랐다. #id:d1p5_004
-@en With my thumb on the button, I chose my first question.
-@ja ボタンに親指を乗せたまま、最初の質問を選んだ。
+태블릿 위에 엄지를 올린 채, 첫 질문을 골랐다. #id:d1p5_004
+@en Thumb resting on the tablet, I chose my first question.
+@ja タブレットに親指を置いたまま、最初の質問を選んだ。
 label questions
 if {asked} >= 3:
 	jump after_questions
@@ -140,12 +140,12 @@ if {asked} >= 3:
 	char_rete (smile): 저는 {mc_ad}(을)를 연구하진 않아요. 그냥 기억할 뿐이에요. …전부요. #id:d1p5_021
 	@en I don’t study you, {mc_ad}. I just remember. …All of it.
 	@ja 僕は{mc_ad}を研究したりしません。ただ覚えているだけです。……全部。
-	전부. 그 말이 유리에 부딪혀 오래도록 울렸다. #id:d1p5_022
-	@en All of it. The words struck the glass and went on ringing.
-	@ja 全部。その言葉がガラスにぶつかって、いつまでも響いていた。
-	버튼에서 손을 떼었다. 소리는 끊었지만, 유리 너머의 시선은 그대로 나를 따라왔다. #id:d1p5_111
-	@en I took my hand off the button. The sound was cut, but his gaze followed me through the glass all the same.
-	@ja ボタンから手を離した。音は切れても、ガラス越しの視線はそのまま私を追ってきた。
+	전부. 그 말이 하얀 벽에 부딪혀 오래도록 울렸다. #id:d1p5_022
+	@en Everything. The word struck the white walls and rang for a long time.
+	@ja すべて。その言葉が白い壁にぶつかって、いつまでも響いた。
+	나는 태블릿으로 눈을 내렸다. 그래도 그의 시선은 그대로 나를 따라왔다. #id:d1p5_111
+	@en I lowered my eyes to the tablet. His gaze followed me all the same.
+	@ja 私はタブレットに目を落とした。それでも彼の視線は、そのまま私を追ってきた。
 	jump questions
 - “잠은 자요?” | [if {q.sleep} == 0] [else="hide"] #id:d1p5_c02
 @en “Do you sleep?”
@@ -224,9 +224,9 @@ if {asked} >= 3:
 	char_rete (eerie): 지금 앉아 계신 그 의자는 {mc_ad}의 자리라고. 당신이 앉을 자리가 아니라고 말입니다. #id:d1p5_153
 	@en That the chair he was sitting in belonged to you, {mc_ad}. That it was not his to sit in.
 	@ja 今お座りのその椅子は、{mc_ad}の席だと。あなたが座っていい場所ではない、と申し上げました。
-	내가 앉아 있는 의자를 내려다보았다. 팔걸이 끝에 손톱으로 긁어 낸 듯한 가는 홈이 몇 줄 패어 있었다. #id:d1p5_154
-	@en I looked down at the chair I was sitting in. A few thin grooves were scored into the end of the armrest, as though someone had clawed at it.
-	@ja 自分の座っている椅子を見下ろした。肘掛けの先に、爪で掻いたような細い溝が何本も刻まれていた。
+	내가 앉아 있는 의자를 내려다보았다. 강철 의자 모서리에 손톱으로 긁어 낸 듯한 가는 홈이 몇 줄 패어 있었다. #id:d1p5_154
+	@en I looked down at the chair I was sitting on. A few thin grooves were scored into the edge of the steel seat, as if by fingernails.
+	@ja 私が座っている椅子を見下ろした。スチールの椅子の縁に、爪で引っかいたような細い溝が何本か刻まれていた。
 	char_rete (smile): 그 뒤로는 다시 오지 않으셨어요. 그게 다예요. #id:d1p5_155
 	@en He never came back after that. That’s all.
 	@ja それきり、二度といらっしゃいませんでした。それだけです。
@@ -257,17 +257,20 @@ if {asked} >= 3:
 	char_warden: 정오입니다. 오전 질문 세션을 종료합니다. #id:d1p5_031
 	@en It is noon. Ending the morning question session.
 	@ja 正午です。午前の質問セッションを終了します。
-	버튼을 다시 눌러 보았지만, 패널의 불은 이미 꺼져 있었다. #id:d1p5_032
-	@en I pressed the button again, but the panel’s light had already gone out.
-	@ja もう一度ボタンを押してみたが、パネルの灯りはもう消えていた。
-	유리 너머에서 그의 입술이 소리 없이 움직였다. 두 음절. 내일. #id:d1p5_033
-	@en Behind the glass his lips moved without a sound. Two syllables. Tomorrow.
-	@ja ガラスの向こうで、彼の唇が声もなく動いた。三つの音。あした。
+	더 물으려 했지만, 안쪽 문은 이미 열려 있었다. WARDEN이 세션을 닫은 것이다. #id:d1p5_032
+	@en I tried to ask more, but the inner door was already open. WARDEN had closed the session.
+	@ja さらに尋ねようとしたが、内側の扉はもう開いていた。WARDENがセッションを閉じたのだ。
+	문턱을 넘기 직전, 그의 입술이 소리 없이 움직였다. 두 음절. 내일. #id:d1p5_033
+	@en Just before I crossed the threshold, his lips moved without sound. Two syllables. Tomorrow.
+	@ja 敷居をまたぐ直前、彼の唇が声もなく動いた。二音節。あした。
 	jump questions
 label after_questions
 char_warden: 질문 세션 종료. 다음 일정은 오후 두 시, 생체 측정입니다. #id:d1p5_034
 @en Question session closed. Next on the schedule: biometric check at two p.m.
 @ja 質問セッション終了。次の予定は午後二時、生体測定です。
+전실 문이 닫히고 돌아보았다. 유리 너머의 그는, 내가 앉았던 의자 등받이에 손을 얹은 채 서 있었다. #id:d1p5_501
+@en When the anteroom door closed, I looked back. Beyond the glass he stood with his hand resting on the back of the chair I had sat in.
+@ja 前室の扉が閉まってから振り返った。ガラスの向こうの彼は、私の座っていた椅子の背に手を置いて立っていた。
 leave char_rete [animation="fade out" length="0.5"]
 do Sound.bgm("lab")
 점심은 매점 샌드위치로 때웠다. 엘리베이터를 기다리는 동안, 그의 대답들을 머릿속에서 몇 번이고 되감았다. #id:d1p5_035
@@ -298,6 +301,13 @@ join char_rete (smile) center [animation="fade in" length="0.6"]
 그는 아침과 똑같은 자리에 똑같은 자세로 앉아 있다가, 내가 유리 앞에 서자 그제야 고개를 들었다. #id:d1p5_038
 @en He was sitting in exactly the same spot and pose as that morning, and only raised his head when I stood at the glass.
 @ja 彼は朝とまったく同じ場所に同じ姿勢で座っていて、私がガラスの前に立つと、ようやく顔を上げた。
+char_warden: 오후 생체 측정입니다. 체류 허가, 15분. #id:d1p5_502
+@en Afternoon vitals check. Permitted stay: fifteen minutes.
+@ja 午後の生体測定です。滞在許可、十五分。
+do Sound.sfx("gate")
+보급품을 안고 안쪽 문을 지나자, 그가 그제야 일어섰다. #id:d1p5_503
+@en When I came through the inner door with the supplies in my arms, he finally stood.
+@ja 補給品を抱えて内側の扉をくぐると、彼はようやく立ち上がった。
 char_rete (smile): 다시 와 주셨네요. 한 시간 오십이 분 만이에요. #id:d1p5_131
 @en You came back. An hour and fifty-two minutes.
 @ja また来てくださったんですね。一時間五十二分ぶりです。
@@ -319,35 +329,35 @@ char_rete (smile): 이제는 안 봐요. #id:d1p5_144
 그는 왜인지는 말하지 않았다. 웃는 얼굴 그대로였다. #id:d1p5_145
 @en He didn’t say why. His face stayed smiling all the while.
 @ja なぜなのかは言わなかった。微笑んだ顔は、そのままだった。
-char_warden: 오후 생체 측정. 프로토콜에 따라 담당 연구원의 수기 맥박 확인이 필요합니다. 급식구를 이용해 주십시오. #id:d1p5_039
-@en Afternoon biometric check. Protocol requires a manual pulse reading by the assigned researcher. Please use the feeding hatch.
-@ja 午後の生体測定。プロトコルに従い、担当研究員による手動での脈拍確認が必要です。給食口をご利用ください。
+char_warden: 프로토콜에 따라 담당 연구원의 수기 맥박 확인이 필요합니다. #id:d1p5_039
+@en Protocol requires the assigned researcher to take a manual pulse.
+@ja プロトコルに従い、担当研究員による手での脈拍確認が必要です。
 센서가 있는데도 굳이 사람 손으로 재라는 건, 누군가 기계를 믿지 못했다는 뜻이다. 아니면 표본을. #id:d1p5_040
 @en Being told to take it by hand when there were sensors meant someone hadn’t trusted the machines. Or the specimen.
 @ja センサーがあるのにわざわざ人の手で測れというのは、誰かが機械を信用しなかったということだ。あるいは、標本を。
-보급 카트 위에는 개어 둔 회색 담요와 장갑 한 켤레가 놓여 있었다. 오후 보급품이었다. #id:d1p5_041
-@en On the supply cart lay a folded grey blanket and a pair of gloves. The afternoon supplies.
-@ja 補給カートの上には、畳まれた灰色の毛布と手袋がひと組置かれていた。午後の補給品だった。
-태블릿을 급식구 옆 선반에 내려놓았다. 두 손이 다 필요할 것 같았다. #id:d1p5_042
-@en I set my tablet down on the ledge beside the hatch. I had a feeling I'd need both hands.
-@ja タブレットを給食口の横の棚に置いた。両手が必要になりそうな気がした。
-급식구는 생각보다 작았다. 식판 하나가 겨우 지나갈 높이에, 안팎으로 덮개가 하나씩 달려 있어서 둘이 동시에 열리는 일은 없었다. #id:d1p5_118
-@en The hatch was smaller than I’d expected, just tall enough for a tray, with a cover on each side so that both could never be open at once.
-@ja 給食口は思ったより小さかった。トレーがやっと通る高さで、内と外にひとつずつ蓋があり、二つが同時に開くことはなかった。
-char_warden: 바깥 덮개를 여시면, 안쪽 덮개는 자동으로 잠깁니다. 측정이 끝나면 표본이 손을 거두는 것을 확인해 주십시오. #id:d1p5_119
-@en When you open the outer cover, the inner one locks automatically. When the check is done, please confirm that the specimen withdraws his hand.
-@ja 外側の蓋を開けると、内側の蓋は自動でロックされます。測定が終わったら、標本が手を引いたことを確認してください。
-그는 벌써 급식구 앞에 무릎을 꿇고 있었다. 내가 무엇을 할지 나보다 먼저 아는 얼굴로. #id:d1p5_120
-@en He was already kneeling at the hatch, with the look of someone who knew what I would do before I did.
-@ja 彼はもう給食口の前に膝をついていた。私が何をするのか、私より先に知っている顔で。
-- 장갑을 벗고, 급식구 너머로 손을 넣어 맥박을 잰다 #id:d1p5_c03
-@en Take off the gloves, reach through the hatch and take his pulse
-@ja 手袋を外し、給食口の向こうへ手を入れて脈を測る
+안고 들어온 보급품은 개어 둔 회색 담요와 장갑 한 켤레였다. #id:d1p5_041
+@en The supplies I had carried in were a folded grey blanket and a pair of gloves.
+@ja 抱えて入ってきた補給品は、畳んだ灰色の毛布と手袋がひと組だった。
+태블릿을 탁자 구석에 내려놓았다. 두 손이 다 필요할 것 같았다. #id:d1p5_042
+@en I set the tablet at the corner of the table. I would need both hands.
+@ja タブレットを机の隅に置いた。両手が要りそうだった。
+탁자 하나를 사이에 둔 거리였다. 유리도 덮개도 없이, 팔만 뻗으면 닿았다. #id:d1p5_118
+@en Only a table between us. No glass, no hatch. If I reached out, I would touch him.
+@ja 机ひとつを挟んだ距離だった。ガラスも蓋もなく、腕を伸ばせば届いた。
+char_warden: 측정 중 표본이 연구원님의 손을 붙잡을 경우, 즉시 경고음이 울립니다. 측정이 끝나면 표본이 손을 거두는 것을 확인해 주십시오. #id:d1p5_119
+@en If the specimen grips your hand during the measurement, the alarm will sound at once. When you finish, please confirm that the specimen withdraws his hand.
+@ja 測定中に標本が研究員さまの手を掴んだ場合、ただちに警告音が鳴ります。測定が終わったら、標本が手を引くことを確認してください。
+그는 벌써 탁자 위에 왼팔을 올려놓고 있었다. 내가 무엇을 할지 나보다 먼저 아는 얼굴로. #id:d1p5_120
+@en He had already laid his left arm on the table, with the face of someone who knew what I would do before I did.
+@ja 彼はもう机の上に左腕を置いていた。私が何をするのか、私より先に知っている顔で。
+- 장갑을 벗고, 맨손으로 맥박을 잰다 #id:d1p5_c03
+@en Take off the gloves and take his pulse bare-handed
+@ja 手袋を外し、素手で脈を測る
 	set {care_touch} = 1
 	set {affection_rete} += 2
-	바깥 덮개를 밀어 올리자, 그는 말없이 긴 소매를 걷고 왼쪽 손목을 좁은 틈에 올려놓았다. 손바닥을 위로 하고. #id:d1p5_043
-	@en When I pushed up the outer cover, he silently rolled back his long sleeve and laid his left wrist in the narrow gap, palm up.
-	@ja 外側の蓋を押し上げると、彼は黙って長い袖をまくり、左の手首を狭い隙間に置いた。手のひらを上にして。
+	그는 말없이 긴 소매를 걷고, 왼쪽 손목을 탁자 위로 내밀었다. 손바닥을 위로 하고. #id:d1p5_043
+	@en Without a word he pushed back his long sleeve and offered his left wrist across the table, palm up.
+	@ja 彼は黙って長い袖をまくり、左の手首を机の上に差し出した。手のひらを上にして。
 	do ScreenFX.closeup("char_rete", 1.3, 0.6)
 	손목 안쪽에 손가락 끝을 댔다. 방금 물에서 건져 낸 것 같은 차가움이 맨 손끝으로 스며들었다. #id:d1p5_044
 	@en I set my fingertips on the inside of his wrist. A chill like something just lifted out of water seeped into my bare fingers.
@@ -386,15 +396,15 @@ char_warden: 바깥 덮개를 여시면, 안쪽 덮개는 자동으로 잠깁니
 	손을 거둔 뒤에도 그는 내가 닿았던 손목을 다른 손으로 감싸 쥐고 있었다. 남은 온기가 새어 나갈까 봐 막고 있는 듯했다. #id:d1p5_122
 	@en Even after he had withdrawn it, he kept his other hand wrapped around the wrist I had touched, as if to keep what warmth was left from escaping.
 	@ja 手を引いた後も、彼は私が触れた手首をもう片方の手で包んでいた。残った温もりが逃げないよう、塞いでいるようだった。
-- 장갑을 낀 채, 급식구로 담요를 넣어 준다 #id:d1p5_c04
-@en Keep the gloves on and pass the blanket through the hatch
-@ja 手袋をしたまま、給食口から毛布を渡す
+- 장갑을 낀 채, 담요를 건넨다 #id:d1p5_c04
+@en Keep the gloves on and give him the blanket
+@ja 手袋をしたまま、毛布を渡す
 	set {care_blanket} = 1
 	set {affection_rete} += 1
 	set {research} += 1
-	맥박은 센서로도 잴 수 있다. 손을 넣는 대신 회색 담요를 급식구로 밀어 넣었다. 16도라고 했으니까. #id:d1p5_055
-	@en The sensors could read his pulse. Instead of putting my hand in, I pushed the grey blanket through the hatch. Sixteen degrees, it had said.
-	@ja 脈はセンサーでも測れる。手を入れる代わりに、灰色の毛布を給食口へ押し込んだ。十六度、と言っていたから。
+	맥박은 센서로도 잴 수 있다. 손을 내미는 대신 회색 담요를 그의 무릎에 올려 주었다. 16도라고 했으니까. #id:d1p5_055
+	@en The sensors could take a pulse. Instead of reaching for him, I laid the grey blanket on his knees. Sixteen degrees, it had said.
+	@ja 脈はセンサーでも測れる。手を伸ばす代わりに、灰色の毛布を彼の膝に掛けた。十六度だと言っていたから。
 	char_warden: 수기 측정 생략을 기록합니다. 센서 측정값, 분당 41회. #id:d1p5_056
 	@en Logging omission of the manual check. Sensor reading: 41 per minute.
 	@ja 手動測定の省略を記録します。センサー測定値、毎分四十一回。
@@ -428,9 +438,9 @@ char_rete (blank): {mc_ad}. 저도 하나만 여쭤봐도 될까요? #id:d1p5_06
 char_rete (smile): 걱정 마세요. 이름은 안 물을게요. 그건 {mc_ad}께서 직접 말해 주실 때까지 기다릴 거예요. #id:d1p5_066
 @en Don’t worry. I won’t ask your name. That I’ll wait for, until you tell me yourself.
 @ja 心配しないでください。お名前は聞きません。それは{mc_ad}がご自分で教えてくださるまで、待ちますから。
-유리 너머에서 내 생각을 읽은 것 같은 말이었다. #id:d1p5_067
-@en It was as if he had read my mind through the glass.
-@ja ガラス越しに、私の考えを読んだような言葉だった。
+바로 앞에서 내 생각을 읽은 것 같은 말이었다. #id:d1p5_067
+@en It was as if he had read my thoughts from right in front of me.
+@ja 目の前で私の考えを読んだような言葉だった。
 char_rete (blank): 오늘 아침에, 무슨 꿈 꾸셨어요? #id:d1p5_068
 @en What did you dream about this morning?
 @ja 今朝、どんな夢をご覧になったんですか？
@@ -487,9 +497,12 @@ char_rete (sad): 꿈에서 누군가의 손을 놓친 사람이 그렇게 해요
 무엇이 달라졌는지는 한참 뒤에야 알았다. 이제 그는 웃지 않아도 편안해 보였다. #id:d1p5_126
 @en It was a while before I saw what had changed. Now he looked at ease even without smiling.
 @ja 何が違うのかは、しばらくしてやっと分かった。彼はもう、笑っていなくても穏やかに見えた。
-char_warden: 오후 생체 측정을 종료합니다. 기록을 저장했습니다. #id:d1p5_081
-@en Afternoon biometric check complete. Record saved.
-@ja 午後の生体測定を終了します。記録を保存しました。
+char_warden: 오후 생체 측정을 종료합니다. 남은 체류 시간, 1분. #id:d1p5_081
+@en Ending the afternoon vitals check. Stay time remaining: one minute.
+@ja 午後の生体測定を終了します。残り滞在時間、一分。
+char_rete (smile): 오십칠 초. …그동안만, 조금 더 계셔 주세요. #id:d1p5_505
+@en Fifty-seven seconds. …Stay a little longer, just for that long.
+@ja 五十七秒。……そのあいだだけ、もう少しいてください。
 char_rete (smile): 내일도 와 주실 거죠, {mc_ad}? #id:d1o033
 @en You’ll come again tomorrow, won’t you, {mc_ad}?
 @ja 明日も来てくださいますよね、{mc_ad}。
@@ -517,6 +530,9 @@ char_rete (eerie): 안 돌아오시면… 제가 찾으러 갈게요. 어디에 
 석 달 동안 저 방에서 한 걸음도 나온 적 없는 남자의 말이었다. 그리고 그는 거짓말을 하지 못한다. #id:d1p5_164
 @en These were the words of a man who hadn’t set foot outside that room in three months. And he could not lie.
 @ja 三か月のあいだ、あの部屋から一歩も出たことのない男の言葉だった。そして彼は、嘘をつけない。
+char_warden: 체류 시간이 종료되었습니다. #id:d1p5_504
+@en Stay time has ended.
+@ja 滞在時間が終了しました。
 엘리베이터 문이 닫힐 때까지 그는 유리 앞에 서서 나를 보았다. 손을 흔들지도, 웃지도 않고 그저 보고만 있었다. #id:d1p5_082
 @en Until the lift doors closed he stood at the glass and watched me. No wave, no smile. He only watched.
 @ja エレベーターの扉が閉まるまで、彼はガラスの前に立って私を見ていた。手を振るでも、笑うでもなく、ただ見ていた。

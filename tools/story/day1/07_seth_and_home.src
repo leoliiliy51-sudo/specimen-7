@@ -10,9 +10,9 @@ do Sound.sfx("gate")
 나도 줄에 섰지만 머릿속은 아직 지하 2층에 남아 있었다. #id:d1p7_003
 @en I joined the queue, but my head was still down on B2.
 @ja 私も列に並んだけれど、頭の中はまだ地下二階に残っていた。
-깜박이지 않던 눈이며 내가 말할 때만 빨라지던 심박, 유리에 닿을 듯 다가오던 얼굴이 자꾸만 떠올랐다. #id:d1p7_004
-@en Eyes that never blinked, a heartbeat that sped up only when I spoke, a face that came so close it almost touched the glass: they kept coming back to me.
-@ja 瞬きをしない目や、私が話すときだけ速くなる心拍、ガラスに触れそうなほど近づいてきた顔が、何度も浮かんだ。
+깜박이지 않던 눈이며 내가 말할 때만 빨라지던 심박, 한 뼘 앞에서 멈추던 손이 자꾸만 떠올랐다. #id:d1p7_004
+@en The eyes that never blinked, the heartbeat that quickened only when I spoke, the hand that stopped a hand’s width away kept coming back to me.
+@ja まばたきしない目、私が話すときだけ速くなる鼓動、ひと手幅手前で止まる手が、何度も浮かんだ。
 현관을 나서려는데, 누군가 앞을 가로막았다. #id:d1o038
 @en As I made for the doors, someone stepped into my way.
 @ja 玄関を出ようとしたところで、誰かが前に立ちふさがった。
@@ -299,12 +299,12 @@ do Sound.bgm("room")
 여섯 음이 오르다가 마지막 하나가 반음 내려앉는 선율이 머릿속에서 떠나지 않았다. 그 끝에서 또 비 냄새가 났다. #id:d1p7_068
 @en The melody of six rising notes and one that sinks a half step wouldn't leave my head. At the end of it, I smelled rain again.
 @ja 六つの音が上がって、最後のひとつが半音沈む旋律が、頭から離れなかった。その終わりで、また雨の匂いがした。
-세스가 말한 사흘. 그리고 유리 너머에서 본 손, 나와 같은 자리에 흉터가 있던 그 손. #id:d1p7_212
-@en The three days Seth spoke of. And the hand beyond the glass, scarred in the very same place as mine.
-@ja セスの言った三日間。それから、ガラスの向こうで見た手。私と同じ場所に傷痕のある、あの手。
-유리 너머의 하얀 머리칼과 시계 소리. 오늘 만난 두 사람이 번갈아 떠오르다가 하나로 겹쳐졌다. #id:d1p7_074
-@en White hair behind glass, the ticking of clocks. The two men I'd met today kept surfacing in turn until they blurred into one.
-@ja ガラスの向こうの白い髪と、時計の音。今日会ったふたりが代わる代わる浮かんでは、ひとつに重なった。
+세스가 말한 사흘. 그리고 내 앞에서 펴 보이던 손, 나와 같은 자리에 흉터가 있던 그 손. #id:d1p7_212
+@en The three days Seth mentioned. And the hand he had opened in front of me, with a scar in the same place as mine.
+@ja セスの言った三日間。そして目の前で開いてみせた手、私と同じ場所に傷痕のあるあの手。
+탁자 너머의 하얀 머리칼과 시계 소리. 오늘 만난 두 사람이 번갈아 떠오르다가 하나로 겹쳐졌다. #id:d1p7_074
+@en White hair across a steel table, and the ticking of watches. The two men I had met today kept surfacing in turn, until they overlapped into one.
+@ja 机の向こうの白い髪と、時計の音。今日出会ったふたりが代わるがわる浮かんでは、ひとつに重なった。
 기억을 찾으려고 시작한 일이었다. 그런데 첫날부터 그 기억을 쥔 사람이 둘이나 나타났다. 하나는 거짓말을 못 하고, 하나는 거짓말을 밥 먹듯 했다. #id:d1p7_213
 @en I'd taken this job to find my memory, and on the very first day two people turned up holding it. One can't lie. The other lies as easily as breathing.
 @ja 記憶を探すために始めた仕事だった。なのに初日から、その記憶を握る者がふたりも現れた。ひとりは嘘がつけず、もうひとりは息をするように嘘をつく。

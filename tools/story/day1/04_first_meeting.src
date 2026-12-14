@@ -3,9 +3,9 @@ do Sound.bgm("flutter")
 문이 소리 없이 미끄러져 열렸다. 관찰실은 복도보다 더 하얗고 조용했다. #id:d1p4_001
 @en The door slid open without a sound. The observation room was whiter than the corridor, and quieter.
 @ja 扉が音もなく滑り開いた。観察室は、廊下よりもさらに白く、静かだった。
-내 쪽에는 의자 하나와 관찰 콘솔이 있었고, 천장까지 닿는 유리벽이 방을 정확히 반으로 가르고 있었다. #id:d1p4_002
-@en On my side were a single chair and an observation console, and a glass wall reaching to the ceiling cut the room exactly in half.
-@ja こちら側には椅子がひとつと観察コンソール。天井まで届くガラスの壁が、部屋をちょうど半分に分けていた。
+내 쪽에는 의자 하나와 관찰 콘솔이 있었고, 천장까지 닿는 유리벽이 방을 정확히 반으로 가르고 있었다. 유리벽 오른쪽 끝에는 격리실로 이어지는 좁은 전실 문이 나 있었다. #id:d1p4_002
+@en On my side there was a chair and an observation console, and a glass wall reaching the ceiling split the room exactly in half. At its right end, a narrow anteroom door led into the cell.
+@ja こちら側には椅子がひとつと観察コンソールがあり、天井まで届くガラスの壁が部屋をちょうど半分に仕切っていた。ガラスの右端には、隔離室へ続く狭い前室の扉があった。
 그 유리벽 너머, 방 한가운데에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓은 채로. #id:d1o015
 @en Beyond the glass, in the middle of the room, sat a man with his hands folded neatly on his knees.
 @ja そのガラスの向こう、部屋の真ん中に、男が座っていた。両手を膝の上にきちんと揃えたまま。
@@ -30,13 +30,20 @@ WARDEN의 말대로 그는 문을 향해 앉아 있었다. 문이 열리기 훨�
 앉아 있을 때는 몰랐는데 키가 컸다. 소매 끝으로 드러난 손가락이 유난히 길고 하얬다. #id:d1p4_152
 @en I hadn’t noticed while he was sitting, but he was tall. The fingers showing at the ends of his sleeves were strikingly long and white.
 @ja 座っているときは気づかなかったが、背が高かった。袖の先から覗く指が、やけに長く、白い。
-그는 유리벽 앞까지 걸어와, 내가 선 자리의 정확히 맞은편에 멈춰 섰다. 바닥에 표시라도 해 둔 것 같았다. #id:d1p4_007
-@en He walked up to the glass and stopped exactly opposite where I stood, as if he’d marked the spot on the floor.
-@ja 彼はガラスの前まで歩いてきて、私の立つ場所のちょうど真向かいで足を止めた。床に印でもつけてあるみたいだった。
+그는 유리벽을 따라 걸어, 전실로 이어지는 안쪽 문 앞에 멈춰 섰다. 내가 들어올 자리를 바닥에 표시라도 해 둔 것 같았다. #id:d1p4_007
+@en He walked along the glass and stopped in front of the inner door of the anteroom, as if he’d marked on the floor the spot where I would come in.
+@ja 彼はガラスに沿って歩き、前室へ続く内側の扉の前で足を止めた。私が入ってくる場所に、床で印でもつけてあるみたいだった。
+char_warden: 첫 관찰 세션입니다. 격리실 체류 허가, 15분. 카운트를 시작합니다. #id:d1p4_501
+@en First observation session. Permitted stay in the cell: fifteen minutes. Starting the count.
+@ja 最初の観察セッションです。隔離室への滞在許可、十五分。カウントを開始します。
+do Sound.sfx("gate")
+전실의 바깥 문이 등 뒤에서 닫히고, 안쪽 문이 열렸다. 공기가 한 겹 더 차가워졌다. 그는 문 바로 앞에서, 꼭 한 걸음 물러나 서 있었다. #id:d1p4_502
+@en The outer door of the anteroom closed behind me and the inner one opened. The air turned a layer colder. He was standing just inside, exactly one step back from the door.
+@ja 前室の外側の扉が背後で閉まり、内側の扉が開いた。空気がもう一枚冷たくなった。彼は扉のすぐ前で、ちょうど一歩下がって立っていた。
 join char_rete (smile) center [animation="fade in" length="0.9"]
-자홍색 눈이었다. 흰자위가 있어야 할 자리는 먹물을 부은 듯 검었고, 그 한가운데서 자홍빛 눈동자만이 차갑고 하얀 조명 아래 따뜻하게 빛나고 있었다. #id:d1p4_008
-@en His eyes were magenta. Where the whites should have been was black, as if ink had been poured in, and at the centre of it the magenta irises alone glowed warm under the cold white lights.
-@ja 赤紫の瞳だった。白目があるはずの場所は墨を流し込んだように黒く、その真ん中で赤紫の虹彩だけが、冷たく白い照明の下で温かく光っていた。
+가까이서 본 그의 눈은 자홍색이었다. 흰자위가 있어야 할 자리는 먹물을 부은 듯 검었고, 그 한가운데서 자홍빛 눈동자만이 차갑고 하얀 조명 아래 따뜻하게 빛나고 있었다. #id:d1p4_008
+@en Up close, his eyes were magenta. Where the whites should have been was black, as if ink had been poured in, and in the middle of it only the magenta irises glowed warm under the cold white light.
+@ja 近くで見た彼の目は赤紫だった。白目があるはずの場所は墨を流したように黒く、その真ん中で赤紫の瞳だけが、冷たく白い照明の下で温かく光っていた。
 그리고 그가 웃었다. 입꼬리가 사람의 웃음보다 한참 더 길게 끌려 올라갔다. #id:d1p4_153
 @en And then he smiled. The corners of his mouth drew up far further than any human smile should go.
 @ja そして、彼が笑った。口の端が、人の笑みよりもずっと長く吊り上がっていった。
@@ -46,12 +53,12 @@ char_rete: 좋은 아침이에요, {mc_ad}. …기다리고 있었어요. #id:d1
 그의 시선이 내 얼굴에 머물렀다가 한 번 흔들렸다. 처음 보는 사람을 보는 눈이 아니라는 생각이 스쳤지만, 금세 흩어졌다. #id:d1o017
 @en His gaze settled on my face and wavered, just once. That isn’t how you look at a stranger, I thought, and then the thought was gone.
 @ja 彼の視線が私の顔に留まり、一度だけ揺れた。初対面の人を見る目じゃない。そんな考えがよぎって、すぐに散った。
-목소리는 유리벽 위쪽 스피커에서 나왔다. 기계를 한 번 거쳤는데도 귓가에서 속삭이는 것처럼 가까웠다. #id:d1p4_009
-@en His voice came from a speaker above the glass. Even through a machine, it sounded as close as a whisper at my ear.
-@ja 声はガラスの上のスピーカーから聞こえた。機械を一度通しているのに、耳元で囁かれたように近かった。
-나는 콘솔의 통화 버튼을 눌렀다. #id:d1p4_010
-@en I pressed the console’s intercom button.
-@ja 私はコンソールの通話ボタンを押した。
+목소리는 낮았다. 두 걸음 떨어져 있었는데도 귓가에서 속삭이는 것처럼 가까웠다. #id:d1p4_009
+@en His voice was low. He stood two steps away, yet it sounded as close as a whisper at my ear.
+@ja 声は低かった。二歩離れているのに、耳元で囁かれたように近かった。
+나는 태블릿을 가슴 앞으로 끌어안았다. #id:d1p4_010
+@en I held my tablet against my chest.
+@ja 私はタブレットを胸の前に抱えた。
 “오늘부터 당신의 관찰을 맡게 된 연구원입니다.” #id:d1p4_011
 @en “From today, I’m the researcher in charge of observing you.”
 @ja 「今日からあなたの観察を担当する研究員です」
@@ -70,9 +77,9 @@ char_rete (smile): 그리고 발소리가 전임자분이랑 달랐어요. 더 �
 문 앞에서 멈춘 건 그 노래가 들렸기 때문이었다. 나는 그 말을 삼켰다. #id:d1p4_016
 @en I had stopped at the door because I’d heard that song. I kept that to myself.
 @ja 扉の前で立ち止まったのは、あの歌が聞こえたからだった。私はその言葉を飲み込んだ。
-콘솔에 그의 기록을 띄웠다. 입소일은 석 달 전. 나이 미상, 출신 미상. #id:d1p4_115
-@en I brought up his file on the console. Admitted three months ago. Age unknown. Origin unknown.
-@ja コンソールに彼の記録を出した。入所日は三か月前。年齢不明、出身不明。
+태블릿에 그의 기록을 띄웠다. 입소일은 석 달 전. 나이 미상, 출신 미상. #id:d1p4_115
+@en I brought up his file on the tablet. Admitted three months ago. Age unknown, origin unknown.
+@ja タブレットに彼の記録を表示した。入所日は三か月前。年齢不詳、出身不詳。
 [i]이름: 없음. (본인이 밝히기를 거부함.)[/i] #id:d1p4_116
 @en [i]Name: none. (Subject declined to give one.)[/i]
 @ja [i]氏名：なし。（本人が明かすことを拒否。）[/i]
@@ -88,39 +95,39 @@ char_rete (smile): 그 사진, 잘 안 나왔죠. 그날 비가 와서 머리 �
 char_rete (blush): 다시 찍을 수 있으면 좋겠어요. 이번엔 새벽부터 머리를 빗고 기다릴게요. #id:d1p4_405
 @en I wish they’d take it again. This time I’d comb my hair from dawn and wait.
 @ja 撮り直せたらいいのに。今度は夜明けから髪をとかして、待っていますから。
-화면은 분명 내 쪽을 향해 있었다. 그런데도 그는 유리 너머에서 그 작은 화면 속 사진까지 읽어 내고 있었다. #id:d1p4_120
-@en The screen was facing me. And yet from behind the glass, he could make out even the photo on that small display.
-@ja 画面は確かにこちらを向いていた。それなのに彼は、ガラスの向こうから、その小さな画面の写真まで見て取っていた。
+화면은 분명 내 쪽을 향해 있었다. 그런데도 그는 두 걸음 떨어진 자리에서, 거꾸로 보이는 그 작은 사진까지 읽어 내고 있었다. #id:d1p4_120
+@en The screen was turned toward me. Even so, from two steps away, he had read that tiny photo upside down.
+@ja 画面は確かに私のほうを向いていた。それなのに彼は二歩離れた場所から、逆さまに見えるその小さな写真まで読み取っていた。
 “당신, 이름이 없어요?” 하마터면 그렇게 물을 뻔했다. 질문은 하루 세 개, 아직 세션 전이었다. #id:d1p4_121
 @en “Don’t you have a name?” I very nearly asked. Three questions a day, and the session hadn’t started yet.
 @ja 「あなた、名前がないんですか？」危うくそう訊くところだった。質問は一日三つ。まだセッションの前だ。
 char_warden: 연구원님. 관찰 프로토콜에 따라, 첫 관찰 세션을 시작해 주십시오. #id:d1p4_022
 @en Researcher. In accordance with protocol, please begin the first observation session.
 @ja 研究員様。観察プロトコルに従い、最初の観察セッションを開始してください。
-나는 숨을 한 번 고르고 콘솔 화면을 켰다. #id:d1p4_023
-@en I steadied my breath and switched on the console screen.
-@ja 私はひとつ息を整えて、コンソールの画面をつけた。
-첫 관찰의 지시는 단순했다. 한 시간 동안 그를 지켜보며 모니터의 맥박과 호흡, 체온을 받아 적을 것. #id:d1o021
-@en The instructions for the first observation were simple: watch him for an hour and log his pulse, breathing and temperature from the monitor.
-@ja 最初の観察の指示は単純だった。一時間、彼を見守りながら、モニターの脈拍と呼吸、体温を書き取ること。
+나는 강철 탁자 앞 의자에 앉아 태블릿을 켰다. 그는 맞은편 의자에 앉았다. 내가 앉은 다음에야. #id:d1p4_023
+@en I sat at the steel table and switched on the tablet. He took the chair across from me. Only after I had sat down.
+@ja 私はスチールの机の前の椅子に座り、タブレットを点けた。彼は向かいの椅子に座った。私が座ってから、ようやく。
+첫 관찰의 지시는 단순했다. 남은 체류 시간 동안 그를 지켜보며, 센서가 보내오는 맥박과 호흡, 체온을 받아 적을 것. #id:d1o021
+@en The instructions for the first observation were simple. For the rest of the stay, watch him and write down the pulse, breathing and temperature the sensors sent.
+@ja 最初の観察の指示は単純だった。残りの滞在時間、彼を見守りながら、センサーが送ってくる脈拍と呼吸、体温を書き留めること。
 화면에 숫자 세 줄이 떠올랐다. 맥박 41, 호흡 분당 6회, 체온 34.8도. #id:d1p4_024
 @en Three lines of numbers came up on the screen. Pulse 41. Respiration 6 per minute. Temperature 34.8 degrees.
 @ja 画面に三行の数字が浮かんだ。脈拍41、呼吸は毎分6回、体温34.8度。
 사람이라면 당장 응급실로 실려 갈 숫자였다. 그는 그런 숫자를 몸에 담은 채 태연하게 서 있었다. #id:d1p4_025
 @en In a human, those numbers would mean an ambulance to A&E. He stood there carrying them as if nothing were wrong.
 @ja 人間なら即座に救急へ運ばれる数字だった。彼はそんな数字を抱えたまま、平然と立っていた。
-한 시간 내내 그는 거의 움직이지 않았다. 눈 깜박이는 법을 잊어버린 사람처럼, 내 얼굴에서 한 번도 시선을 떼지 않았다. #id:d1o022
-@en For the whole hour he barely moved. As if he had forgotten how to blink, his eyes never once left my face.
-@ja 一時間ずっと、彼はほとんど動かなかった。瞬きの仕方を忘れた人のように、一度も私の顔から目を離さなかった。
+그 뒤로 그는 거의 움직이지 않았다. 눈 깜박이는 법을 잊어버린 사람처럼, 내 얼굴에서 한 번도 시선을 떼지 않았다. #id:d1o022
+@en After that he barely moved. Like someone who had forgotten how to blink, he never once took his eyes off my face.
+@ja それから彼はほとんど動かなかった。まばたきの仕方を忘れた人のように、一度も私の顔から目を離さなかった。
 화면을 보며 숫자를 적다가 고개를 들면, 어김없이 그와 눈이 마주쳤다. #id:d1p4_026
 @en I kept my eyes on the screen as I wrote, and every time I looked up, there were his eyes, waiting.
 @ja 画面を見て数字を書き留め、顔を上げるたびに、決まって彼と目が合った。
-삼십 분쯤 지났을 때 그가 처음으로 움직였다. 왼손을 들어 유리벽에 손바닥을 댔다. 꼭 내 얼굴 높이였다. #id:d1p4_101
-@en About half an hour in, he moved for the first time. He raised his left hand and laid his palm flat on the glass, right at the height of my face.
-@ja 三十分ほど経った頃、彼が初めて動いた。左手を上げ、ガラスの壁に手のひらを当てる。ちょうど私の顔の高さだった。
-손바닥이 닿은 자리에 김은 서리지 않았다. 체온이 낮아서겠지. 나는 그렇게 적었다. #id:d1p4_102
-@en No mist formed where his palm touched the glass. His low body temperature, presumably. That was what I wrote.
-@ja 手のひらの触れたところに、曇りはできなかった。体温が低いせいだろう。私はそう書き留めた。
+칠 분쯤 지났을 때 그가 처음으로 움직였다. 왼손을 들어, 탁자 너머 내 얼굴 높이에서 손바닥을 펴 보였다. 한 뼘 앞에서 멈춘 채로. #id:d1p4_101
+@en About seven minutes in, he moved for the first time. He raised his left hand across the table and opened his palm at the height of my face, stopping a hand’s width away.
+@ja 七分ほど経ったころ、彼が初めて動いた。左手を上げ、机越しに私の顔の高さで手のひらを開いてみせた。ひと手幅手前で止めたまま。
+닿지는 않았다. 서늘한 기운만 뺨 언저리를 스쳤다. 체온이 낮아서겠지. 나는 그렇게 적었다. #id:d1p4_102
+@en It didn’t touch me. Only a chill brushed my cheek. Low body temperature, I supposed. That was what I wrote.
+@ja 触れはしなかった。ひんやりした気配が頬のあたりをかすめただけだった。体温が低いせいだろう。私はそう書いた。
 그리고 보았다. 엄지 아래, 손바닥의 도톰한 곳을 가로지르는 오래된 흉터를. #id:d1p4_103
 @en Then I saw it. Below his thumb, across the fleshy part of the palm, an old scar.
 @ja そして、見た。親指の下、手のひらのふくらみを横切る古い傷痕を。
@@ -130,12 +137,12 @@ char_warden: 연구원님. 관찰 프로토콜에 따라, 첫 관찰 세션을 �
 나는 그 사실을 아직 관찰 기록에 적지 않았다. #id:d1p4_105
 @en I had not yet written that in the observation record.
 @ja 私はそのことを、まだ観察記録に書いていなかった。
-그는 주먹 쥔 내 손을 내려다보고는, 무언가를 확인한 사람처럼 유리에서 손을 떼었다. #id:d1p4_106
-@en He looked down at my clenched hand, then took his own from the glass like someone who had confirmed something.
-@ja 彼は握りしめた私の手を見下ろすと、何かを確かめた人のように、ガラスから手を離した。
-관찰하는 쪽은 분명 나였다. 그런데 사십 분이 지나도록, 보고 있는 건 그쪽이었다. #id:d1p4_027
-@en I was supposed to be the one observing. Yet forty minutes in, he was the one doing the watching.
-@ja 観察しているのは、確かに私のはずだった。なのに四十分が過ぎても、見ているのは向こうのほうだった。
+그는 주먹 쥔 내 손을 내려다보고는, 무언가를 확인한 사람처럼 손을 거두었다. #id:d1p4_106
+@en He looked down at my clenched fist, then drew his hand back like someone who had confirmed something.
+@ja 彼は握りしめた私の手を見下ろすと、何かを確かめた人のように手を引いた。
+관찰하는 쪽은 분명 나였다. 그런데 십 분이 지나도록, 보고 있는 건 그쪽이었다. #id:d1p4_027
+@en I was the one doing the observing. Yet ten minutes in, he was the one watching.
+@ja 観察しているのは確かに私のほうだった。なのに十分が過ぎても、見ているのは向こうだった。
 그 시선을 어떻게 받아야 할까. #id:d1p4_028
 @en How should I meet that gaze?
 @ja あの視線を、どう受け止めればいいだろう。
@@ -146,9 +153,9 @@ char_warden: 연구원님. 관찰 프로토콜에 따라, 첫 관찰 세션을 �
 	나는 일부러 화면만 보았다. 숫자는 나를 마주 보지 않으니까. #id:d1p4_029
 	@en I made a point of watching only the screen. Numbers don’t look back.
 	@ja 私はわざと画面だけを見ていた。数字なら、こちらを見返してこない。
-	그런데 오십 분째, 내가 머리카락을 귀 뒤로 넘긴 순간 맥박이 41에서 42로 바뀌었다. #id:d1p4_030
-	@en But at fifty minutes, the moment I tucked my hair behind my ear, his pulse went from 41 to 42.
-	@ja けれど五十分目、私が髪を耳にかけた瞬間、脈拍が41から42に変わった。
+	그런데 십이 분째, 내가 머리카락을 귀 뒤로 넘긴 순간 맥박이 41에서 42로 바뀌었다. #id:d1p4_030
+	@en But at twelve minutes, the moment I tucked my hair behind my ear, his pulse went from 41 to 42.
+	@ja けれど十二分目、私が髪を耳にかけた瞬間、脈拍が41から42に変わった。
 	고개를 들지 않아도 알 수 있었다. 그가 그 동작을 보고 있었다는 걸. #id:d1p4_031
 	@en I didn’t need to look up to know. He had been watching me do it.
 	@ja 顔を上げなくてもわかった。彼がその仕草を見ていたことが。
@@ -166,9 +173,18 @@ char_warden: 연구원님. 관찰 프로토콜에 따라, 첫 관찰 세션을 �
 	먼저 눈을 내린 건 나였다. 그동안 화면 속 맥박은 한 번도 흔들리지 않았다. #id:d1p4_034
 	@en I was the first to look down. All that time, the pulse on the screen hadn’t wavered at all.
 	@ja 先に目を伏せたのは私だった。その間、画面の脈拍は一度も揺れなかった。
-char_warden: 한 시간이 경과했습니다. 첫 관찰 세션을 종료합니다. #id:d1p4_035
-@en One hour has elapsed. Ending the first observation session.
-@ja 一時間が経過しました。最初の観察セッションを終了します。
+char_warden: 남은 체류 시간, 1분. #id:d1p4_503
+@en Stay time remaining: one minute.
+@ja 残り滞在時間、一分。
+char_rete (smile): 정확히는 오십팔 초예요. …아직 많이 남았네요. #id:d1p4_504
+@en Fifty-eight seconds, to be exact. …That’s still plenty.
+@ja 正確には五十八秒です。……まだたくさん残っていますね。
+char_warden: 체류 시간이 종료되었습니다. 첫 관찰 세션을 종료합니다. #id:d1p4_035
+@en Stay time has ended. Ending the first observation session.
+@ja 滞在時間が終了しました。最初の観察セッションを終了します。
+전실 문이 닫히고 나서야 뒤를 돌아보았다. 그는 어느새 유리 앞에 나와, 내가 선 자리의 정확히 맞은편에 서 있었다. #id:d1p4_505
+@en Only after the anteroom door shut did I look back. He had already come up to the glass and stood exactly opposite where I was standing.
+@ja 前室の扉が閉まってから、ようやく振り返った。彼はいつの間にかガラスの前に出てきて、私の立つ場所のちょうど真向かいに立っていた。
 char_warden: 참고 사항. 세션 중 표본의 심박이 상승한 것은 총 네 번입니다. 네 번 모두, 연구원님이 소리를 내신 직후였습니다. #id:d1p4_036
 @en A note. The specimen’s heart rate rose four times during the session. All four times, it was immediately after you made a sound.
 @ja 参考事項。セッション中に標本の心拍が上昇したのは、計四回です。四回とも、研究員様が音を立てられた直後でした。
@@ -181,44 +197,51 @@ char_warden: 기침 한 번, 한숨 한 번, 펜을 내려놓는 소리 한 번.
 혼잣말을 했던가. 기억나지 않았다. 유리 너머의 그는 기억하고 있을 것 같았지만. #id:d1p4_039
 @en Had I talked to myself? I couldn’t remember. The man behind the glass probably could.
 @ja 独り言なんて言っただろうか。覚えていない。ガラスの向こうの彼は、きっと覚えているのだろうけれど。
-[i]딩.[/i] 급식구 옆의 작은 불이 켜졌다. 배식 카트가 레일을 따라 내 쪽 벽 안으로 들어와 멈췄다. #id:d1p4_040
-@en [i]Ding.[/i] The small light beside the feeding hatch came on, and a meal cart slid along a rail into the wall on my side and stopped.
-@ja [i]ポーン。[/i]給食口の横の小さなランプが点き、配膳カートがレールに沿ってこちら側の壁の中に入ってきて止まった。
+[i]딩.[/i] 전실 벽의 작은 불이 켜졌다. 배식 카트가 레일을 따라 들어와 전실 문 앞에 멈췄다. #id:d1p4_040
+@en [i]Ding.[/i] A small light came on in the anteroom wall. A meal cart rolled in along its rail and stopped at the anteroom door.
+@ja [i]ポン。[/i]前室の壁の小さな明かりが点いた。配膳カートがレールに沿って入ってきて、前室の扉の前で止まった。
 식판 위에는 회색 영양 블록 두 개와 물 한 컵이 놓여 있었다. #id:d1p4_041
 @en On the tray were two grey nutrient blocks and a cup of water.
 @ja トレーの上には、灰色の栄養ブロックが二つと、水が一杯。
 기록하던 볼펜을 무심코 식판 가장자리에 올려 두었다. #id:d1p4_160
 @en Without thinking, I set the pen I’d been writing with on the edge of the tray.
 @ja 記録に使っていたボールペンを、何気なくトレーの縁に置いた。
+char_warden: 배식입니다. 체류 허가, 15분. #id:d1p4_506
+@en Meal service. Permitted stay: fifteen minutes.
+@ja 配膳です。滞在許可、十五分。
+do Sound.sfx("gate")
+식판을 들고 다시 안쪽 문을 지났다. 그는 이번에는 탁자 옆에 서서 기다리고 있었다. 문에서 꼭 한 걸음 물러난 자리였다. #id:d1p4_507
+@en I carried the tray back through the inner door. This time he was waiting beside the table, exactly one step back from the door.
+@ja トレーを持って、もう一度内側の扉をくぐった。彼は今度は机の横に立って待っていた。扉からちょうど一歩下がった場所だった。
 첫 배식이다. 식판을 어떻게 건넬까. #id:d1o018
 @en The first meal round. How should I hand him the tray?
 @ja 最初の配膳だ。トレーをどう渡そう。
-- 규칙대로, 급식구로 식판을 밀어 넣는다 #id:d1c005
-@en Follow the rules and slide the tray through the hatch
-@ja 規則どおり、給食口からトレーを差し入れる
+- 식판을 탁자에 내려놓고, 한 걸음 물러선다 #id:d1c005
+@en Set the tray on the table and step back
+@ja トレーを机に置いて、一歩下がる
 	set {research} += 1
-	식판을 밀어 넣고 한 걸음 물러섰다. 급식구의 이중문이 내 쪽에서 닫히고 그의 쪽에서 열렸다. #id:d1p4_042
-	@en I slid the tray in and stepped back. The hatch’s double door closed on my side and opened on his.
-	@ja トレーを差し入れて一歩下がった。給食口の二重扉が、こちら側で閉まり、向こう側で開いた。
+	식판을 탁자 한가운데 내려놓고 한 걸음 물러섰다. 그는 내가 물러선 만큼만 다가왔다. #id:d1p4_042
+	@en I set the tray in the middle of the table and stepped back. He came forward exactly as far as I had stepped away.
+	@ja トレーを机の真ん中に置いて一歩下がった。彼は私が下がったぶんだけ近づいてきた。
 	char_rete (smile): 고마워요. {mc_ad}(이)가 보시는 앞에서 먹을게요. #id:d1o019
 	@en Thank you. I’ll eat where you can see me, {mc_ad}.
 	@ja ありがとうございます。{mc_ad}の見ている前で、いただきますね。
 	그는 식판을 받아 들고도 내가 고개를 들 때까지 손대지 않았다. 눈이 마주치고 나서야 블록 하나를 집었다. #id:d1p4_043
 	@en Even with the tray in his hands, he didn’t touch it until I looked up. Only when our eyes met did he pick up a block.
 	@ja 彼はトレーを受け取っても、私が顔を上げるまで手をつけなかった。目が合ってから、ようやくブロックをひとつ手に取った。
-- 식판을 넣고, 그가 다 먹을 때까지 지켜본다 #id:d1c006
-@en Slide the tray in, and watch until he has finished
-@ja トレーを入れて、彼が食べ終えるまで見守る
+- 식판을 건네고, 그가 다 먹을 때까지 지켜본다 #id:d1c006
+@en Hand him the tray and watch until he finishes
+@ja トレーを渡し、彼が食べ終わるまで見守る
 	set {affection_rete} += 2
-	식판을 넣고 그 자리에 섰다. 그는 이 시간이 조금이라도 길어지기를 바라는 사람처럼 아주 느리게 먹었다. #id:d1p4_044
-	@en I slid the tray in and stayed where I was. He ate very slowly, like someone hoping to make the time last a little longer.
-	@ja トレーを入れて、その場に立っていた。彼は、この時間を少しでも引き延ばしたい人のように、とてもゆっくり食べた。
-	char_rete (blush): …끝까지 봐 주시네요, {mc_ad}. 다른 분들은 식판만 넣고 가 버렸는데. #id:d1o020
-	@en …You’re staying until I’ve finished, {mc_ad}. The others just pushed the tray in and left.
-	@ja ……最後まで見ていてくださるんですね、{mc_ad}。他の方は、トレーを入れたら行ってしまったのに。
-- 식판을 넣으며, 말을 건다 #id:d1p4_c03
-@en Talk to him as you pass the tray in
-@ja トレーを入れながら、話しかける
+	식판을 탁자에 놓고 맞은편에 앉았다. 그는 이 시간이 조금이라도 길어지기를 바라는 사람처럼 아주 느리게 먹었다. #id:d1p4_044
+	@en I put the tray down and sat across from him. He ate very slowly, like someone hoping to stretch the time even a little.
+	@ja トレーを机に置いて向かいに座った。彼はこの時間が少しでも長く続くよう願うように、とてもゆっくり食べた。
+	char_rete (blush): …끝까지 봐 주시네요, {mc_ad}. 다른 분들은 식판만 놓고 금방 나가 버렸는데. #id:d1o020
+	@en …You’re watching until the end, {mc_ad}. The others just set the tray down and left.
+	@ja ……最後まで見ていてくださるんですね、{mc_ad}。ほかの方はトレーを置いて、すぐ出ていってしまったのに。
+- 식판을 건네며, 말을 건다 #id:d1p4_c03
+@en Speak to him as you hand over the tray
+@ja トレーを渡しながら、声をかける
 	set {affection_rete} += 1
 	set {truth} += 1
 	“맛은 없겠지만… 다 먹어요. 그래야 숫자가 좋아지니까.” #id:d1p4_045
@@ -296,12 +319,12 @@ char_warden: 전임자의 담당 기간 사흘간, 섭취량은 0퍼센트였습
 나는 그 사실을 기록했다. #id:d1p4_125
 @en I recorded the fact.
 @ja 私はその事実を記録した。
-유리 너머의 그는 빈 식판을 무릎에 올려놓은 채 나를 보고 있었다. 칭찬을 기다리는 아이 같기도 했고, 아이를 기다리는 무언가 같기도 했다. #id:d1p4_065
-@en Behind the glass, he sat with the empty tray on his knees, watching me. He looked like a child waiting to be praised, or like something waiting for a child.
-@ja ガラスの向こうの彼は、空のトレーを膝に載せたまま私を見ていた。褒められるのを待つ子どものようでもあり、子どもを待つ何かのようでもあった。
-섭취량을 입력하는 사이, 스피커에서 가느다란 소리가 새어 나왔다. #id:d1p4_108
-@en As I entered the intake figure, a thin sound seeped from the speaker.
-@ja 摂取量を入力していると、スピーカーからか細い音が漏れてきた。
+맞은편의 그는 빈 식판을 무릎에 올려놓은 채 나를 보고 있었다. 칭찬을 기다리는 아이 같기도 했고, 아이를 기다리는 무언가 같기도 했다. #id:d1p4_065
+@en Across from me, he sat with the empty tray on his knees, watching me. He looked like a child waiting for praise, and also like something waiting for a child.
+@ja 向かいの彼は空のトレーを膝に載せたまま私を見ていた。褒められるのを待つ子どものようでもあり、子どもを待つ何かのようでもあった。
+섭취량을 입력하는 사이, 그의 입술 사이로 가느다란 소리가 새어 나왔다. #id:d1p4_108
+@en While I entered the intake, a thin sound slipped from between his lips.
+@ja 摂取量を入力しているあいだ、彼の唇のあいだから細い音が漏れた。
 허밍이었다. 그가 입술을 거의 움직이지 않고 흥얼거리고 있었다. #id:d1p4_109
 @en Humming. He was humming something, barely moving his lips.
 @ja ハミングだった。彼が唇をほとんど動かさずに、何かを口ずさんでいた。
@@ -320,18 +343,25 @@ char_rete (sad): 그건… 질문 세션이 시작되면 다시 물어봐 주세
 대답해야 한다는 그 말이, 어쩐지 대답하고 싶지 않다는 말로 들렸다. #id:d1p4_114
 @en Somehow, “I’ll have to answer” sounded like “I don’t want to.”
 @ja 答えなきゃいけない、というその言葉が、なぜか答えたくない、と聞こえた。
-급식구로 빈 식판이 돌아왔다. 가장자리가 비어 있다는 건 그때는 눈에 들어오지 않았다. 나는 의자를 유리벽 앞으로 끌어당겼고, 그는 다시 유리 앞에 섰다. #id:d1p4_066
-@en The empty tray came back through the hatch. At the time, I didn’t notice that its edge was bare. I pulled my chair up to the glass, and he came to stand at the glass again.
-@ja 給食口から空のトレーが戻ってきた。その縁に何も載っていないことには、そのとき気づかなかった。私が椅子をガラスの前へ引き寄せると、彼もまたガラスの前に立った。
+char_rete (smile): 남은 시간은 사 분 이십 초예요. …다음 세션에도 다시 들어와 주시는 거죠? #id:d1p4_508
+@en Four minutes and twenty seconds left. …You’ll come back in for the next session, won’t you?
+@ja 残りは四分二十秒です。……次のセッションにも、また入ってきてくださるんですよね？
+빈 식판을 들고 일어섰다. 가장자리가 비어 있다는 건 그때는 눈에 들어오지 않았다. 등 뒤에서 안쪽 문이 닫혔다. #id:d1p4_066
+@en I picked up the empty tray and stood. I didn’t notice then that its edge was bare. The inner door closed behind me.
+@ja 空のトレーを持って立ち上がった。縁が空いていることには、そのときは気づかなかった。背後で内側の扉が閉まった。
 생각해 보니 그는 아직 내 이름을 묻지 않았다. 소장이 가장 먼저 경고했던 그 이름을. #id:d1p4_122
 @en Come to think of it, he still hadn’t asked my name. The very thing the director had warned me about first.
 @ja 考えてみれば、彼はまだ私の名前を訊いていなかった。所長が真っ先に釘を刺した、その名前を。
 궁금하지 않아서일까. 아니면 이미 알고 있어서일까. #id:d1p4_123
 @en Because he didn’t care to know? Or because he already did?
 @ja 知りたくないからだろうか。それとも、もう知っているからだろうか。
-char_warden: 다음 프로토콜은 질문 세션입니다. 하루 세 개의 질문이 허용됩니다. #id:d1p4_067
-@en The next protocol is the question session. Three questions are permitted per day.
-@ja 次のプロトコルは質問セッションです。一日三つの質問が許可されています。
+char_warden: 다음 프로토콜은 질문 세션입니다. 하루 세 개의 질문이 허용됩니다. 체류 허가, 15분. #id:d1p4_067
+@en The next protocol is the question session. Three questions are allowed per day. Permitted stay: fifteen minutes.
+@ja 次のプロトコルは質問セッションです。一日三つの質問が許可されます。滞在許可、十五分。
+do Sound.sfx("gate")
+세 번째로 안쪽 문을 지났다. 그는 탁자 맞은편 의자를 빼 둔 채 서 있었다. 내 자리였다. #id:d1p4_509
+@en I went through the inner door for the third time. He was standing with the chair across the table already pulled out. My seat.
+@ja 三度目に内側の扉をくぐった。彼は机の向かいの椅子を引いたまま立っていた。私の席だった。
 char_rete (smile): 오늘 질문은 세 개예요, {mc_ad}. 뭐든 물어보세요. #id:d1o023
 @en You have three questions today, {mc_ad}. Ask me anything.
 @ja 今日の質問は三つですよ、{mc_ad}。何でも訊いてください。
