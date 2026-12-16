@@ -289,5 +289,8 @@ tools/story/check_rewrite.py.
   이제 나를 묶는 건, 그 이름 하나뿐이다."
 - Day 1–2 lines stay as written: the prologue (Seth on stage mouthing her name — he knows her as
   the child who made the deal), the dream boy, and Graves' "사람이었다면, 이라." (now literal).
-- Design note for later (author decides): something that marks Rete as a demon yet distinct
-  from Seth (e.g. horns Seth broke off, stumps hidden in the hair) — reveal on Day 5–6.
+- **Design canon (author, 2026-12-17): when Rete is angry, horns burst out of his head as smoke**
+  (no solid horns otherwise). Use it rarely, only for real anger (someone takes something of
+  hers, No. 6, Graves's hand on her shoulder, Seth's scent). Narrate it as smoke curling up
+  into horn shapes and fading when he calms; others may not see it clearly at first. Contrast:
+  Seth's horns are solid black and always there (read as a hat ornament by the MC).
