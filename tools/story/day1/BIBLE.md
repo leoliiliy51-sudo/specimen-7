@@ -267,3 +267,27 @@ tools/story/check_rewrite.py.
 - The B2 glass door was never locked; he stayed because "that was where you would come".
 - Flutter, no sexual content. He asks before touching; choice sets `d2.hand` (1 = held hands, scars met).
 - He returns the dented pen; a pink-tipped white hair stays on the pillow. WARDEN log: 03:41 return confirmed, exits logged 1.
+
+## REVISION 8 — Rete is a demon (author's decision, 2026-12-17; overrides the outline)
+- **Rete was never human.** He is a **young demon that Seth caught** and kept chained
+  behind the show's tent, bleeding him for the elixir (the elixir was demon blood from the
+  start). Seth = a grown contract demon who lies (watch ticks back); Rete = a captured young
+  demon who cannot lie to the one who named him. In the MC's dream he is "a boy" — a demon
+  child in a boy's shape; keep "소년" wording.
+- **The name binds.** Twelve years ago the ten-year-old MC gave the nameless demon the name
+  **Rete**. A demon is bound to whoever names him: that is why he cannot lie to her, why he
+  says she must remember the name herself (only then does it hold again), why Graves' rule 1
+  forbids telling the specimen your name, and why "이름은 손잡이" is literal.
+- **The first contract.** Seth was bleeding him until he would fade away. The MC begged Seth:
+  "이 애가 사라지지 않게 해 주세요." Seth granted it; price = her three days of memory and the
+  last note of the song. Result: Rete can never vanish/die, bound to his name, and his blood
+  keeps feeding Seth's elixir. The clause she didn't understand lets Seth collect her remaining
+  time later (unchanged).
+- **TRUE ending:** the contract breaks (seventh note + calling "레테"); Rete stays a demon but is
+  **free of Seth**, and lives happily with the MC. Replace the outline's last diary line
+  ("내일은, 나도 늙을 수 있다") with one about freedom, e.g. "오늘, 처음으로 내 이름이 불렸다.
+  이제 나를 묶는 건, 그 이름 하나뿐이다."
+- Day 1–2 lines stay as written: the prologue (Seth on stage mouthing her name — he knows her as
+  the child who made the deal), the dream boy, and Graves' "사람이었다면, 이라." (now literal).
+- Design note for later (author decides): something that marks Rete as a demon yet distinct
+  from Seth (e.g. horns Seth broke off, stumps hidden in the hair) — reveal on Day 5–6.
