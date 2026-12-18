@@ -93,21 +93,27 @@ def main() -> None:
     # title block (left)
     x0 = 150
     spaced(d, (x0, 312), "ASHFORD INSTITUTE OF LIFE SCIENCES  ·  2XXX", disp, (*ICE, 220), 7)
-    t1 = font("CormorantGaramond-Variable.ttf", 76, 600)
-    t2 = font("CormorantGaramond-Variable.ttf", 200, 700)
-    d.text((x0, 352), "The Specimen's", font=t1, fill=IVORY)
+    # the author's hand-lettered logo (assets/ui/logo/logo_white_master.png), with a soft shadow
+    logo = Image.open(ROOT / "assets/ui/logo/logo_white_master.png").convert("RGBA")
+    lw = 500
+    logo = logo.resize((lw, round(logo.height * lw / logo.width)), Image.LANCZOS)
+    ly = 352
     shadow = Image.new("RGBA", (W, H))
-    ImageDraw.Draw(shadow).text((x0 - 4, 408), "Diary", font=t2, fill=(0, 0, 0, 200))
+    sh = Image.new("RGBA", logo.size, (0, 0, 0, 0))
+    sh.putalpha(logo.getchannel("A").point(lambda v: v * 0.8))
+    shadow.paste(sh, (x0 + 4, ly + 6), sh)
     img = Image.alpha_composite(img, shadow.filter(ImageFilter.GaussianBlur(8)))
+    layer = Image.new("RGBA", (W, H))
+    layer.paste(logo, (x0 - 6, ly), logo)
+    img = Image.alpha_composite(img, layer)
     d = ImageDraw.Draw(img)
-    d.text((x0 - 8, 400), "Diary", font=t2, fill=(240, 248, 252))
     # measuring rule
     d.line([(x0, 668), (x0 + 820, 668)], fill=(*ICE, 160), width=1)
     for i in range(0, 821, 10):
         d.line([(x0 + i, 668), (x0 + i, 662 if i % 50 else 656)], fill=(*ICE, 140), width=1)
     d.rectangle((x0 + 812, 664, x0 + 822, 674), fill=TEAL)
     en = font("DMSans-Variable.ttf", 26, 500)
-    spaced(d, (x0, 700), "OBSERVATION LOG  ·  SUBJECT No. 07", en, (*ICE, 220), 5)
+    spaced(d, (x0, 700), "OBSERVATION LOG  ·  B2 WARD", en, (*ICE, 220), 5)
 
     # loading caption, centred above the web progress bar (bottom 12%)
     cap = font("DMSans-Variable.ttf", 22, 500)

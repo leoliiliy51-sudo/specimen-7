@@ -1,7 +1,7 @@
 keys,ko,en,ja,zh,pt
 ui/menu/_owner,타이틀·설정,Title & settings,タイトル・設定,标题·设置,Título e ajustes
-ui/menu/title_line1,표본 7호의,The Specimen's,標本七号の,标本七号的,O Diário do
-ui/menu/title_line2,관찰 일지,Diary,観察日誌,观察日志,Espécime
+ui/menu/title_line1,표본 7호의,Specimen,標本七号の,标本七号的,O Diário do
+ui/menu/title_line2,관찰 일지,No. 7,観察日誌,观察日志,Espécime
 ui/menu/tagline,나는 그를 관찰한다. 그는 12년 전부터 나를 관찰해 왔다.,I observe him. He has been observing me for twelve years.,私は彼を観察する。彼は十二年前から、私を観察してきた。,我观察着他。而他，从十二年前起就一直观察着我。,Eu o observo. Ele me observa há doze anos.
 ui/menu/new_game,첫 출근,First Day,初出勤,报到,1º dia
 ui/menu/continue,이어하기,Continue,つづきから,继续,Retomar

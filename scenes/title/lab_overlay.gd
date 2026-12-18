@@ -51,7 +51,7 @@ func _draw() -> void:
 	# targeting reticle over the containment glass
 	_reticle(a)
 	# camera-feed overlay and the vitals readout
-	_feed_header(Vector2(600, 214), a)
+	_feed_header(Vector2(790, 214), a)   # clear of the logo
 	_vitals(Vector2(470, 862), a)
 
 

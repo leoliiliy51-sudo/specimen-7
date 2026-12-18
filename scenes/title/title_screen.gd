@@ -32,6 +32,8 @@ const VERSION := "v0.3 · vertical slice   ·   music: Kevin MacLeod (incompetec
 
 const STAGE := Vector2(1920, 1080)
 const LOGO_X := 150.0
+const WORDMARK_PATH := "res://assets/ui/logo/logo_title.png"   ## the author's hand-lettered logo
+const WORDMARK_W := 520.0
 ## A cold wash from above his head, and the magenta glow of his eyes (stage px;
 ## matches the author's title art, 1920×1080).
 const LAMP := Vector2(1420, -60)
@@ -48,6 +50,7 @@ var _emblem: TextureRect
 var _emblem_glow: TextureRect
 var _emblem_base := Vector2.ZERO
 var _logo: Control
+var _wordmark: TextureRect
 var _kicker: Label
 var _kicker_font: FontVariation
 var _line1: Label
@@ -262,6 +265,16 @@ func _build_logo() -> void:
 	var m2 := _logo_material(1.0)
 	_line2.material = m2
 	_logo.add_child(_line2)
+	# The title is the author's logo. It shares _line2's material, so every reveal and
+	# light-sweep tween written for the old wordmark drives the logo instead.
+	_wordmark = TextureRect.new()
+	_wordmark.texture = load(WORDMARK_PATH)
+	_wordmark.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	_wordmark.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT
+	_wordmark.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_wordmark.material = m2
+	_logo.add_child(_wordmark)
+	_line2.visible = false
 
 	_rule = Control.new()
 	_rule.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -374,7 +387,7 @@ func _place_emblem() -> void:
 	var tex := _emblem.texture
 	if tex:
 		aspect = float(tex.get_width()) / float(tex.get_height())
-	var text_right := LOGO_X + maxf(_line1.size.x, _line2.size.x)
+	var text_right := LOGO_X + maxf(_line1.size.x, _wordmark.size.x)
 	var w := clampf(1110.0 - (text_right + 46.0), 220.0, 280.0)
 	var h := w / aspect
 	_emblem.size = Vector2(w, h)
@@ -409,30 +422,35 @@ func _relabel() -> void:
 	UI.set_font(_line1, UI.title_font() if not (code in ["en", "pt"]) else UI.body_font(), sizes[0])
 	UI.set_font(_line2, UI.title_font(), sizes[1])
 	UI.set_font(_tagline, UI.body_font(), sizes[2])
-	_line1.text = tr("ui/menu/title_line1")
+	# Under the logo: the title in the player's language (not needed in English).
+	_line1.text = "" if code == "en" else tr("ui/menu/title_line1") + " " + tr("ui/menu/title_line2")
+	UI.set_font(_line1, UI.title_font() if not (code in ["en", "pt"]) else UI.body_font(), 30)
 	_line2.text = tr("ui/menu/title_line2")
 	_tagline.text = ""   # no tagline on the title: it gave away the twist before the game began
 	_tagline.visible = false
 	for l in [_kicker, _line1, _line2, _tagline]:
 		l.reset_size()
-	# stack the logo
+	# stack: kicker, logo, rule, title in the player's language
 	var y := 0.0
 	_kicker.position = Vector2(4, y)
-	y += _kicker.size.y + 6.0
-	_line1.position = Vector2(0, y)
-	y += _line1.size.y - sizes[1] * 0.12
-	_line2.position = Vector2(-sizes[1] * 0.04, y)
-	y += _line2.size.y - sizes[1] * 0.08
-	var rule_w := maxf(_line2.size.x, _line1.size.x) * 0.92
-	_rule.size = Vector2(rule_w, 12)
+	y += _kicker.size.y + 14.0
+	var tex_size: Vector2 = _wordmark.texture.get_size()
+	_wordmark.size = Vector2(WORDMARK_W, WORDMARK_W * tex_size.y / tex_size.x)
+	_wordmark.position = Vector2(-6, y)
+	y += _wordmark.size.y + 4.0
+	_rule.size = Vector2(WORDMARK_W * 0.92, 12)
 	_rule.position = Vector2(0, y)
 	_rule.queue_redraw()
-	y += 30.0
-	_tagline.position = Vector2(2, y)
-	for l in [_line1, _line2]:
-		var m: ShaderMaterial = l.material
-		m.set_shader_parameter("width", l.size.x)
-		m.set_shader_parameter("height", l.size.y)
+	y += 22.0
+	_line1.position = Vector2(2, y)
+	_line1.visible = _line1.text != ""
+	_tagline.position = Vector2(2, y + 50.0)
+	var m1: ShaderMaterial = _line1.material
+	m1.set_shader_parameter("width", _line1.size.x)
+	m1.set_shader_parameter("height", _line1.size.y)
+	var m2: ShaderMaterial = _wordmark.material
+	m2.set_shader_parameter("width", _wordmark.size.x)
+	m2.set_shader_parameter("height", _wordmark.size.y)
 	_place_emblem()
 	for item in _items:
 		item.call(&"relabel")
@@ -480,9 +498,9 @@ func _play_intro() -> void:
 	_intro.tween_method(_set_kicker_spacing, 34.0, 10.0, 1.3).set_delay(1.0).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 	_intro.tween_method(_logo_param.bind(_line1, "reveal"), 0.0, 1.0, 0.9).set_delay(1.3).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
 	_intro.tween_method(_logo_param.bind(_line2, "reveal"), 0.0, 1.0, 1.25).set_delay(1.65).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
-	var l2y := _line2.position.y
-	_line2.position.y = l2y + 22.0
-	_intro.tween_property(_line2, "position:y", l2y, 1.4).set_delay(1.65).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
+	var l2y := _wordmark.position.y
+	_wordmark.position.y = l2y + 22.0
+	_intro.tween_property(_wordmark, "position:y", l2y, 1.4).set_delay(1.65).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 	_intro.tween_method(_set_rule, 0.0, 1.0, 0.8).set_delay(2.55).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 	_intro.tween_property(_tagline, "modulate:a", 1.0, 0.8).set_delay(2.8)
 	_intro.tween_method(_logo_param.bind(_line2, "sweep"), -0.2, 1.25, 1.2).set_delay(2.9).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)

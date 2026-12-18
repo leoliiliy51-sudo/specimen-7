@@ -10,11 +10,13 @@ config_version=5
 
 [application]
 
-config/name="The Specimen's Diary"
+config/name="Specimen No. 7"
 config/name_localized={
-"en": "The Specimen's Diary",
+"en": "Specimen No. 7",
 "ja": "標本七号の観察日誌",
-"ko": "표본 7호의 관찰 일지"
+"ko": "표본 7호의 관찰 일지",
+"pt": "O Diário do Espécime",
+"zh": "标本七号的观察日志"
 }
 config/description="A near-future (2XXX) containment-lab yandere visual novel. You observe the immortal Specimen No. 7 — and he has been observing you for twelve years."
 run/main_scene="res://scenes/boot/boot.tscn"
