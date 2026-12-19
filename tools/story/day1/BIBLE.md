@@ -294,3 +294,10 @@ tools/story/check_rewrite.py.
   hers, No. 6, Graves's hand on her shoulder, Seth's scent). Narrate it as smoke curling up
   into horn shapes and fading when he calms; others may not see it clearly at first. Contrast:
   Seth's horns are solid black and always there (read as a hat ornament by the MC).
+
+## CG notes (author, 2026-12-20)
+- The MC's hands are drawn **flat grey on purpose** (no skin tone, so any player can see
+  themselves). They are bare hands, not gloves: never describe grey gloves in a CG scene.
+- cg_01 "hands" (author's art): Day 1 part 5, bare-handed pulse branch (d1p5_c03) — after the
+  pulse he lays his palm against hers (d1p5_510–514). Bright pink, hearts: a sweet beat.
+  The Day 1 night palms (d1p8_075) stay text-only for now.

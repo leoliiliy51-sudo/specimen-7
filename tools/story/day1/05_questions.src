@@ -616,6 +616,37 @@ char_warden: 측정 중 표본이 연구원님의 손을 붙잡을 경우, 즉�
 	@zh 那不是谎话。只是，也不是答案的全部。
 	@pt Não era mentira. Só não era a resposta inteira.
 	do ScreenFX.closeup_end("char_rete", 0.5)
+	leave char_rete [animation="fade out" length="0.4"]
+	[background arg="res://assets/cg/cg_01.webp" fade="0.9" wait="true"]
+	do GameState.unlock_cg("cg_01")
+	[wait time="2.0" hide_text="true"]
+	손목에서 손가락을 떼자, 그가 손바닥을 세워 내 손에 가만히 겹쳐 왔다. 긴 손가락이 내 손끝을 한 마디쯤 넘어섰다. #id:d1p5_510
+	@en When I lifted my fingers from his wrist, he raised his palm and laid it quietly against mine. His long fingers reached a knuckle past my fingertips.
+	@ja 手首から指を離すと、彼は手のひらを立てて、私の手にそっと重ねてきた。長い指が、私の指先をひと節ぶん越えていた。
+	@zh 我的手指离开他的手腕时，他竖起手掌，轻轻贴上了我的手。修长的手指比我的指尖多出一个指节。
+	@pt Quando afastei os dedos do pulso dele, ele ergueu a palma e a encostou de leve na minha. Os dedos longos passavam um nó além das pontas dos meus.
+	char_rete (blush): 이만큼이나… 다르네요. #id:d1p5_511
+	@en That much of a difference…
+	@ja こんなに……違うんですね。
+	@zh 原来……差这么多啊。
+	@pt Tanta diferença…
+	접촉 경보는 울리지 않았다. 먼저 닿은 건 내 쪽이었으니까. #id:d1p5_512
+	@en The contact alarm didn't sound. I was the one who had touched first.
+	@ja 接触警報は鳴らなかった。先に触れたのは、私のほうだったから。
+	@zh 接触警报没有响。因为先碰到对方的，是我。
+	@pt O alarme de contato não tocou. Quem tinha tocado primeiro fui eu.
+	얼음 같던 손바닥이, 내 체온을 따라 아주 조금씩 데워졌다. #id:d1p5_513
+	@en His icy palm warmed, very slowly, to the heat of mine.
+	@ja 氷のようだった手のひらが、私の体温につられて少しずつ温まっていった。
+	@zh 那只冰一样的手掌，随着我的体温，一点一点暖了起来。
+	@pt A palma gelada foi se aquecendo, bem devagar, com o calor da minha.
+	char_rete (smile): 오늘 일지에… 이것도 적어 주실 거죠? #id:d1p5_514
+	@en You'll write this in today's journal too… won't you?
+	@ja 今日の日誌に……これも書いてくださいますよね？
+	@zh 今天的日志里……这个也会写上的吧？
+	@pt Vai escrever isso também no diário de hoje… não vai?
+	[background arg="res://assets/bg/bg_lab_day.webp" fade="0.9" wait="true"]
+	join char_rete (blush) center [animation="fade in" length="0.5"]
 	char_warden: 표본이 손을 거두었습니다. 수기 측정값, 분당 63회. 기록합니다. #id:d1p5_121
 	@en The specimen has withdrawn his hand. Manual reading: 63 per minute. Recording.
 	@ja 標本が手を引きました。手動測定値、毎分六十三回。記録します。

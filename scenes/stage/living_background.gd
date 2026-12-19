@@ -136,6 +136,7 @@ var _rect: TextureRect
 var _mat: ShaderMaterial
 var _room: Dictionary = {}
 var _t := 0.0
+var _is_cg := false
 var _seed := 0.0
 var _focus := 0.0
 var _flick := 1.0
@@ -170,6 +171,7 @@ func _update_background(argument: String, _time: float) -> void:
 	_rect.texture = load(argument)
 	var key := argument.get_file().get_basename()
 	_room = ROOMS.get(key, ROOMS_PHOTO.get(key, {})).duplicate()
+	_is_cg = key.begins_with("cg_")   # event CGs keep their framing: no lean toward a speaker
 	var times: Dictionary = TIMES.get(key, {})
 	if times.has(time_of_day):
 		_room.merge(times[time_of_day], true)
@@ -263,7 +265,7 @@ func _process(delta: float) -> void:
 			cos(t * 0.17) * 0.5 + sin(t * 0.061 + 0.4) * 0.5) * 0.0045 * k
 	_focus = lerpf(_focus, focus_x, clampf(delta * 1.2, 0.0, 1.0))
 	_mat.set_shader_parameter("drift", drift)
-	_mat.set_shader_parameter("focus", Vector2(_focus * 0.008 * k, 0.0))
+	_mat.set_shader_parameter("focus", Vector2(0.0 if _is_cg else _focus * 0.008 * k, 0.0))
 	if _dust:
 		_dust.visible = k > 0.0
 	# light breathing and fluorescent flicker
