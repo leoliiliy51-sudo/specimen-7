@@ -122,3 +122,11 @@ Korean is the source. Every `#id:` line needs `@en` and `@ja` directly after
 (choices too). Curly quotes only. Same NVL/ADV conventions as Day 1 (look at Day 1
 parts for `do Stage.nvl(true)`, `do Stage.nvl_page()`, join/leave syntax, waits).
 Keep the neutral-MC policy, but the PLAYER's choices can be bold.
+
+## 2026-12-20 — bedroom scene restaged (author's request)
+- Rete is hiding **under her covers** when she goes to bed just before 03:00. She lifts the
+  covers and finds him curled against the wall, keeping exactly enough distance not to touch.
+  "…들켰네요. 이불이 차가울까 봐, 먼저 데워 두려고 했는데." / "나가라고 하시면, 나갈게요."
+- Choice "…나가요." → he slides out at once and kneels by the bed (d2p8_503–504); the rest
+  (pen, hand-hold consent, 03:41 log, hair on the pillow) is unchanged.
+- CG idea: covers lifted, magenta eyes looking up from the dark against the wall.
