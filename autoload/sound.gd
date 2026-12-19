@@ -88,6 +88,8 @@ func bgm(name: String, fade := 1.2) -> void:
 		_bgm_tween.tween_property(old, "volume_db", -80.0, fade)
 		_bgm_tween.chain().tween_callback(old.stop)
 	if stream == null:
+		if not old.playing:
+			_bgm_tween.kill()   # nothing to fade: an empty tween logs an error
 		return
 	_bgm_active = 1 - _bgm_active
 	var p := _bgm_players[_bgm_active]
