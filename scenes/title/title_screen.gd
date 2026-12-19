@@ -100,7 +100,7 @@ func _build() -> void:
 	backdrop.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(backdrop)
 
-	# 1920×1080 design stage, centred and scaled to cover the window
+	# 1920×1080 design stage, centred; covers the window with at most ~4% overscan
 	_stage = Control.new()
 	_stage.name = "Stage"
 	_stage.size = STAGE
@@ -409,7 +409,12 @@ func _on_locale_changed(_code: String) -> void:
 func _fit_stage() -> void:
 	if _stage == null:
 		return
-	var s := maxf(size.x / STAGE.x, size.y / STAGE.y)
+	# Cover the window, but never crop more than a few percent: on a window narrower
+	# than 16:9 (a 4:3 browser, a portrait tablet) full cover would cut off the logo
+	# and the menu on the left, so the stage fits instead and the backdrop fills the rest.
+	var cover := maxf(size.x / STAGE.x, size.y / STAGE.y)
+	var contain := minf(size.x / STAGE.x, size.y / STAGE.y)
+	var s := minf(cover, contain * 1.04)
 	if s <= 0.0:
 		s = 1.0
 	_stage.scale = Vector2(s, s)
