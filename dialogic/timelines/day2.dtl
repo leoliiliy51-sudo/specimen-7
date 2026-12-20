@@ -876,19 +876,28 @@ label rete_visit
 단말기를 엎어 두었다. 시계는 세 시를 조금 앞두고 있었다. 이제는 정말 자야 했다. #id:d2p8_401
 불을 끄고, 침대의 이불깃을 들어 올렸다. #id:d2p8_402
 do Sound.sfx("heartbeat")
-이불 속 어둠에서, 자홍색 눈 두 개가 나를 올려다보고 있었다. #id:d2p8_501
-벽 쪽 끝에 무릎을 끌어안고 웅크린 사람이었다. 시트 위로 흰 머리카락이 흘러 있었고, 내 베개 쪽은 비워 둔 채였다. 몸 어디도 닿지 않을 만큼, 정확히 그만큼의 거리를 두고. #id:d2p8_403
-join char_rete (blush) center [animation="fade in" length="0.8"]
+[wait time="0.3" hide_text="true"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+[wait time="1.6" hide_text="true"]
+이불 아래에서, 자홍색 눈 두 개가 나를 올려다보고 있었다. #id:d2p8_501
+그는 내 침대에 반듯이 누워, 한 팔을 머리 뒤로 괴고 있었다. 시트 위로 흰 머리카락이 흩어져 있었다. 숨어 있다 들킨 사람치고는, 너무 느긋한 얼굴이었다. #id:d2p8_403
 char_rete (blush): …들켰네요. 이불이 차가울까 봐, 먼저 데워 두려고 했는데. #id:d2p8_404
 char_rete (smile): 놀라게 하려던 건 아니에요. 나가라고 하시면, 나갈게요. #id:d2p8_502
 - “…어떻게 들어왔어요?” #id:d2p8_c40
 	char_rete (smile): WARDEN이 열어 줬어요. 여긴 연구소 건물이니까요. 오늘 아침에 말씀드렸죠? #id:d2p8_405
+	[background arg="res://assets/bg/bg_lodging.webp#night" fade="0.8" wait="true"]
+	join char_rete (blush) center [animation="fade in" length="0.6"]
 - “…나가요.” #id:d2p8_c41
 	char_rete (smile): 네. #id:d2p8_406
+	[background arg="res://assets/bg/bg_lodging.webp#night" fade="0.8" wait="true"]
+	join char_rete (blush) center [animation="fade in" length="0.6"]
 	그는 정말로 한 번도 머뭇거리지 않고 이불 밖으로 미끄러져 나와, 침대맡 바닥에 무릎을 꿇었다. #id:d2p8_503
 	char_rete (blush): 그래도 여기서… 조금만 더 보고 가도 될까요? #id:d2p8_504
 - 말없이 그를 내려다본다 #id:d2p8_c42
 	char_rete (blush): 그렇게 보시면… 곤란해요. 다시 이불 속에 숨고 싶어지잖아요. #id:d2p8_407
+	[background arg="res://assets/bg/bg_lodging.webp#night" fade="0.8" wait="true"]
+	join char_rete (blush) center [animation="fade in" length="0.6"]
 	set {affection_rete} += 1
 카운트 없이 보는 그는 생각보다 가까웠고, 생각보다 따뜻해 보였다. 구속복의 긴 소매가 이불 끝에 닿아 있었다. #id:d2p8_408
 그의 시선이 책상 위에서 멎었다. 메이 아주머니가 준 귤 두 개가 나란히 놓여 있었다. #id:d2p8_430
