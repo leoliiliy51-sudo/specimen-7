@@ -13,8 +13,8 @@ const LATIN := ["en", "pt"]
 
 const NANUM := "res://assets/fonts/NanumMyeongjo-Regular.ttf"
 const NANUM_XB := "res://assets/fonts/NanumMyeongjo-ExtraBold.ttf"
-const SHIPPORI := "res://assets/fonts/ShipporiMincho-Regular.ttf"
-const SHIPPORI_B := "res://assets/fonts/ShipporiMincho-Bold.ttf"
+const SHIPPORI := "res://assets/fonts/ShipporiMincho-Regular-subset.ttf"
+const SHIPPORI_B := "res://assets/fonts/ShipporiMincho-Bold-subset.ttf"
 const CORMORANT := "res://assets/fonts/CormorantGaramond-Variable.ttf"
 const DMSANS := "res://assets/fonts/DMSans-Variable.ttf"
 const MONO := "res://assets/fonts/AnonymousPro-Regular.ttf"

@@ -23,8 +23,8 @@ MANIFEST = ROOT / "content_manifest.cfg"
 # heavy art streamed after the title appears; title art and CG thumbnails stay in the boot pack
 CONTENT_GLOBS = ["assets/characters/*/packed/*.webp", "assets/bg/*.webp", "assets/cg/*.webp",
                  "assets/audio/bgm_*.ogg", "assets/audio/amb_*.ogg"]
-# (title music streams with the content pack: Sound starts it once the pack mounts)
-KEEP_IN_BOOT = {"assets/bg/bg_title.webp"}
+# the title music ships in the boot pack so it plays as soon as the title appears
+KEEP_IN_BOOT = {"assets/bg/bg_title.webp", "assets/audio/bgm_title.ogg"}
 
 
 def content_files() -> list[str]:

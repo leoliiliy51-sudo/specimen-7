@@ -414,7 +414,9 @@ func _fit_stage() -> void:
 	# and the menu on the left, so the stage fits instead and the backdrop fills the rest.
 	var cover := maxf(size.x / STAGE.x, size.y / STAGE.y)
 	var contain := minf(size.x / STAGE.x, size.y / STAGE.y)
-	var s := minf(cover, contain * 1.04)
+	# a little overscan only on narrow windows (it trims the sides); on wide windows the
+	# menu sits near the bottom edge, so the stage fits and the backdrop fills the sides
+	var s := minf(cover, contain * 1.04) if size.x / size.y < STAGE.x / STAGE.y else contain
 	if s <= 0.0:
 		s = 1.0
 	_stage.scale = Vector2(s, s)
@@ -428,7 +430,8 @@ func _relabel() -> void:
 	UI.set_font(_line2, UI.title_font(), sizes[1])
 	UI.set_font(_tagline, UI.body_font(), sizes[2])
 	# Under the logo: the title in the player's language (not needed in English).
-	_line1.text = "" if code == "en" else tr("ui/menu/title_line1") + " " + tr("ui/menu/title_line2")
+	var sep := "" if code in ["ja", "zh"] else " "   # no space between CJK title halves
+	_line1.text = "" if code == "en" else tr("ui/menu/title_line1") + sep + tr("ui/menu/title_line2")
 	UI.set_font(_line1, UI.title_font() if not (code in ["en", "pt"]) else UI.body_font(), 30)
 	_line2.text = tr("ui/menu/title_line2")
 	_tagline.text = ""   # no tagline on the title: it gave away the twist before the game began

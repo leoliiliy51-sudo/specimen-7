@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://s4eaw8n2p1t3"
-path="res://.godot/imported/ShipporiMincho-Bold.ttf-c071952c6dd7b6ea7b7eb47d77e559cd.fontdata"
+uid="uid://cjonwpcxqlecg"
+path="res://.godot/imported/ShipporiMincho-Regular-subset.ttf-4040cd5e3c71e7558a37719d576b0274.fontdata"
 
 [deps]
 
-source_file="res://assets/fonts/ShipporiMincho-Bold.ttf"
-dest_files=["res://.godot/imported/ShipporiMincho-Bold.ttf-c071952c6dd7b6ea7b7eb47d77e559cd.fontdata"]
+source_file="res://assets/fonts/ShipporiMincho-Regular-subset.ttf"
+dest_files=["res://.godot/imported/ShipporiMincho-Regular-subset.ttf-4040cd5e3c71e7558a37719d576b0274.fontdata"]
 
 [params]
 
