@@ -20,6 +20,9 @@ for attempt in 1 2 3; do
   echo "web export attempt $attempt failed, retrying"
 done
 [ -s "$OUT/index.pck" ]
+# the HTML loading screen: Godot re-encodes the boot splash as a ~1 MB RGBA PNG;
+# ship the 256-colour version instead (it is the first thing a player downloads)
+cp assets/ui/boot_splash.png "$OUT/index.png"
 # pre-compressed copies, inflated in the browser by the loader shim (tools/web/head_include.html)
 gzip -9 -k -f "$OUT/index.wasm" "$OUT/index.pck"
 ls -la "$OUT"
