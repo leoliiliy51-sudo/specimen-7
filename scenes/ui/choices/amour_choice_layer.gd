@@ -84,17 +84,22 @@ func _on_question_shown(_info: Dictionary) -> void:
 	if writing:   # the journal page sits on the left: keep the entries to its right
 		center_x = 870.0 + (view_w - 870.0) / 2.0
 	# fit the column between the top HUD and the dialogue box (about 90..790 px)
-	var h0: float = shown[0].size.y
-	var card_scale := minf(1.0 if n <= 3 else 0.92, (700.0 - GAP * (n - 1)) / (h0 * n))
+	# notes can differ in height (a long entry grows its note): stack them by their own heights
+	var heights: Array[float] = []
+	var total := 0.0
+	for c in shown:
+		heights.append(c.size.y)
+		total += c.size.y
+	var card_scale := minf(1.0 if n <= 3 else 0.92, (700.0 - GAP * (n - 1)) / total)
 	if writing:
 		card_scale = minf(card_scale, (view_w - 870.0 - 70.0) / shown[0].size.x)
-	var h: float = h0 * card_scale
-	var top := COLUMN_Y - (h * n + GAP * (n - 1)) / 2.0
+	var y := COLUMN_Y - (total * card_scale + GAP * (n - 1)) / 2.0
 	for i in n:
 		var card: Button = shown[i]
 		card.base_scale = card_scale
 		card.scale = Vector2.ONE * card_scale
-		card.base_position = Vector2(center_x - card.size.x * card_scale / 2.0, top + i * (h + GAP))
+		card.base_position = Vector2(center_x - card.size.x * card_scale / 2.0, y)
+		y += heights[i] * card_scale + GAP
 		card.base_rotation = deg_to_rad([-1.4, 1.0, -0.6, 1.3, -1.1, 0.7][i % 6])
 		card.intro_lock = true
 		card.hover = 0.0

@@ -80,18 +80,41 @@ func apply_fonts(font: Font, font_size: int, code_font: Font = null) -> void:
 	queue_redraw()
 
 
-## Long entries step the font down until they fit the tag (two lines at most).
+## Long entries step the font down a little; if two lines still don't fit the
+## note, the note grows taller instead (the layer stacks notes by their own height).
+## Text is measured the way the Label lays it out (same wrapping and line spacing).
+const MIN_FONT := 26
+const MAX_HEIGHT := 170.0
+
+func _text_height(_font: Font, fs: int, w: float) -> float:
+	# measure with the Label itself, so wrapping (incl. the no-break joins keep_words adds)
+	# and line spacing are exactly what will be drawn
+	_label.add_theme_font_size_override(&"font_size", fs)
+	_label.size.x = w
+	var lines := maxi(_label.get_line_count(), 1)
+	return lines * _label.get_line_height() + _label.get_theme_constant(&"line_spacing") * (lines - 1)
+
+
 func _fit_text() -> void:
 	var font: Font = _label.get_theme_font(&"font")
 	var w := TAG_SIZE.x - 120.0 - 60.0
-	var room := TAG_SIZE.y - 22.0
+	var room := TAG_SIZE.y - 14.0 - 6.0 - 8.0
 	var fs := _base_font_size
-	while fs > 22:
-		var h := font.get_multiline_string_size(_label.text, HORIZONTAL_ALIGNMENT_LEFT, w, fs).y
-		if h <= room:
-			break
+	var h := _text_height(font, fs, w)
+	while h > room and fs > MIN_FONT:
 		fs -= 2
+		h = _text_height(font, fs, w)
 	_label.add_theme_font_size_override(&"font_size", fs)
+	var want := TAG_SIZE.y if h <= room else minf(MAX_HEIGHT, h + 14.0 + 6.0 + 18.0)
+	custom_minimum_size = Vector2(TAG_SIZE.x, want)
+	size = custom_minimum_size
+	pivot_offset = Vector2(0, want / 2.0)
+	# place the text block explicitly: centred below the glue strip, never past the edge
+	_label.set_anchors_preset(Control.PRESET_TOP_LEFT)
+	_label.vertical_alignment = VERTICAL_ALIGNMENT_TOP
+	_label.position = Vector2(120.0, 14.0 + maxf(0.0, (want - 14.0 - 6.0 - h) / 2.0) - 1.0)
+	_label.size = Vector2(w, h + 2.0)
+	queue_redraw()
 
 
 func _set_hover(on: bool) -> void:
