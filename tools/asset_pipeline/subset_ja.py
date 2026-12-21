@@ -48,7 +48,7 @@ def game_text() -> set[str]:
 def main() -> None:
     chars = jis_x_0208() | game_text() | {chr(c) for c in range(0x20, 0x100)}
     text = "".join(sorted(chars))
-    for name in ("ShipporiMincho-Regular", "ShipporiMincho-Bold"):
+    for name in ("ShipporiMincho-Regular",):   # headings embolden it (autoload/locale.gd)
         opts = subset.Options()
         opts.layout_features = ["*"]
         opts.name_IDs = ["*"]

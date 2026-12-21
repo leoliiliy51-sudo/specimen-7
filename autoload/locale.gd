@@ -14,13 +14,11 @@ const LATIN := ["en", "pt"]
 const NANUM := "res://assets/fonts/NanumMyeongjo-Regular.ttf"
 const NANUM_XB := "res://assets/fonts/NanumMyeongjo-ExtraBold.ttf"
 const SHIPPORI := "res://assets/fonts/ShipporiMincho-Regular-subset.ttf"
-const SHIPPORI_B := "res://assets/fonts/ShipporiMincho-Bold-subset.ttf"
 const CORMORANT := "res://assets/fonts/CormorantGaramond-Variable.ttf"
 const DMSANS := "res://assets/fonts/DMSans-Variable.ttf"
 const MONO := "res://assets/fonts/AnonymousPro-Regular.ttf"
 ## Simplified Chinese (subset of Noto Serif SC: see tools/asset_pipeline/subset_cjk.py).
 const NOTO_SC := "res://assets/fonts/NotoSerifSC-Regular-subset.otf"
-const NOTO_SC_B := "res://assets/fonts/NotoSerifSC-Bold-subset.otf"
 
 const BODY_CHAIN := {
 	"ko": [NANUM, SHIPPORI, CORMORANT],
@@ -30,11 +28,11 @@ const BODY_CHAIN := {
 	"zh": [NOTO_SC, CORMORANT, NANUM],
 }
 const TITLE_CHAIN := {
-	"ko": [NANUM_XB, SHIPPORI_B, CORMORANT],
-	"ja": [SHIPPORI_B, NANUM_XB, CORMORANT],
-	"en": [CORMORANT, NANUM_XB, SHIPPORI_B],
-	"pt": [CORMORANT, NANUM_XB, SHIPPORI_B],
-	"zh": [NOTO_SC_B, CORMORANT, NANUM_XB],
+	"ko": [NANUM_XB, SHIPPORI, CORMORANT],
+	"ja": [SHIPPORI, NANUM_XB, CORMORANT],
+	"en": [CORMORANT, NANUM_XB, SHIPPORI],
+	"pt": [CORMORANT, NANUM_XB, SHIPPORI],
+	"zh": [NOTO_SC, CORMORANT, NANUM_XB],
 }
 ## Body text size per language (Cormorant runs small, so English is larger).
 const BODY_SIZE := {"ko": 37, "ja": 36, "en": 42, "pt": 40, "zh": 35}
@@ -113,6 +111,9 @@ func _make(paths: Array, weight: int) -> FontVariation:
 	for p in paths.slice(1):
 		fallbacks.append(load(p))
 	fv.fallbacks = fallbacks
+	# Japanese and Chinese ship one weight (smaller web download): headings embolden it
+	if weight >= 700 and (String(paths[0]).contains("Shippori") or String(paths[0]).contains("NotoSerifSC")):
+		fv.variation_embolden = 0.75
 	if String(paths[0]).contains("Cormorant") or String(paths[0]).contains("DMSans"):
 		var ts := TextServerManager.get_primary_interface()
 		fv.variation_opentype = {ts.name_to_tag("wght"): weight}

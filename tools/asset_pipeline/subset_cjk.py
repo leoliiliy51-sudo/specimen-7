@@ -51,7 +51,7 @@ def main() -> int:
     chars |= {chr(c) for c in range(0x20, 0x7F)}
     chars |= set("、。，．·“”‘’《》〈〉「」『』【】（）……——！？：；～－＋＝％＃＆＊／０１２３４５６７８９ ")
     text = "".join(sorted(chars))
-    for weight in ("Regular", "Bold"):
+    for weight in ("Regular",):   # headings embolden it (autoload/locale.gd)
         src = SRC / f"NotoSerifSC-{weight}.otf"
         if not src.exists():
             print("missing", src)

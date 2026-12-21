@@ -93,8 +93,8 @@ def main() -> None:
     # title block (left)
     x0 = 150
     spaced(d, (x0, 312), "ASHFORD INSTITUTE OF LIFE SCIENCES  ·  2XXX", disp, (*ICE, 220), 7)
-    # the author's hand-lettered logo (assets/ui/logo/logo_white_master.png), with a soft shadow
-    logo = Image.open(ROOT / "assets/ui/logo/logo_white_master.png").convert("RGBA")
+    # the author's hand-lettered logo (tools/store_assets/logo_white_master.png), with a soft shadow
+    logo = Image.open(ROOT / "tools/store_assets/logo_white_master.png").convert("RGBA")
     lw = 500
     logo = logo.resize((lw, round(logo.height * lw / logo.width)), Image.LANCZOS)
     ly = 352
@@ -123,7 +123,10 @@ def main() -> None:
     spaced(d, ((W - w) / 2, 902), text, cap, (*ICE, 220), sp)
 
     out = ROOT / "assets/ui/boot_splash.png"
-    img.convert("RGB").save(out)
+    # 256-colour palette with dithering: ~250 KB instead of ~770 KB. This image is the
+    # first thing a web player downloads (the HTML loading screen), so smaller is faster.
+    img.convert("RGB").quantize(colors=256, method=Image.Quantize.MEDIANCUT,
+                                dither=Image.Dither.FLOYDSTEINBERG).save(out, optimize=True)
     print("wrote", out)
 
 
