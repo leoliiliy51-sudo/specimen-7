@@ -342,11 +342,11 @@ if {asked} >= 3:
 	@ja そして僕に訊かれたんです。僕が待っているのは誰なのか、と。
 	@zh 然后问我，我在等的人是谁。
 	@pt E me perguntou quem era a pessoa que eu estava esperando.
-	char_rete (smile): 저는 거짓말을 못 하니까, 있는 그대로 대답했어요. #id:d1p5_152
-	@en I can’t lie, so I told him exactly how it was.
-	@ja 僕は嘘がつけませんから、ありのままにお答えしました。
-	@zh 我不会说谎，所以就照实回答了。
-	@pt Como não consigo mentir, respondi exatamente como era.
+	char_rete (smile): 있는 그대로 대답했어요. #id:d1p5_152
+	@en So I told him exactly how it was.
+	@ja ありのままにお答えしました。
+	@zh 我就照实回答了。
+	@pt Respondi exatamente como era.
 	char_rete (eerie): 지금 앉아 계신 그 의자는 {mc_ad}의 자리라고. 당신이 앉을 자리가 아니라고 말입니다. #id:d1p5_153
 	@en That the chair he was sitting in belonged to you, {mc_ad}. That it was not his to sit in.
 	@ja 今お座りのその椅子は、{mc_ad}の席だと。あなたが座っていい場所ではない、と申し上げました。
@@ -870,11 +870,11 @@ char_rete (eerie): 안 돌아오시면… 제가 찾으러 갈게요. 어디에 
 @ja 戻ってこなかったら……僕が探しに行きます。どこにいても。
 @zh 要是您不回来……我就去找您。不管您在哪里。
 @pt E se não voltar… eu vou procurar. Onde quer que esteja.
-석 달 동안 이 방에서 한 걸음도 나간 적 없는 남자의 말이었다. 그리고 그는 거짓말을 하지 못한다. #id:d1p5_164
-@en These were the words of a man who hadn’t set foot outside this room in three months. And he could not lie.
-@ja 三か月のあいだ、この部屋から一歩も出たことのない男の言葉だった。そして彼は、嘘をつけない。
-@zh 这是一个三个月来没有踏出这个房间一步的男人说的话。而他，不会说谎。
-@pt Eram palavras de um homem que, em três meses, não tinha posto o pé fora desta cela. E ele não sabia mentir.
+석 달 동안 이 방에서 한 걸음도 나간 적 없는 남자의 말이었다. 그리고 그는 오늘 하루, 단 한 번도 틀린 말을 하지 않았다. #id:d1p5_164
+@en These were the words of a man who hadn’t set foot outside this room in three months. And all day, he had not said one thing that wasn’t true.
+@ja 三か月のあいだ、この部屋から一歩も出たことのない男の言葉だった。そして彼は今日一日、ただの一度も間違ったことを言わなかった。
+@zh 这是一个三个月来没有踏出这个房间一步的男人说的话。而今天一整天，他没有说错过一句话。
+@pt Eram palavras de um homem que, em três meses, não tinha posto o pé fora desta cela. E, o dia inteiro, ele não dissera uma única coisa que não fosse verdade.
 char_warden: 체류 시간이 종료되었습니다. #id:d1p5_504
 @en Stay time has ended.
 @ja 滞在時間が終了しました。

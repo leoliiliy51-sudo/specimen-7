@@ -236,11 +236,6 @@ do Sound.sfx("terminal")
 @ja トラムを降りると、霧の上に白い建物がそびえていた。上の階はガラス張りできらめいているのに、下の数階には窓がひとつもなかった。
 @zh 走下电车，一栋白色建筑从雾中耸立而起。上层的玻璃熠熠生辉，下面几层却连一扇窗都没有。
 @pt Quando desci do bonde, um prédio branco se erguia acima da névoa. Os andares de cima brilhavam de vidro, mas os de baixo não tinham uma única janela.
-건물 발치의 환기구가 흰 김을 느릿하게 들이마셨다가 내뱉었다. 땅 밑에 숨 쉬는 무언가가 있기라도 한 듯이. #id:d1p2_073
-@en At the foot of the building, the vents drew in white steam and breathed it out again, slowly, as though something under the ground were breathing.
-@ja 建物の足元の換気口が、白い湯気をゆっくり吸い込んでは吐き出していた。地面の下で、何かが息をしているかのように。
-@zh 建筑脚下的通风口缓缓吸入白色的蒸汽，又吐出来。仿佛地底下有什么东西在呼吸。
-@pt Ao pé do prédio, os respiradouros sugavam o vapor branco e o soltavam de novo, devagar, como se algo respirasse debaixo da terra.
 do Sound.sfx("terminal")
 손목 단말기가 짧게 떨렸다. 처음 보는 발신자의 메시지가 화면에 떠 있었다. #id:d1p2_074
 @en My wrist terminal buzzed. On the screen was a message from a sender I'd never seen.

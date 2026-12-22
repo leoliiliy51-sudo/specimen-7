@@ -77,11 +77,11 @@ do Sound.bgm("dread")
 @ja 明かりを点けて、部屋を最初から見回した。
 @zh 我打开灯，从头把房间重新检查了一遍。
 @pt Acendi a luz e revistei o quarto outra vez, do começo.
-현관과 신발장, 벽에 붙은 작은 부엌, 책상과 서랍, 키 큰 스탠드, 침대, 창턱의 화분들. 이사 온 지 닷새 된 방에는 숨길 데라고 할 만한 곳이 거의 없었다. #id:d2p1_012
-@en The entrance and the shoe rack, the little kitchen against the wall, the desk and its drawer, the tall lamp, the bed, the pots on the windowsill. A room I’d lived in for five days didn’t have many hiding places.
-@ja 玄関と靴箱、壁際の小さな台所、机と引き出し、背の高いスタンド、ベッド、窓辺の鉢植え。越してきて五日の部屋に、隠し場所と呼べるところはほとんどなかった。
-@zh 玄关和鞋柜，贴墙的小厨房，书桌和抽屉，高高的落地灯，床，窗台上的盆栽。搬来才五天的房间，几乎没有能藏东西的地方。
-@pt A entrada e a sapateira, a cozinha minúscula encostada na parede, a escrivaninha e a gaveta, a luminária alta, a cama, os vasos no parapeito. Um quarto de cinco dias quase não tinha onde esconder nada.
+현관과 신발장, 벽에 붙은 작은 부엌, 책상과 서랍, 키 큰 스탠드, 침대, 창턱의 화분들. 이사 온 지 나흘 된 방에는 숨길 데라고 할 만한 곳이 거의 없었다. #id:d2p1_012
+@en The entrance and the shoe rack, the little kitchen against the wall, the desk and its drawer, the tall lamp, the bed, the pots on the windowsill. A room I’d lived in for four days didn’t have many hiding places.
+@ja 玄関と靴箱、壁際の小さな台所、机と引き出し、背の高いスタンド、ベッド、窓辺の鉢植え。越してきて四日の部屋に、隠し場所と呼べるところはほとんどなかった。
+@zh 玄关和鞋柜，贴墙的小厨房，书桌和抽屉，高高的落地灯，床，窗台上的盆栽。搬来才四天的房间，几乎没有能藏东西的地方。
+@pt A entrada e a sapateira, a cozinha minúscula encostada na parede, a escrivaninha e a gaveta, a luminária alta, a cama, os vasos no parapeito. Um quarto de quatro dias quase não tinha onde esconder nada.
 창틀을 손끝으로 훑고 화분을 하나씩 들어 밑을 본 다음, 벽의 둥근 스위치 덮개까지 열어 보았지만 아무것도 나오지 않았다. #id:d2p1_013
 @en I ran a fingertip along the window frame, lifted each pot to look underneath, even prised off the round switch plate on the wall. Nothing turned up.
 @ja 窓枠を指でなぞり、鉢植えをひとつずつ持ち上げて底を確かめ、壁の丸いスイッチカバーまで開けてみたが、何も出てこなかった。

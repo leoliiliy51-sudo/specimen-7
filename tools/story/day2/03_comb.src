@@ -152,11 +152,11 @@ char_rete (smile): …아니면. #id:d2p3_009
 	@ja 止めないでください。
 	@zh 请不要停。
 	@pt Não pare, por favor.
-	char_rete (smile): …아니, 정정할게요. 저는 거짓말을 못 하니까. 오래오래, 멈추지 말아 주세요. #id:d2p3_021
-	@en …No, let me put that properly. I can’t lie, after all. Please don’t stop for a long, long time.
-	@ja ……いいえ、言い直しますね。僕は嘘がつけませんから。ずっとずっと、止めないでいてください。
-	@zh ……不，我更正一下。毕竟我不会说谎。请您久久地、久久地，不要停下。
-	@pt …Não, deixe-me corrigir. Afinal, eu não consigo mentir. Por favor, não pare por muito, muito tempo.
+	char_rete (smile): …아니, 정정할게요. 정확하게 말해야죠. 오래오래, 멈추지 말아 주세요. #id:d2p3_021
+	@en …No, let me put that properly. I should say it exactly. Please don’t stop for a long, long time.
+	@ja ……いいえ、言い直しますね。正確に言わないと。ずっとずっと、止めないでいてください。
+	@zh ……不，我更正一下。要说得准确才行。请您久久地、久久地，不要停下。
+	@pt …Não, deixe-me corrigir. Preciso dizer com exatidão. Por favor, não pare por muito, muito tempo.
 	다시 빗질을 이었다. 엉킨 데가 하나씩 풀리면서, 풀린 머리칼이 형광등 빛을 받아 젖은 비단처럼 빛났다. #id:d2p3_071
 	@en I went on combing. One by one the tangles gave, and the freed hair caught the fluorescent light and shone like wet silk.
 	@ja また櫛を動かした。もつれがひとつずつほどけ、ほどけた髪が蛍光灯の光を受けて濡れた絹のように光った。

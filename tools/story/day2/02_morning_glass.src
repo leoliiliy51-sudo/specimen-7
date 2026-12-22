@@ -97,11 +97,11 @@ if {journal.d1_rete} == "d1p8_c50":
 	@ja 『嘘がつけないと言った。その言葉さえ、嘘ではなかった』
 	@zh ‘他说他不会说谎。就连这句话，也不是谎言。’
 	@pt ‘Ele disse que não consegue mentir. Nem isso era mentira.’
-	char_rete (smile): 네, 정확하게 적어 주셨어요. 열두 해 동안 저를 이렇게 정확하게 적어 준 사람은 없었거든요. #id:d2p2_011
-	@en Yes. You wrote it exactly right. In twelve years, no one’s ever written me down that exactly.
-	@ja ええ、正確に書いてくださいました。十二年のあいだ、僕をこんなに正確に書いてくれた人はいなかったんですよ。
-	@zh 嗯，您写得分毫不差。十二年来，从没有人把我写得这么准确。
-	@pt Sim, escreveu exatamente assim. Em doze anos, ninguém nunca tinha me escrito com tanta exatidão.
+	char_rete (smile): 네, 정확하게 적어 주셨어요. 저를 이렇게 정확하게 적어 준 사람은 {mc_ad}(이)가 처음이에요. #id:d2p2_011
+	@en Yes. You wrote it exactly right. You’re the first person who’s ever written me down that exactly, {mc_ad}.
+	@ja ええ、正確に書いてくださいました。僕をこんなに正確に書いてくれたのは、{mc_ad}が初めてです。
+	@zh 嗯，您写得分毫不差。把我写得这么准确的，{mc_ad}是第一个。
+	@pt Sim, escreveu exatamente assim. Ninguém antes de {mc_ad} tinha me escrito com tanta exatidão.
 elif {journal.d1_rete} == "d1p8_c51":
 	char_rete (smile): ‘그는 나를 알고 있다. 나는 그를 모른다.’ #id:d2p2_012
 	@en ‘He knows me. I do not know him.’
@@ -119,11 +119,11 @@ else:
 	@ja 『優しい。おかしいくらいに』
 	@zh ‘他很亲切。亲切得有些奇怪。’
 	@pt ‘É gentil. Estranhamente gentil.’
-	char_rete (smile): 이상할 거 없어요. 열두 해나 연습했는걸요. #id:d2p2_015
-	@en There’s nothing strange about it. I’ve had twelve years to practise.
-	@ja おかしくなんてありません。十二年も練習したんですから。
-	@zh 没什么奇怪的。我已经练习了整整十二年。
-	@pt Não tem nada de estranho. Foram doze anos de ensaio.
+	char_rete (smile): 이상할 거 없어요. 아주 오래 연습했는걸요. #id:d2p2_015
+	@en There’s nothing strange about it. I’ve had a very long time to practise.
+	@ja おかしくなんてありません。ずっと長く練習したんですから。
+	@zh 没什么奇怪的。我已经练习了很久很久。
+	@pt Não tem nada de estranho. Foi muito tempo de ensaio.
 if {journal.d1_kept} == "d1p8_c53":
 	char_rete (blush): 오늘 가장 오래 남은 것. ‘맞닿은 손. 내 것과 같은 자리에 있던 흉터.’ #id:d2p2_016
 	@en What stayed with you longest today. ‘The hand against mine. The scar in the same place as mine.’
@@ -242,11 +242,11 @@ char_rete (blank): 그래서 보는 동안 전부 외웠어요. #id:d2p2_039
 @ja だから、見ているあいだに全部覚えました。
 @zh 所以我在看的时候，全都背下来了。
 @pt Por isso, decorei tudo enquanto olhava.
-char_rete (smile): 스탠드 불빛 아래서는 글씨가 잘 보이거든요. {mc_ad} 글씨, 열두 해 전보다 많이 반듯해졌더라고요. #id:d2p2_040
-@en Handwriting shows up beautifully under a desk lamp. Yours has got so much neater in twelve years, {mc_ad}.
-@ja スタンドの明かりの下だと、字がよく見えるんです。{mc_ad}の字、十二年前よりずいぶん整いましたね。
-@zh 台灯下，字看得很清楚。{mc_ad}的字，比十二年前端正多了呢。
-@pt Sob a luz da luminária, a letra aparece muito bem. A sua letra ficou bem mais caprichada em doze anos, {mc_ad}.
+char_rete (smile): 스탠드 불빛 아래서는 글씨가 잘 보이거든요. {mc_ad} 글씨, 어릴 때보다 많이 반듯해졌더라고요. #id:d2p2_040
+@en Handwriting shows up beautifully under a desk lamp. Yours has got so much neater since you were little, {mc_ad}.
+@ja スタンドの明かりの下だと、字がよく見えるんです。{mc_ad}の字、小さい頃よりずいぶん整いましたね。
+@zh 台灯下，字看得很清楚。{mc_ad}的字，比小时候端正多了呢。
+@pt Sob a luz da luminária, a letra aparece muito bem. A sua letra ficou bem mais caprichada desde a infância, {mc_ad}.
 if {d2.lens} == 0:
 	char_rete (smile): 반창고는 오늘 밤에도 붙여 두셔도 괜찮아요. #id:d2p2_041
 	@en You can leave the plaster on tonight too, if you like.

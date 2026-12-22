@@ -174,11 +174,11 @@ if {asked} >= 3:
 	@ja その音は、ここで歌っちゃいけません。この部屋では、よく聞こえすぎるんです。
 	@zh 那个音不能在这里唱。在这个房间里，听得太清楚了。
 	@pt Não pode cantar essa nota aqui. Nesta sala ela se ouve bem demais.
-	char_rete (smile): 처음 들었어요. 열두 해 전에는 끝까지 듣지 못했으니까요. …고마워요. 반만이라도. #id:d2p4_033
-	@en That’s the first time I’ve heard it. Twelve years ago I never got to the end. …Thank you. Even for half of it.
-	@ja 初めて聞きました。十二年前は、最後まで聞けなかったので。……ありがとうございます。半分だけでも。
-	@zh 我第一次听到。十二年前，我没能听到最后。……谢谢您。哪怕只有一半。
-	@pt Foi a primeira vez que a ouvi. Há doze anos, não cheguei a ouvir até o fim. …Obrigado. Mesmo que só pela metade.
+	char_rete (smile): 처음 들었어요. 그때는 끝까지 듣지 못했으니까요. …고마워요. 반만이라도. #id:d2p4_033
+	@en That’s the first time I’ve heard it. Back then, I never got to the end. …Thank you. Even for half of it.
+	@ja 初めて聞きました。あの時は、最後まで聞けなかったので。……ありがとうございます。半分だけでも。
+	@zh 我第一次听到。那时候，我没能听到最后。……谢谢您。哪怕只有一半。
+	@pt Foi a primeira vez que a ouvi. Naquela vez, não cheguei a ouvir até o fim. …Obrigado. Mesmo que só pela metade.
 	이 방에서 그 음을 들을 사람이 또 누가 있다는 걸까. 격리실에는 그와 나, 그리고 모든 걸 기록하는 기계뿐이었다. #id:d2p4_034
 	@en Who else was there in this room to hear it? Only him, me, and the machine that recorded everything.
 	@ja この部屋で、ほかに誰がその音を聞くというのだろう。隔離室にいるのは彼と私、そしてすべてを記録する機械だけだった。

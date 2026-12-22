@@ -437,11 +437,11 @@ if {d2.signed} == 1:
 	@zh [i]那张纸上写着{mc_her}的名字。那一栏我没有看。在{mc_she}亲口告诉我之前，我不会看。[/i]
 	@pt [i]Naquele papel está escrito o nome que pertence a {mc_her}. Não olhei para aquela linha. Não vou olhar até que {mc_she} me diga pessoalmente.[/i]
 else:
-	[i]{mc_she}(은)는 서명하지 않았다. 내일 아침까지라고 했다. 기다리는 건 익숙하다. 열두 해를 기다렸다.[/i] #id:d2p8_054
-	@en [i]{mc_She} did not sign. {mc_She} said by tomorrow morning. I am used to waiting. I have waited twelve years.[/i]
-	@ja [i]{mc_she}は署名しなかった。明日の朝まで、と言った。待つのには慣れている。十二年待った。[/i]
-	@zh [i]{mc_she}没有签字。说是明早之前。等待我已经习惯了。我等了十二年。[/i]
-	@pt [i]{mc_She} não assinou. {mc_She} disse que até amanhã de manhã. Estou acostumado a esperar. Esperei doze anos.[/i]
+	[i]{mc_she}(은)는 서명하지 않았다. 내일 아침까지라고 했다. 기다리는 건 익숙하다.[/i] #id:d2p8_054
+	@en [i]{mc_She} did not sign. {mc_She} said by tomorrow morning. I am used to waiting.[/i]
+	@ja [i]{mc_she}は署名しなかった。明日の朝まで、と言った。待つのには慣れている。[/i]
+	@zh [i]{mc_she}没有签字。说是明早之前。等待我已经习惯了。[/i]
+	@pt [i]{mc_She} não assinou. {mc_She} disse que até amanhã de manhã. Estou acostumado a esperar.[/i]
 [i]오늘 밤 {mc_she}(이)가 공책에 쓴 문장.[/i] #id:d2p8_055
 @en [i]What {mc_she} wrote in the notebook tonight.[/i]
 @ja [i]今夜、{mc_she}がノートに書いた文。[/i]
@@ -653,11 +653,11 @@ char_rete (blush): 내일 밤에는 오지 말라고 했으니까요. 그러니 
 @ja 彼は袖の中から何かを取り出し、机の上にそっと置いた。端が少しへこんだ、私のボールペンだった。
 @zh 他从袖子里取出什么，轻轻放在书桌上。是我那支末端有点压扁的圆珠笔。
 @pt Ele tirou algo de dentro da manga e pousou em silêncio sobre a escrivaninha. Era a minha caneta, com a ponta um pouco amassada.
-char_rete (smile): 빌린 건 돌려드려야죠. 열두 해 전에 {mc_ad}께서 정한 규칙이에요. #id:d2p8_414
-@en What’s borrowed should be returned. That’s a rule you made twelve years ago, {mc_ad}.
-@ja 借りたものは返さないと。十二年前に{mc_ad}が決めた約束です。
-@zh 借来的东西要还。这是十二年前{mc_ad}定下的规矩。
-@pt O que é emprestado se devolve. Foi uma regra que {mc_g:a senhora/o senhor/você} criou doze anos atrás, {mc_ad}.
+char_rete (smile): 빌린 건 돌려드려야죠. {mc_ad}께서 정한 규칙이에요. #id:d2p8_414
+@en What’s borrowed should be returned. That’s your rule, {mc_ad}.
+@ja 借りたものは返さないと。{mc_ad}が決めた約束です。
+@zh 借来的东西要还。这是{mc_ad}定下的规矩。
+@pt O que é emprestado se devolve. A regra é sua, {mc_ad}.
 그는 잠깐 망설이다가, 이불 위에 놓인 내 손 가까이 자기 손을 내려놓았다. 닿지는 않을 만큼만. #id:d2p8_415
 @en He hesitated, then rested his hand near mine on the blanket. Not quite touching.
 @ja 彼は少しためらってから、布団の上の私の手のそばに、自分の手を置いた。触れない程度に。
@@ -685,11 +685,11 @@ char_rete (blush): 한 번만… 잡아 봐도 될까요? 싫으시면, 이대�
 	@ja ……温かいですね。十二年のあいだ、この温度を忘れてしまったらどうしようって思っていました。
 	@zh ……好暖。十二年来，我一直担心会忘了这是怎样的温度。
 	@pt …Está quente. Por doze anos, tive medo de esquecer que temperatura era esta.
-	char_rete (smile): 이제 안 잊어요. 오늘 밤 걸로, 앞으로 열두 해는 더 버틸 수 있어요. #id:d2p8_419
-	@en I won’t forget now. Tonight will see me through another twelve years.
-	@ja もう忘れません。今夜のぶんで、この先十二年だって持ちこたえられます。
-	@zh 现在不会忘了。靠着今晚，我还能再撑十二年。
-	@pt Agora não esqueço mais. Com esta noite, aguento mais doze anos.
+	char_rete (smile): 이제 안 잊어요. 오늘 밤 걸로, 앞으로도 한참은 더 버틸 수 있어요. #id:d2p8_419
+	@en I won’t forget now. Tonight will see me through a long while yet.
+	@ja もう忘れません。今夜のぶんで、この先ずっと持ちこたえられます。
+	@zh 现在不会忘了。靠着今晚，我还能再撑很久很久。
+	@pt Agora não esqueço mais. Com esta noite, aguento muito tempo ainda.
 - “…안 돼요.” #id:d2p8_c44
 @en “…No.”
 @ja 「……だめ。」
@@ -730,4 +730,5 @@ leave char_rete [animation="fade out" length="0.8"]
 [background arg="" fade="1.0" wait="true"]
 do Sound.bgm("", 2.0)
 do Stage.end_card(2)
+do Stage.demo_end()
 [end_timeline]

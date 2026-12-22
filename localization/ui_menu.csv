@@ -75,3 +75,22 @@ ui/journal/f/rete,표본 7호에 대하여,On Specimen No. 7,標本七号につ�
 ui/journal/f/kept,오늘 가장 오래 남은 것,What stayed with me longest today,今日いちばん残ったもの,今天最难忘的事,O que mais ficou comigo hoje
 ui/journal/f/dream,꿈,The dream,夢,梦,O sonho
 ui/journal/f/note,내일의 나에게,To myself tomorrow,明日の私へ,致明天的我,"Para mim, amanhã"
+ui/demo/heading,관찰 결과,Observation Results,観察結果,观察结果,Resultados da Observação
+ui/demo/affection,표본 7호의 집착,Specimen No. 7’s attachment,標本七号の執着,标本七号的执着,Apego do Espécime Nº 7
+ui/demo/suspicion,연구원의 경계심,Your wariness,研究員の警戒心,研究员的戒心,Sua desconfiança
+ui/demo/truth,되살아난 기억,Memory recovered,よみがえった記憶,复苏的记忆,Memória recuperada
+ui/demo/research,연구 기록,Research record,研究記録,研究记录,Registro de pesquisa
+ui/demo/seth,세스와의 거래,Dealings with Seth,セスとの取引,与塞斯的交易,Negócios com Seth
+ui/demo/low,낮음,LOW,低,低,BAIXO
+ui/demo/mid,보통,MODERATE,中,中,MÉDIO
+ui/demo/high,높음,HIGH,高,高,ALTO
+ui/demo/hand_yes,밤의 방문자의 손을 잡았다.,You took the night visitor’s hand.,夜の訪問者の手を取った。,你握住了夜访者的手。,Você segurou a mão do visitante noturno.
+ui/demo/hand_no,밤의 방문자의 손을 거절했다.,You refused the night visitor’s hand.,夜の訪問者の手を拒んだ。,你拒绝了夜访者的手。,Você recusou a mão do visitante noturno.
+ui/demo/signed_yes,채혈 동의서에 서명했다.,You signed the blood draw consent form.,採血の同意書に署名した。,你在采血同意书上签了字。,Você assinou o termo de coleta de sangue.
+ui/demo/signed_no,채혈 동의서 서명을 미뤘다.,You put off signing the blood draw consent form.,採血の同意書への署名を保留した。,你推迟了在采血同意书上签字。,Você adiou a assinatura do termo de coleta de sangue.
+ui/demo/box_yes,세스의 오르골을 받았다.,You accepted Seth’s music box.,セスのオルゴールを受け取った。,你收下了塞斯的八音盒。,Você aceitou a caixa de música de Seth.
+ui/demo/box_no,세스의 오르골을 돌려주었다.,You gave Seth’s music box back.,セスのオルゴールを返した。,你把塞斯的八音盒还了回去。,Você devolveu a caixa de música de Seth.
+ui/demo/hint,"다른 선택을 하면, 그는 다른 것을 기록합니다.","Choose differently, and he will record something else.",違う選択をすれば、彼は違うことを記録する。,做出不同的选择，他便会记下不同的东西。,"Escolha diferente, e ele registrará outra coisa."
+ui/demo/end,체험판은 여기까지입니다. 플레이해 주셔서 감사합니다.,This is the end of the demo. Thank you for playing.,体験版はここまでです。遊んでいただきありがとうございました。,试玩版到此结束。感谢您的游玩。,Aqui termina a demo. Obrigado por jogar.
+ui/demo/next,DAY 03 — 세 번째 밤 · 준비 중,DAY 03 — The Third Night · Coming soon,DAY 03 — 三日目の夜・制作中,DAY 03 — 第三夜 · 制作中,DAY 03 — A Terceira Noite · Em breve
+ui/demo/click,클릭하여 타이틀로,CLICK TO RETURN TO TITLE,クリックでタイトルへ,点击返回标题,CLIQUE PARA VOLTAR AO TÍTULO
