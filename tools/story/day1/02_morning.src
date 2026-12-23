@@ -1,102 +1,97 @@
 [background arg="res://assets/bg/bg_lodging.webp" fade="1.2" wait="true"]
 do Sound.bgm("room")
-아침. 연구소 사택 7층의 좁은 원룸. #id:d1o001
-@en Morning. A cramped studio on the seventh floor of the institute's staff housing.
-@ja 朝。研究所の社宅、七階の狭いワンルーム。
-@zh 早晨。研究所宿舍七楼，一间狭小的单人房。
-@pt Manhã. Um quitinete apertado no sétimo andar da moradia do instituto.
+아침. 707호. #id:d1o001
+@en Morning. Room 707.
+@ja 朝。707号室。
+@zh 早晨。707号。
+@pt Manhã. Quarto 707.
 do Sound.sfx("terminal")
-여섯 시를 알리며 손목 단말기가 짧게 떨렸다. 두 번째 알람이 울리기 전에 나는 눈을 떴다. #id:d1p2_001
-@en My wrist terminal gave a short buzz for six o'clock. I opened my eyes before it could go off a second time.
-@ja 六時を知らせて、手首の端末が短く震えた。二度目が鳴る前に、私は目を開けた。
-@zh 手腕终端短促地震了一下，提示六点到了。在第二个闹钟响起之前，我睁开了眼睛。
-@pt Meu terminal de pulso vibrou rápido às seis. Abri os olhos antes que tocasse pela segunda vez.
-눈을 뜨기 직전까지도 나는 또 그 강가에 있었다. #id:d1p2_201
-@en Right up until I woke, I had been on that riverbank again.
-@ja 目を開ける直前まで、私はまたあの川辺にいた。
-@zh 直到睁眼前的那一刻，我都还在那条河边。
-@pt Até o instante de acordar, eu estava de novo naquela margem de rio.
-발목까지 차오른 빗물 속에서 누군가 내 손을 잡고 있었다. 이상할 만큼 차갑고 젖은 손이었다. #id:d1p2_202
-@en Rain had risen to my ankles, and someone was holding my hand. It was a strangely cold hand, and wet.
-@ja 足首まで溜まった雨水の中で、誰かが私の手を握っていた。不思議なほど冷たくて、濡れた手だった。
-@zh 在漫到脚踝的雨水中，有人握着我的手。那只手冰冷得出奇，湿漉漉的。
-@pt Com a água da chuva pelos tornozelos, alguém segurava minha mão. Uma mão estranhamente fria, e molhada.
-[i]“울지 마. 나는 괜찮아.”[/i] 소년의 목소리였다. 얼굴을 보려고 고개를 들면 꿈은 언제나 거기서 끊긴다. #id:d1p2_203
-@en [i]“Don't cry. I'm all right.”[/i] A boy's voice. Whenever I look up to see his face, the dream always breaks off there.
-@ja [i]「泣かないで。僕は平気だよ」[/i]少年の声だった。顔を見ようと見上げると、夢はいつもそこで途切れてしまう。
-@zh [i]“别哭。我没事。”[/i]是少年的声音。每当我抬头想看清他的脸，梦总会在那里中断。
-@pt [i]“Não chora. Eu estou bem.”[/i] A voz de um menino. Quando ergo o rosto para ver o dele, o sonho sempre se interrompe ali.
-이불 밖으로 나와 있던 왼손이 저렸다. 손바닥을 펴 보니 흉터 언저리가 희미하게 붉었다. #id:d1p2_204
-@en My left hand had been outside the covers and was tingling. When I opened it, the skin around the scar was faintly red.
-@ja 布団から出ていた左手が痺れていた。手のひらを開いてみると、傷痕のあたりがうっすら赤かった。
-@zh 露在被子外的左手有些发麻。摊开掌心一看，伤疤周围泛着淡淡的红。
-@pt A mão esquerda, que tinha ficado para fora da coberta, formigava. Abri a palma: a pele em volta da cicatriz estava levemente vermelha.
-부엌이라고 부르기도 민망한 벽 한쪽에서 토스트를 구웠다. 이사 온 지 사흘이 지났는데도 아직 이 토스터의 성미를 모르겠다. #id:d1p2_013
-@en I made toast at the bit of wall I could barely call a kitchen. Three days since I moved in, and I still hadn't worked out this toaster's temper.
-@ja 台所と呼ぶのも気が引ける壁際で、トーストを焼いた。越してきて三日が過ぎたのに、このトースターの機嫌がまだつかめない。
-@zh 我在那面称作厨房都嫌勉强的墙边烤了吐司。搬来已经三天，我还是摸不透这台烤面包机的脾气。
-@pt Fiz torrada no canto de parede que mal dá para chamar de cozinha. Três dias depois da mudança, eu ainda não tinha entendido o gênio dessa torradeira.
-가장자리가 새까맣게 탔다. 커피는 내려 두고 잊어버리는 바람에 다 식어 있었다. #id:d1p2_014
-@en The edges came out black. I'd made coffee and forgotten all about it, so it had gone cold.
-@ja 縁が真っ黒に焦げた。コーヒーは淹れたまま忘れていたせいで、すっかり冷めていた。
-@zh 边缘烤得焦黑。咖啡煮好后被我忘在一边，早就凉透了。
-@pt As bordas saíram pretas. Eu tinha passado o café e esquecido dele, então já estava frio.
+여섯 시에 손목 단말기가 떨렸다. 알람은 두 번 맞춰 두는데, 두 번째는 늘 필요 없다. #id:d1p2_001
+@en At six my wrist terminal buzzed. I always set two alarms, and I never need the second.
+@ja 六時に手首の端末が震えた。アラームは二回かけているが、二回目はいつも要らない。
+@zh 六点，手腕上的终端震了一下。我总定两个闹钟，第二个从来用不上。
+@pt Às seis, o terminal de pulso vibrou. Sempre ponho dois alarmes, e o segundo nunca é necessário.
+또 그 강가 꿈이었다. #id:d1p2_201
+@en That riverbank dream again.
+@ja また、あの川辺の夢だった。
+@zh 又是那个河边的梦。
+@pt O sonho da beira do rio, de novo.
+발목까지 빗물이 찼고, 누가 내 손을 잡고 있었다. 이상하게 차갑고 축축한 손. #id:d1p2_202
+@en Rainwater up to my ankles, and someone holding my hand. A strangely cold, wet hand.
+@ja 足首まで雨水が満ちていて、誰かが私の手を握っていた。妙に冷たくて、濡れた手。
+@zh 雨水没过脚踝，有人握着我的手。一只冷得出奇、湿漉漉的手。
+@pt Água da chuva até os tornozelos, e alguém segurando a minha mão. Uma mão estranhamente fria e molhada.
+[i]“울지 마. 나는 괜찮아.”[/i] 남자아이 목소리. 얼굴을 보려고 고개를 들면 늘 거기서 깬다. #id:d1p2_203
+@en [i]“Don’t cry. I’m all right.”[/i] A boy’s voice. Whenever I look up to see his face, I wake.
+@ja [i]「泣かないで。僕は大丈夫」[/i]男の子の声。顔を見ようと顔を上げると、いつもそこで目が覚める。
+@zh [i]“别哭。我没事。”[/i]是个男孩的声音。每次我抬头想看清他的脸，就会醒来。
+@pt [i]“Não chore. Eu estou bem.”[/i] A voz de um menino. Sempre que levanto o rosto para ver o dele, acordo.
+이불 밖에 나와 있던 왼손이 저렸다. 흉터 언저리가 조금 붉었다. #id:d1p2_204
+@en My left hand, outside the covers, had gone numb. The skin around the scar was a little red.
+@ja 布団から出ていた左手がしびれていた。傷あとのまわりが少し赤かった。
+@zh 露在被子外的左手发麻。疤痕周围有点泛红。
+@pt A mão esquerda, para fora do cobertor, estava dormente. A pele em volta da cicatriz estava um pouco vermelha.
+토스트를 구웠다. 이사 온 지 사흘인데 이 토스터와는 아직 합의가 안 됐다. #id:d1p2_013
+@en I made toast. Three days in, and this toaster and I still haven’t come to an understanding.
+@ja トーストを焼いた。越してきて三日、このトースターとはまだ折り合いがついていない。
+@zh 我烤了片吐司。搬来三天了，我和这台烤面包机还没谈拢。
+@pt Fiz torrada. Três dias aqui, e eu e essa torradeira ainda não chegamos a um acordo.
+가장자리가 탔다. 커피는 내려 놓고 잊어버려서 식어 있었다. #id:d1p2_014
+@en The edges burned. I’d made coffee and forgotten it, so it was cold.
+@ja 縁が焦げた。コーヒーは淹れたまま忘れていて、冷めていた。
+@zh 边缘烤焦了。咖啡煮好就忘了，已经凉了。
+@pt As bordas queimaram. Eu tinha passado café e esquecido, então estava frio.
 탄 토스트 반쪽을 식은 블랙커피로 넘기고, 나머지 반쪽은 버렸다. #id:d1p2_209
 @en I washed half a slice of burnt toast down with cold black coffee and threw the other half away.
 @ja 焦げたトーストを半分、冷めたブラックコーヒーで流し込んで、残りの半分は捨てた。
 @zh 我就着凉掉的黑咖啡咽下半片焦吐司，剩下半片扔掉了。
 @pt Engoli meia torrada queimada com café preto frio e joguei a outra metade fora.
-씻고 셔츠를 입은 다음, 연구소에서 미리 보내 준 출입증을 목에 걸었다. 소속란에는 B2 관찰 병동. 사진 속의 나는 카메라를 똑바로 보고 있었다. #id:d1p2_019
-@en I washed, put on a shirt, and hung the access card the institute had sent ahead around my neck. Department: B2 Observation Ward. In the photo, I was looking straight into the camera.
-@ja 顔を洗ってシャツを着てから、研究所が前もって送ってきた入館証を首にかけた。所属欄にはB2観察病棟。写真の私は、カメラをまっすぐ見ていた。
-@zh 洗漱完换上衬衫，把研究所预先寄来的通行证挂在脖子上。所属栏写着B2观察病房。照片里的我正直视着镜头。
-@pt Tomei banho, vesti uma camisa e pendurei no pescoço o crachá que o instituto tinha mandado. Setor: Ala de Observação B2. Na foto, eu olhava direto para a câmera.
-마지막으로 머리를 묶고 은빛 머리핀을 꽂았다. #id:d1p2_020
-@en Last of all, I tied up my hair and slid in my silver hairpin.
-@ja 最後に髪を束ねて、銀色のヘアピンを挿した。
-@zh 最后，我扎起头发，别上银色的发卡。
-@pt Por último, prendi o cabelo e coloquei o grampo prateado.
-끝에 작은 물방울 장식이 달린 오래된 핀이다. 언제부터 가지고 있었는지는 나도 모른다. #id:d1p2_021
-@en It's an old pin with a little teardrop ornament at the end. I couldn't tell you how long I've had it.
-@ja 先に小さな雫の飾りがついた、古いピンだ。いつから持っているのか、自分でもわからない。
-@zh 那是一枚末端缀着小小水滴饰物的旧发卡。从什么时候开始带在身边的，连我自己都不知道。
-@pt É um grampo antigo, com uma gotinha na ponta. Nem eu sei desde quando o tenho.
-고향에서 가져온 사진은 몇 장 되지 않는다. 그중 열 살 무렵 강가에서 찍은 사진에서도 나는 이 핀을 꽂고 있다. #id:d1p2_211
-@en I only brought a few photos from home. In one, taken by the river when I was about ten, I'm wearing this same pin.
-@ja 故郷から持ってきた写真は数枚しかない。そのうち十歳ごろに川辺で撮った一枚でも、私はこのピンを挿している。
-@zh 从老家带来的照片没几张。其中一张是十岁左右在河边拍的，照片里的我也别着这枚发卡。
-@pt Trouxe poucas fotos de casa. Numa delas, tirada à beira do rio quando eu tinha uns dez anos, estou com este mesmo grampo.
-신발 끈을 묶다가, 내가 무언가를 흥얼거리고 있다는 걸 알아차렸다. #id:d1p2_213
-@en I was tying my shoes when I noticed I was humming.
-@ja 靴紐を結んでいて、自分が何かを口ずさんでいるのに気づいた。
-@zh 系鞋带时，我才发觉自己在哼着什么。
-@pt Amarrando os sapatos, percebi que estava cantarolando alguma coisa.
-끝없이 되풀이되는 단조로운 여섯 음이었다. #id:d1p2_027
-@en Six plain notes, going round and round.
-@ja 果てしなく繰り返される、単調な六つの音だった。
-@zh 是无止境反复的、单调的六个音。
-@pt Seis notas simples, repetidas sem fim.
-그리고 늘 여섯 번째 음 다음에서 막힌다. 다음 음이 혀끝까지 나와 있는데도. #id:d1p2_215
-@en And it always sticks after the sixth note, with the next one right on the tip of my tongue.
-@ja そしていつも、六つ目の音の次でつかえる。次の音が舌の先まで出かかっているのに。
-@zh 而且总是卡在第六个音之后。明明下一个音已经到了舌尖。
-@pt E sempre empaca depois da sexta nota, com a seguinte na ponta da língua.
-단말기를 켜고 저장해 둔 공고 사진을 다시 열었다. 초점이 나간 손과, 엄지 아래의 흉터. #id:d1p2_216
-@en I switched on the terminal and opened the saved notice photo again. The blurred hand, and the scar below its thumb.
-@ja 端末をつけて、保存しておいた募集の写真をもう一度開いた。ピントの外れた手と、親指の下の傷痕。
-@zh 我打开终端，又一次点开存下的启事照片。失焦的手，还有拇指下方的伤疤。
-@pt Liguei o terminal e abri de novo a foto salva do anúncio. A mão fora de foco e a cicatriz abaixo do polegar.
+셔츠를 입고 출입증을 목에 걸었다. 소속: B2 관찰 병동. #id:d1p2_019
+@en I put on a shirt and hung my pass around my neck. Department: B2 Observation Ward.
+@ja シャツを着て、入館証を首にかけた。所属：B2観察病棟。
+@zh 我穿上衬衫，把通行证挂在脖子上。所属：B2观察病区。
+@pt Vesti uma camisa e pendurei o crachá no pescoço. Setor: Ala de Observação B2.
+머리를 묶고 은색 머리핀을 꽂았다. #id:d1p2_020
+@en I tied my hair back and put in the silver hairpin.
+@ja 髪を結んで、銀のヘアピンを挿した。
+@zh 我把头发扎起来，别上银色发夹。
+@pt Prendi o cabelo e coloquei o grampo prateado.
+물방울 장식이 달린 낡은 핀이다. 언제부터 갖고 있었는지 모른다. 그냥, 없으면 허전하다. #id:d1p2_021
+@en An old pin with a little teardrop charm. I don’t know how long I’ve had it. I just feel wrong without it.
+@ja しずく型の飾りがついた古いピンだ。いつから持っているのかわからない。ただ、ないと落ち着かない。
+@zh 一枚带水滴坠饰的旧发夹。我不知道从什么时候开始有的。只是不戴就觉得少了点什么。
+@pt Um grampo velho com um pingente em forma de gota. Não sei desde quando o tenho. Só sei que sem ele falta alguma coisa.
+신발 끈을 묶다가 내가 뭘 흥얼거리고 있는지 알아차렸다. #id:d1p2_213
+@en Tying my shoes, I noticed what I was humming.
+@ja 靴ひもを結んでいて、自分が何を口ずさんでいるのかに気づいた。
+@zh 系鞋带时，我才发觉自己在哼什么。
+@pt Amarrando os sapatos, percebi o que eu estava cantarolando.
+그 여섯 음이었다. #id:d1p2_027
+@en Those six notes.
+@ja あの六つの音だった。
+@zh 是那六个音。
+@pt Aquelas seis notas.
+그리고 여섯 번째 음 다음에서 또 막혔다. 다음 음이 혀끝까지 나와 있는데. #id:d1p2_215
+@en And again I stalled after the sixth. The next note was right on the tip of my tongue.
+@ja そしてまた、六つ目の音のあとで詰まった。次の音が舌の先まで出かかっているのに。
+@zh 然后又卡在了第六个音后面。下一个音明明就在舌尖上。
+@pt E de novo travei depois da sexta. A nota seguinte estava na ponta da língua.
+단말기를 켜서 저장해 둔 공고 사진을 다시 열었다. #id:d1p2_216
+@en I switched on my terminal and opened the saved photo from the job notice again.
+@ja 端末をつけて、保存しておいた求人の写真をもう一度開いた。
+@zh 我打开终端，又点开了存下来的那张招聘照片。
+@pt Liguei o terminal e abri de novo a foto salva do anúncio.
 - 우연이겠지. 흉터야 흔하니까. 사진을 닫는다 #id:d1p2_c201
 @en It's a coincidence. Scars are common enough. Close the photo
 @ja 偶然よ。傷痕なんてよくあるもの。写真を閉じる
 @zh 只是巧合吧。伤疤本来就很常见。关掉照片
 @pt É coincidência. Cicatriz é coisa comum. Fechar a foto
 	set {research} += 2
-	나는 과학자다. 똑같이 생긴 흉터가 두 개 있다고 해서 두 사람이 이어져 있다는 증거가 되지는 않는다. #id:d1p2_218
-	@en I'm a scientist. Two scars of the same shape don't prove that two people are connected.
-	@ja 私は科学者だ。同じ形の傷痕が二つあるからといって、二人がつながっている証拠にはならない。
-	@zh 我是科学家。仅凭两道相同形状的伤疤，并不能证明两个人之间有所关联。
-	@pt Sou cientista. Duas cicatrizes iguais não provam que duas pessoas estejam ligadas.
+	똑같은 흉터가 둘 있다고 두 사람이 이어져 있다는 증거가 되진 않는다. 대학에서 제일 먼저 배우는 게 그거다. #id:d1p2_218
+	@en Two identical scars don’t prove two people are connected. That’s the first thing they teach you at university.
+	@ja 同じ傷あとが二つあるからといって、二人がつながっている証拠にはならない。大学でいちばん最初に習うことだ。
+	@zh 两道一样的疤，证明不了两个人之间有什么关联。这是大学里最先学到的东西。
+	@pt Duas cicatrizes iguais não provam que duas pessoas estão ligadas. É a primeira coisa que se aprende na faculdade.
 - 사진 속의 손에 내 손바닥을 겹쳐 본다 #id:d1p2_c202
 @en Lay my palm over the hand in the photo
 @ja 写真の中の手に、自分の手のひらを重ねてみる
@@ -104,41 +99,41 @@ do Sound.sfx("terminal")
 @pt Encostar minha palma na mão da foto
 	set {truth} += 1
 	set {affection_rete} += 1
-	그 순간, 어딘가에서 누군가 마주 손을 대 오는 것만 같았다. #id:d1p2_221
-	@en For a moment it felt as though, somewhere, someone was pressing their hand back against mine.
-	@ja その瞬間、どこかで誰かが手を合わせ返してくるような気がした。
-	@zh 那一瞬间，仿佛在某个地方，有人也把手贴了过来。
-	@pt Naquele instante, foi como se, em algum lugar, alguém encostasse a mão do outro lado.
-열 살 무렵의 여름, 나는 사흘 동안 사라졌었다고 한다. #id:d1p2_222
-@en The summer I was about ten, I'm told, I went missing for three days.
-@ja 十歳ごろの夏、私は三日間いなくなっていたのだという。
-@zh 听说十岁左右那年夏天，我曾失踪过三天。
-@pt No verão dos meus dez anos, dizem, eu desapareci por três dias.
-비 오는 날 강가에서 발견됐을 때 다친 곳은 왼손뿐이었다. 그리고 나는 그 사흘을 조금도 기억하지 못했다. #id:d1p2_223
-@en When they found me by the river on a rainy day, my left hand was the only thing hurt. And I couldn't remember a thing about those three days.
-@ja 雨の日に川辺で見つかったとき、怪我をしていたのは左手だけだった。そして私は、その三日間を少しも覚えていなかった。
-@zh 下雨那天在河边被发现时，我身上只有左手受了伤。而那三天的事，我一点也不记得。
-@pt Quando me encontraram à beira do rio, num dia de chuva, só a mão esquerda estava ferida. E eu não me lembrava de nada daqueles três dias.
-현관을 나서자 옆집 문이 기다렸다는 듯이 열렸다. #id:d1p2_225
-@en As I stepped out, the door next to mine opened as if it had been waiting.
-@ja 玄関を出ると、隣のドアが待ちかねていたように開いた。
-@zh 一走出玄关，隔壁的门就像早有准备似的打开了。
-@pt Assim que saí, a porta vizinha se abriu, como se estivesse esperando.
-708호의 메이 아주머니는 은퇴한 간호사다. 내가 이사 온 날부터 하루도 거르지 않고, 혼자 사는 내가 밥은 먹었는지 확인한다. #id:d1p2_226
-@en Mrs May in 708 is a retired nurse. Ever since the day I moved in, she hasn't missed a single day checking whether I, living on my own, have eaten.
-@ja 七〇八号室のメイおばさんは、引退した看護師だ。私が越してきた日から一日も欠かさず、ひとり暮らしの私がご飯を食べたかどうか確かめに来る。
-@zh 708号房的梅阿姨是退休护士。自我搬来那天起，她一天也没落下，总要确认独居的我有没有吃饭。
-@pt Dona May, do 708, é enfermeira aposentada. Desde o dia da mudança, não falhou um só dia em conferir se eu, que moro {mc_g:sozinha/sozinho/sozinho}, tinha comido.
+	화면은 차가웠다. 그런데 잠깐, 건너편에서 누가 손바닥을 마주 대는 것 같았다. #id:d1p2_221
+	@en The screen was cold. But for a moment it felt as if someone on the other side had pressed a palm to mine.
+	@ja 画面は冷たかった。なのに一瞬、向こう側から誰かが手のひらを合わせてきた気がした。
+	@zh 屏幕是凉的。可有那么一瞬，好像有人从另一边把手掌贴了过来。
+	@pt A tela estava fria. Mas, por um instante, pareceu que alguém do outro lado encostava a palma na minha.
+열 살 여름에 나는 사흘 동안 없어졌었다고 한다. #id:d1p2_222
+@en The summer I was ten, I went missing for three days. That’s what they tell me.
+@ja 十歳の夏、私は三日間いなくなっていたらしい。
+@zh 据说十岁那年夏天，我失踪了三天。
+@pt No verão em que eu tinha dez anos, sumi por três dias. É o que me contam.
+비 오는 날 강가에서 나를 찾았을 때 다친 데는 왼손뿐이었다. 나는 그 사흘을 하나도 기억하지 못했다. 지금도 못 한다. #id:d1p2_223
+@en When they found me on the riverbank in the rain, the only injury was my left hand. I couldn’t remember a thing about those three days. I still can’t.
+@ja 雨の日に川辺で見つかったとき、怪我は左手だけだった。私はその三日間のことを何ひとつ覚えていなかった。今も思い出せない。
+@zh 下雨那天在河边找到我时，我只有左手受了伤。那三天的事我一点都不记得。现在也想不起来。
+@pt Quando me acharam na beira do rio, na chuva, o único ferimento era na mão esquerda. Eu não me lembrava de nada daqueles três dias. Ainda não lembro.
+현관을 나서자마자 옆집 문이 열렸다. #id:d1p2_225
+@en The moment I stepped out, the door next to mine opened.
+@ja 玄関を出たとたん、隣のドアが開いた。
+@zh 我刚出门，隔壁的门就开了。
+@pt Mal saí, a porta ao lado se abriu.
+708호 메이 아주머니. 은퇴한 간호사인데, 내가 이사 온 날부터 매일 아침 밥은 먹었냐고 묻는다. #id:d1p2_226
+@en Mrs. May from 708. A retired nurse who has asked me every single morning since I moved in whether I’ve eaten.
+@ja 708号室のメイさん。引退した看護師で、私が越してきた日から毎朝、ごはんは食べたかと聞いてくる。
+@zh 708号的梅阿姨。退休护士，从我搬来那天起，每天早上都要问我吃饭了没有。
+@pt Dona May, do 708. Enfermeira aposentada, me pergunta toda manhã, desde o dia da mudança, se eu comi.
 “아침은 먹었어요?” “반쪽이요.” “반쪽이면 안 먹은 거예요.” #id:d1p2_227
 @en “Had your breakfast?” “Half.” “Half is the same as none, dear.”
 @ja 「朝ごはんは食べた？」「半分だけ」「半分なんて食べてないのと一緒よ」
 @zh “吃早饭了吗？”“吃了半片。”“半片就等于没吃。”
 @pt “Tomou café?” “Metade.” “Metade é o mesmo que nada, querida.”
-앞치마 차림의 아주머니는 내 손에 사과 하나를 쥐여 주더니, 목에 건 출입증의 소속란을 보고는 잠깐 말을 멈췄다. #id:d1p2_228
-@en Mrs May, in her apron, pressed an apple into my hand, then caught sight of the department line on my pass and stopped mid-word.
-@ja エプロン姿のおばさんは私の手にりんごをひとつ握らせると、首の入館証の所属欄に目を留めて、ふと言葉を切った。
-@zh 系着围裙的梅阿姨往我手里塞了个苹果，瞥见我脖子上通行证的所属栏，话音顿了一下。
-@pt De avental, Dona May me pôs uma maçã na mão; então viu o setor no crachá pendurado no meu pescoço e parou no meio da frase.
+아주머니는 내 손에 사과를 하나 쥐여 주다가 출입증을 보고 멈칫했다. #id:d1p2_228
+@en She pressed an apple into my hand, then caught sight of my pass and stopped.
+@ja メイさんは私の手にりんごをひとつ握らせかけて、入館証を見て手を止めた。
+@zh 阿姨往我手里塞了个苹果，看到通行证时顿住了。
+@pt Ela pôs uma maçã na minha mão e, ao ver o crachá, parou.
 “…지하 2층이에요? 그 남자 있는 데?” #id:d1p2_048
 @en “…Basement Two? Where that man is?”
 @ja 「……地下二階？ あの男がいるところ？」
@@ -159,33 +154,33 @@ do Sound.sfx("terminal")
 @ja 「怖くなって辞めちゃうんですか？」
 @zh “是因为害怕才辞职的吗？”
 @pt “Porque ficam com medo?”
-아주머니는 고개를 젓고는 곤란한 얼굴로 웃었다. #id:d1p2_052
-@en She shook her head and gave a slightly awkward smile.
-@ja おばさんは首を振って、困ったような顔で笑った。
-@zh 梅阿姨摇摇头，露出为难的笑容。
-@pt Ela balançou a cabeça e sorriu, meio sem graça.
+아주머니는 고개를 저었다. #id:d1p2_052
+@en She shook her head.
+@ja メイさんは首を横に振った。
+@zh 阿姨摇了摇头。
+@pt Ela balançou a cabeça.
 “아니요. 다들 그랬대요. 그 남자가 자기를 봐 주지 않아서 견딜 수가 없었다고.” #id:d1p2_053
 @en “No. They all said the same thing, apparently. That they couldn't stand it, because the man never once looked at them.”
 @ja 「ううん。みんな同じことを言ってたんですって。あの男が自分を見てくれないのが、耐えられなかったって」
 @zh “不是。听说大家都这么说——那个男人从来不肯看自己一眼，所以受不了。”
 @pt “Não. Dizem que todos falavam a mesma coisa: que não aguentavam, porque aquele homem nunca olhava para eles.”
-무슨 뜻인지 물어보기도 전에, 아주머니는 “늦겠어요” 하고 문을 닫아 버렸다. #id:d1p2_229
-@en Before I could ask what she meant, she said, “You'll be late,” and shut the door.
-@ja どういう意味か聞く前に、おばさんは「遅れるわよ」と言ってドアを閉めてしまった。
-@zh 我还没来得及问是什么意思，她就说了句“要迟到了”，把门关上了。
-@pt Antes que eu pudesse perguntar o que ela queria dizer, ela disse “Vai se atrasar” e fechou a porta.
+무슨 뜻이냐고 묻기도 전에 아주머니는 “늦겠어요” 하고 문을 닫았다. #id:d1p2_229
+@en Before I could ask what that meant, she said, “You’ll be late,” and shut the door.
+@ja どういう意味かと聞く前に、メイさんは「遅れるわよ」と言ってドアを閉めた。
+@zh 我还没来得及问那是什么意思，阿姨就说了句“要迟到了”，关上了门。
+@pt Antes que eu pudesse perguntar o que aquilo queria dizer, ela disse “Vai se atrasar” e fechou a porta.
 [background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
-엘리베이터를 타고 내려가는 동안, 스테인리스 벽에 흐릿하게 비친 내가 머리핀을 한 번 더 만졌다. #id:d1p2_057
-@en On the way down in the lift, my blurred reflection in the steel wall touched the hairpin once more.
-@ja エレベーターで降りるあいだ、ステンレスの壁にぼんやり映る私が、もう一度ヘアピンに触れた。
-@zh 乘电梯下楼时，不锈钢墙面上模糊映出的我，又摸了一下发卡。
-@pt Descendo no elevador, meu reflexo borrado na parede de aço tocou o grampo mais uma vez.
+엘리베이터 벽에 비친 내가 또 머리핀을 만지고 있었다. 오늘만 세 번째다. #id:d1p2_057
+@en In the elevator wall, my reflection was touching the hairpin again. Third time today.
+@ja エレベーターの壁に映った私が、またヘアピンを触っていた。今日だけで三回目だ。
+@zh 电梯壁上映出的我，又在摸发夹。今天已经第三次了。
+@pt No reflexo da parede do elevador, eu mexia no grampo de novo. Terceira vez hoje.
 [background arg="res://assets/bg/bg_tram_stop.webp" fade="1.2" wait="true"]
-사택 앞 정류장으로 3번 자율 트램이 7시 40분 정각에 미끄러져 들어왔다. #id:d1p2_058
-@en The Line 3 self-driving tram slid into the stop outside staff housing at 7:40 on the dot.
-@ja 社宅前の停留所に、三番の自動運転トラムが七時四十分きっかりに滑り込んできた。
-@zh 七点四十分整，3号自动驾驶电车滑进了宿舍门前的站台。
-@pt O bonde autônomo da linha 3 deslizou para o ponto em frente à moradia às 7h40 em ponto.
+3번 트램은 7시 40분 정각에 왔다. 무인 트램은 늦는 법이 없다. #id:d1p2_058
+@en The No. 3 tram came at 7:40 on the dot. Driverless trams are never late.
+@ja 三番のトラムは七時四十分ちょうどに来た。無人トラムは遅れるということがない。
+@zh 3路电车七点四十分准时到站。无人电车从不迟到。
+@pt O bonde 3 chegou às 7h40 em ponto. Bonde sem motorista nunca se atrasa.
 [i]“쇼의 열병 누적 환자, 오늘 오전 기준 312명. 시 보건국은 출처를 알 수 없는 약품의 복용을 삼가 달라고…”[/i] #id:d1p2_061
 @en [i]“Show Fever cases now total 312 as of this morning. The city health bureau urges residents not to take medicines of unknown origin…”[/i]
 @ja [i]「一座の熱病の累計患者数は、今朝の時点で312人。市保健局は出所不明の薬品を服用しないよう……」[/i]
@@ -196,92 +191,52 @@ do Sound.sfx("terminal")
 @ja 312。昨日は305だった。
 @zh 312。昨天是305。
 @pt 312. Ontem eram 305.
-맞은편 자리에는 엄마 품에 안긴 여자아이가 있었다. 마스크 위로 드러난 눈가가 붉게 달아 있었다. #id:d1p2_063
-@en Across from me, a little girl sat in her mother's arms. Above her mask, the skin round her eyes was flushed red.
-@ja 向かいの席には、母親に抱かれた女の子がいた。マスクの上からのぞく目元が赤く火照っていた。
-@zh 对面座位上，一个小女孩被妈妈抱在怀里。口罩上方露出的眼周烧得通红。
-@pt No banco da frente, uma menininha estava no colo da mãe. Acima da máscara, a pele em volta dos olhos ardia, vermelha.
-아이는 잠든 채 입속으로 흥얼거리고 있었다. #id:d1p2_064
-@en She was asleep, humming under her breath.
-@ja 女の子は眠ったまま、口の中で小さく歌っていた。
-@zh 孩子在睡梦中低声哼着歌。
-@pt Ela cantarolava baixinho, dormindo.
-여섯 음이었다. #id:d1p2_065
-@en Six notes.
-@ja 六つの音だった。
-@zh 是那六个音。
-@pt Seis notas.
-그 노래를 처음 들은 게 석 달 전이라고, 지금까지는 그렇게 믿어 왔다. #id:d1p2_232
-@en Until now, I'd always believed I first heard that song three months ago.
-@ja あの歌を初めて聞いたのは三か月前だと、今まではそう信じてきた。
-@zh 我一直以为，自己第一次听到那首歌是在三个月前。
-@pt Até então, eu sempre tinha acreditado que ouvira aquela música pela primeira vez três meses atrás.
-그런데 아이의 입에서 새어 나오는 여섯 음을 듣다 보니 이상한 확신이 들었다. 나는 이 노래를 훨씬 오래전에 들은 적이 있다. #id:d1p2_233
-@en But as I listened to the six notes slipping from the child's lips, an odd certainty settled over me. I had heard this song long, long before.
-@ja けれど、子どもの唇からこぼれる六つの音を聞いているうちに、奇妙な確信が湧いてきた。私はこの歌を、ずっと昔に聞いたことがある。
-@zh 可听着从孩子嘴里漏出的六个音，我忽然生出一种奇异的确信。我很久很久以前就听过这首歌。
-@pt Mas, ouvindo as seis notas escaparem da boca da menina, uma certeza estranha me tomou. Eu tinha ouvido aquela música muito, muito antes.
-비가 오던 날, 물소리 너머로 누군가 아주 서툴게 불러 주던 노래였다. #id:d1p2_234
-@en On a rainy day, over the sound of the water, someone had sung it to me, very clumsily.
-@ja 雨の日、水音の向こうで、誰かがとても下手くそに歌ってくれた歌だった。
-@zh 那是一个下雨天，隔着水声，有人笨拙地唱给我听的歌。
-@pt Num dia de chuva, por cima do barulho da água, alguém a tinha cantado para mim, bem desajeitado.
-떠오르는가 싶던 기억은 젖은 종이처럼 금세 찢어져 사라졌다. #id:d1p2_235
-@en The memory had barely surfaced before it tore like wet paper and was gone.
-@ja 浮かびかけた記憶は、濡れた紙のようにすぐ破れて消えた。
-@zh 刚要浮现的记忆，像湿透的纸一样转眼撕裂，消失无踪。
-@pt A lembrança mal tinha subido e já se rasgou como papel molhado, e sumiu.
-트램에서 내리자, 안개 위로 하얀 건물이 솟아 있었다. 위층은 유리로 반짝이는데, 아래쪽 몇 층에는 창문이 하나도 없었다. #id:d1p2_072
-@en When I stepped off the tram, a white building rose out of the fog. Its upper floors glittered with glass, but the lowest few had no windows at all.
-@ja トラムを降りると、霧の上に白い建物がそびえていた。上の階はガラス張りできらめいているのに、下の数階には窓がひとつもなかった。
-@zh 走下电车，一栋白色建筑从雾中耸立而起。上层的玻璃熠熠生辉，下面几层却连一扇窗都没有。
-@pt Quando desci do bonde, um prédio branco se erguia acima da névoa. Os andares de cima brilhavam de vidro, mas os de baixo não tinham uma única janela.
+연구소는 안개 위로 솟은 하얀 건물이었다. 위층은 전부 유리인데, 아래쪽 몇 층에는 창문이 하나도 없다. #id:d1p2_072
+@en The institute was a white building rising out of the fog. The upper floors were all glass. The lowest few had no windows at all.
+@ja 研究所は霧の上にそびえる白い建物だった。上の階は全面ガラスなのに、下の何階かには窓がひとつもない。
+@zh 研究所是一栋从雾里拔地而起的白色建筑。上面几层全是玻璃，底下几层却连一扇窗都没有。
+@pt O instituto era um prédio branco que se erguia acima da névoa. Os andares de cima eram todos de vidro; os de baixo não tinham uma janela sequer.
 do Sound.sfx("terminal")
-손목 단말기가 짧게 떨렸다. 처음 보는 발신자의 메시지가 화면에 떠 있었다. #id:d1p2_074
-@en My wrist terminal buzzed. On the screen was a message from a sender I'd never seen.
-@ja 手首の端末が短く震えた。画面に、見覚えのない送信者からのメッセージが浮かんでいた。
-@zh 手腕终端短促地震了一下。屏幕上显示着一条来自陌生发件人的消息。
-@pt Meu terminal de pulso vibrou. Na tela, uma mensagem de um remetente que eu nunca tinha visto.
+단말기가 짧게 떨렸다. 처음 보는 발신자였다. #id:d1p2_074
+@en My terminal gave a short buzz. A sender I’d never seen.
+@ja 端末が短く震えた。見たことのない送信者だった。
+@zh 终端短促地震了一下。是个从没见过的发件人。
+@pt O terminal vibrou rápido. Um remetente que eu nunca tinha visto.
 [i]B2-07: 출근을 확인했습니다. 좋은 아침입니다.[/i] #id:d1p2_075
 @en [i]B2-07: Arrival confirmed. Good morning.[/i]
 @ja [i]B2-07：出勤を確認しました。おはようございます。[/i]
 @zh [i]B2-07：已确认您到岗。早上好。[/i]
 @pt [i]B2-07: Chegada confirmada. Bom dia.[/i]
-나는 아직 건물에 한 발짝도 들어서지 않았다. #id:d1p2_076
-@en I hadn't set so much as a foot inside the building yet.
-@ja 私はまだ、建物の中に一歩も足を踏み入れていなかった。
-@zh 我连一步都还没踏进这栋楼。
-@pt Eu ainda não tinha posto nem um pé dentro do prédio.
-정문 앞 광장에 사람들이 모여 있었다. 스무 명 남짓, 모두 밤잠을 설친 얼굴의 부모들이었다. #id:d1p2_077
-@en A crowd had gathered in the square outside the main gate. Twenty or so, and all of them parents with the faces of people who hadn't slept.
-@ja 正門前の広場に人が集まっていた。二十人ほど、みんな夜も眠れていない顔をした親たちだった。
-@zh 正门前的广场上聚集着一群人。二十来个，全是彻夜难眠、面容憔悴的父母。
-@pt Havia gente reunida na praça diante do portão principal. Umas vinte pessoas, todas pais e mães com cara de quem não dormiu.
-저마다 손에 사진을 들고 있었다. 액자 속에서, 화면 속에서 아이들이 웃고 있었다. #id:d1p2_078
-@en Every one of them held a photo. In frames and on screens, children were smiling.
-@ja それぞれが写真を手にしていた。額縁の中で、画面の中で、子どもたちが笑っていた。
-@zh 每个人手里都拿着照片。相框里、屏幕里，孩子们在笑。
-@pt Cada um segurava uma foto. Em porta-retratos, em telas, crianças sorriam.
+나는 아직 정문도 지나지 않았다. #id:d1p2_076
+@en I hadn’t even passed the front gate yet.
+@ja 私はまだ、正門もくぐっていなかった。
+@zh 我连大门都还没进。
+@pt Eu ainda nem tinha passado pelo portão.
+정문 앞에 부모들이 스무 명쯤 서 있었다. 다들 아이 사진을 들고. #id:d1p2_077
+@en About twenty parents were standing outside the gate. Every one of them holding a photo of a child.
+@ja 正門の前に、親たちが二十人ほど立っていた。みんな子どもの写真を手にして。
+@zh 大门前站着二十来个家长。每个人手里都拿着孩子的照片。
+@pt Uns vinte pais estavam diante do portão. Todos segurando fotos de crianças.
 [i]“우리 아이들에게 그것을 써라.”[/i] 젖은 현수막의 글씨가 안개에 번져 있었다. #id:d1p2_079
 @en [i]“Use it on our children.”[/i] The letters on a wet banner bled into the fog.
 @ja [i]「あれを子どもたちに使え」[/i]濡れた横断幕の文字が、霧ににじんでいた。
 @zh [i]“把那东西用在我们孩子身上。”[/i]湿透的横幅上，字迹在雾中洇开。
 @pt [i]“Usem aquilo nos nossos filhos.”[/i] As letras de uma faixa molhada se desmanchavam na névoa.
-그것. 아무도 그를 사람이라고 부르지 않았다. #id:d1p2_080
-@en It. Nobody called him a person.
-@ja あれ。誰も彼を人とは呼ばなかった。
-@zh 那东西。没有人称他为人。
-@pt Aquilo. Ninguém o chamava de pessoa.
-고개를 숙이고 그 사이를 빠져나가려는데 누군가 내 소매를 붙잡았다. #id:d1p2_081
-@en I kept my head down and tried to slip through, but someone caught hold of my sleeve.
-@ja うつむいて人のあいだを抜けようとすると、誰かに袖をつかまれた。
-@zh 我低着头想从人群中穿过去，却被人一把抓住了袖子。
-@pt Baixei a cabeça e tentei passar entre eles, mas alguém me segurou pela manga.
-트램에서 본 그 엄마였다. 품에 안긴 아이는 여전히 잠든 채 흥얼거리고 있었다. #id:d1p2_082
-@en It was the mother from the tram. The child in her arms was still asleep, still humming.
-@ja トラムで見たあの母親だった。腕の中の子は、まだ眠ったまま歌っていた。
-@zh 是电车上的那位母亲。怀里的孩子仍在睡梦中哼着歌。
-@pt Era a mãe do bonde. A criança no colo dela continuava dormindo, continuava cantarolando.
+현수막에서도, 사람들 입에서도 그는 ‘그것’이었다. #id:d1p2_080
+@en On the banner and in their mouths, he was “it.”
+@ja 横断幕の上でも、人々の口の中でも、彼は「それ」だった。
+@zh 无论在横幅上还是人们嘴里，他都是“那东西”。
+@pt Na faixa e na boca das pessoas, ele era “aquilo”.
+고개를 숙이고 지나가는데 누가 내 소매를 잡았다. #id:d1p2_081
+@en I kept my head down and tried to pass, and someone caught my sleeve.
+@ja うつむいて通り過ぎようとしたら、誰かが私の袖をつかんだ。
+@zh 我低着头想走过去，有人拽住了我的袖子。
+@pt Passei de cabeça baixa, e alguém segurou minha manga.
+아이를 안은 여자였다. 마스크를 쓴 아이가 잠든 채 입속으로 뭔가를 흥얼거렸다. 여섯 음. #id:d1p2_082
+@en A woman holding a child. The child, masked and asleep, was humming something under their breath. Six notes.
+@ja 子どもを抱いた女の人だった。マスクをした子どもが、眠ったまま口の中で何かを口ずさんでいた。六つの音。
+@zh 是个抱着孩子的女人。戴着口罩的孩子睡着了，嘴里却在哼着什么。六个音。
+@pt Uma mulher com uma criança no colo. A criança, de máscara e adormecida, cantarolava algo baixinho. Seis notas.
 “그 출입증… 지하로 가는 사람이죠?” #id:d1p2_083
 @en “That pass… You're one of the ones who go down to the basement, aren't you?”
 @ja 「その入館証……地下に行く人でしょう？」
@@ -307,13 +262,8 @@ do Sound.sfx("terminal")
 @ja 「なら観察して、突き止めてきて。どうすれば死なずにすむのか」
 @zh “那就去观察，查清楚。怎样才能不死。”
 @pt “Então observe e descubra. Descubra como não morrer.”
-그녀의 손가락이 하나씩, 아주 천천히 내 소매에서 떨어져 나갔다. 마지막 손가락이 떨어지기 직전까지 그녀는 나를 보고 있었다. #id:d1p2_089
-@en Her fingers came away from my sleeve one at a time, very slowly. Right until the last one let go, she kept her eyes on me.
-@ja 彼女の指が一本ずつ、ひどくゆっくりと私の袖から離れていった。最後の一本が離れる直前まで、彼女は私を見ていた。
-@zh 她的手指一根接一根，极慢地从我袖子上松开。直到最后一根手指松开之前，她都一直盯着我。
-@pt Os dedos dela foram soltando minha manga um por um, bem devagar. Até o último se soltar, ela não tirou os olhos de mim.
-그날 아침 내내, 누군가의 눈길이 나를 따라다녔다. #id:d1p2_091
-@en All that morning, someone's gaze followed me.
-@ja その朝ずっと、誰かの視線が私につきまとっていた。
-@zh 那天整个上午，都有一道目光跟着我。
-@pt A manhã inteira, o olhar de alguém me seguiu.
+그녀는 손가락을 하나씩 천천히 풀었다. 마지막 손가락이 떨어질 때까지 내게서 눈을 떼지 않았다. #id:d1p2_089
+@en She let go one finger at a time, slowly. She didn’t take her eyes off me until the last one was gone.
+@ja 彼女は指を一本ずつ、ゆっくりとほどいた。最後の一本が離れるまで、私から目を離さなかった。
+@zh 她一根一根地、慢慢松开手指。直到最后一根手指离开，她都没有把视线从我身上移开。
+@pt Ela soltou um dedo de cada vez, devagar. Não tirou os olhos de mim até o último se soltar.

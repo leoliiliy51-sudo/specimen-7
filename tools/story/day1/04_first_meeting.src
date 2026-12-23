@@ -1,35 +1,35 @@
 [background arg="res://assets/bg/bg_lab_day.webp" fade="1.2" wait="true"]
 do Sound.bgm("flutter")
-문이 소리 없이 미끄러져 열렸다. 관찰실은 복도보다 더 하얗고 조용했다. #id:d1p4_001
-@en The door slid open without a sound. The observation room was whiter than the corridor, and quieter.
-@ja 扉が音もなく滑り開いた。観察室は、廊下よりもさらに白く、静かだった。
-@zh 门无声地滑开了。观察室比走廊更白，也更安静。
-@pt A porta deslizou sem ruído. A sala de observação era ainda mais branca e silenciosa que o corredor.
-내 쪽에는 의자 하나와 관찰 콘솔이 있었고, 천장까지 닿는 유리벽이 방을 정확히 반으로 가르고 있었다. 유리벽 오른쪽 끝에는 격리실로 이어지는 좁은 전실 문이 나 있었다. #id:d1p4_002
-@en On my side there was a chair and an observation console, and a glass wall reaching the ceiling split the room exactly in half. At its right end, a narrow anteroom door led into the cell.
-@ja こちら側には椅子がひとつと観察コンソールがあり、天井まで届くガラスの壁が部屋をちょうど半分に仕切っていた。ガラスの右端には、隔離室へ続く狭い前室の扉があった。
-@zh 我这一侧有一把椅子和观察控制台，一面直抵天花板的玻璃墙将房间恰好一分为二。玻璃墙右端，有一道通往隔离室的狭窄前室门。
-@pt Do meu lado, havia uma cadeira e um console de observação, e uma parede de vidro até o teto dividia a sala exatamente ao meio. Na ponta direita do vidro, a porta estreita de uma antessala levava à cela.
+문이 소리 없이 열렸다. 관찰실은 복도보다 더 하얗고 조용했다. #id:d1p4_001
+@en The door opened without a sound. The observation room was whiter than the corridor, and quieter.
+@ja 扉が音もなく開いた。観察室は廊下よりも白く、静かだった。
+@zh 门无声地开了。观察室比走廊更白，也更安静。
+@pt A porta se abriu sem ruído. A sala de observação era mais branca e mais silenciosa que o corredor.
+내 쪽에는 의자 하나와 관찰 콘솔. 천장까지 닿는 유리벽이 방을 반으로 갈랐고, 유리 오른쪽 끝에 격리실로 들어가는 좁은 전실 문이 있었다. #id:d1p4_002
+@en On my side, a chair and an observation console. A glass wall up to the ceiling cut the room in half, and at its right end was the narrow door of the anteroom that led into the cell.
+@ja こちら側には椅子がひとつと観察コンソール。天井まで届くガラスの壁が部屋を半分に仕切り、ガラスの右端に、隔離室へ入るための狭い前室の扉があった。
+@zh 我这边是一把椅子和观察控制台。一面直抵天花板的玻璃墙把房间一分为二，玻璃右端有一道通往隔离室的狭窄前室门。
+@pt Do meu lado, uma cadeira e um console de observação. Uma parede de vidro até o teto cortava a sala ao meio, e na ponta direita ficava a porta estreita da antessala que levava à cela.
 그 유리벽 너머, 방 한가운데에 남자가 앉아 있었다. 두 손을 무릎 위에 가지런히 올려놓은 채로. #id:d1o015
 @en Beyond the glass, in the middle of the room, sat a man with his hands folded neatly on his knees.
 @ja そのガラスの向こう、部屋の真ん中に、男が座っていた。両手を膝の上にきちんと揃えたまま。
 @zh 玻璃墙那头，房间正中坐着一个男人。双手整整齐齐地搁在膝上。
 @pt Do outro lado do vidro, no meio da cela, um homem estava sentado, com as mãos pousadas com esmero sobre os joelhos.
-WARDEN의 말대로 그는 문을 향해 앉아 있었다. 문이 열리기 훨씬 전부터 이 순간을 보고 있었다는 듯이. #id:d1p4_003
-@en Just as WARDEN had said, he sat facing the door, as if he had been watching for this moment long before it opened.
-@ja WARDENの言った通り、彼は扉のほうを向いて座っていた。扉が開くずっと前から、この瞬間を見ていたとでもいうように。
-@zh 正如WARDEN所说，他面朝门坐着。仿佛早在门打开之前，就一直注视着这一刻。
-@pt Como o WARDEN tinha dito, ele estava de frente para a porta. Como se já observasse este momento muito antes de ela se abrir.
+WARDEN 말대로였다. 그는 문 쪽을 보고 앉아 있었다. 언제부터냐고 물을 필요도 없었다. 여섯 시부터다. #id:d1p4_003
+@en Just as WARDEN had said. He sat facing the door. No need to ask since when. Since six.
+@ja WARDENの言った通りだった。彼は扉のほうを向いて座っていた。いつからかと聞くまでもない。六時からだ。
+@zh 正如WARDEN所说。他面朝门坐着。不用问是从什么时候开始的。从六点。
+@pt Como o WARDEN tinha dito. Ele estava sentado de frente para a porta. Nem precisava perguntar desde quando. Desde as seis.
 엉킨 흰 머리카락이 가슴 아래까지 흘러내렸고, 끝으로 갈수록 물에 떨어뜨린 피처럼 옅은 분홍빛이 번져 있었다. #id:d1p4_004
 @en Tangled white hair fell past his chest, and toward the ends it bled into a pale pink, like blood dropped into water.
 @ja もつれた白い髪が胸の下まで流れ落ち、毛先へいくほど、水に落とした血のような淡い桃色が滲んでいた。
 @zh 纠结的白发垂过胸口，越往发梢，越晕开淡淡的粉色，宛如滴入水中的血。
 @pt O cabelo branco e embaraçado descia além do peito e, nas pontas, se tingia de um rosa-claro, como sangue pingado na água.
-수조 속 것들처럼 생기 없는 모습을 예상했는데, 그는 그저 햇빛을 너무 오래 보지 못한 사람 같았다. #id:d1p4_005
-@en I had expected something as lifeless as the things in the tanks. He only looked like someone who hadn’t seen the sun in far too long.
-@ja 水槽の中のもののように生気のない姿を想像していたのに、彼はただ、あまりにも長く日の光を浴びていない人に見えた。
-@zh 我本以为他会像水槽里的东西一样死气沉沉，他却只像是太久没见过阳光的人。
-@pt Eu esperava algo tão sem vida quanto as coisas dos tanques. Ele só parecia alguém que não via o sol havia tempo demais.
+수조 속 것들 같은 모습을 각오했는데, 그는 그냥 햇빛을 너무 오래 못 본 사람처럼 보였다. #id:d1p4_005
+@en I’d braced myself for something like the things in the tanks. He just looked like someone who hadn’t seen the sun in far too long.
+@ja 水槽の中のもののような姿を覚悟していたのに、彼はただ、日の光をあまりにも長く浴びていない人に見えた。
+@zh 我本来做好了看到水槽里那种东西的准备，可他看上去只是个太久没见阳光的人。
+@pt Eu tinha me preparado para algo como as coisas dos tanques. Ele só parecia alguém que não via o sol havia tempo demais.
 흰 상의 위로 검푸른 띠가 척추처럼 가슴 한가운데를 타고 내려와, 갈비뼈처럼 양옆으로 뻗어 몸통을 조이고 있었다. #id:d1p4_150
 @en Over a white top, a blue-black strap ran down the middle of his chest like a spine and branched out to either side like ribs, binding his body.
 @ja 白い上衣の上を、紺黒の帯が背骨のように胸の真ん中を下り、肋骨のように左右へ伸びて胴を締めつけていた。
@@ -40,11 +40,11 @@ WARDEN의 말대로 그는 문을 향해 앉아 있었다. 문이 열리기 훨�
 @ja 拘束衣だった。襟は顎の下まで留め金で閉じられ、両腕にも帯が巻かれているのに、長く垂れた袖だけは縛られていなかった。
 @zh 是拘束衣。领口用搭扣一直扣到下巴，双臂也缠着束带，唯独长长垂下的袖子没有系上。
 @pt Era uma camisa de força. A gola estava afivelada até o queixo e havia tiras nos braços, mas as mangas compridas e pendentes estavam soltas.
-내가 콘솔 앞에서 걸음을 멈추자 그가 일어섰다. 소리도 없이, 서두르는 기색도 없이. #id:d1p4_006
-@en When I stopped in front of the console, he rose. Without a sound, without any hurry.
-@ja 私がコンソールの前で足を止めると、彼は立ち上がった。音もなく、急ぐ素振りもなく。
-@zh 我在控制台前停下脚步，他便站了起来。没有声响，也毫无急切之态。
-@pt Quando parei diante do console, ele se levantou. Sem som, sem pressa nenhuma.
+내가 콘솔 앞에 멈춰 서자 그가 일어났다. 소리도 없이. #id:d1p4_006
+@en When I stopped at the console, he stood. Without a sound.
+@ja 私がコンソールの前で立ち止まると、彼が立ち上がった。音もなく。
+@zh 我在控制台前停下，他站了起来。悄无声息。
+@pt Quando parei diante do console, ele se levantou. Sem fazer barulho.
 앉아 있을 때는 몰랐는데 키가 컸다. 소매 끝으로 드러난 손가락이 유난히 길고 하얬다. #id:d1p4_152
 @en I hadn’t noticed while he was sitting, but he was tall. The fingers showing at the ends of his sleeves were strikingly long and white.
 @ja 座っているときは気づかなかったが、背が高かった。袖の先から覗く指が、やけに長く、白い。

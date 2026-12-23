@@ -1,30 +1,30 @@
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
 do Sound.bgm("lab")
-애쉬포드 생명과학연구소. 오늘부터 지하 2층 관찰 병동에 들어갈 수 있는 사람은 나 하나뿐이다. #id:d1o008
-@en The Ashford Institute of Life Sciences. From today, I am the only person allowed into the B2 observation ward.
-@ja アッシュフォード生命科学研究所。今日から地下二階の観察病棟に入れるのは、私ひとりだけだ。
-@zh 阿什福德生命科学研究所。从今天起，能进入地下二层观察病房的人只有我一个。
-@pt Instituto de Ciências da Vida de Ashford. A partir de hoje, sou a única pessoa autorizada a entrar na Ala de Observação B2.
-게이트 너머에서 직원 둘이 내 출입증을 힐끗 보고는 목소리를 낮췄다. #id:d1p3_403
-@en Past the gate, two staff members glanced at my pass and lowered their voices.
-@ja ゲートの向こうで、職員がふたり、私の入館証をちらりと見て声を落とした。
-@zh 闸机另一头，两名职员瞥了一眼我的通行证，压低了声音。
-@pt Do outro lado da catraca, dois funcionários olharam de relance para o meu crachá e baixaram a voz.
+애쉬포드 생명과학연구소. 오늘부터 지하 2층에 들어갈 수 있는 사람은 나 하나다. #id:d1o008
+@en The Ashford Institute of Life Sciences. As of today, I’m the only person allowed on B2.
+@ja アシュフォード生命科学研究所。今日から地下二階に入れるのは、私ひとりだ。
+@zh 艾什福德生命科学研究所。从今天起，能进地下二层的只有我一个人。
+@pt Instituto de Ciências da Vida de Ashford. A partir de hoje, sou a única pessoa com acesso ao B2.
+게이트를 지나는데 직원 둘이 내 출입증을 보고 목소리를 낮췄다. #id:d1p3_403
+@en As I went through the gate, two staff members glanced at my pass and lowered their voices.
+@ja ゲートを通ると、職員がふたり、私の入館証を見て声をひそめた。
+@zh 过闸机时，两个职员看了眼我的通行证，压低了声音。
+@pt Ao passar pela catraca, dois funcionários olharam meu crachá e baixaram a voz.
 [i]“…지하 7호 담당, 오늘 새로 온대.”[/i] [i]“또? 이번엔 며칠이나 가려나.”[/i] #id:d1p3_107
 @en [i]“…The new one for No. 7 downstairs starts today.”[/i] [i]“Again? Wonder how many days this one lasts.”[/i]
 @ja [i]「……地下の七号の担当、今日新しい人が来るんだって」[/i][i]「また？今度は何日もつかな」[/i]
 @zh [i]“……地下七号的负责人，听说今天又来了个新的。”[/i][i]“又来？这回能撑几天啊。”[/i]
 @pt [i]“…O novo responsável pelo Nº 7 lá de baixo começa hoje.”[/i] [i]“De novo? Quantos dias será que esse aguenta?”[/i]
-경비원은 내 얼굴을 한 번 훑더니 벽에 박힌 등록 단말기를 턱짓으로 가리켰다. #id:d1p3_004
-@en The guard ran his eyes over my face once, then nodded toward a registration terminal set into the wall.
-@ja 警備員は私の顔をひと通り眺めると、壁に埋め込まれた登録端末を顎で示した。
-@zh 警卫扫了一眼我的脸，用下巴指了指嵌在墙上的登记终端。
-@pt O segurança passou os olhos pelo meu rosto uma vez e indicou com o queixo um terminal de cadastro embutido na parede.
-화면에 손바닥을 대자 초록빛 선이 손금을 따라 느릿하게 훑어 내려갔다. #id:d1p3_005
-@en When I pressed my palm to the screen, a line of green light crept down along the creases of my hand.
-@ja 画面に手のひらを当てると、緑色の光の線が掌の皺をなぞって、のろのろと下りていった。
-@zh 我把手掌贴上屏幕，一道绿光沿着掌纹缓缓向下扫过。
-@pt Quando encostei a palma na tela, uma linha de luz verde desceu devagar, acompanhando as linhas da minha mão.
+경비원이 턱으로 벽의 등록 단말기를 가리켰다. #id:d1p3_004
+@en The guard pointed his chin at the registration terminal on the wall.
+@ja 警備員が顎で壁の登録端末を示した。
+@zh 保安用下巴指了指墙上的登记终端。
+@pt O segurança apontou com o queixo o terminal de registro na parede.
+손바닥을 대자 초록 선이 손금을 따라 내려갔다. #id:d1p3_005
+@en When I laid my palm on it, a green line crawled down along the creases.
+@ja 手のひらを当てると、緑の線が手相をなぞって下りていった。
+@zh 我把手掌按上去，一道绿光顺着掌纹往下扫。
+@pt Quando encostei a palma, uma linha verde desceu pelas linhas da mão.
 char_warden: 생체 정보를 확인했습니다. 신규 직원 등록을 시작합니다. #id:d1p3_007
 @en Biometric data confirmed. Beginning new staff registration.
 @ja 生体情報を確認しました。新規職員の登録を開始します。
@@ -45,32 +45,27 @@ char_warden: 기록한다는 뜻입니다. 이 건물에서 일어나는 일은 
 @ja 記録するという意味です。この建物で起きることは、すべて記録されます。
 @zh 意思是记录。这栋楼里发生的一切都会被记录。
 @pt Quer dizer registrar. Tudo o que acontece neste prédio é registrado.
-등 뒤에서 구두 소리가 다가왔다. 서두르지도 망설이지도 않는 걸음이었다. #id:d1p3_013
-@en Footsteps came up behind me, neither hurried nor hesitant.
-@ja 背後から革靴の音が近づいてきた。急ぎもせず、ためらいもしない足取りだった。
-@zh 身后传来皮鞋声。那步伐既不匆忙，也不迟疑。
-@pt Passos de sapato se aproximaram por trás de mim. Um andar sem pressa e sem hesitação.
+뒤에서 구두 소리가 났다. 직원들이 말없이 길을 비켰고, 그 사이로 흰 가운을 입은 남자가 걸어왔다. #id:d1p3_013
+@en Footsteps behind me. The staff stepped aside without a word, and a man in a white coat walked through the gap.
+@ja 背後で靴音がした。職員たちが黙って道を空け、その間を白衣の男が歩いてきた。
+@zh 身后传来皮鞋声。职员们默默让开路，一个穿白大褂的男人从中间走了过来。
+@pt Passos atrás de mim. Os funcionários abriram caminho em silêncio, e um homem de jaleco branco passou entre eles.
 join char_graves (blank) center [animation="fade in up" length="0.6"]
-흰 가운을 걸친 남자였다. 그가 지나가는 자리마다 직원들이 알아서 길을 비켰다. #id:d1p3_014
-@en A man in a white lab coat. Wherever he walked, the staff made way without being asked.
-@ja 白衣を羽織った男だった。彼の行く先々で、職員たちが自然と道を空けた。
-@zh 是个披着白大褂的男人。他所经之处，职员们都自觉地让开了路。
-@pt Era um homem de jaleco branco. Por onde ele passava, os funcionários abriam caminho sem que ninguém pedisse.
-그레이브스 소장. 연구소 홈페이지 사진으로만 보던 얼굴이었다. #id:d1p3_015
-@en Director Graves. I had only ever seen his face in a photo on the institute’s website.
-@ja グレイブス所長。研究所のホームページの写真でしか見たことのない顔だった。
-@zh 格雷夫斯所长。这张脸，我只在研究所官网的照片上见过。
-@pt Diretor Graves. Eu só conhecia aquele rosto pela foto no site do instituto.
-사진보다 훨씬 젊었다. 헝클어진 짙은 갈색 머리가 눈가를 반쯤 덮었고, 그 사이로 호박색 눈이 졸린 듯 가라앉아 있었다. 흰 가운 아래에는 검은 터틀넥, 손에는 검은 장갑. 가슴께에 'D11'이라고 적힌 명찰이 흔들렸다. #id:d1p3_401
-@en He was far younger than the photo. Messy dark brown hair half covered his eyes, and between the strands his amber eyes sat heavy-lidded, as if half asleep. Under the white coat, a black turtleneck; on his hands, black gloves. A tag marked “D11” swung at his chest.
-@ja 写真よりずっと若かった。乱れた焦げ茶の髪が目元を半分隠し、その隙間から琥珀色の目が眠たげに沈んでいた。白衣の下には黒のタートルネック、手には黒い手袋。胸元で「D11」と書かれた名札が揺れた。
-@zh 他比照片上年轻得多。凌乱的深棕色头发遮住半边眼睛，发丝间的琥珀色眼眸睡意沉沉。白大褂下是黑色高领毛衣，手上戴着黑手套。胸前写着“D11”的名牌轻轻晃动。
-@pt Era bem mais jovem do que na foto. O cabelo castanho-escuro e desgrenhado cobria metade dos olhos, e por entre os fios os olhos cor de âmbar pareciam pesados de sono. Sob o jaleco, uma gola alta preta; nas mãos, luvas pretas. No peito balançava um crachá com “D11”.
-그는 인사 한마디 없이 단말기 화면부터 내려다보았다. 빈칸이 하나 남아 있었다. #id:d1p3_016
-@en Without a word of greeting, he looked down at the terminal. One field was still empty.
-@ja 彼は挨拶のひとつもなく、まず端末の画面を見下ろした。空欄がひとつ残っていた。
-@zh 他连句招呼都没打，先低头看向终端屏幕。还剩一栏空着。
-@pt Sem uma palavra de cumprimento, ele olhou primeiro para a tela do terminal. Faltava preencher um campo.
+그레이브스 소장. 홈페이지 사진으로만 본 얼굴이다. #id:d1p3_015
+@en Director Graves. I’d only ever seen his face on the institute’s website.
+@ja グレイヴス所長。ホームページの写真でしか見たことのない顔だ。
+@zh 格雷夫斯所长。我只在官网照片上见过这张脸。
+@pt Diretor Graves. Eu só tinha visto aquele rosto no site do instituto.
+사진보다 훨씬 젊었다. 헝클어진 갈색 머리가 눈을 반쯤 가렸고, 그 밑의 호박색 눈은 졸려 보였다. 가운 안에 검은 터틀넥, 손에는 검은 장갑. 가슴의 명찰에는 ‘D11’이라고만 적혀 있었다. #id:d1p3_401
+@en Much younger than in the photo. Messy brown hair half over his eyes, and under it, sleepy amber eyes. A black turtleneck under the coat, black gloves. The tag on his chest said only “D11.”
+@ja 写真よりずっと若かった。乱れた茶色の髪が目を半分隠し、その下の琥珀色の目は眠たげだった。白衣の下に黒のタートルネック、手には黒い手袋。胸の名札には「D11」とだけ書かれていた。
+@zh 比照片年轻得多。凌乱的棕发遮住半只眼睛，下面那双琥珀色的眼睛看起来没睡醒。白大褂里是黑色高领衫，手上戴着黑手套。胸前的名牌上只写着“D11”。
+@pt Muito mais jovem que na foto. O cabelo castanho bagunçado cobria metade dos olhos, e os olhos âmbar por baixo pareciam sonolentos. Gola alta preta sob o jaleco, luvas pretas. O crachá no peito dizia só “D11”.
+그는 인사도 없이 단말기 화면을 내려다봤다. 이름 칸이 비어 있었다. #id:d1p3_016
+@en He didn’t say hello. He looked down at the terminal screen. The name field was blank.
+@ja 彼は挨拶もせずに端末の画面を見下ろした。名前の欄が空いていた。
+@zh 他招呼也不打，低头看着终端屏幕。姓名栏是空的。
+@pt Ele não cumprimentou. Olhou para a tela do terminal. O campo do nome estava vazio.
 char_graves: 이름은. #id:d1o009
 @en Name.
 @ja 名前は。
@@ -82,31 +77,31 @@ char_warden: {mc_name} 연구원. 등록되었습니다. B2 출입 권한을 부
 @ja {mc_name}研究員。登録が完了しました。B2への入室権限を付与します。
 @zh {mc_name}研究员。已登记。授予B2出入权限。
 @pt {mc_g:Pesquisadora/Pesquisador/Pesquisador} {mc_name}. Cadastro concluído. Concedendo acesso ao B2.
-단말기 아래로 얇은 카드가 밀려 나왔다. 아직 온기가 남은 카드 뒷면에 붉은 글씨로 [i]B2 · CELL 07[/i]이 찍혀 있었다. #id:d1p3_018
-@en A thin card slid out from beneath the terminal. It was still warm, and on the back, in red: [i]B2 · CELL 07[/i].
-@ja 端末の下から薄いカードが押し出されてきた。まだぬくもりの残るその裏には、赤い文字で[i]B2 · CELL 07[/i]と刻まれていた。
-@zh 一张薄薄的卡片从终端下方滑了出来。卡片背面尚有余温，印着红字：[i]B2 · CELL 07[/i]。
-@pt Um cartão fino deslizou para fora, sob o terminal. Ainda estava morno e, no verso, em letras vermelhas, vinha impresso: [i]B2 · CELL 07[/i].
+단말기 아래로 카드가 밀려 나왔다. 아직 따뜻했다. 뒷면에 빨간 글씨로 [i]B2 · CELL 07[/i]. #id:d1p3_018
+@en A card slid out from under the terminal. Still warm. On the back, in red: [i]B2 · CELL 07[/i].
+@ja 端末の下からカードが押し出されてきた。まだ温かい。裏には赤い文字で[i]B2・CELL 07[/i]。
+@zh 终端下方吐出一张卡片。还是热的。背面印着红字：[i]B2 · CELL 07[/i]。
+@pt Um cartão deslizou de baixo do terminal. Ainda quente. No verso, em vermelho: [i]B2 · CELL 07[/i].
 char_graves: 따라오게. #id:d1p3_019
 @en Follow me.
 @ja ついて来たまえ。
 @zh 跟我来。
 @pt Venha comigo.
-유리로 된 소장실에 들어서자, 그가 태블릿을 내 쪽으로 밀어 주었다. 계약서였다. 조항은 길었고 글씨는 작았다. #id:d1p3_022
-@en In his glass-walled office, he slid a tablet across to me. The contract. The clauses were long and the print was small.
-@ja ガラス張りの所長室に入ると、彼がタブレットをこちらへ滑らせた。契約書だった。条項は長く、文字は小さかった。
-@zh 一走进玻璃墙的所长室，他便把平板推到我面前。是合同。条款冗长，字很小。
-@pt Na sala de vidro da diretoria, ele empurrou um tablet na minha direção. Era o contrato. As cláusulas eram longas, e a letra, miúda.
+유리벽으로 된 소장실에서 그가 태블릿을 밀어 주었다. 계약서였다. 글씨가 작았다. 일부러 작게 만든 것 같았다. #id:d1p3_022
+@en In his glass-walled office he slid a tablet across to me. A contract. The print was tiny. Deliberately, I think.
+@ja ガラス張りの所長室で、彼がタブレットをこちらへ滑らせた。契約書だった。字が小さい。わざと小さくしてある気がした。
+@zh 在玻璃墙围成的所长室里，他把平板推到我面前。是份合同。字很小，像是故意弄小的。
+@pt No escritório de paredes de vidro, ele deslizou um tablet até mim. Um contrato. A letra era minúscula. De propósito, eu acho.
 [i]연구원은 표본과의 접촉으로 발생한 신체적, 정신적 손상에 대해 연구소에 책임을 묻지 않는다.[/i] #id:d1p3_023
 @en [i]The researcher shall not hold the Institute liable for any physical or psychological harm arising from contact with the specimen.[/i]
 @ja [i]研究員は、標本との接触により生じた身体的・精神的損傷について、研究所の責任を問わないものとする。[/i]
 @zh [i]研究员因接触标本而产生的身体及精神损伤，不得向研究所追究责任。[/i]
 @pt [i]O pesquisador não responsabilizará o Instituto por quaisquer danos físicos ou psicológicos decorrentes do contato com o espécime.[/i]
-그리고 맨 아래에, 내가 이 의자에 앉은 단 하나의 이유가 적혀 있었다. #id:d1p3_024
-@en And at the very bottom was the one reason I was sitting in that chair at all.
-@ja そして一番下に、私がこの椅子に座っている、たったひとつの理由が書かれていた。
-@zh 而在最底部，写着我坐在这张椅子上的唯一理由。
-@pt E, bem no fim, estava escrito o único motivo de eu estar sentada naquela cadeira.
+그리고 맨 아래에, 내가 여기 온 이유가 있었다. #id:d1p3_024
+@en And at the very bottom, the reason I had come.
+@ja そしていちばん下に、私がここへ来た理由があった。
+@zh 而在最底下，写着我来这里的理由。
+@pt E, lá embaixo, o motivo de eu estar ali.
 [i]근무 3일을 넘긴 연구원은 정규직으로 전환되며, 표본 7호에 관한 모든 기록의 열람 권한을 부여받는다.[/i] #id:d1p3_025
 @en [i]A researcher who completes three days of service shall be made permanent and granted access to every record concerning Specimen No. 7.[/i]
 @ja [i]勤務三日を超えた研究員は正規職に転換され、標本七号に関するすべての記録の閲覧権限を付与される。[/i]
@@ -117,11 +112,11 @@ char_graves (blank): 사흘만 버티게. 그러면 7호에 관한 건 전부 �
 @ja 三日もちこたえたまえ。そうすれば、七号のことはすべて見せてやろう。君が見たがっているものまでな。
 @zh 撑过三天。到时候七号的一切都给你看。连你想看的东西也一样。
 @pt Aguente três dias. Aí eu lhe mostro tudo sobre o nº 7. Até o que você quer ver.
-나는 서명란에 손가락을 댔다. #id:d1p3_028
-@en I touched my finger to the signature field.
-@ja 私は署名欄に指を当てた。
-@zh 我把手指按上了签名栏。
-@pt Encostei o dedo no campo de assinatura.
+서명란에 손가락을 댔다. 오래 걸리지 않았다. #id:d1p3_028
+@en I touched the signature box. It didn’t take long.
+@ja 署名欄に指を当てた。時間はかからなかった。
+@zh 我把手指按在签名栏上。没花多少时间。
+@pt Toquei o campo da assinatura. Não demorou.
 char_graves: {mc_name}. 자네의 담당은 지하의 표본 7호일세. 전임자는 사흘 만에 그만뒀지. #id:d1o010
 @en {mc_name}. You are assigned to Specimen No. 7 in the basement. Your predecessor quit after three days.
 @ja {mc_name}。君の担当は地下の標本七号だ。前任者は三日で辞めたよ。
@@ -172,11 +167,11 @@ char_graves (displeased): 규칙은 세 가지. 표본에게 자네 이름을 �
 	@ja 名前は取っ手のようなものだ。一度握らせれば、向こう側からも扉を開けられるようになる。
 	@zh 名字就像门把手。一旦交到它手里，它那边也就能开门了。
 	@pt Um nome é como uma maçaneta. Ponha uma na mão dele, e ele também poderá abrir a porta do lado de lá.
-	비유인지 사실인지 알 수 없는 말이었다. 소장은 설명하지 않았다. #id:d1p3_041
-	@en I couldn’t tell if he meant it as a figure of speech or as fact. He didn’t explain.
-	@ja 比喩なのか事実なのか、わからなかった。所長は説明しなかった。
-	@zh 分不清是比喻还是事实。所长没有解释。
-	@pt Não dava para saber se era metáfora ou fato. O diretor não explicou.
+	비유냐고 묻고 싶었지만, 소장은 벌써 다음 말로 넘어가 있었다. #id:d1p3_041
+	@en I wanted to ask if that was a figure of speech, but he had already moved on.
+	@ja 比喩ですかと聞きたかったが、所長はもう次の話に移っていた。
+	@zh 我想问那是不是比喻，可所长已经说起了下一件事。
+	@pt Quis perguntar se era uma metáfora, mas o diretor já tinha passado para outro assunto.
 	set {suspicion} += 1
 - “알겠습니다. 규칙은 지키겠습니다.” #id:d1c004
 @en “Understood. I’ll keep to the rules.”
@@ -214,18 +209,18 @@ char_graves (blank): 관찰하는 쪽도 관찰당하는 법이지. 여기선 �
 @ja 観察する側も観察されるものだ。ここではそれが公平というものだよ。
 @zh 观察者也会被观察。在这里，这就叫公平。
 @pt Quem observa também é observado. Aqui embaixo, é isso que chamamos de justo.
-그가 처음으로 웃은 것 같았다. 입가는 그대로인 채 눈가의 주름 하나만 움직였다. #id:d1p3_049
-@en For the first time, he seemed to smile. His mouth didn’t move; only one line at the corner of his eye did.
-@ja 彼が初めて笑ったような気がした。口元はそのままで、目尻の皺がひとつ動いただけだった。
-@zh 他似乎第一次笑了。嘴角纹丝不动，只有眼角的一道纹路动了动。
-@pt Pareceu que ele sorriu pela primeira vez. A boca não se mexeu; só uma ruga no canto do olho.
+그가 처음으로 웃었다. 정확히는 눈가 주름 하나가 움직였다. #id:d1p3_049
+@en He smiled for the first time. To be precise, one line at the corner of his eye moved.
+@ja 彼が初めて笑った。正確には、目尻のしわがひとつ動いた。
+@zh 他第一次笑了。准确地说，是眼角的一道皱纹动了一下。
+@pt Ele sorriu pela primeira vez. Na verdade, só uma ruga no canto do olho se mexeu.
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_elevator.webp" fade="0.8" wait="true"]
-엘리베이터 버튼은 2층부터 7층까지뿐이었다. 지하로 가는 버튼은 어디에도 없었다. 카드를 대자 문이 저절로 닫혔다. #id:d1p3_050
-@en The lift’s buttons went from 2 to 7 and no lower. There was no button for the basement anywhere. When I touched my card to the reader, the doors closed by themselves.
-@ja エレベーターのボタンは二階から七階までしかなかった。地下へ行くボタンはどこにもない。カードをかざすと、扉がひとりでに閉まった。
-@zh 电梯按钮只有2楼到7楼。哪里都找不到通往地下的按钮。我刷了卡，门便自动关上了。
-@pt Os botões do elevador iam do 2 ao 7. Não havia botão para o subsolo em lugar nenhum. Quando encostei o cartão, as portas se fecharam sozinhas.
+엘리베이터에는 지하 버튼이 없었다. 카드를 대자 문이 알아서 닫혔다. #id:d1p3_050
+@en The elevator had no buttons for the basement. When I touched my card to the reader, the doors closed on their own.
+@ja エレベーターには地下のボタンがなかった。カードを当てると、扉がひとりでに閉まった。
+@zh 电梯里没有地下楼层的按钮。我一刷卡，门就自己关上了。
+@pt O elevador não tinha botão para o subsolo. Quando encostei o cartão, as portas se fecharam sozinhas.
 숫자가 1에서 B1으로 내려가다가, B2 앞에서 한 번 멈칫했다. #id:d1p3_051
 @en The numbers went from 1 to B1, and just before B2, it hesitated.
 @ja 数字が1からB1へと下がり、B2の手前で一度ためらった。
@@ -236,21 +231,11 @@ leave --All-- [animation="fade out" length="0.4"]
 @ja 「WARDEN、前任者はどうして辞めたんですか？全部記録してるんですよね」
 @zh “WARDEN，前任为什么辞职？你不是说什么都会记录吗？”
 @pt “WARDEN, por que meu antecessor desistiu? Você disse que registra tudo.”
-char_warden: 사직 사유는 공란입니다. 표본은 전임자에게 손가락 하나 대지 않았습니다. 체류 시간 내내, 한 번도. #id:d1p3_404
-@en The reason for resignation is blank. The specimen never laid a finger on your predecessor. Not once, in any stay.
-@ja 退職理由は空欄です。標本は前任者に指一本触れていません。滞在時間中、一度も。
-@zh 辞职原因为空白。标本从未碰过前任一根手指。整个停留期间，一次也没有。
-@pt O motivo do desligamento está em branco. O espécime nunca encostou um dedo em seu antecessor. Nem uma vez, durante toda a permanência.
-char_warden: 해당 기간의 관찰 기록은 소장 권한으로 봉인되어 있습니다. #id:d1p3_114
-@en The observation records for that period are sealed under the director’s authority.
-@ja 該当期間の観察記録は、所長の権限で封印されています。
-@zh 该期间的观察记录已凭所长权限封存。
-@pt Os registros de observação desse período estão lacrados por autoridade do diretor.
-char_warden: 공개 가능한 정보는 한 가지입니다. 사흘째 새벽 2시 14분, 전임자는 관찰실에 출입했습니다. #id:d1p3_115
-@en There is one piece of information I may disclose. At 2:14 a.m. on the third night, your predecessor entered the observation room.
-@ja 開示できる情報はひとつです。三日目の午前2時14分、前任者は観察室に入室しました。
-@zh 可公开的信息只有一条。第三天凌晨2点14分，前任进入了观察室。
-@pt Há uma única informação que posso divulgar. Às 2h14 da madrugada do terceiro dia, seu antecessor entrou na sala de observação.
+char_warden: 해당 기간 기록은 소장 권한으로 봉인되어 있습니다. 공개 가능한 건 하나입니다. 사흘째 새벽 2시 14분, 전임자는 관찰실에 들어갔습니다. #id:d1p3_115
+@en Records for that period are sealed under the Director’s authority. One item may be disclosed. At 2:14 a.m. on the third day, your predecessor entered the observation room.
+@ja 当該期間の記録は所長権限で封印されています。開示できるのは一点のみです。三日目の午前二時十四分、前任者は観察室に入室しました。
+@zh 该期间的记录已由所长权限封存。可公开的只有一项。第三天凌晨2点14分，前任进入了观察室。
+@pt Os registros desse período estão lacrados por ordem do diretor. Posso divulgar uma coisa. Às 2h14 do terceiro dia, seu antecessor entrou na sala de observação.
 “밤에는 들어가면 안 된다면서요…” #id:d1p3_116
 @en “But you’re not allowed in at night…”
 @ja 「夜は入っちゃいけないって……」
@@ -261,11 +246,6 @@ char_warden: 네. 그래서 규칙이 되었습니다. #id:d1p3_117
 @ja はい。それゆえ、規則となりました。
 @zh 是的。所以才成了规则。
 @pt Correto. Por isso virou regra.
-char_warden: 도착 전에 표본 7호의 기본 정보를 전달합니다. 체온은 평균 34.8도. 맥박은 분당 40회 전후. 지난 석 달간 수면 기록은 없습니다. #id:d1p3_053
-@en Before arrival, the basic data on Specimen No. 7. Average body temperature: 34.8 degrees. Pulse: around forty per minute. No sleep recorded in the past three months.
-@ja 到着前に、標本七号の基本情報をお伝えします。平均体温、34.8度。脈拍、毎分四十回前後。過去三か月間、睡眠の記録はありません。
-@zh 抵达前，传达标本七号的基本信息。平均体温34.8度。脉搏每分钟40次上下。过去三个月无睡眠记录。
-@pt Antes da chegada, os dados básicos do Espécime Nº 7. Temperatura corporal média: 34,8 graus. Pulso: cerca de 40 por minuto. Nenhum registro de sono nos últimos três meses.
 char_warden: 그리고 오늘 오전 6시 정각부터, 표본은 같은 자세로 관찰실 문 쪽을 향해 앉아 있습니다. #id:d1p3_056
 @en And since six o’clock sharp this morning, the specimen has been sitting in the same position, facing the observation room door.
 @ja それから本日午前6時ちょうどより、標本は同じ姿勢のまま、観察室の扉のほうを向いて座っています。
@@ -283,36 +263,31 @@ char_warden: 확인했습니다. 연관성은 현재 데이터로는 판단할 �
 @pt Confirmado. A correlação não pode ser determinada com os dados atuais.
 [background arg="res://assets/bg/bg_b2_corridor.webp" fade="1.4" wait="true"]
 do Sound.sfx("elevator")
-엘리베이터가 지하 2층에 멈추자 공기가 서늘해졌다. 형광등이 절반쯤 꺼진 긴 복도가 눈앞에 뻗어 있었다. #id:d1o014
-@en The air turned cold as the lift stopped at B2. A long corridor stretched ahead, half its ceiling lights dark.
-@ja エレベーターが地下二階で止まると、空気がひやりとした。天井の蛍光灯が半分ほど消えた長い廊下が、目の前に延びていた。
-@zh 电梯停在地下二层，空气变得阴凉。眼前延伸着一条长长的走廊，日光灯熄了大半。
-@pt Quando o elevador parou no subsolo 2, o ar esfriou. Diante de mim se estendia um corredor comprido, com metade das lâmpadas apagada.
-양옆으로 늘어선 문마다 작은 창이 나 있었다. 창 너머 수조에서 푸른 빛이 새어 나왔는데, 물속의 것들은 하나같이 빛이 닿지 않는 쪽으로 몸을 돌리고 있었다. #id:d1p3_060
-@en Every door along both walls had a small window. Blue light seeped from the tanks beyond them, and every one of the things inside had turned its body toward wherever the light didn’t reach.
-@ja 両側に並ぶ扉には、どれも小さな窓がついていた。窓の向こうの水槽から青い光が漏れているのに、水の中のものたちは揃って、光の届かない側へ身を向けていた。
-@zh 两侧排列的每扇门上都开着小窗。窗后的水槽透出幽蓝的光，水中的东西却无一例外地把身体转向了光照不到的一侧。
-@pt Cada porta dos dois lados tinha uma janelinha. Dos tanques do outro lado vazava uma luz azul, e todas as coisas lá dentro tinham virado o corpo para onde a luz não alcançava.
-복도 끝에는 창문 하나가 하얗게 빛나고 있었다. 지하 2층에 창문이 있을 리 없었다. #id:d1p3_402
-@en At the far end, a window glowed white. There was no reason for a window to exist two floors underground.
-@ja 廊下の突き当たりで、窓がひとつ白く光っていた。地下二階に窓などあるはずがなかった。
-@zh 走廊尽头，一扇窗户泛着白光。地下二层不可能有窗。
-@pt No fim do corredor, uma janela brilhava, branca. Não havia como existir uma janela dois andares abaixo da terra.
-1호, 2호, 3호… 6호. 그다음 명판은 수조가 아니라 복도 끝 두꺼운 문에 붙어 있었다. #id:d1p3_062
-@en No. 1, No. 2, No. 3… No. 6. The next plate wasn’t on a tank. It was fixed to the heavy door at the end of the corridor.
-@ja 一号、二号、三号……六号。その次の銘板は水槽ではなく、廊下の突き当たりの分厚い扉に掛かっていた。
-@zh 一号、二号、三号……六号。下一块铭牌没挂在水槽上，而是钉在走廊尽头那扇厚重的门上。
-@pt Nº 1, nº 2, nº 3… nº 6. A placa seguinte não estava num tanque, mas presa à porta pesada no fim do corredor.
+지하 2층은 공기부터 달랐다. 형광등이 절반쯤 꺼진 복도가 길게 뻗어 있었다. #id:d1o014
+@en Even the air was different on B2. A long corridor stretched ahead, half its fluorescent lights dead.
+@ja 地下二階は、空気からして違った。蛍光灯が半分ほど消えた廊下が、長く延びていた。
+@zh 地下二层连空气都不一样。一条日光灯灭了一半的走廊长长地延伸出去。
+@pt No B2, até o ar era outro. Um corredor comprido se estendia à frente, com metade das lâmpadas apagadas.
+양옆 문마다 작은 창이 있고, 창 너머 수조에서 푸른 빛이 샜다. 물속의 것들은 전부 빛 반대쪽으로 등을 돌리고 있었다. #id:d1p3_060
+@en Every door on either side had a small window, and blue light leaked from the tanks behind them. Everything in the water had its back turned to the light.
+@ja 両側のドアにはどれも小窓があり、その向こうの水槽から青い光が漏れていた。水の中のものたちは、みんな光に背を向けていた。
+@zh 两侧每扇门上都有个小窗，窗后的水槽里漏出蓝光。水里的东西全都背对着光。
+@pt Cada porta dos dois lados tinha uma janelinha, e uma luz azul vazava dos tanques atrás delas. Tudo dentro da água estava de costas para a luz.
+1호, 2호, 3호… 6호. 7호만은 수조가 아니라 복도 끝 두꺼운 철문에 명판이 붙어 있었다. #id:d1p3_062
+@en One, two, three… six. Only No. 7’s plate wasn’t on a tank. It was on a heavy steel door at the end of the corridor.
+@ja 一号、二号、三号……六号。七号だけは水槽ではなく、廊下の突き当たりの分厚い鉄の扉に名札がついていた。
+@zh 一号、二号、三号……六号。只有七号的铭牌不在水槽上，而是挂在走廊尽头一扇厚重的铁门上。
+@pt Um, dois, três… seis. Só a placa do Nº 7 não estava num tanque, e sim numa porta de aço grossa no fim do corredor.
 6호 수조 앞을 지날 때, 물속의 것이 처음으로 몸을 돌렸다. 빛 쪽으로, 내 쪽으로. #id:d1p3_119
 @en As I passed the No. 6 tank, the thing inside turned for the first time. Toward the light. Toward me.
 @ja 六号の水槽の前を通ったとき、水の中のものが初めて身を翻した。光のほうへ、私のほうへ。
 @zh 经过六号水槽时，水中的东西第一次转过了身。朝着光，朝着我。
 @pt Quando passei pelo tanque nº 6, a coisa lá dentro se virou pela primeira vez. Para a luz. Para mim.
-아니, 나를 보는 게 아니었다. 그것은 내 어깨 너머로 복도 끝의 문을 보고 있었다. #id:d1p3_120
-@en No. It wasn’t looking at me. It was looking past my shoulder, at the door at the end of the corridor.
-@ja いや、私を見ていたのではなかった。それは私の肩越しに、廊下の突き当たりの扉を見ていた。
-@zh 不，它看的不是我。它越过我的肩膀，看着走廊尽头的那扇门。
-@pt Não. Não era para mim que olhava. Olhava por cima do meu ombro, para a porta no fim do corredor.
+아니었다. 그건 내 어깨 너머, 복도 끝의 문을 보고 있었다. #id:d1p3_120
+@en No. It was looking past my shoulder, at the door at the end of the corridor.
+@ja 違った。それは私の肩越しに、廊下の突き当たりの扉を見ていた。
+@zh 不对。它看的是我肩膀后面，走廊尽头的那扇门。
+@pt Não. Olhava por cima do meu ombro, para a porta no fim do corredor.
 char_warden: 1호부터 6호까지의 표본은 석 달 전부터 활동량이 크게 줄었습니다. #id:d1p3_121
 @en Specimens No. 1 through No. 6 have shown a sharp drop in activity over the past three months.
 @ja 一号から六号までの標本は、三か月前から活動量が大きく減少しています。
@@ -333,16 +308,16 @@ char_warden: 여기서부터는 혼자 들어가셔야 합니다. 안에서도 �
 @ja ここから先は、おひとりでお入りください。中でも引き続き見守ります。
 @zh 从这里开始，请您独自进入。在里面我也会一直看着。
 @pt Daqui em diante, entre sozinho. Continuarei observando lá dentro também.
-문 앞에 서자 어디선가 희미한 소리가 들려온 것 같았다. #id:d1p3_065
-@en Standing at the door, I thought I caught a faint sound from somewhere.
-@ja 扉の前に立つと、どこかからかすかな音が聞こえた気がした。
-@zh 站在门前，似乎从哪里传来了微弱的声音。
-@pt Diante da porta, tive a impressão de ouvir um som fraco vindo de algum lugar.
-오르골 같은 선율이었다. 석 달 전 밤마다 항구에서 흘러오던, 그 노래. #id:d1p3_066
-@en A melody, like a music box. The song that had drifted in from the harbour every night three months ago.
-@ja オルゴールのような旋律だった。三か月前、毎晩港から流れてきた、あの歌。
-@zh 是八音盒般的旋律。三个月前每晚从港口飘来的，那首歌。
-@pt Uma melodia de caixa de música. A canção que, três meses atrás, vinha do porto toda noite.
+문 앞에 서자 어디선가 희미한 소리가 들렸다. #id:d1p3_065
+@en When I stopped at the door, I thought I heard something faint.
+@ja 扉の前に立つと、どこからかかすかな音が聞こえた。
+@zh 我在门前站定，不知从哪儿传来一点微弱的声音。
+@pt Quando parei diante da porta, ouvi um som fraco vindo de algum lugar.
+오르골이었다. 석 달 전, 밤마다 부두에서 흘러오던 그 노래. #id:d1p3_066
+@en A music box. The song that used to drift up from the pier every night, three months ago.
+@ja オルゴールだった。三か月前、毎晩桟橋から流れてきていた、あの歌。
+@zh 是八音盒。三个月前，每晚从码头飘来的那首歌。
+@pt Uma caixa de música. A canção que vinha do cais toda noite, três meses atrás.
 카드를 리더기에 대자 붉은 불이 초록으로 바뀌었다. #id:d1p3_068
 @en I touched my card to the reader, and the red light turned green.
 @ja カードをリーダーにかざすと、赤いランプが緑に変わった。
