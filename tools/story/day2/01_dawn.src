@@ -92,11 +92,11 @@ do Sound.bgm("dread")
 @ja 見つけたのは、机の椅子に上がってからだった。
 @zh 直到我站上书桌前的椅子，才找到了它。
 @pt Só fui encontrar depois de subir na cadeira da escrivaninha.
-천장 한가운데에 손바닥만 한 흰 단말이 붙어 있었다. 연기 감지기인 줄 알고 한 번도 올려다본 적 없는 물건이었다. #id:d2p1_015
-@en A white unit the size of my palm was fixed to the middle of the ceiling. I’d taken it for a smoke alarm and never once looked up at it.
-@ja 天井の真ん中に、手のひらほどの白い端末が付いていた。煙感知器だと思い込んで、一度も見上げたことのない物だった。
-@zh 天花板正中贴着一个巴掌大的白色装置。我一直以为那是烟雾报警器，从没抬头看过一眼。
-@pt No meio do teto havia uma unidade branca do tamanho da minha palma. Eu a tomara por um detector de fumaça e nunca tinha olhado para cima.
+천장 한가운데에 손바닥만 한 흰 단말이 붙어 있었다. 연기 감지기인 줄 알았다. 올려다본 적도 없었다. #id:d2p1_015
+@en A palm-sized white unit was fixed to the middle of the ceiling. I’d taken it for a smoke detector. I’d never even looked up at it.
+@ja 天井の真ん中に、手のひらほどの白い端末がついていた。煙感知器だと思っていた。見上げたこともなかった。
+@zh 天花板正中贴着一个巴掌大的白色终端。我一直以为是烟雾报警器。连抬头看都没看过。
+@pt No meio do teto havia uma unidade branca do tamanho da mão. Eu achava que era um detector de fumaça. Nunca tinha nem olhado para cima.
 표면에는 작은 글씨로 이렇게 찍혀 있었다. 애쉬포드 생명과학연구소 · 사택 관리 단말 · 707. #id:d2p1_016
 @en Small print ran across its face: Ashford Institute of Life Sciences · Housing Management Unit · 707.
 @ja 表面には小さな文字でこう刻まれていた。アシュフォード生命科学研究所・社宅管理端末・707。
@@ -290,11 +290,11 @@ if {d2.lens} == 0:
 @zh “午饭一定要吃。待在地下，连太阳升没升、落没落都不知道。”
 @pt “Não deixe de almoçar, viu? Lá embaixo, nem dá para saber se o sol nasceu ou se pôs.”
 [background arg="" fade="0.6" wait="true"]
-연구소 정문 앞에서 시계탑이 여덟 시를 쳤다. 마지막 종소리와 함께, 비가 거짓말처럼 뚝 그쳤다. #id:d2p1_401
-@en At the institute gate the clock tower struck eight. On the final chime the rain stopped dead, as if it had been told to.
-@ja 研究所の正門の前で、時計塔が八時を打った。最後の鐘と一緒に、雨が嘘のようにぴたりと止んだ。
-@zh 研究所大门前，钟楼敲响了八点。最后一声钟响落下，雨像假的一样，戛然而止。
-@pt Diante do portão do instituto, a torre do relógio bateu oito horas. Com a última badalada, a chuva parou de repente, como se tivessem mandado.
+연구소 정문 앞에서 시계탑이 여덟 시를 쳤다. 마지막 종이 울리자 비가 그쳤다. 정말로 뚝. #id:d2p1_401
+@en At the institute gate, the clock tower struck eight. On the last chime the rain stopped. Just like that.
+@ja 研究所の正門前で、時計塔が八時を打った。最後の鐘とともに雨がやんだ。本当に、ぴたりと。
+@zh 在研究所大门前，钟楼敲了八下。最后一声钟响，雨停了。真的说停就停。
+@pt Diante do portão do instituto, a torre do relógio bateu oito horas. Na última badalada, a chuva parou. Assim, de repente.
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.2" wait="true"]
 do Sound.bgm("lab")
 일요일 로비는 텅 비어 있었다. 바닥에는 젖은 우산 자국만 줄지어 말라 가고 있었다. #id:d2p1_063

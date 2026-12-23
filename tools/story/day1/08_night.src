@@ -83,11 +83,11 @@ do Sound.bgm("dread")
 @ja 非常灯だけが点いた廊下の突き当たり、観察室には天井の照明がひとつだけ残り、隔離室の床に青白い光の柱を落としていた。その横のベッドは空だった。
 @zh 只亮着应急灯的走廊尽头，观察室里仅剩一盏顶灯，在隔离室地上投下一道苍白的光柱。旁边的床是空的。
 @pt No fim do corredor, só com as luzes de emergência, restava na sala de observação uma única lâmpada no teto, lançando uma coluna de luz pálida sobre o chão da cela. A cama ao lado estava vazia.
-낮에는 하얗던 복도가 지금은 핏줄 속처럼 붉었고, 양옆 수조 안에서 무언가가 느리게 몸을 뒤척였다. #id:d1p8_016
-@en The corridor, white by day, was red now, like the inside of a vein, and in the tanks on either side something turned over sluggishly.
-@ja 昼は白かった廊下が今は血管の内側のように赤く、両脇の水槽の中で何かがのろのろと身じろぎした。
-@zh 白天雪白的走廊，此刻红得像血管内部，两侧水槽里有什么东西在缓缓翻动。
-@pt O corredor, branco durante o dia, agora estava vermelho como o interior de uma veia, e nos tanques dos dois lados alguma coisa se revirava devagar.
+낮에는 하얗던 복도가 지금은 붉었다. 양옆 수조에서 뭔가가 느리게 몸을 뒤척였다. #id:d1p8_016
+@en The corridor that had been white in the day was red now. In the tanks on either side, something turned over slowly.
+@ja 昼間は白かった廊下が、いまは赤かった。両側の水槽で、何かがゆっくりと身じろぎした。
+@zh 白天雪白的走廊，此刻一片通红。两侧的水槽里，有什么东西慢慢翻了个身。
+@pt O corredor, branco de dia, agora estava vermelho. Nos tanques dos dois lados, algo se revirava devagar.
 WARDEN 말대로라면 그는 안쪽 문 앞에 서 있어야 했다. 그런데 유리 너머에는 빛기둥과 어둠뿐, 아무도 보이지 않았다. #id:d1p8_017
 @en If WARDEN was right, he should have been standing at the inner door. But beyond the glass there was only the column of light and the dark. No one.
 @ja WARDENの言うとおりなら、彼は内側の扉の前に立っているはずだった。けれどガラスの向こうには光の柱と闇があるだけで、誰の姿もなかった。
@@ -139,16 +139,16 @@ char_warden: 야간 점검. 카운트를 시작합니다. 남은 시간, 5분. #
 @ja タブレットはスチールの机の上にあった。その横に、見知らぬノートが一冊。この建物に来て紙を見たのは初めてだった。
 @zh 平板就在钢制桌上。旁边放着一本陌生的笔记本。来到这栋楼以后，我还是第一次见到纸。
 @pt O tablet estava sobre a mesa de aço. Ao lado, um caderno que eu não conhecia. Era a primeira vez que eu via papel naquele prédio.
-이 방에 물건을 두고 간 사람은 나였고, 그 옆에 무언가를 놓아 둘 수 있는 사람은 그밖에 없었다. #id:d1p8_018
-@en I was the one who had left something in this room, and only he could have set anything beside it.
-@ja この部屋に物を置いていったのは私で、その横に何かを置けるのは彼しかいなかった。
-@zh 把东西落在这个房间的人是我，而能在它旁边放下什么的，只有他。
-@pt Quem tinha deixado alguma coisa naquela sala era eu, e a única pessoa que poderia ter posto algo ao lado era ele.
-낡은 천 표지는 모서리가 닳아 둥글었다. 몇 년이고 손에 쥐고 다닌 물건 같았다. #id:d1p8_019
-@en The cloth cover was worn, its corners rubbed round, like something carried in someone’s hand for years.
-@ja 古びた布の表紙は、角がすり減って丸くなっていた。何年も持ち歩かれてきたもののようだった。
-@zh 陈旧的布面封皮，边角磨得圆钝。像是被人握在手里带了好多年的东西。
-@pt A capa de pano estava gasta, os cantos arredondados de tanto uso, como algo levado na mão durante anos.
+여기 물건을 두고 간 건 나였다. 그 옆에 뭘 놓을 수 있는 사람은 그 하나뿐이다. #id:d1p8_018
+@en I was the one who’d left something here. The only person who could have put anything next to it was him.
+@ja ここに物を置いていったのは私だった。その横に何かを置けるのは、彼ひとりしかいない。
+@zh 把东西落在这里的是我。能在旁边放东西的只有他一个。
+@pt Fui eu que deixei algo ali. A única pessoa que poderia pôr qualquer coisa ao lado era ele.
+천 표지는 모서리가 닳아 둥글었다. 오래 들고 다닌 공책이었다. #id:d1p8_019
+@en The cloth cover was worn round at the corners. A notebook that had been carried a long time.
+@ja 布の表紙は角がすり減って丸くなっていた。長いあいだ持ち歩かれたノートだった。
+@zh 布面封皮的边角磨圆了。是本带在身边很久的本子。
+@pt A capa de pano tinha os cantos gastos e arredondados. Um caderno carregado por muito tempo.
 옆에는 짧게 닳은 연필 한 자루가 있었고, 끝에 이 자국이 나 있었다. #id:d1p8_020
 @en Beside it was a pencil worn down to a stub, tooth marks in its end.
 @ja 隣には短くなった鉛筆が一本あって、端に歯形がついていた。
@@ -329,11 +329,11 @@ char_rete (eerie): 읽으셨네요, {mc_ad}. #id:d1o054
 @ja すぐ背後、闇の中に彼が立っていた。手を伸ばせば届く距離だった。いつからそこにいたのか、わからなかった。
 @zh 他就站在我身后的黑暗里，近得伸手可及。不知他是从什么时候起站在那儿的。
 @pt Ele estava de pé logo atrás de mim, no escuro, ao alcance da mão. Eu não sabia desde quando estava ali.
-천장에서 떨어지는 창백한 빛이 흰 머리카락을 더 하얗게 비췄고, 머리끝의 분홍만 그 아래서 피처럼 짙어 보였다. 자홍색 눈만이 빛 바깥의 어둠 속에서 젖은 듯 반짝였다. #id:d1p8_038
-@en The pale light falling from the ceiling made his white hair whiter still, and only the pink at the ends looked as dark as blood beneath it. His magenta eyes alone glinted in the dark beyond the light, as though wet.
-@ja 天井から落ちる青白い光が白い髪をいっそう白く照らし、毛先の桃色だけがその下で血のように濃く見えた。赤紫の目だけが、光の外の闇の中で濡れたように光っていた。
-@zh 顶灯洒下的苍白光线把白发映得更白，只有发梢的粉色在那光下暗得像血。唯有那双品红色的眼睛，在光外的黑暗里湿润般闪烁。
-@pt A luz pálida que caía do teto deixava o cabelo branco ainda mais branco, e só o rosa das pontas parecia escuro como sangue. Apenas os olhos magenta brilhavam, como se estivessem úmidos, na escuridão fora da luz.
+천장 조명이 흰 머리를 더 하얗게 비췄다. 머리끝의 분홍만 어둡게 짙었다. 빛 밖에서 자홍색 눈이 젖은 것처럼 반짝였다. #id:d1p8_038
+@en The ceiling light made his white hair whiter. Only the pink at the ends looked darker. Outside the light, his magenta eyes shone as if wet.
+@ja 天井の明かりが白い髪をいっそう白く照らした。毛先のピンクだけが暗く濃かった。光の外で、赤紫の目が濡れたように光っていた。
+@zh 天花板的灯把白发照得更白。只有发梢的粉色暗沉发深。光圈外，那双品红色的眼睛湿润般闪着光。
+@pt A luz do teto deixava o cabelo branco ainda mais branco. Só o rosa das pontas parecia mais escuro. Fora da luz, os olhos magenta brilhavam como se estivessem molhados.
 공책은 아직 내 손에 있었다. #id:d1p8_039
 @en The notebook was still in my hand.
 @ja ノートは、まだ私の手の中にあった。
@@ -424,11 +424,11 @@ char_rete (blank): 왼쪽 어깨에서는 소장님 향수 냄새가 나고요. 
 @ja 左肩からは所長の香水の匂い。四秒くらいでしょうか。
 @zh 左肩上还有所长的香水味。大概……四秒左右吧。
 @pt E o ombro esquerdo tem o cheiro do perfume do diretor. Uns quatro segundos, eu diria.
-그의 얼굴에서 표정이 지워졌다. 아침에 본 그 긴 미소는 처음부터 없었던 것 같았다. #id:d1p8_316
-@en All expression drained from his face, as if the long smile I’d seen that morning had never existed.
-@ja 彼の顔から表情が消えた。朝に見たあの長い微笑みなど、初めからなかったかのように。
-@zh 他脸上的表情消失了。早上见到的那抹长长的微笑，仿佛从未存在过。
-@pt A expressão sumiu do rosto dele. Era como se o longo sorriso que eu vira de manhã nunca tivesse existido.
+그의 얼굴에서 표정이 빠졌다. 아침에 본 긴 웃음은 흔적도 없었다. #id:d1p8_316
+@en The expression drained from his face. No trace of the long smile from that morning.
+@ja 彼の顔から表情が抜け落ちた。朝に見た長い笑みは跡形もなかった。
+@zh 他脸上的表情褪得一干二净。早上那道长长的笑，连影子都不剩。
+@pt A expressão sumiu do rosto dele. Nenhum vestígio do sorriso comprido da manhã.
 char_rete (eerie): {mc_ad}. 저는 거짓말을 하지 못합니다. 그러니 지금부터 드리는 말씀은, 약속으로 들어 주십시오. #id:d1p8_317
 @en {mc_Ad}. I cannot lie. So what I am about to say, please take as a promise.
 @ja {mc_ad}。僕は嘘をつけません。ですから、今から申し上げることは約束として聞いてください。
@@ -479,11 +479,11 @@ char_rete (sad): 그 상처는 저 때문에 생긴 겁니다. 죄송합니다. 
 @ja その傷は、僕のせいでできたものです。申し訳ありません。十二年間、ずっとそれをお伝えしたかった。
 @zh 那道伤是因我而留下的。对不起。十二年来，我一直想对您说这句话。
 @pt Essa ferida foi por minha causa. Sinto muito. Por doze anos, eu quis lhe dizer isso.
-그의 목소리가 갈라졌다. 흉터가 다시 욱신거렸다. 기억은 없는데, 몸은 먼저 알아보는 것 같았다. #id:d1p8_055
-@en His voice broke. The scar throbbed again. I didn’t remember, and yet my body seemed to recognise it before I did.
-@ja 彼の声がかすれた。傷痕がまた疼いた。記憶はないのに、体のほうが先に覚えているようだった。
-@zh 他的声音哑了。伤疤又隐隐作痛。我没有记忆，身体却像先认出了什么。
-@pt A voz dele falhou. A cicatriz voltou a latejar. Eu não me lembrava, mas meu corpo parecia reconhecer antes de mim.
+그의 목소리가 갈라졌다. 흉터가 욱신거렸다. 머리는 기억하지 못하는데, 손이 먼저 반응하고 있었다. #id:d1p8_055
+@en His voice cracked. My scar throbbed. My head didn’t remember, but my hand was already reacting.
+@ja 彼の声がかすれた。傷あとがうずいた。頭は覚えていないのに、手が先に反応していた。
+@zh 他的声音哑了。疤痕一阵阵抽痛。脑子不记得，手却先有了反应。
+@pt A voz dele falhou. A cicatriz latejou. A cabeça não lembrava, mas a mão já reagia.
 - 흉터가 있는 손바닥을 그에게 내민다 #id:d1p8_c03
 @en Hold out your scarred palm to him
 @ja 傷痕のある手のひらを、彼に差し出す
@@ -516,11 +516,11 @@ char_rete (sad): 그 상처는 저 때문에 생긴 겁니다. 죄송합니다. 
 @zh 后退一步
 @pt Dar um passo para trás
 	set {suspicion} += 1
-	내가 물러선 만큼 그의 손이 허공을 따라오다가, 한 뼘 앞에서 멈췄다. 닿지 않는 거리를 손끝으로 재 보듯이. #id:d1p8_079
-	@en As I stepped back, his hand followed through the air and stopped a hand’s width away, as if measuring with his fingertips a distance he could not cross.
-	@ja 私が下がったぶん、彼の手が宙を追ってきて、ひと手幅手前で止まった。届かない距離を指先で測るように。
-	@zh 我退开多少，他的手就隔空跟来多少，最后停在一拃之外。像是在用指尖丈量那段触不到的距离。
-	@pt Quando recuei, a mão dele me seguiu pelo ar e parou a um palmo, como se medisse com a ponta dos dedos uma distância que não podia atravessar.
+	내가 물러선 만큼 그의 손이 따라오다가, 한 뼘 앞에서 멈췄다. #id:d1p8_079
+	@en His hand followed as far as I backed away, then stopped a hand’s width from me.
+	@ja 私が下がったぶんだけ彼の手がついてきて、ひと幅手前で止まった。
+	@zh 我退多少，他的手就跟多少，最后停在一拃远的地方。
+	@pt A mão dele me seguiu o tanto que recuei e parou a um palmo de mim.
 	char_rete (sad): 괜찮아요. 열두 해도 기다렸는걸요. 한 걸음쯤이야, 얼마든지 기다릴 수 있어요. #id:d1p8_080
 	@en It’s all right. I waited twelve years. One step is nothing; I can wait as long as you like.
 	@ja 大丈夫です。十二年も待ったんですから。一歩くらい、いくらでも待てます。
@@ -562,11 +562,11 @@ char_rete (smile): 오늘 질문 시간은 끝났지만… 남은 이십구 초 
 	@ja 名前を尋ねてほしいという意味だった。私は答えられないまま、ノートを机に置き、タブレットだけを抱えて内側の扉を出た。
 	@zh 他是想让我问他的名字。我没能回答，把笔记本放回桌上，只抱着平板走出了内侧门。
 	@pt Ele queria que eu perguntasse o nome dele. Sem conseguir responder, deixei o caderno na mesa, apertei o tablet contra o peito e saí pela porta interna.
-	전실 문이 닫히고 돌아보았다. 유리 너머의 그는 고개를 숙이고 있었다. 엘리베이터 문이 닫힐 때까지, 손님을 배웅하는 집사 같은 모습으로. #id:d1p8_082
-	@en When the anteroom door closed, I looked back. Beyond the glass, he stood with his head bowed, like a butler seeing a guest off, until the elevator doors shut.
-	@ja 前室の扉が閉まってから振り返った。ガラスの向こうの彼は頭を下げていた。エレベーターの扉が閉まるまで、客を見送る執事のような姿で。
-	@zh 前室的门关上后，我回头望去。玻璃那头的他低着头，像送别客人的管家一样，直到电梯门合上。
-	@pt Quando a porta da antessala se fechou, olhei para trás. Além do vidro, ele estava de cabeça baixa, como um mordomo se despedindo de um convidado, até as portas do elevador se fecharem.
+	전실 문이 닫히고 돌아봤다. 그는 유리 너머에서 고개를 숙이고 있었다. 엘리베이터 문이 닫힐 때까지 그 자세 그대로. #id:d1p8_082
+	@en When the anteroom door closed I looked back. He was bowing his head behind the glass. He stayed like that until the elevator doors shut.
+	@ja 前室の扉が閉まって振り返った。彼はガラスの向こうで頭を下げていた。エレベーターの扉が閉まるまで、その姿勢のまま。
+	@zh 前室门关上后我回头看。他在玻璃那头低着头。一直保持那个姿势，直到电梯门关上。
+	@pt Quando a porta da antessala fechou, olhei para trás. Ele inclinava a cabeça do outro lado do vidro. Ficou assim até as portas do elevador se fecharem.
 - 대답을 듣지 않고, 돌아서서 비상계단으로 뛰어간다 #id:d1c016
 @en Don’t wait for an answer: turn and run for the emergency stairs
 @ja 答えを聞かずに、背を向けて非常階段へ駆け出す
@@ -647,16 +647,16 @@ do Sound.bgm("room")
 @ja [i]少年が何かを言った。名前のようだった。それが聞こえる寸前に——[/i]
 @zh [i]少年说了些什么。像是一个名字。就在快要听清的那一刻——[/i]
 @pt [i]O menino disse alguma coisa. Parecia um nome. Pouco antes de eu ouvir—[/i]
-눈을 떴을 때 창밖은 아직 어두웠다. 왼손 흉터가 누가 방금 쥐었다 놓은 것처럼 따뜻했다. #id:d1p8_089
-@en When I opened my eyes it was still dark outside. The scar on my left palm was warm, as if someone had only just let go of it.
-@ja 目を開けると、窓の外はまだ暗かった。左手の傷痕が、誰かがたった今握って離したみたいに温かかった。
-@zh 睁开眼时，窗外还是一片漆黑。左手的伤疤暖暖的，像是有人刚刚握过又松开。
-@pt Quando abri os olhos, lá fora ainda estava escuro. A cicatriz da mão esquerda estava quente, como se alguém tivesse acabado de segurá-la e soltá-la.
-십이 년 만에 처음으로, 그 사흘 가운데 단 일 초가 내게 돌아와 있었다. #id:d1p8_204
-@en For the first time in twelve years, a single second of those three days had come back to me.
-@ja 十二年ぶりに、あの三日間のうちのたった一秒が、私のもとへ戻っていた。
-@zh 十二年来第一次，那三天里的短短一秒回到了我身边。
-@pt Pela primeira vez em doze anos, um único segundo daqueles três dias tinha voltado para mim.
+눈을 떴을 때 밖은 아직 어두웠다. 왼손 흉터가 따뜻했다. 방금 누가 쥐었다 놓은 것처럼. #id:d1p8_089
+@en When I opened my eyes it was still dark outside. The scar on my left hand was warm. As if someone had just let go of it.
+@ja 目を開けると、外はまだ暗かった。左手の傷あとが温かかった。たったいま誰かが握って離したみたいに。
+@zh 睁开眼时外面还黑着。左手的疤是热的。像是有人刚刚握过又松开。
+@pt Quando abri os olhos, ainda estava escuro lá fora. A cicatriz da mão esquerda estava quente. Como se alguém tivesse acabado de soltá-la.
+그 사흘 중에 일 초가 돌아왔다. 십이 년 만이었다. #id:d1p8_204
+@en One second of those three days had come back. The first in twelve years.
+@ja あの三日間のうちの一秒が戻ってきた。十二年ぶりだった。
+@zh 那三天里，有一秒回来了。隔了十二年。
+@pt Um segundo daqueles três dias tinha voltado. O primeiro em doze anos.
 label journal_night
 다시 잠들 수 있을 것 같지 않았다. 책상 옆 스탠드를 켜고, 서랍 맨 안쪽에서 공책을 한 권 꺼냈다. #id:d1p8_300
 @en I wasn’t going to get back to sleep. I switched on the lamp beside the desk and took a notebook from the very back of the drawer.

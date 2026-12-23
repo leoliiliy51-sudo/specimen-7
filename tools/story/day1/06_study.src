@@ -2,21 +2,21 @@ set {reported_cure} = 0
 set {asked_predecessor} = 0
 [background arg="res://assets/bg/bg_study.webp" fade="1.2" wait="true"]
 do Sound.bgm("dread")
-3층 복도는 지하와 딴 건물 같았다. 사람들 말소리와 프린터 돌아가는 소리, 누군가 데워 온 커피 냄새가 뒤섞여 있었다. 그런데 내가 지나가면 그 소리들이 한 박자씩 늦게 잦아들었다. #id:d1p6_101
-@en The third-floor corridor might have been another building entirely. Voices, the whirr of printers, the smell of someone's reheated coffee. But wherever I passed, the noise died down a beat too late.
-@ja 三階の廊下は、地下とはまるで別の建物だった。話し声とプリンターの音、誰かが温め直したコーヒーの匂いが混ざり合っている。けれど私が通りかかると、そのざわめきが一拍遅れて静まった。
-@zh 三楼走廊和地下仿佛是两栋楼。人声、打印机的运转声、不知谁热过的咖啡香混在一起。可我每走过一处，那些声音总要慢上半拍才渐渐低下去。
-@pt O corredor do terceiro andar parecia outro prédio. Vozes, o zumbido das impressoras, o cheiro do café requentado de alguém. Mas, por onde eu passava, os ruídos se calavam com um compasso de atraso.
+3층은 사람 사는 데 같았다. 말소리, 프린터 소리, 누가 데워 온 커피 냄새. 그런데 내가 지나가면 말소리가 한 박자씩 늦게 줄었다. #id:d1p6_101
+@en The third floor felt like somewhere people lived. Voices, printers, someone’s reheated coffee. But when I walked past, the talking dropped off a beat late.
+@ja 三階は人の暮らす場所みたいだった。話し声、プリンターの音、誰かが温め直したコーヒーの匂い。なのに私が通ると、話し声が一拍遅れて小さくなった。
+@zh 三楼像是有人气的地方。说话声、打印机声、谁热过的咖啡味。可我一走过，说话声就慢半拍地低了下去。
+@pt O terceiro andar parecia um lugar onde gente vivia. Vozes, impressoras, o cheiro do café requentado de alguém. Mas, quando eu passava, as conversas baixavam um instante depois.
 B2 출입증은 생각보다 눈에 띄었다. 문틈으로 흘끔거리는 시선이 등에 닿았다가 슬그머니 떨어져 나갔다. #id:d1p6_102
 @en The B2 badge stood out more than I'd expected. Glances from half-open doors brushed my back and slid away.
 @ja B2の入館証は思ったより目立つらしい。扉の隙間からちらちらと向けられる視線が、背中に触れてはそっと離れていった。
 @zh B2通行证比我想象的还要显眼。门缝里偷瞄的视线落在我背上，又悄悄移开。
 @pt O crachá do B2 chamava mais atenção do que eu esperava. Olhares vindos de portas entreabertas roçavam minhas costas e se afastavam de mansinho.
-지하에서 받던 시선과는 결이 달랐다. 이 사람들은 내가 아니라 목에 걸린 출입증을 보고 있었다. #id:d1p6_103
-@en It wasn't like being looked at down below. These people weren't looking at me, but at the pass round my neck.
-@ja 地下で浴びた視線とは、質が違った。この人たちが見ているのは私ではなく、首に下げた入館証のほうだった。
-@zh 这和在地下被注视的感觉不同。这些人看的不是我，而是挂在我脖子上的通行证。
-@pt Não era como os olhares lá de baixo. Aquelas pessoas não olhavam para mim, e sim para o crachá pendurado no meu pescoço.
+지하에서 받던 시선과는 달랐다. 여기 사람들은 내 얼굴보다 출입증을 봤다. #id:d1p6_103
+@en It wasn’t like being looked at downstairs. Up here, people looked at my pass more than my face.
+@ja 地下で受ける視線とは違った。ここの人たちは、私の顔より入館証を見ていた。
+@zh 和在地下被注视的感觉不一样。这里的人看我的通行证，多过看我的脸。
+@pt Era diferente de ser observado lá embaixo. Aqui, olhavam mais para o crachá do que para o meu rosto.
 내 연구실은 3층 맨 끝이었다. 선반마다 플라스크와 비커가 늘어서 있고, 길쭉한 실험대 위에는 노트북 한 대와 현미경 한 대. 등 뒤로는 안개에 잠긴 항구가 내다보이는 좁은 창이 하나 있었다. #id:d1p6_001
 @en My lab was at the very end of the third floor. Flasks and beakers lined every shelf, and on the long bench sat one laptop and one microscope. Behind me, a narrow window looked out over the fog-bound harbour.
 @ja 私の研究室は三階のいちばん奥にあった。どの棚にもフラスコとビーカーが並び、細長い実験台の上にはノートパソコンが一台と顕微鏡が一台。背後には、霧に沈んだ港が見える細い窓がひとつあった。
@@ -48,11 +48,11 @@ B2 출입증은 생각보다 눈에 띄었다. 문틈으로 흘끔거리는 시�
 	@ja 数字だけを書いた。研究員なら、そうするべきだから。
 	@zh 我只写下了数字。研究员本就该这样。
 	@pt Anotei só números. É o que se espera de quem faz pesquisa.
-	숫자는 깔끔했다. 너무 깔끔해서 오히려 뭔가 빠뜨린 것 같았다. #id:d1p6_005
-	@en The numbers were tidy. So tidy it seemed I'd left something out.
-	@ja 数字はきれいに揃っていた。揃いすぎて、かえって何かを書き漏らしたように見えた。
-	@zh 数字很干净。干净得反倒像是漏掉了什么。
-	@pt Os números estavam impecáveis. Tão impecáveis que parecia faltar alguma coisa.
+	숫자는 깔끔했다. 깔끔한데, 뭔가 빠진 것 같았다. #id:d1p6_005
+	@en The numbers were tidy. Tidy, and missing something.
+	@ja 数字はきれいだった。きれいなのに、何かが抜けている気がした。
+	@zh 数字很整齐。整齐，却像少了点什么。
+	@pt Os números estavam certinhos. Certinhos, e faltando alguma coisa.
 - “표본은 관찰 내내 연구원의 얼굴을 보았다.” #id:d1c012
 @en “Throughout the observation, the specimen watched the researcher's face.”
 @ja 「標本は観察の間じゅう、研究員の顔を見ていた」
@@ -60,11 +60,11 @@ B2 출입증은 생각보다 눈에 띄었다. 문틈으로 흘끔거리는 시�
 @pt “Durante toda a observação, o espécime olhou para o rosto {mc_g:da pesquisadora/do pesquisador/do pesquisador}.”
 	set {affection_rete} += 1
 	set {suspicion} += 1
-	적고 나서야 알았다. 그건 관찰 결과가 아니라 내 인상이었다. #id:d1o037
-	@en Only once it was written did I see it: that wasn't a finding. It was an impression.
-	@ja 書いてから気づいた。それは観察結果ではなく、私の印象だった。
-	@zh 写完我才意识到，那不是观察结果，而是我的印象。
-	@pt Só depois de escrever eu percebi: aquilo não era um resultado. Era uma impressão minha.
+	써 놓고 보니 관찰이 아니라 감상이었다. #id:d1o037
+	@en Once it was written, I could see it was an impression, not an observation.
+	@ja 書いてみたら、観察ではなく感想だった。
+	@zh 写完一看，那不是观察，是感想。
+	@pt Depois de escrito, vi que era impressão, não observação.
 	지우려다 손을 멈췄다. 느낌도 적어 두면 언젠가 데이터가 된다고, 대학 때 지도 교수가 입버릇처럼 말했었다. #id:d1p6_006
 	@en I went to delete it and stopped. Write a feeling down and one day it becomes data, my supervisor at university used to say.
 	@ja 消そうとして、手を止めた。感覚も書き留めておけばいつかデータになる。大学の指導教授の口癖だった。
@@ -114,11 +114,11 @@ B2 출입증은 생각보다 눈에 띄었다. 문틈으로 흘끔거리는 시�
 @pt “O espécime afirma conhecer a cura para a Febre do Show.”
 	set {reported_cure} = 1
 	set {research} += 1
-	키보드 위에서 손가락이 잠시 멈췄다. 이 한 줄이 무엇을 바꿔 놓을지 나로서는 알 수 없었다. #id:d1p6_012
-	@en My fingers paused over the keys. I had no way of knowing what this one line might set in motion.
-	@ja キーボードの上で指が止まった。この一行が何を動かすことになるのか、私には見当もつかなかった。
-	@zh 手指在键盘上停了片刻。这一行字会改变什么，我无从知晓。
-	@pt Meus dedos pararam sobre o teclado. Eu não tinha como saber o que aquela única linha poderia mudar.
+	키보드 위에서 손가락이 멈췄다. 이 한 줄이 어디까지 갈지 나는 몰랐다. #id:d1p6_012
+	@en My fingers stopped on the keys. I had no idea how far this one line would go.
+	@ja キーボードの上で指が止まった。この一行がどこまで届くのか、私にはわからなかった。
+	@zh 手指停在键盘上。我不知道这一行字会传到哪里。
+	@pt Meus dedos pararam no teclado. Eu não fazia ideia de até onde aquela linha ia chegar.
 	그래도 적었다. 이 도시의 아이들은 지금도 기다리고 있었다. #id:d1p6_013
 	@en I wrote it anyway. The children of this city were still waiting.
 	@ja それでも書いた。この街の子どもたちは、今も待っている。
@@ -169,11 +169,11 @@ char_warden: 열람 권한이 없습니다. 소장님의 승인이 필요합니�
 @ja 閲覧権限がありません。所長の承認が必要です。
 @zh 您没有查阅权限。需要所长批准。
 @pt Acesso não autorizado. É necessária a aprovação do diretor.
-권한이 없다는 말이 유난히 길게 남았다. 지하의 문은 내 출입증으로 다 열리는데, 그 안에서 무슨 일이 있었는지는 볼 수 없었다. #id:d1p6_110
-@en ‘No access’ lingered oddly long. My pass opened every door in the basement, yet I couldn't see what had happened behind any of them.
-@ja 権限がない、という言葉がやけに長く耳に残った。地下の扉は私の入館証で全部開くのに、その奥で何があったのかは見られない。
-@zh “没有权限”这几个字在心里停留得格外久。地下的每一扇门我的通行证都能打开，门后发生过什么，我却看不到。
-@pt ‘Acesso não autorizado’ ecoou por tempo demais. Meu crachá abria todas as portas do subsolo, mas eu não podia ver o que tinha acontecido lá dentro.
+권한이 없다는 말이 거슬렸다. 지하 문은 다 열리는데, 그 안에서 있었던 일은 못 본다니. #id:d1p6_110
+@en “No authorization” grated. Every door downstairs opened for me, but I wasn’t allowed to see what had happened behind them.
+@ja 権限がない、という言葉が引っかかった。地下の扉は全部開くのに、その中で起きたことは見られないなんて。
+@zh “没有权限”这几个字让人不舒服。地下的门我都能打开，里面发生过什么却不让看。
+@pt “Sem autorização” me incomodou. Todas as portas lá embaixo se abriam para mim, mas eu não podia ver o que tinha acontecido atrás delas.
 R. 그 글자를 손끝으로 따라 그려 보았다. 그 사람도 첫날엔 이 자리에 앉아, 같은 빈칸을 앞에 두고 무엇을 적을지 망설였을까. #id:d1p6_111
 @en R. I traced the letter with a fingertip. Had he sat in this same chair on his first day, staring at the same blank field, unsure what to write?
 @ja R。指先でその文字をなぞってみる。その人も初日にはこの席で、同じ空欄を前に、何を書くか迷ったのだろうか。
@@ -264,11 +264,11 @@ char_graves (blank): 하나만 기억해 두게. 7호는 이 연구소가 가진
 @ja ひとつだけ覚えておきたまえ。七号はこの研究所が持つ中で最も値の張る資産だ。この建物を丸ごと売っても、その値には届かん。
 @zh 记住一件事。七号是这家研究所最值钱的资产。把这整栋楼卖了也抵不上他的价。
 @pt Guarde uma coisa. O Nº 7 é o ativo mais valioso deste instituto. Nem vendendo o prédio inteiro você chegaria ao preço dele.
-자산. 아침엔 표본이었고 오후엔 보존 대상이었는데, 이제는 자산이었다. 하루 만에 그를 부르는 말이 세 개나 생겼다. #id:d1p6_113
-@en Asset. In the morning he'd been a specimen, by afternoon something to be preserved, and now an asset. Three names for him in a single day.
-@ja 資産。朝は標本、午後は保存の対象、そして今は資産。一日で、彼を呼ぶ言葉が三つにもなった。
-@zh 资产。早上是标本，下午是保存对象，现在又成了资产。才一天，称呼他的词就有了三个。
-@pt Ativo. De manhã ele era um espécime; à tarde, um objeto de preservação; agora, um ativo. Três nomes para ele num único dia.
+자산. 아침엔 표본, 오후엔 보존 대상, 이제는 자산. 하루 만에 그를 부르는 이름이 세 개가 됐다. 진짜 이름은 아무도 모르면서. #id:d1p6_113
+@en An asset. Specimen in the morning, something to preserve in the afternoon, an asset now. Three names for him in one day, and nobody knows his real one.
+@ja 資産。朝は標本、午後は保存対象、そして今は資産。一日で彼の呼び名が三つになった。本当の名前は誰も知らないのに。
+@zh 资产。早上是标本，下午是保存对象，现在成了资产。一天之内，称呼他的说法就有了三个。可谁也不知道他真正的名字。
+@pt Um ativo. De manhã, espécime; à tarde, objeto de preservação; agora, ativo. Três nomes para ele num só dia, e ninguém sabe o verdadeiro.
 char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 상대하지 말게. 요즘 로비에 허가 없는 잡상인이 드나든다는 보고가 있어. #id:d1p6_114
 @en And if a stranger speaks to you on your way out, don't engage. There have been reports of unlicensed pedlars wandering into the lobby lately.
 @ja それから、帰り道で見知らぬ者に話しかけられても相手にするな。最近、許可のない物売りがロビーに出入りしているという報告がある。
@@ -316,11 +316,11 @@ char_graves (blank): 그리고 퇴근길에 낯선 사람이 말을 걸어도 �
 	@ja そして三日目の朝、辞表を出した。理由の欄は空けたままでな。
 	@zh 然后第三天早上，他递了辞呈。原因一栏空着。
 	@pt E, na manhã do terceiro dia, ele pediu demissão. Deixou o motivo em branco.
-	아무 일도 없었다고 했다. 그런데 사람 하나가 사흘 만에 무너졌다. #id:d1p6_068
-	@en Nothing happened, he said. And yet a man had fallen apart in three days.
-	@ja 何も起きなかった、と所長は言う。それなのに、人ひとりが三日で壊れた。
-	@zh 他说什么也没发生。可一个人三天就垮了。
-	@pt Nada tinha acontecido, ele disse. E, no entanto, um homem desmoronou em três dias.
+	아무 일도 없었다는데, 사람이 사흘 만에 그만뒀다. #id:d1p6_068
+	@en Nothing happened, he said. And a person quit after three days.
+	@ja 何も起きなかったというのに、人が三日で辞めた。
+	@zh 说是什么事都没发生，可一个人三天就辞职了。
+	@pt Nada aconteceu, ele disse. E uma pessoa pediu demissão em três dias.
 	char_graves (displeased): 자네 이름은 지키게. #id:d1p6_069
 	@en Keep your name to yourself.
 	@ja 自分の名前は守りたまえ。
@@ -368,11 +368,11 @@ leave char_graves [animation="fade out" length="0.4"]
 @ja [i]記録損傷 — 復旧不可。[/i]三日分の欄が、すべて同じ文言で埋まっていた。雨が降ったという記録さえない。
 @zh [i]记录损坏——无法恢复。[/i]三天的栏位全被同一句话填满。连下过雨的记录都没有。
 @pt [i]Registro danificado — irrecuperável.[/i] Os três dias estavam preenchidos com a mesma frase. Não constava nem que tinha chovido.
-기억을 잃은 건 나만이 아니었다. 세상도 그 사흘을 잃어버렸다. 우연일 리 없었다. #id:d1p6_201
-@en I wasn't the only one who'd lost those days. The world had lost them too. That couldn't be chance.
-@ja 記憶を失ったのは私だけではなかった。世界もあの三日間を失くしていた。偶然のはずがない。
-@zh 失去记忆的不只是我。世界也弄丢了那三天。这不可能是巧合。
-@pt Não fui só eu que perdi a memória. O mundo também tinha perdido aqueles três dias. Não podia ser coincidência.
+그 사흘을 잃은 건 나만이 아니었다. 기록도 같이 없어졌다. 이걸 우연이라고 적을 수는 없다. #id:d1p6_201
+@en I wasn’t the only one who’d lost those three days. The records had gone too. I couldn’t write that down as coincidence.
+@ja あの三日間を失ったのは私だけではなかった。記録も一緒に消えていた。これを偶然と書くことはできない。
+@zh 失去那三天的不只是我。记录也一起没了。这不能写成巧合。
+@pt Não fui só eu que perdi aqueles três dias. Os registros também sumiram. Isso eu não podia anotar como coincidência.
 창유리에 빗방울이 하나둘 맺히더니, 안개 너머 항구의 불빛이 번지기 시작했다. #id:d1p6_073
 @en Raindrops began to gather on the window, and beyond the fog the harbour lights started to blur.
 @ja 窓ガラスに雨粒がぽつぽつと付きはじめ、霧の向こうの港の灯りがにじみだした。
@@ -443,11 +443,11 @@ char_warden: 확인했습니다. 담당 연구원 부재 시간, 12시 06분부�
 @ja 十三時十五分には、別の階の技術者が二人来て六号の水槽の水を抜いていった。すぐ隣で水が抜けていくあいだも、彼は振り向かなかった。
 @zh 13点15分，两个其他楼层的技术员过来放掉了6号水槽的水。水就在他身旁流走，他也没有回头。
 @pt Às 13h15, dois técnicos de outro andar vieram esvaziar o tanque Nº 6. Mesmo com a água escoando bem ao lado, ele não olhou para trás.
-그는 그 방 안의 무엇도 보고 있지 않았다. 아직 열리지 않은 문을, 아직 오지 않은 사람을 기다리고 있었다. #id:d1p6_109
-@en He wasn't looking at anything in that room. He was waiting for a door that hadn't opened yet, for someone who hadn't come yet.
-@ja 彼はその部屋のどんなものも見ていなかった。まだ開かない扉を、まだ来ない人を待っていた。
-@zh 他什么也没在看。他在等一扇还没打开的门，等一个还没到来的人。
-@pt Ele não olhava para nada naquela sala. Esperava uma porta que ainda não tinha se aberto, alguém que ainda não tinha chegado.
+그는 방 안의 아무것도 보지 않았다. 엘리베이터 쪽만 보고 있었다. #id:d1p6_109
+@en He wasn’t looking at anything in the room. Only toward the elevator.
+@ja 彼は部屋の中の何も見ていなかった。エレベーターのほうだけを見ていた。
+@zh 房间里的任何东西他都没看。他只看着电梯那边。
+@pt Ele não olhava para nada na sala. Só para o lado do elevador.
 char_warden: 13시 36분, 음성 입력이 감지되었습니다. 들으시겠습니까. #id:d1p6_023
 @en At 13:36, voice input was detected. Would you like to hear it?
 @ja 十三時三十六分、音声入力が検知されました。お聞きになりますか。
@@ -478,11 +478,11 @@ char_warden: 표본은 초를 세고 있습니다. 12시 06분부터 일 초도 
 @ja 誰も聞いていない部屋で、どのセンサーにも残らない数字だった。
 @zh 在无人倾听的房间里，连传感器都不会留下的数字。
 @pt Números numa sala onde ninguém ouvia, números que nem os sensores guardariam.
-그는 내가 자리를 비우자마자, 내가 돌아올 때까지의 초를 세고 있었다. #id:d1p6_029
-@en The moment I left, he had started counting the seconds until I came back.
-@ja 私が席を外したとたん、彼は私が戻るまでの秒を数えはじめていた。
-@zh 我一离开，他就开始数起我回来之前的每一秒。
-@pt Assim que eu saí, ele começou a contar os segundos até a minha volta.
+그는 내가 나간 순간부터 초를 세고 있었다. 내가 돌아올 때까지. #id:d1p6_029
+@en He’d been counting seconds from the moment I left. Until I came back.
+@ja 彼は私が出ていった瞬間から秒を数えていた。私が戻るまで。
+@zh 他从我离开的那一刻起就开始数秒。一直数到我回来。
+@pt Ele estava contando os segundos desde o momento em que saí. Até eu voltar.
 13시 57분 57초, 화면 속 그가 몸을 돌려 의자로 돌아가 앉았다. 두 손을 무릎 위에 가지런히 올려 두고. #id:d1p6_030
 @en 13:57:57. On the screen he turned, went back to his chair and sat, hands folded neatly on his knees.
 @ja 十三時五十七分五十七秒、画面の中の彼が身を翻し、椅子に戻って腰を下ろした。両手を膝の上にきちんと揃えて。
@@ -509,23 +509,23 @@ do ScreenFX.glitch(0.3, 0.4)
 @ja だとしたら彼は、私が三秒後に戻ることをどうやって知ったのだろう。
 @zh 那么，他是怎么知道我会在三秒后回来的？
 @pt Então como ele sabia que eu voltaria três segundos depois?
-아니, 질문이 틀렸는지도 모른다. 그는 애초에 내가 돌아오지 않을 거라는 생각조차 하지 않았다. #id:d1p6_035
-@en No, maybe that was the wrong question. It had never even crossed his mind that I might not come back.
-@ja いや、問いの立て方が違うのかもしれない。彼ははじめから、私が戻らないかもしれないなどと考えてもいなかった。
-@zh 不，也许问题本身就错了。他压根没想过我会不回来。
-@pt Não — talvez a pergunta estivesse errada. Nunca tinha passado pela cabeça dele que eu poderia não voltar.
+아니, 질문이 틀렸다. 그는 내가 안 돌아올 수도 있다는 생각을 아예 하지 않았다. #id:d1p6_035
+@en No, wrong question. It never even occurred to him that I might not come back.
+@ja いや、問いが間違っている。彼は、私が戻らないかもしれないなんて、考えもしなかった。
+@zh 不，问题问错了。他压根没想过我可能不回来。
+@pt Não, a pergunta estava errada. Nem lhe passou pela cabeça que eu pudesse não voltar.
 영상을 멈추자, 정지된 흑백 화면 속에서 유리 앞에 선 그가 웃고 있었다. 아무도 없는 문 쪽을 보며. #id:d1p6_036
 @en When I paused it, there he was in the frozen black-and-white frame, standing at the glass and smiling at a doorway with no one in it.
 @ja 映像を止めると、静止した白黒の画面の中で、ガラスの前に立つ彼が笑っていた。誰もいない扉のほうを見ながら。
 @zh 我暂停了影像。定格的黑白画面中，站在玻璃前的他在笑。望着空无一人的门口。
 @pt Quando pausei o vídeo, lá estava ele na imagem congelada em preto e branco, de pé diante do vidro, sorrindo para uma porta sem ninguém.
-화면을 끈 뒤에도 그 미소는 검게 꺼진 노트북 화면에 비친 내 얼굴 위로 한참 겹쳐 있었다. #id:d1p6_037
-@en Even after I switched it off, that smile lingered over my reflection in the dark laptop screen.
-@ja 画面を消したあとも、その微笑みは黒く消えたノートパソコンの画面に映る私の顔に、しばらく重なっていた。
-@zh 关掉画面后，那抹微笑仍久久叠在漆黑的笔记本屏幕里映出的我的脸上。
-@pt Mesmo depois que desliguei, aquele sorriso continuou sobreposto ao meu rosto refletido na tela apagada do notebook.
-로비로 내려가는 엘리베이터 거울 속 얼굴이 남의 것 같았다. 하루 종일 누군가의 시선을 받아 낸 얼굴이었다. #id:d1p6_080
-@en In the lift mirror on the way down, my face looked like someone else's. A face that had been looked at all day.
-@ja ロビーへ降りるエレベーターの鏡に映った顔は、他人のもののようだった。一日じゅう誰かの視線を浴びてきた顔。
-@zh 下行电梯的镜子里，那张脸像是别人的。一张被人注视了一整天的脸。
-@pt No espelho do elevador, descendo para o saguão, meu rosto parecia de outra pessoa. Um rosto que tinha aguentado olhares o dia inteiro.
+노트북을 껐다. 까만 화면에 내 얼굴이 비쳤다. 한동안 그 얼굴을 보고 있었다. #id:d1p6_037
+@en I shut the laptop. My face showed in the black screen. I looked at it for a while.
+@ja ノートパソコンを閉じた。黒い画面に私の顔が映った。しばらくその顔を見ていた。
+@zh 我合上了笔记本电脑。黑色的屏幕映出我的脸。我盯着那张脸看了一会儿。
+@pt Desliguei o notebook. Meu rosto apareceu na tela preta. Fiquei olhando para ele um tempo.
+엘리베이터 거울 속 얼굴이 피곤해 보였다. 하루 종일 누가 쳐다보면 사람 얼굴이 저렇게 되나 보다. #id:d1p6_080
+@en My face in the elevator mirror looked tired. I suppose that’s what being stared at all day does to you.
+@ja エレベーターの鏡に映った顔は疲れて見えた。一日じゅう誰かに見つめられると、人はこんな顔になるらしい。
+@zh 电梯镜子里的脸看着很累。大概被人盯了一整天，人就会变成这样。
+@pt Meu rosto no espelho do elevador parecia cansado. Acho que é isso que acontece quando alguém te encara o dia inteiro.

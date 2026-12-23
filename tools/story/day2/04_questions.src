@@ -179,11 +179,11 @@ if {asked} >= 3:
 	@ja 初めて聞きました。あの時は、最後まで聞けなかったので。……ありがとうございます。半分だけでも。
 	@zh 我第一次听到。那时候，我没能听到最后。……谢谢您。哪怕只有一半。
 	@pt Foi a primeira vez que a ouvi. Naquela vez, não cheguei a ouvir até o fim. …Obrigado. Mesmo que só pela metade.
-	이 방에서 그 음을 들을 사람이 또 누가 있다는 걸까. 격리실에는 그와 나, 그리고 모든 걸 기록하는 기계뿐이었다. #id:d2p4_034
-	@en Who else was there in this room to hear it? Only him, me, and the machine that recorded everything.
-	@ja この部屋で、ほかに誰がその音を聞くというのだろう。隔離室にいるのは彼と私、そしてすべてを記録する機械だけだった。
-	@zh 这个房间里，还会有谁听到那个音呢？隔离室里只有他和我，还有记录一切的机器。
-	@pt Quem mais haveria nesta sala para ouvir aquela nota? Na cela havia só ele, eu e a máquina que registrava tudo.
+	이 방에서 그 음을 들을 사람이 또 누가 있다는 걸까. 여기엔 그와 나, 그리고 WARDEN뿐인데. #id:d2p4_034
+	@en Who else was there in this room to hear it? There was only him, me, and WARDEN.
+	@ja この部屋でその音を聞く人が、ほかに誰がいるというんだろう。ここには彼と私と、WARDENしかいないのに。
+	@zh 这房间里还有谁会听到那个音？这里只有他、我，还有WARDEN。
+	@pt Quem mais naquela sala ia ouvir aquilo? Só havia ele, eu e o WARDEN.
 	jump questions2
 - “6호는… 정말 당신이 그랬어요?” | [if {q2.six} == 0] [else="hide"] #id:d2p4_c03
 @en “No. 6… was it really you?”

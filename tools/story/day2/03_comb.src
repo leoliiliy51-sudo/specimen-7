@@ -54,11 +54,11 @@ char_rete (blank): 빗이네요. #id:d2p3_005
 @ja もつれた白い髪が胸元まで流れ落ちていた。毛先へ向かって滲む桃色が、今朝は少し濃く見えた。
 @zh 纠结的白发一直垂到胸前。越往发梢越晕开的粉色，今早看起来又深了一些。
 @pt O cabelo branco e embaraçado descia até o peito. O rosa que se espalhava em direção às pontas parecia um pouco mais intenso esta manhã.
-석 달 동안 아무도 빗겨 주지 않았을 텐데, 엉키기만 했을 뿐 상한 데는 한 올도 없었다. 자라지도 빠지지도 않는 머리였다. #id:d2p3_063
-@en No one could have combed it in three months, yet for all its tangles not a strand was damaged. Hair that neither grew nor fell.
-@ja 三か月、誰にも梳かされていないはずなのに、もつれているだけで傷んだ毛は一本もなかった。伸びもせず、抜けもしない髪。
-@zh 三个月来想必没人替他梳过，可除了打结，竟没有一根受损。那是既不会长、也不会掉的头发。
-@pt Ninguém devia tê-lo penteado em três meses, e no entanto, apesar dos nós, nem um fio estava danificado. Um cabelo que não crescia nem caía.
+석 달 동안 아무도 안 빗겨 줬을 텐데, 엉키기만 했지 상한 데가 없었다. 자라지도 빠지지도 않는 머리. #id:d2p3_063
+@en No one could have brushed it in three months, yet it was only tangled, not damaged. Hair that neither grew nor fell out.
+@ja 三か月、誰も梳かしていないはずなのに、もつれているだけで傷んだところはなかった。伸びもしないし、抜けもしない髪。
+@zh 三个月都没人给他梳过，头发却只是打结，一点没坏。不长也不掉的头发。
+@pt Ninguém devia ter penteado aquilo em três meses, e mesmo assim estava só embaraçado, sem estrago. Cabelo que não crescia nem caía.
 char_rete (smile): 빗을 주시면 제가 할게요. #id:d2p3_008
 @en If you hand me the comb, I'll do it myself.
 @ja 櫛を渡してくだされば、自分でやりますね。
@@ -117,11 +117,11 @@ char_rete (smile): …아니면. #id:d2p3_009
 	@ja 数字は、{mc_ad}がお忘れになっても残りますから。
 	@zh 就算{mc_ad}忘了，数字也会留下来。
 	@pt Os números ficam, mesmo quando {mc_g:a senhora/o senhor/você} esquece, {mc_ad}.
-	그는 눈을 감은 채 웃었다. 등 뒤에서도 그걸 알 수 있었다. 어깨가 한 번, 숨을 내쉬듯 내려갔으니까. #id:d2p3_401
-	@en He smiled with his eyes closed. I could tell even from behind: his shoulders dropped once, like a breath let out.
-	@ja 彼は目を閉じたまま笑った。背中越しにもそれが分かった。肩が一度、息を吐くように下がったから。
-	@zh 他闭着眼睛笑了。就算在背后我也知道，因为他的肩膀像呼出一口气似的，沉了一下。
-	@pt Ele sorriu de olhos fechados. Dava para perceber mesmo por trás: os ombros baixaram uma vez, como um suspiro solto.
+	그가 눈을 감은 채 웃는 게 등 뒤에서도 보였다. 어깨가 한 번 내려갔다. #id:d2p3_401
+	@en Even from behind I could tell he was smiling with his eyes shut. His shoulders dropped, once.
+	@ja 目を閉じたまま彼が笑っているのが、後ろからでもわかった。肩が一度、下がった。
+	@zh 就算在背后，也看得出他闭着眼在笑。他的肩膀往下沉了一下。
+	@pt Mesmo por trás dava para ver que ele sorria de olhos fechados. Os ombros baixaram uma vez.
 	char_rete (blush): 열두 해 만이에요. 누가 제 머리를 만져 주는 건. …마지막도 {mc_ad}(이)셨어요. #id:d2p3_017
 	@en It’s been twelve years since anyone touched my hair. …The last time was you as well, {mc_ad}.
 	@ja 十二年ぶりなんです、誰かに髪を触ってもらうのは。……最後も、{mc_ad}でした。
@@ -157,11 +157,11 @@ char_rete (smile): …아니면. #id:d2p3_009
 	@ja ……いいえ、言い直しますね。正確に言わないと。ずっとずっと、止めないでいてください。
 	@zh ……不，我更正一下。要说得准确才行。请您久久地、久久地，不要停下。
 	@pt …Não, deixe-me corrigir. Preciso dizer com exatidão. Por favor, não pare por muito, muito tempo.
-	다시 빗질을 이었다. 엉킨 데가 하나씩 풀리면서, 풀린 머리칼이 형광등 빛을 받아 젖은 비단처럼 빛났다. #id:d2p3_071
-	@en I went on combing. One by one the tangles gave, and the freed hair caught the fluorescent light and shone like wet silk.
-	@ja また櫛を動かした。もつれがひとつずつほどけ、ほどけた髪が蛍光灯の光を受けて濡れた絹のように光った。
-	@zh 我继续梳下去。打结处一个个解开，散开的发丝映着日光灯，像湿润的丝绸般闪闪发亮。
-	@pt Continuei a pentear. Os nós foram cedendo um a um, e o cabelo solto, sob a luz fluorescente, brilhava como seda molhada.
+	다시 빗질을 했다. 엉킨 데가 하나씩 풀렸다. 풀린 머리칼이 형광등 아래에서 반들거렸다. #id:d2p3_071
+	@en I went back to brushing. The knots came out one by one. The loose hair gleamed under the fluorescent light.
+	@ja また髪を梳いた。もつれが一つずつほどけた。ほどけた髪が蛍光灯の下でつやつやと光った。
+	@zh 我继续梳。结一个个解开了。解开的头发在日光灯下泛着光。
+	@pt Voltei a pentear. Os nós foram se desfazendo um a um. O cabelo solto brilhava sob a lâmpada.
 	빗살이 지날 때마다 그의 입술이 소리 없이 숫자를 셌다. #id:d2p3_072
 	@en Each time the teeth passed through, his lips counted without a sound.
 	@ja 櫛の歯が通るたび、彼の唇が声もなく数を数えた。
@@ -391,16 +391,16 @@ char_rete (smile): 잘 때도 앉아서 잘게요. #id:d2p3_083
 @ja 寝るときも、座って寝ます。
 @zh 睡觉的时候我也坐着睡。
 @pt Vou dormir até sentado.
-농담처럼 들렸다. 그런데 그 미소에는 장난기가 조금도 없었다. #id:d2p3_084
-@en It sounded like a joke. But there wasn’t a trace of mischief in that smile.
-@ja 冗談のように聞こえた。けれどその微笑みには、いたずらっぽさがかけらもなかった。
-@zh 听起来像玩笑。可那笑容里，没有一丝戏谑。
-@pt Soou como brincadeira. Mas não havia nem um pingo de travessura naquele sorriso.
-복도로 나와 돌아보니, 그는 벌써 유리에서 손가락 한 마디쯤 떨어진 자리에 서 있었다. 어제와 같은 틈, 그가 스스로 그어 둔 선이었다. #id:d2p3_051
-@en When I stepped out into the corridor and looked back, he was already standing a finger’s width from the glass. The same gap as yesterday: the line he had drawn for himself.
-@ja 廊下に出て振り返ると、彼はもうガラスから指一本分ほど離れた場所に立っていた。昨日と同じ隙間、彼が自分で引いた線だった。
-@zh 走到走廊回头一看，他已经站在离玻璃约一指节远的地方。和昨天一样的间隙，那是他自己划下的线。
-@pt Quando saí no corredor e olhei para trás, ele já estava de pé a um dedo do vidro. A mesma fresta de ontem: a linha que ele próprio havia traçado.
+농담처럼 들렸다. 웃고는 있었지만, 장난하는 얼굴은 아니었다. #id:d2p3_084
+@en It sounded like a joke. He was smiling, but it wasn’t a joking face.
+@ja 冗談みたいに聞こえた。笑ってはいたけれど、ふざけている顔ではなかった。
+@zh 听起来像玩笑。他在笑，可不是开玩笑的表情。
+@pt Soou como piada. Ele sorria, mas não era cara de brincadeira.
+복도로 나와 돌아보니 그는 벌써 유리에서 손가락 한 마디쯤 떨어져 서 있었다. 어제와 같은 틈이었다. #id:d2p3_051
+@en Out in the corridor I looked back. He was already standing a finger’s width from the glass. The same gap as yesterday.
+@ja 廊下に出て振り返ると、彼はもうガラスから指一節ほど離れて立っていた。昨日と同じ隙間だった。
+@zh 走到走廊回头一看，他已经站在离玻璃一指节远的地方。和昨天一样的空隙。
+@pt No corredor, olhei para trás. Ele já estava a um dedo do vidro. A mesma distância de ontem.
 빗어 넘긴 머리카락 끝의 분홍빛이 형광등 아래에서 유난히 선명했다. #id:d2p3_052
 @en Under the fluorescent lights, the pink at the ends of his combed hair stood out sharply.
 @ja 梳かしつけた髪の毛先の桃色が、蛍光灯の下でいやに鮮やかだった。

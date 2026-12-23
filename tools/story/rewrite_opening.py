@@ -404,23 +404,25 @@ NEW = {
 }
 
 
-def run() -> None:
+def run(new=None, cut=None, pattern="tools/story/day1/0[1-4]_*.src") -> None:
+    NEW_ = NEW if new is None else new
+    CUT_ = CUT if cut is None else cut
     seen = set()
-    for f in sorted(glob.glob("tools/story/day1/0[1-4]_*.src")):
+    for f in sorted(glob.glob(pattern)):
         lines = open(f, encoding="utf-8").read().split("\n")
         out, i, changed = [], 0, False
         while i < len(lines):
             line = lines[i]
             m = re.search(r"#id:(\S+)", line)
-            if m and m.group(1) in CUT:
+            if m and m.group(1) in CUT_:
                 seen.add(m.group(1))
                 i += 5
                 changed = True
                 continue
-            if m and m.group(1) in NEW:
+            if m and m.group(1) in NEW_:
                 lid = m.group(1)
                 seen.add(lid)
-                ko, *tr = NEW[lid]
+                ko, *tr = NEW_[lid]
                 ind = line[: len(line) - len(line.lstrip("\t"))]
                 speaker = ""
                 if ko.startswith("char_"):
@@ -439,7 +441,7 @@ def run() -> None:
             i += 1
         if changed:
             open(f, "w", encoding="utf-8").write("\n".join(out))
-    missing = (set(NEW) | CUT) - seen
+    missing = (set(NEW_) | CUT_) - seen
     print("applied", len(seen), "missing", sorted(missing))
 
 

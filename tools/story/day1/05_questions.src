@@ -24,21 +24,21 @@ char_warden: 안내합니다. 표본이 연구원님께 먼저 접촉할 경우,
 @ja 警告音という言葉に、遅れて引っかかるものがあった。今朝彼が手のひらを開いてみせたとき、その手は私の顔のひと手幅手前で止まっていた。
 @zh 听到“警报”二字，我才后知后觉地想起一件事。早上他摊开手掌时，那只手停在了离我脸一拃远的地方。
 @pt A palavra alarme se prendeu em alguma coisa. De manhã, quando ele me mostrou a palma, a mão dele parou a um palmo do meu rosto.
-그 뒤로도 그는 내 곁에 설 때마다 손가락 한 마디만큼의 틈을 꼭 남겨 두었다. 누가 정한 규칙이라기보다 스스로 그어 둔 선 같았다. #id:d1p5_103
-@en Since then, whenever he stood near me, he always left a gap of one finger joint. It seemed less a rule someone had set than a line he had drawn for himself.
-@ja それからも彼は私のそばに立つたび、指一節ぶんの隙間を必ず残していた。誰かが決めた規則というより、自分で引いた線のようだった。
-@zh 那之后，每当他站到我身边，总会留出一个指节宽的空隙。与其说是谁定的规则，更像是他自己划下的线。
-@pt Desde então, sempre que parava perto de mim, deixava um vão do tamanho de uma falange. Parecia menos uma regra imposta do que uma linha que ele mesmo tinha traçado.
+그 뒤로도 그는 내 옆에 설 때면 꼭 손가락 한 마디만큼 틈을 남겼다. 누가 시킨 것 같지는 않았다. #id:d1p5_103
+@en Every time he stood near me after that, he left a finger’s width of space. Nobody seemed to have told him to.
+@ja その後も彼は、私のそばに立つときは必ず指一節ぶんの隙間を残した。誰かに言われたわけではなさそうだった。
+@zh 之后他每次站到我身边，都会留出一指节宽的空隙。看起来不是谁让他这么做的。
+@pt Depois disso, sempre que ficava perto de mim, ele deixava a distância de um dedo. Ninguém parecia ter mandado.
 내가 의자에 앉자 그도 맞은편에 앉았다. 내 숨소리가 저쪽에 닿는 거리라는 건, 그의 얼굴을 보고 먼저 알았다. #id:d1p5_104
 @en When I sat, he sat across from me. That my breathing reached him, I knew from his face before anything else.
 @ja 私が椅子に座ると、彼も向かいに座った。私の息づかいが向こうに届く距離だということは、彼の顔を見て先に知った。
 @zh 我在椅子上坐下，他也在对面坐下。这是我的呼吸声能传到他那边的距离——看他的脸，我便先明白了。
 @pt Quando me sentei, ele se sentou à minha frente. Que a minha respiração chegava até ele, eu soube primeiro pelo rosto dele.
-그는 좋아하는 곡의 첫 음이라도 들은 듯 눈을 가늘게 감았다. #id:d1p5_105
-@en He half closed his eyes, the way someone does at the first note of a song they love.
-@ja 彼は、好きな曲の最初の一音でも聴いたように、目を細めた。
-@zh 他微微眯起眼睛，仿佛听到了心爱乐曲的第一个音。
-@pt Ele semicerrou os olhos, como quem ouve a primeira nota de uma música amada.
+그가 눈을 가늘게 떴다. #id:d1p5_105
+@en He narrowed his eyes.
+@ja 彼が目を細めた。
+@zh 他眯起了眼睛。
+@pt Ele estreitou os olhos.
 질문은 세 개. 소장이 정한 숫자였는데, 그의 입을 거치고 나니 우리 둘만의 약속처럼 들렸다. #id:d1p5_003
 @en Three questions. The director’s number, yet once it had passed his lips it sounded like a promise between the two of us.
 @ja 質問は三つ。所長が決めた数なのに、彼の口を通ると、私たち二人だけの約束のように聞こえた。
@@ -79,11 +79,11 @@ if {asked} >= 3:
 	@ja 寒さには慣れています。雨ばかり降るところに、長くいましたから。
 	@zh 我习惯寒冷了。我在一个经常下雨的地方待了很久。
 	@pt Estou acostumado ao frio. Vivi muito tempo num lugar onde chovia sem parar.
-	비가 많이 오는 곳. 흙 한 줌 없는 지하 2층에서, 코끝에 젖은 흙냄새가 스쳤다. #id:d1p5_008
-	@en Somewhere it rained and rained. Down in B2, where there wasn’t a handful of soil, the smell of wet earth brushed past my nose.
-	@ja 雨ばかり降るところ。ひと握りの土もない地下二階で、湿った土の匂いが鼻先をかすめた。
-	@zh 经常下雨的地方。在连一捧泥土都没有的地下二层，湿润的泥土气息却掠过了我的鼻尖。
-	@pt Um lugar onde chovia sem parar. No B2, onde não havia um punhado de terra, um cheiro de terra molhada me roçou o nariz.
+	비가 많이 오는 곳. 흙 한 줌 없는 지하에서 젖은 흙냄새가 났다. 기분 탓이겠지만. #id:d1p5_008
+	@en Somewhere it rained a lot. Down here, without a handful of soil anywhere, I smelled wet earth. Probably my imagination.
+	@ja 雨の多いところ。土ひとつかみない地下で、濡れた土の匂いがした。気のせいだろうけど。
+	@zh 雨很多的地方。在连一捧土都没有的地下，我闻到了湿泥土的味道。大概是错觉。
+	@pt Um lugar de muita chuva. Ali embaixo, sem um punhado de terra, senti cheiro de terra molhada. Coisa da minha cabeça, provavelmente.
 	관찰 기록: 체온 낮음. 추위에 대한 반응 없음. #id:d1o025
 	@en Observation record: body temperature low. No response to the cold.
 	@ja 観察記録：体温低め。寒さへの反応なし。
@@ -161,11 +161,11 @@ if {asked} >= 3:
 	@ja ずっと昔に結ばれた契約のせいです。
 	@zh 因为很久很久以前缔结的契约。
 	@pt Por causa de um contrato feito há muito, muito tempo.
-	계약. 실험도 체질도 아닌 계약이라니, 연구원의 기록지에 적기엔 너무 낯선 단어였다. #id:d1p5_013
-	@en A contract. Not an experiment, not some quirk of his body, but a contract. It was far too strange a word for a researcher’s record sheet.
-	@ja 契約。実験でも体質でもなく、契約だなんて。研究員の記録用紙に書くには、あまりに馴染みのない言葉だった。
-	@zh 契约。不是实验，也不是体质，而是契约——作为研究员记录表上的用词，这实在太陌生了。
-	@pt Um contrato. Não um experimento, não uma peculiaridade do corpo, mas um contrato. Era uma palavra estranha demais para a ficha de um pesquisador.
+	계약. 실험도 체질도 아니고 계약. 관찰 기록에 적기엔 좀 곤란한 단어다. #id:d1p5_013
+	@en A contract. Not an experiment, not a condition. A contract. Not an easy word to put in an observation log.
+	@ja 契約。実験でも体質でもなく、契約。観察記録に書くにはちょっと困る言葉だ。
+	@zh 契约。不是实验，也不是体质，是契约。这个词写进观察记录有点难办。
+	@pt Um contrato. Nem experimento, nem condição. Contrato. Uma palavra complicada de pôr num registro.
 	“누구랑요?” 생각보다 말이 먼저 나왔다. 질문으로 치기엔 너무 작은 목소리였다. #id:d1p5_014
 	@en “Who with?” It was out before I’d thought. My voice was too small for it to count as a question.
 	@ja 「誰と？」考えるより先に言葉が出た。質問に数えるには小さすぎる声だった。
@@ -176,16 +176,16 @@ if {asked} >= 3:
 	@ja そこから先は、聞かないほうがいいですよ。僕は答えるしかありませんし、その答えは{mc_ad}を傷つけてしまいますから。
 	@zh 最好别再往下问了。我只能回答，而那个答案会让{mc_ad}受伤的。
 	@pt É melhor não perguntar mais nada, {mc_ad}. Eu teria que responder, e a resposta iria machucar.
-	거짓말하는 사람의 심장은 빨라진다고 배웠다. 그의 심장은 한 박자도 서두르지 않았다. #id:d1p5_016
-	@en I had been taught that a liar's heart speeds up. His did not quicken in the slightest.
-	@ja 嘘をつく人の心臓は速くなると教わった。彼の心臓は、少しも速くならなかった。
-	@zh 我学过，说谎的人心跳会加快。他的心脏却连一拍都没有急促。
-	@pt Aprendi que o coração de quem mente acelera. O dele não se apressou nem uma batida.
-	계약이라는 단어를 관찰 기록에 적어야 할까. 소장은 아마 웃을 것이다. 하지만 그 말을 꺼낼 때, 그의 눈은 조금도 웃고 있지 않았다. #id:d1p5_110
-	@en Should “contract” go into the observation record? The director would probably laugh. But his eyes hadn’t been laughing at all when he said it.
-	@ja 「契約」という言葉を観察記録に書くべきだろうか。所長はきっと笑うだろう。けれどそれを口にしたときの彼の目は、少しも笑っていなかった。
-	@zh 要把“契约”这个词写进观察记录吗？所长大概会笑吧。可说出这个词时，他的眼睛里没有一丝笑意。
-	@pt Devo escrever “contrato” no registro de observação? O diretor provavelmente vai rir. Mas, quando ele disse aquilo, os olhos dele não riam nem um pouco.
+	거짓말을 하면 심박이 빨라진다고 배웠다. 모니터의 숫자는 그대로였다. #id:d1p5_016
+	@en I was taught a liar’s heart speeds up. The number on the monitor didn’t move.
+	@ja 嘘をつくと心拍が上がると習った。モニターの数字はそのままだった。
+	@zh 我学过，人说谎时心跳会加快。显示器上的数字纹丝不动。
+	@pt Aprendi que o coração de quem mente acelera. O número no monitor não se mexeu.
+	계약이라고 적으면 소장은 웃을 것이다. 그런데 그 말을 할 때, 그는 웃고 있지 않았다. #id:d1p5_110
+	@en If I wrote “contract,” the Director would laugh. But when he said it, he wasn’t smiling.
+	@ja 契約と書いたら、所長は笑うだろう。でもそう言ったとき、彼は笑っていなかった。
+	@zh 要是写上“契约”，所长会笑的。可他说这个词的时候，并没有笑。
+	@pt Se eu escrevesse “contrato”, o diretor ia rir. Mas, quando ele disse aquilo, não estava sorrindo.
 	jump questions
 - “왜 계속 나만 봐요?” | [if {q.stare} == 0] [else="hide"] #id:d1p5_c01
 @en “Why do you keep looking only at me?”
@@ -200,11 +200,11 @@ if {asked} >= 3:
 	@ja 見ていたいからです。
 	@zh 因为想看。
 	@pt Porque eu quero olhar.
-	대답은 그게 전부였다. 오늘 날씨를 말하는 것처럼, 아무것도 덧붙이지 않았다. #id:d1p5_018
-	@en That was the whole answer. He added nothing to it, as plainly as if he were telling me the weather.
-	@ja 答えはそれで全部だった。今日の天気でも告げるように、何も付け足さなかった。
-	@zh 回答就只有这些。就像在说今天的天气，没有再多添一个字。
-	@pt A resposta foi só essa. Sem acrescentar nada, com a simplicidade de quem fala do tempo.
+	그게 대답의 전부였다. 덧붙이는 말은 없었다. #id:d1p5_018
+	@en That was the whole answer. He added nothing.
+	@ja それが答えのすべてだった。付け足す言葉はなかった。
+	@zh 这就是全部的回答。他什么也没补充。
+	@pt Essa foi a resposta inteira. Ele não acrescentou nada.
 	“관찰하는 건 내 쪽이에요.” #id:d1p5_019
 	@en “I'm the one doing the observing.”
 	@ja 「観察するのは、私のほうです」
@@ -220,16 +220,16 @@ if {asked} >= 3:
 	@ja 僕は{mc_ad}を研究したりしません。ただ覚えているだけです。……全部。
 	@zh 我并不研究{mc_ad}。只是记住而已。……全部。
 	@pt Eu não estudo {mc_ad}. Eu só me lembro. …De tudo.
-	전부. 그 말이 하얀 벽에 부딪혀 오래도록 울렸다. #id:d1p5_022
-	@en Everything. The word struck the white walls and rang for a long time.
-	@ja すべて。その言葉が白い壁にぶつかって、いつまでも響いた。
-	@zh 全部。这个词撞上白色的墙壁，久久回响。
-	@pt Tudo. A palavra bateu nas paredes brancas e ecoou por muito tempo.
-	나는 태블릿으로 눈을 내렸다. 그래도 그의 시선은 그대로 나를 따라왔다. #id:d1p5_111
-	@en I lowered my eyes to the tablet. His gaze followed me all the same.
-	@ja 私はタブレットに目を落とした。それでも彼の視線は、そのまま私を追ってきた。
-	@zh 我把视线落回平板。他的目光却依旧跟随着我。
-	@pt Baixei os olhos para o tablet. Mesmo assim, o olhar dele continuou me seguindo.
+	전부, 라고 했다. 나는 대꾸하지 않았다. #id:d1p5_022
+	@en Everything, he said. I didn’t answer.
+	@ja 全部、と言った。私は何も返さなかった。
+	@zh 全部，他这么说。我没有接话。
+	@pt Tudo, ele disse. Não respondi.
+	태블릿으로 눈을 내렸다. 시선이 정수리에 닿는 게 느껴졌다. #id:d1p5_111
+	@en I lowered my eyes to the tablet. I could feel his gaze on the top of my head.
+	@ja タブレットに目を落とした。つむじに視線が当たっているのがわかった。
+	@zh 我把视线落回平板上。能感觉到他的目光落在我头顶。
+	@pt Baixei os olhos para o tablet. Dava para sentir o olhar dele no topo da minha cabeça.
 	jump questions
 - “잠은 자요?” | [if {q.sleep} == 0] [else="hide"] #id:d1p5_c02
 @en “Do you sleep?”
@@ -313,11 +313,11 @@ if {asked} >= 3:
 	@ja その子は、六つ目の音の先を知りませんでした。だから僕も、そこまでしか知らないんです。
 	@zh 那个孩子不知道第六个音之后是什么。所以我也只会到那里。
 	@pt Essa criança não sabia o que vinha depois da sexta nota. Por isso eu também só sei até ali.
-	여섯 번째 음에서 끊기는 노래. 내가 흥얼거릴 때마다 끊기는 바로 그 자리였다. #id:d1p5_305
-	@en A song that breaks off at the sixth note. The very place it always broke off when I hummed it.
-	@ja 六つ目の音で途切れる歌。私が口ずさむたびに途切れる、まさにその場所だった。
-	@zh 在第六个音断掉的歌。正是我每次哼唱时都会断掉的那个地方。
-	@pt Uma música que se interrompe na sexta nota. Exatamente onde ela sempre parava quando eu a cantarolava.
+	여섯 번째 음에서 끊기는 노래. 내가 부를 때도 거기서 끊긴다. #id:d1p5_305
+	@en A song that breaks off after the sixth note. Mine breaks off there too.
+	@ja 六つ目の音で途切れる歌。私が歌っても、そこで途切れる。
+	@zh 在第六个音断掉的歌。我唱的时候也断在那里。
+	@pt Uma canção que para na sexta nota. Quando eu canto, também para ali.
 	그 아이가 누구냐고 물을 뻔했다. 질문은 아껴 둬야 했다. #id:d1p5_306
 	@en I nearly asked who that child was. I had to save my questions.
 	@ja その子は誰なのかと、危うく聞きそうになった。質問は取っておかなければならなかった。
@@ -352,11 +352,11 @@ if {asked} >= 3:
 	@ja 今お座りのその椅子は、{mc_ad}の席だと。あなたが座っていい場所ではない、と申し上げました。
 	@zh 我说，您现在坐的那把椅子是{mc_ad}的位子。不是您该坐的地方。
 	@pt Que a cadeira em que ele estava sentado era reservada para {mc_ad}. Que não era lugar para ele.
-	내가 앉아 있는 의자를 내려다보았다. 강철 의자 모서리에 손톱으로 긁어 낸 듯한 가는 홈이 몇 줄 패어 있었다. #id:d1p5_154
-	@en I looked down at the chair I was sitting on. A few thin grooves were scored into the edge of the steel seat, as if by fingernails.
-	@ja 私が座っている椅子を見下ろした。スチールの椅子の縁に、爪で引っかいたような細い溝が何本か刻まれていた。
-	@zh 我低头看向自己坐着的椅子。钢制椅面的边缘，刻着几道像是用指甲抠出来的细槽。
-	@pt Olhei para a cadeira em que eu estava {mc_g:sentada/sentado/sentado}. Na borda do assento de aço havia alguns sulcos finos, como se arranhados a unha.
+	내가 앉은 의자를 내려다봤다. 강철 모서리에 가는 홈이 몇 줄 패어 있었다. 손톱으로 긁은 자국 같았다. #id:d1p5_154
+	@en I looked down at the chair I was sitting on. A few thin grooves were cut into its steel edge. They looked like fingernail marks.
+	@ja 座っている椅子を見下ろした。鉄の角に細い溝が何本か刻まれていた。爪で引っかいた跡のようだった。
+	@zh 我低头看了看坐着的椅子。钢制的边角上有几道细细的划痕。像是指甲抠出来的。
+	@pt Olhei para a cadeira em que estava {mc_g:sentada/sentado/sentado}. Havia alguns sulcos finos na borda de aço. Pareciam marcas de unha.
 	char_rete (smile): 그 뒤로는 다시 오지 않으셨어요. 그게 다예요. #id:d1p5_155
 	@en He never came back after that. That’s all.
 	@ja それきり、二度といらっしゃいませんでした。それだけです。
@@ -460,11 +460,11 @@ char_warden: 마지막 기록 영상에서 6호는, 7호 격리실 쪽 벽에 �
 @pt Na última gravação, o Nº 6 estava colado à parede do lado da cela do Nº 7.
 [background arg="res://assets/bg/bg_lab_day.webp" fade="0.8" wait="true"]
 do Sound.bgm("flutter")
-오후 두 시. 지하 2층은 여전히 차갑고 밝았다. 시간이 흐른다는 걸 알려 주는 건, 단말기의 숫자뿐이었다. #id:d1p5_037
-@en Two p.m. B2 was as cold and bright as before. Only the numbers on my terminal said that time had passed.
-@ja 午後二時。地下二階は相変わらず冷たく、明るかった。時間が流れていると教えてくれるのは、端末の数字だけだった。
-@zh 下午两点。地下二层依旧寒冷而明亮。告诉我时间在流逝的，只有终端上的数字。
-@pt Duas da tarde. O B2 continuava frio e claro. Só os números do terminal diziam que o tempo tinha passado.
+오후 두 시. 지하 2층은 아침과 똑같이 차갑고 밝았다. 단말기 숫자만 바뀌어 있었다. #id:d1p5_037
+@en Two in the afternoon. B2 was as cold and bright as it had been in the morning. Only the number on my terminal had changed.
+@ja 午後二時。地下二階は朝と同じく冷たくて明るかった。端末の数字だけが変わっていた。
+@zh 下午两点。地下二层和早上一样又冷又亮。只有终端上的数字变了。
+@pt Duas da tarde. O B2 estava frio e claro como de manhã. Só o número no terminal tinha mudado.
 join char_rete (smile) center [animation="fade in" length="0.6"]
 그는 아침과 똑같은 자리에 똑같은 자세로 앉아 있다가, 내가 유리 앞에 서자 그제야 고개를 들었다. #id:d1p5_038
 @en He was sitting in exactly the same spot and pose as that morning, and only raised his head when I stood at the glass.
@@ -570,11 +570,11 @@ char_warden: 측정 중 표본이 연구원님의 손을 붙잡을 경우, 즉�
 	@ja 手首の内側に指先を当てた。水から引き上げたばかりのような冷たさが、素手の指先にしみてきた。
 	@zh 我把指尖按在他手腕内侧。一股像刚从水里捞出来似的凉意，渗进了赤裸的指尖。
 	@pt Encostei as pontas dos dedos na parte interna do pulso dele. Um frio de coisa recém-tirada da água penetrou nos meus dedos nus.
-	그는 숨을 멈춘 사람처럼 손가락 마디 하나, 속눈썹 하나 움직이지 않았다. #id:d1p5_045
-	@en He didn’t move a knuckle or an eyelash, like someone holding his breath.
-	@ja 彼は息を止めたように、指の関節ひとつ、まつげ一本動かさなかった。
-	@zh 他像屏住了呼吸，连一个指节、一根睫毛都没有动。
-	@pt Ele não mexeu uma articulação, nem um cílio, como alguém prendendo a respiração.
+	그는 숨도 쉬지 않는 것 같았다. 속눈썹 하나 움직이지 않았다. #id:d1p5_045
+	@en He didn’t seem to breathe. Not one eyelash moved.
+	@ja 彼は息もしていないようだった。まつげ一本動かなかった。
+	@zh 他像是连呼吸都停了。睫毛都没动一下。
+	@pt Ele parecia nem respirar. Nenhum cílio se mexeu.
 	맥박은 아침 기록대로 느리고 고르게 뛰었다. 처음 얼마 동안은. #id:d1p5_046
 	@en His pulse beat slow and even, just as the morning record said. For a while.
 	@ja 脈は朝の記録どおり、遅く、規則正しく打っていた。はじめのうちは。
@@ -590,11 +590,11 @@ char_warden: 측정 중 표본이 연구원님의 손을 붙잡을 경우, 즉�
 	@ja 数字は嘘をつきませんから。……僕と同じで。
 	@zh 数字是不会说谎的。……和我一样。
 	@pt Os números não mentem, sabe? …Como eu.
-	손을 빼려는데 그의 시선이 내 손바닥에 머물러 있었다. 손금을 가로지르는 가느다란 흉터. 언제 생겼는지 기억나지 않는 흉터였다. #id:d1p5_049
-	@en As I drew my hand back, I found his eyes on my palm, on the thin scar that cut across its lines. A scar I couldn’t remember getting.
-	@ja 手を引こうとすると、彼の視線が私の手のひらに留まっていた。手相を横切る細い傷痕。いつできたのか思い出せない傷痕だった。
-	@zh 我正要抽回手，发现他的视线停在我的掌心。一道横穿掌纹的细细伤疤。我想不起它是什么时候留下的。
-	@pt Quando fui recolher a mão, vi os olhos dele na minha palma. Na cicatriz fina que cortava as linhas. Uma cicatriz que eu não lembrava de ter ganhado.
+	손을 빼려는데 그가 내 손바닥을 보고 있었다. 손금을 가로지르는 가는 흉터. 언제 생긴 건지 나도 모르는 흉터. #id:d1p5_049
+	@en As I went to pull back, I saw he was looking at my palm. The thin scar across the lines. A scar I don’t remember getting.
+	@ja 手を引こうとすると、彼が私の手のひらを見ていた。手相を横切る細い傷あと。いつできたのか、私にもわからない傷あと。
+	@zh 我正要抽手，发现他在看我的掌心。横过掌纹的一道细疤。连我自己都不知道是什么时候留下的。
+	@pt Quando fui recolher a mão, vi que ele olhava minha palma. A cicatriz fina atravessando as linhas. Uma cicatriz que eu nem sei como ganhei.
 	char_rete (smile): 그 흉터, 아직 남아 있네요. #id:d1p5_050
 	@en That scar’s still there, then.
 	@ja その傷、まだ残っているんですね。
@@ -610,11 +610,11 @@ char_warden: 측정 중 표본이 연구원님의 손을 붙잡을 경우, 즉�
 	@ja いま見えたので。だから申し上げたんです。
 	@zh 刚才看见了。所以就说了。
 	@pt Acabei de vê-la. Por isso comentei.
-	거짓말은 아니었다. 다만 대답의 전부도 아니었다. #id:d1p5_053
-	@en It wasn’t a lie. It just wasn’t the whole answer.
-	@ja 嘘ではなかった。ただ、答えのすべてでもなかった。
-	@zh 那不是谎话。只是，也不是答案的全部。
-	@pt Não era mentira. Só não era a resposta inteira.
+	거짓말은 아니었다. 전부 말한 것도 아니었지만. #id:d1p5_053
+	@en It wasn’t a lie. It wasn’t all of it, either.
+	@ja 嘘ではなかった。全部を話したわけでもなかったけれど。
+	@zh 不是谎话。只是也没说全。
+	@pt Não era mentira. Também não era tudo.
 	do ScreenFX.closeup_end("char_rete", 0.5)
 	leave char_rete [animation="fade out" length="0.4"]
 	[background arg="res://assets/cg/cg_01.webp" fade="0.9" wait="true"]
@@ -652,11 +652,11 @@ char_warden: 측정 중 표본이 연구원님의 손을 붙잡을 경우, 즉�
 	@ja 標本が手を引きました。手動測定値、毎分六十三回。記録します。
 	@zh 标本已收回手。手测数值，每分钟63次。记录完毕。
 	@pt O espécime recolheu a mão. Medição manual: 63 por minuto. Registrando.
-	손을 거둔 뒤에도 그는 내가 닿았던 손목을 다른 손으로 감싸 쥐고 있었다. 남은 온기가 새어 나갈까 봐 막고 있는 듯했다. #id:d1p5_122
-	@en Even after he had withdrawn it, he kept his other hand wrapped around the wrist I had touched, as if to keep what warmth was left from escaping.
-	@ja 手を引いた後も、彼は私が触れた手首をもう片方の手で包んでいた。残った温もりが逃げないよう、塞いでいるようだった。
-	@zh 收回手之后，他仍用另一只手握着被我碰过的那只手腕，像是在捂着，不让残留的温度跑掉。
-	@pt Mesmo depois de recolher a mão, ele segurava com a outra o pulso que eu tinha tocado, como se impedisse o calor que restava de escapar.
+	손을 거둔 뒤에도 그는 내가 닿았던 손목을 다른 손으로 꼭 쥐고 있었다. #id:d1p5_122
+	@en Even after he’d drawn back, he kept the wrist I’d touched held tight in his other hand.
+	@ja 手を引いたあとも、彼は私が触れた手首をもう片方の手でぎゅっと握っていた。
+	@zh 收回手之后，他仍用另一只手紧紧握着我碰过的手腕。
+	@pt Mesmo depois de recolher a mão, ele continuou apertando com a outra o pulso que eu tinha tocado.
 - 장갑을 낀 채, 담요를 건넨다 #id:d1p5_c04
 @en Keep the gloves on and give him the blanket
 @ja 手袋をしたまま、毛布を渡す
@@ -705,11 +705,11 @@ char_warden: 측정 중 표본이 연구원님의 손을 붙잡을 경우, 즉�
 	@ja 手袋をはめた手をポケットに入れた。
 	@zh 我把戴着手套的手插进了口袋。
 	@pt Enfiei as mãos enluvadas nos bolsos.
-	그가 담요를 어깨에 두르는 모습을, 어디선가 본 적이 있었다. 아주 오래전에. #id:d1p5_063
-	@en I had seen him draw a blanket around his shoulders before, somewhere. A very long time ago.
-	@ja 彼が毛布を肩に巻く姿を、どこかで見たことがあった。ずっと昔に。
-	@zh 他把毯子披上肩的模样，我好像在哪里见过。很久很久以前。
-	@pt Eu já o tinha visto se enrolar num cobertor daquele jeito, em algum lugar. Muito tempo atrás.
+	그가 담요를 어깨에 두르는 걸 보는데, 어디서 본 것 같았다. 언제였는지는 모르겠다. #id:d1p5_063
+	@en Watching him wrap the blanket around his shoulders, I felt I’d seen it before. I couldn’t say when.
+	@ja 彼が毛布を肩に巻くのを見ていたら、どこかで見たような気がした。いつだったかはわからない。
+	@zh 看着他把毯子裹在肩上，我觉得在哪儿见过。想不起是什么时候。
+	@pt Vendo-o enrolar o cobertor nos ombros, tive a sensação de já ter visto aquilo. Não sei quando.
 char_rete (blank): {mc_ad}. 저도 하나만 여쭤봐도 될까요? #id:d1p5_064
 @en {mc_Ad}. Could I ask you just one thing, too?
 @ja {mc_ad}。僕からも、ひとつだけ聞いてもいいですか？
@@ -725,11 +725,11 @@ char_rete (smile): 걱정 마세요. 이름은 안 물을게요. 그건 {mc_ad}�
 @ja 心配しないでください。お名前は聞きません。それは{mc_ad}がご自分で教えてくださるまで、待ちますから。
 @zh 请放心。我不会问您的名字。那个，我会等到{mc_ad}亲口告诉我的那一天。
 @pt Não se preocupe. Não vou perguntar o seu nome. Isso eu vou esperar até que {mc_ad} me diga por conta própria.
-바로 앞에서 내 생각을 읽은 것 같은 말이었다. #id:d1p5_067
-@en It was as if he had read my thoughts from right in front of me.
-@ja 目の前で私の考えを読んだような言葉だった。
-@zh 简直像是就在我面前，读出了我的心思。
-@pt Era como se ele tivesse lido meus pensamentos bem diante de mim.
+내 생각을 읽은 것 같은 타이밍이었다. #id:d1p5_067
+@en The timing was as if he’d read my mind.
+@ja 私の考えを読んだようなタイミングだった。
+@zh 时机准得像是读了我的心思。
+@pt O momento foi como se ele tivesse lido meu pensamento.
 char_rete (blank): 오늘 아침에, 무슨 꿈 꾸셨어요? #id:d1p5_068
 @en What did you dream about this morning?
 @ja 今朝、どんな夢をご覧になったんですか？
@@ -810,16 +810,16 @@ char_rete (sad): 꿈에서 누군가의 손을 놓친 사람이 그렇게 해요
 	@ja 所長の助言。標本の言葉を信じないこと。
 	@zh 所长的忠告。不要相信标本说的话。
 	@pt O conselho do diretor. Não acredite no que o espécime diz.
-그는 의자에 등을 붙이고 앉아 두 손을 무릎 위에 가지런히 모았다. 아침과 같은 자세였는데, 어딘가 달라 보였다. #id:d1p5_125
-@en He sat back in his chair and folded his hands neatly on his knees. The same pose as that morning, and yet somehow different.
-@ja 彼は椅子に背をあずけ、両手を膝の上にきちんと揃えた。朝と同じ姿勢なのに、どこか違って見えた。
-@zh 他背靠椅子坐好，双手整整齐齐地叠放在膝上。和早上一样的姿势，却不知哪里有些不同。
-@pt Ele se recostou na cadeira e juntou as mãos sobre os joelhos. A mesma postura da manhã, e ainda assim algo parecia diferente.
-무엇이 달라졌는지는 한참 뒤에야 알았다. 이제 그는 웃지 않아도 편안해 보였다. #id:d1p5_126
-@en It was a while before I saw what had changed. Now he looked at ease even without smiling.
-@ja 何が違うのかは、しばらくしてやっと分かった。彼はもう、笑っていなくても穏やかに見えた。
-@zh 过了好一会儿，我才明白哪里变了。如今他就算不笑，看起来也很安心。
-@pt Demorei a perceber o que tinha mudado. Agora ele parecia à vontade mesmo sem sorrir.
+그는 의자에 등을 붙이고 두 손을 무릎에 모았다. 아침과 같은 자세였다. #id:d1p5_125
+@en He sat back in his chair and folded his hands on his knees. The same pose as that morning.
+@ja 彼は椅子に背をつけ、両手を膝の上にそろえた。朝と同じ姿勢だった。
+@zh 他靠回椅背，双手叠放在膝上。和早上一样的姿势。
+@pt Ele se recostou e juntou as mãos sobre os joelhos. A mesma pose da manhã.
+뭐가 다른지는 한참 뒤에 알았다. 웃고 있지 않은데도 편해 보였다. #id:d1p5_126
+@en It took me a while to see what was different. He looked at ease, without smiling.
+@ja 何が違うのかは、しばらくしてからわかった。笑っていないのに、くつろいで見えた。
+@zh 过了好一会儿我才看出哪里不同。他没在笑，却显得很放松。
+@pt Demorei para entender o que mudara. Ele parecia à vontade, sem sorrir.
 char_warden: 오후 생체 측정을 종료합니다. 남은 체류 시간, 1분. #id:d1p5_081
 @en Ending the afternoon vitals check. Stay time remaining: one minute.
 @ja 午後の生体測定を終了します。残り滞在時間、一分。
@@ -835,11 +835,11 @@ char_rete (smile): 내일도 와 주실 거죠, {mc_ad}? #id:d1o033
 @ja 明日も来てくださいますよね、{mc_ad}。
 @zh 明天您也会来的吧，{mc_ad}？
 @pt Amanhã também vem, não vem, {mc_ad}?
-묻는 말투가 아니었다. 이미 답을 아는 사람의 목소리였다. #id:d1o034
-@en It wasn’t really a question. It was the voice of someone who already knew the answer.
-@ja 問いかける口調ではなかった。もう答えを知っている人の声だった。
-@zh 那不是询问的语气。那是早已知道答案的人的声音。
-@pt Não soava como pergunta. Era a voz de quem já sabia a resposta.
+묻는 말투가 아니었다. #id:d1o034
+@en It wasn’t a question.
+@ja 尋ねる口ぶりではなかった。
+@zh 那不是在问。
+@pt Não era uma pergunta.
 char_rete (smile): 오늘 밤엔 비가 와요. 트램이 늦을 거예요. 우산, 잊지 마세요. #id:d1p5_160
 @en It’s going to rain tonight. The trams will be late. Don’t forget your umbrella.
 @ja 今夜は雨になりますよ。トラムも遅れます。傘、忘れないでくださいね。
@@ -880,16 +880,16 @@ char_warden: 체류 시간이 종료되었습니다. #id:d1p5_504
 @ja 滞在時間が終了しました。
 @zh 停留时间已结束。
 @pt O tempo de permanência terminou.
-전실을 나와 엘리베이터에 오를 때까지 그는 유리 앞에 서서 나를 보았다. 손을 흔들지도, 웃지도 않고 그저 보고만 있었다. #id:d1p5_082
-@en From the anteroom all the way into the lift, he stood at the glass and watched me. No wave, no smile. He only watched.
-@ja 前室を出てエレベーターに乗るまで、彼はガラスの前に立って私を見ていた。手を振るでも、笑うでもなく、ただ見ていた。
-@zh 从走出前室到坐进电梯，他一直站在玻璃前看着我。不挥手，也不笑，只是看着。
-@pt Da antessala até eu entrar no elevador, ele ficou diante do vidro me olhando. Sem acenar, sem sorrir. Só olhando.
-문이 닫혔다. 매끈한 철문 위에, 유리 앞에 서 있던 그의 잔상이 잠깐 어렸다. #id:d1p5_127
-@en The doors closed. For a moment his after-image, standing at the glass, hung on the smooth steel.
-@ja 扉が閉まった。滑らかな鉄の扉に、ガラスの前に立つ彼の残像が一瞬だけ浮かんだ。
-@zh 门关上了。光滑的铁门上，一瞬间浮现出他站在玻璃前的残影。
-@pt As portas se fecharam. Por um instante, a imagem dele diante do vidro ficou pairando no aço liso.
+엘리베이터에 탈 때까지 그는 유리 앞에서 나를 봤다. 손도 흔들지 않고, 웃지도 않고. #id:d1p5_082
+@en Until I got into the elevator, he watched me from the glass. No wave, no smile.
+@ja エレベーターに乗るまで、彼はガラスの前で私を見ていた。手も振らず、笑いもせずに。
+@zh 直到我走进电梯，他都站在玻璃前看着我。不挥手，也不笑。
+@pt Até eu entrar no elevador, ele me observou do vidro. Sem acenar, sem sorrir.
+문이 닫혔다. 매끈한 철문에 그의 모습이 잠깐 남아 있다가, 눈을 한 번 깜박이자 없어졌다. #id:d1p5_127
+@en The doors closed. For a moment his shape stayed on the smooth steel. I blinked, and it was gone.
+@ja 扉が閉まった。なめらかな鉄の扉に彼の姿がしばらく残っていて、一度まばたきすると消えた。
+@zh 门关上了。光滑的铁门上残留着他的影子，我眨了下眼，就不见了。
+@pt As portas se fecharam. Por um instante, a forma dele ficou no aço liso. Pisquei, e sumiu.
 char_warden: 참고 정보입니다. 오늘 표본이 발화한 단어는 214개입니다. #id:d1p5_133
 @en For reference. The specimen spoke 214 words today.
 @ja 参考情報です。本日、標本が発話した単語は二百十四語です。

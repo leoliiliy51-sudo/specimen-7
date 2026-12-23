@@ -38,11 +38,11 @@ else:
 	@ja 私は櫛を渡しただけで、彼の髪には指先ひとつ触れていない。
 	@zh 我只是递了梳子，连指尖都没碰过他的头发。
 	@pt Eu só tinha entregado o pente; nem com a ponta dos dedos encostei no cabelo dele.
-	그런데도 그 한 올은 소매 단추에 바느질이라도 한 듯 가지런히 감겨 있었다. #id:d2p5_008
-	@en And yet that single strand was wound round my cuff button as neatly as if someone had stitched it there.
-	@ja それなのにその一本は、縫い付けでもしたように袖のボタンにきちんと巻きついていた。
-	@zh 可那一根头发，却整整齐齐地缠在袖扣上，仿佛是被人缝上去的。
-	@pt Mesmo assim, aquele único fio estava enrolado no botão do punho com tanto capricho que parecia costurado.
+	그런데도 그 한 올은 소매 단추에 세 바퀴 감겨 있었다. 누가 일부러 감아 놓은 것처럼. #id:d2p5_008
+	@en And yet the hair was wound three times around my cuff button. As if someone had done it on purpose.
+	@ja なのに、その一本は袖のボタンに三重に巻きついていた。誰かがわざと巻いたみたいに。
+	@zh 可那一根头发在袖扣上缠了三圈。像是有人故意缠上去的。
+	@pt E mesmo assim o fio estava enrolado três vezes no botão do punho. Como se alguém tivesse feito de propósito.
 - 머리카락을 떼어 버린다 #id:d2p5_c01
 @en Pick the hair off and throw it away
 @ja 髪を取って捨てる
@@ -70,11 +70,11 @@ else:
 @zh 夹进记事本里
 @pt Guardar entre as páginas da caderneta
 	set {research} += 1
-	수첩을 펴서 빈 페이지 사이에 조심스럽게 끼웠다. 시료는 함부로 버리지 않는 법이다. 연구원이 되고 나서 몸에 밴 버릇이었다. #id:d2p5_011
-	@en I opened my notebook and laid it carefully between two blank pages. You don't throw a sample away lightly. It was a habit that had settled into me since I became a researcher.
-	@ja 手帳を開いて、白紙のページのあいだにそっと挟んだ。試料はむやみに捨てないもの。研究員になってから身についた癖だった。
-	@zh 我翻开记事本，小心地把它夹进空白页之间。样本不能随便丢弃。这是当上研究员后养成的习惯。
-	@pt Abri a caderneta e o guardei com cuidado entre duas páginas em branco. Amostra não se joga fora à toa. Era um hábito que eu tinha pegado desde que virei {mc_g:pesquisadora/pesquisador/pesquisador}.
+	수첩 빈 페이지 사이에 끼웠다. 시료는 버리지 않는다. 직업병이다. #id:d2p5_011
+	@en I slipped it between two blank pages of my notebook. You don’t throw away a sample. Occupational habit.
+	@ja 手帳の白いページのあいだに挟んだ。試料は捨てない。職業病だ。
+	@zh 我把它夹进记事本的空白页里。样本不能扔。职业病。
+	@pt Guardei entre duas páginas em branco do caderno. Amostra não se joga fora. Vício de profissão.
 식당에는 나뿐이었다. 천장 구석에 박힌 작은 렌즈 하나를 빼면. #id:d2p5_062
 @en There was nobody in the canteen but me, unless you counted the small lens set into a corner of the ceiling.
 @ja 食堂には私しかいなかった。天井の隅に埋め込まれた小さなレンズを除けば。

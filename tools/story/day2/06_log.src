@@ -33,11 +33,11 @@
 @zh “标本并未要求负责研究员为其梳头。是研究员先带着梳子进去的。”
 @pt “O espécime não pediu que lhe penteassem o cabelo. {mc_g:A pesquisadora/O pesquisador/O pesquisador} entrou primeiro com o pente.”
 	set {research} += 1
-	틀린 말은 아니었다. 돌봄 지침서의 순서를 따랐을 뿐이니까. 그런데 막상 적어 놓으니 변명처럼 읽혔다. #id:d2p6_005
-	@en It wasn't untrue. I'd only followed the order on the care sheet. Yet once it was written, it read like an excuse.
-	@ja 嘘ではなかった。世話の手順書どおりにしただけなのだから。それなのに書いてみると、言い訳めいて読めた。
-	@zh 这并没有错，我只是照着照护指南的顺序做而已。可真正写下来，读着却像在辩解。
-	@pt Não era mentira. Eu só tinha seguido a ordem da ficha de cuidados. Mas, uma vez escrito, soava como desculpa.
+	틀린 말은 아니다. 지침서 순서대로 했을 뿐이니까. 그런데 적어 놓으니 변명 같았다. #id:d2p6_005
+	@en It wasn’t wrong. I’d only followed the care manual. Written down, though, it read like an excuse.
+	@ja 間違ってはいない。手引きの順番どおりにしただけだ。なのに書いてみると、言い訳みたいだった。
+	@zh 这话没错。我只是按手册的顺序做的。可写下来一看，像在找借口。
+	@pt Não estava errado. Eu só tinha seguido o manual. Escrito, porém, parecia desculpa.
 - “특이 사항 없음.” #id:d2p6_c03
 @en “Nothing notable.”
 @ja 「特記事項なし。」
@@ -134,11 +134,11 @@ char_warden: 담당 연구원과 관련된 항목만 표시합니다. #id:d2p6_0
 @pt Apagar as linhas só da minha tela
 	set {affection_rete} += 1
 	set {truth} += 1
-	표시 설정에서 B2-07 항목을 숨겼다. 화면은 말끔해졌지만, 기록은 어디로도 사라지지 않았다. 내 눈에만 안 보일 뿐이었다. #id:d2p6_039
-	@en I hid the B2-07 entries in the display settings. The screen was spotless, but the log hadn't gone anywhere. I just couldn't see it any more.
-	@ja 表示設定でB2-07の項目を非表示にした。画面はすっきりしたけれど、記録はどこへも消えていない。私の目に見えなくなっただけだ。
-	@zh 我在显示设置里隐藏了B2-07的条目。屏幕变得干干净净，可记录哪儿也没去。只是我看不见了而已。
-	@pt Ocultei as entradas do B2-07 nas configurações de exibição. A tela ficou impecável, mas o registro não tinha ido a lugar nenhum. Eu só não o via mais.
+	표시 설정에서 B2-07 항목을 숨겼다. 화면은 깨끗해졌다. 기록이 없어진 건 아니었다. #id:d2p6_039
+	@en I hid the B2-07 entries in the display settings. The screen was clean. The records hadn’t gone anywhere.
+	@ja 表示設定でB2-07の項目を隠した。画面はきれいになった。記録が消えたわけではなかった。
+	@zh 我在显示设置里把B2-07的条目隐藏了。屏幕干净了。记录并没有消失。
+	@pt Ocultei as entradas do B2-07 nas configurações. A tela ficou limpa. Os registros não tinham ido a lugar nenhum.
 	격리실 안의 그는 보이지 않는 것까지 들여다보는데, 나는 보이는 것을 덮어 버렸다. #id:d2p6_040
 	@en He, inside the cell, looked into even what could not be seen, and I had covered up what could.
 	@ja 隔離室の中の彼は見えないものまで覗き込むのに、私は見えるものを覆ってしまった。
@@ -155,11 +155,11 @@ char_warden: 담당 연구원과 관련된 항목만 표시합니다. #id:d2p6_0
 	@ja ウィンドウを閉じも消しもしなかった。その行は、画面の隅にそのまま浮かんでいた。
 	@zh 我既没有关掉窗口，也没有删除。那几行字就那样浮在屏幕一角。
 	@pt Não fechei a janela nem apaguei nada. As linhas continuaram ali, num canto da tela.
-	오늘 밤 열 시가 되면 새 줄이 하나 더 생길 것이다. 어제와 다른 건, 이제 내가 그걸 안다는 것 하나였다. #id:d2p6_042
-	@en At ten tonight there would be one more line. The only difference from yesterday was that now I knew.
-	@ja 今夜十時になれば、また一行増えるだろう。昨日と違うのは、今はそれを私が知っているということだけだった。
-	@zh 今晚到了十点，又会多出新的一行。和昨天唯一的不同，是如今我知道了。
-	@pt Às dez da noite surgiria mais uma linha. A única diferença em relação a ontem era que agora eu sabia.
+	오늘 밤 열 시면 한 줄이 또 생기겠지. #id:d2p6_042
+	@en At ten tonight there would be one more line.
+	@ja 今夜十時になれば、また一行増えるだろう。
+	@zh 今晚十点，又会多出一行吧。
+	@pt Às dez da noite, haveria mais uma linha.
 확인할 게 하나 더 남아 있었다. #id:d2p6_043
 @en There was one more thing to check.
 @ja 確かめることが、もうひとつ残っていた。
@@ -205,11 +205,11 @@ char_warden: 표본이 쉬지 않고 필기한 시간, 3시간 정각입니다. 
 @ja 標本が休まず筆記していた時間、ちょうど3時間です。
 @zh 标本连续书写时长，整3小时。
 @pt Tempo de escrita ininterrupta do espécime: exatamente 3 horas.
-거기서 딱 멈춘 이유는 알 수 없었다. 쓸 말이 다 떨어진 건지, 더 쓰면 견딜 수 없을 것 같았던 건지. #id:d2p6_052
-@en There was no telling why he'd stopped right there—whether he'd run out of things to write, or couldn't have borne to write any more.
-@ja なぜそこできっかりやめたのかは分からない。書くことが尽きたのか、それ以上書けば耐えられなかったのか。
-@zh 不知道他为何偏偏停在那里。是无话可写了，还是再写下去就会承受不住。
-@pt Não havia como saber por que parara bem ali — se as palavras tinham acabado, ou se não suportaria escrever mais.
+거기서 멈춘 이유는 모르겠다. 쓸 말이 떨어졌는지, 더 쓰면 안 될 것 같았는지. #id:d2p6_052
+@en I don’t know why he stopped there. Whether he ran out of things to write, or felt he shouldn’t write any more.
+@ja そこで止まった理由はわからない。書くことが尽きたのか、これ以上書いてはいけない気がしたのか。
+@zh 不知道他为什么停在那里。是没话可写了，还是觉得不能再写下去。
+@pt Não sei por que ele parou ali. Se as palavras acabaram, ou se achou que não devia escrever mais.
 “계속.” #id:d2p6_054
 @en “Keep going.”
 @ja 「続けて」

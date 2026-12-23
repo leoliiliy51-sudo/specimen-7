@@ -32,11 +32,11 @@ char_seth: 오, 당신이 새 담당자로군요, {mc_seth}. 세스라고 해요
 @ja おや、あなたが新しい担当者ですね、{mc_seth}。セスと申します。この研究所の新しい後援者でして。お会いできて嬉しいですよ、心から。
 @zh 哦，您就是新来的负责人吧，{mc_seth}。我叫塞斯，是这家研究所的新赞助人。很高兴见到您，真心的。
 @pt Ah, então você é quem assumiu o caso, {mc_seth}. Meu nome é Seth, o mais novo patrono do instituto. Um prazer, de verdade.
-뒤로 휘어진 검은 뿔에, 하얀 얼굴 위 동그란 볼터치. 웃을 때마다 뾰족한 이가 드러났다. 그런데도 그 모습을 이상하게 보는 사람은 아무도 없었다. #id:d1o040
-@en Black horns curving back, round spots of rouge on a white face, pointed teeth whenever he smiled. And not one person seemed to find it odd.
-@ja 後ろへ反った黒い角に、白い顔の丸い頬紅。笑うたびに尖った歯がのぞく。なのに誰ひとり、その姿を気に留めていなかった。
-@zh 向后弯曲的黑色犄角，苍白脸上圆圆的腮红。每次笑起来都露出尖尖的牙。可周围没有一个人觉得他奇怪。
-@pt Chifres negros curvados para trás, círculos de blush no rosto branco, dentes pontiagudos a cada sorriso. E, mesmo assim, ninguém parecia achar aquilo estranho.
+뒤로 휜 검은 뿔, 하얀 얼굴에 동그란 볼터치. 웃을 때마다 뾰족한 이가 보였다. 그런데 로비의 누구도 그를 쳐다보지 않았다. #id:d1o040
+@en Black horns curving back, round blush on a white face. Sharp teeth whenever he smiled. And no one in the lobby so much as looked at him.
+@ja 後ろに反った黒い角、白い顔に丸い頬紅。笑うたびに尖った歯がのぞいた。なのにロビーの誰ひとり、彼を見ていなかった。
+@zh 向后弯的黑角，白脸上两团圆圆的腮红。一笑就露出尖牙。可大厅里没有一个人看他。
+@pt Chifres negros curvados para trás, blush redondo num rosto branco. Dentes pontudos a cada sorriso. E ninguém no saguão sequer olhava para ele.
 금테를 두른 푸른 연미복에, 가슴에는 하트 모양 브로치. 조끼에 매달린 회중시계 여러 개가 저마다 다른 시각을 가리키고 있었다. #id:d1p7_005
 @en A blue tailcoat trimmed with gold, a heart-shaped brooch at his breast. The pocket watches hanging from his waistcoat each showed a different time.
 @ja 金の縁取りの青い燕尾服に、胸にはハートのブローチ。チョッキに下がった懐中時計が、それぞれ違う時刻を指していた。
@@ -134,21 +134,21 @@ do Sound.sfx("tick_back")
 @zh 咔嗒。马甲上挂着的一块怀表倒退了一格。
 @pt Tique. Um dos relógios pendurados no colete dele voltou uma casa.
 do GameState.unlock_keepsake("seth_1")
-잘못 봤나 싶어 다시 보았을 때, 초침은 아무 일도 없었다는 듯 앞으로 걷고 있었다. #id:d1p7_018
-@en I looked again, sure I'd imagined it, and the second hand was walking forward as if nothing had happened.
-@ja 見間違いかと思ってもう一度見ると、秒針は何事もなかったように前へ進んでいた。
-@zh 我以为看错了，再看时，秒针正若无其事地往前走着。
-@pt Achei que tinha visto errado e olhei de novo; o ponteiro dos segundos andava para a frente como se nada tivesse acontecido.
+다시 봤을 때 초침은 멀쩡히 앞으로 가고 있었다. #id:d1p7_018
+@en When I looked again, the second hand was ticking forward as normal.
+@ja 見直したときには、秒針は何事もなく前へ進んでいた。
+@zh 再看时，秒针好好地往前走着。
+@pt Quando olhei de novo, o ponteiro andava para a frente, normal.
 그가 연미복 안쪽에 손을 넣더니 작은 유리병을 하나 꺼냈다. #id:d1p7_019
 @en He slipped a hand inside his tailcoat and drew out a small glass bottle.
 @ja 彼は燕尾服の内側に手を入れ、小さなガラス瓶をひとつ取り出した。
 @zh 他把手伸进燕尾服内侧，掏出一个小玻璃瓶。
 @pt Ele enfiou a mão por dentro da casaca e tirou um pequeno frasco de vidro.
-코르크 마개를 끼운 손바닥만 한 병 속에서, 석류빛 액체가 등불처럼 일렁였다. #id:d1p7_020
-@en In a corked bottle no bigger than my palm, a pomegranate-red liquid swayed like a lantern flame.
-@ja コルク栓をした手のひらほどの瓶の中で、柘榴色の液体が灯火のように揺れていた。
-@zh 那瓶子塞着软木塞，只有巴掌大，里面石榴色的液体像灯火般摇曳。
-@pt Num frasco arrolhado do tamanho da palma da mão, um líquido cor de romã ondulava como a chama de uma lanterna.
+손바닥만 한 병 속에서 석류색 액체가 흔들렸다. #id:d1p7_020
+@en In a bottle the size of my palm, something pomegranate-red swayed.
+@ja 手のひらほどの瓶の中で、ざくろ色の液体が揺れていた。
+@zh 巴掌大的瓶子里，石榴色的液体晃了晃。
+@pt Num frasco do tamanho da minha mão, um líquido cor de romã balançava.
 char_seth (grin): 시음용이에요. 오늘은 공짜! 첫 거래는 언제나 공짜거든요. #id:d1p7_021
 @en A tasting sample. Free tonight! The first deal is always free.
 @ja 試飲用です。今夜は無料！最初の取引は、いつだって無料なんですよ。
@@ -174,11 +174,11 @@ char_seth (smile): 별거 아니에요. 꿀하고 약초 조금. 그게 다예�
 @ja 今度ははっきり見た。いちばん下に吊るされた銀時計の針が、一目盛り後ろへ下がった。
 @zh 这次我看得清清楚楚。挂在最下面那块银表的指针，往回退了一格。
 @pt Dessa vez eu vi com clareza. O ponteiro do relógio de prata pendurado mais embaixo recuou uma casa.
-병 속의 붉은빛을 보자 지하 2층의 차가운 공기가 떠올랐다. 무언가가 오래 기다리고 있는 곳의 냄새였다. #id:d1p7_026
-@en The red glow in the bottle brought back the cold air of B2, the smell of a place where something has been waiting a long time.
-@ja 瓶の中の赤い光を見ていると、地下二階の冷たい空気がよみがえった。何かが長いあいだ待ち続けている場所の匂いだった。
-@zh 瓶中的红光让我想起地下二层冰冷的空气。那是某种东西已等待了很久的地方的气味。
-@pt O brilho vermelho do frasco me trouxe de volta o ar frio do B2. O cheiro de um lugar onde algo espera há muito tempo.
+병 속의 붉은색을 보는데, 이상하게 지하 2층의 찬 공기가 생각났다. #id:d1p7_026
+@en Looking at the red in the bottle, I thought, oddly, of the cold air on B2.
+@ja 瓶の中の赤を見ていたら、なぜか地下二階の冷たい空気を思い出した。
+@zh 看着瓶里的红色，我莫名想起了地下二层的冷空气。
+@pt Olhando o vermelho do frasco, lembrei, sem motivo, do ar frio do B2.
 - 병을 받는다 #id:d1p7_c01
 @en Take the bottle
 @ja 瓶を受け取る
@@ -211,11 +211,11 @@ char_seth (smile): 별거 아니에요. 꿀하고 약초 조금. 그게 다예�
 	@ja ……そうですか？
 	@zh ……是吗？
 	@pt …É mesmo?
-	한순간 그의 얼굴에서 웃음이 걷혔는데, 그 밑에는 아무것도 없는 것 같았다. #id:d1p7_031
-	@en For a heartbeat the smile left his face, and there seemed to be nothing underneath it.
-	@ja 一瞬、彼の顔から笑みが消えた。その下には、何もないように見えた。
-	@zh 一瞬间，笑容从他脸上褪去，底下似乎什么也没有。
-	@pt Por um instante o sorriso sumiu do rosto dele, e por baixo parecia não haver nada.
+	한순간 그의 얼굴에서 웃음이 사라졌다. 그 밑에 다른 표정은 없었다. #id:d1p7_031
+	@en For a moment the smile left his face. There was no other expression underneath.
+	@ja 一瞬、彼の顔から笑みが消えた。その下に、ほかの表情はなかった。
+	@zh 有一瞬间，他脸上的笑消失了。底下没有别的表情。
+	@pt Por um instante, o sorriso sumiu do rosto dele. Não havia outra expressão por baixo.
 	char_seth (smile): 괜찮아요. 다들 처음엔 그렇게 말하거든요. #id:d1p7_032
 	@en Not to worry. Everyone says that at first.
 	@ja 構いませんよ。皆さん、最初はそうおっしゃいますから。
@@ -246,11 +246,11 @@ char_seth (serious): 오래된 친구예요. 아주, 아주 오래된. #id:d1p7_
 @ja 時計を見た。針はどれも前へ進んでいた。
 @zh 我看向那些怀表。指针全都在往前走。
 @pt Olhei para os relógios. Todos os ponteiros só andavam para a frente.
-거짓말이 아니었다. 이 남자는 정말로 그를 알고 있었다. #id:d1p7_038
-@en It wasn't a lie. This man really did know him.
-@ja 嘘ではなかった。この男は、本当に彼を知っている。
-@zh 不是谎话。这个男人真的认识他。
-@pt Não era mentira. Aquele homem o conhecia de verdade.
+거짓말이 아니었다. 이 남자는 그를 알고 있었다. #id:d1p7_038
+@en It wasn’t a lie. This man knew him.
+@ja 嘘ではなかった。この男は、彼を知っていた。
+@zh 不是谎话。这个男人认识他。
+@pt Não era mentira. Aquele homem o conhecia.
 char_seth (smile): 그 애, 밥은 잘 먹던가요? 원래 입이 짧아서요. 누가 봐 줘야 겨우 숟가락을 든다니까. #id:d1p7_039
 @en Is he eating? He's always been fussy. Won't lift a spoon unless someone's watching him.
 @ja あの子、ちゃんと食べてました？昔から食が細くてね。誰かが見ていてやらないと、匙ひとつ持たないんだから。
@@ -287,11 +287,11 @@ char_seth (grin): 저 같은 장사꾼은요, 적어도 흥정은 해 드리거�
 @zh 像我这样的生意人，至少还肯跟您讨价还价。
 @pt Já um comerciante como eu sempre aceita pechinchar.
 do Sound.sfx("ticks")
-그가 웃자 조끼의 시계들이 한꺼번에 째깍거렸다. 수십 개의 심장이 동시에 뛰는 소리 같았다. #id:d1p7_090
-@en When he laughed, all the watches on his waistcoat ticked at once. It sounded like dozens of hearts beating together.
-@ja 彼が笑うと、チョッキの時計がいっせいにカチカチと鳴った。何十もの心臓が一度に打つ音のようだった。
-@zh 他一笑，马甲上的怀表便一齐咔嗒作响。像是几十颗心脏同时在跳。
-@pt Quando ele riu, todos os relógios do colete fizeram tique ao mesmo tempo. Parecia o som de dezenas de corações batendo juntos.
+그가 웃자 조끼의 시계들이 한꺼번에 째깍거렸다. #id:d1p7_090
+@en When he laughed, all the watches on his waistcoat ticked at once.
+@ja 彼が笑うと、ベストの時計がいっせいにチクタクと鳴った。
+@zh 他一笑，马甲上的怀表一齐滴答作响。
+@pt Quando ele riu, todos os relógios do colete tiquetaquearam ao mesmo tempo.
 char_seth (grin): 저녁 식사라도 어때요? 아직 시간은 넉넉한데. #id:d1o045
 @en Care for dinner? There's plenty of time yet.
 @ja 夕食でもいかがです？時間はまだたっぷりありますよ。
@@ -363,16 +363,16 @@ leave --All-- [animation="fade out" length="0.5"]
 @pt “{mc_g:A pesquisadora/O pesquisador/O pesquisador} estava {mc_g:sozinha/sozinho/sozinho} aí o tempo todo.”
 [background arg="" fade="1.0" wait="true"]
 do Sound.bgm("", 2.0)
-무인 트램은 빗속을 미끄러지듯 달렸다. 승객은 나 하나였다. #id:d1p7_050
-@en The driverless tram glided through the rain. I was the only passenger.
-@ja 無人トラムは雨の中を滑るように走った。乗客は私ひとりだった。
-@zh 无人驾驶的电车在雨中滑行。乘客只有我一个。
-@pt O bonde sem condutor deslizava pela chuva. Eu era {mc_g:a única passageira/o único passageiro/o único passageiro}.
-석 달 전 그 밤, 단장이 입 모양으로만 부른 내 이름. 잘못 본 거라고 믿으려 했는데, 이제는 그럴 수가 없었다. #id:d1p7_097
-@en Three months ago, that night, the ringmaster had mouthed my name without a sound. I'd tried to believe I'd imagined it. Now I couldn't.
-@ja 三か月前のあの夜、団長が口の形だけで呼んだ私の名前。見間違いだと思い込もうとしてきたけれど、もうそれもできなかった。
-@zh 三个月前的那一夜，团长只用口型念出了我的名字。我曾想相信是自己看错了，如今却再也做不到。
-@pt Naquela noite, três meses atrás, o mestre do show tinha formado meu nome com os lábios, sem som. Tentei acreditar que tinha visto errado. Agora já não conseguia.
+무인 트램은 빗속을 달렸다. 승객은 나 하나였다. #id:d1p7_050
+@en The driverless tram ran through the rain. I was the only passenger.
+@ja 無人トラムは雨の中を走った。乗客は私ひとりだった。
+@zh 无人电车在雨中行驶。乘客只有我一个。
+@pt O bonde sem motorista corria na chuva. Eu era {mc_g:a única passageira/o único passageiro/o único passageiro}.
+석 달 전 그 밤, 단장이 입 모양으로 부른 내 이름. 잘못 본 거라고 넘겼었다. 이제는 못 넘기겠다. #id:d1p7_097
+@en That night three months ago, the ringmaster mouthing my name. I’d told myself I’d seen it wrong. I couldn’t anymore.
+@ja 三か月前のあの夜、座長が口の形だけで呼んだ私の名前。見間違いだと流していた。もう流せない。
+@zh 三个月前那晚，团长用口型叫出我的名字。我一直当是自己看错了。现在没法再这么想了。
+@pt Aquela noite, três meses atrás, o mestre de cerimônias dizendo meu nome sem som. Eu tinha decidido que vi errado. Não dava mais.
 손목 단말기에 알림이 하나 와 있었다. 발신자는 B2-07. [i]퇴근 확인. 조심히 들어가세요.[/i] #id:d1p7_054
 @en A notification was waiting on my wrist terminal. Sender: B2-07. [i]Departure confirmed. Get home safe.[/i]
 @ja 手首の端末に通知がひとつ届いていた。送信者はB2-07。[i]退勤を確認。気をつけて帰ってくださいね。[/i]
@@ -390,11 +390,11 @@ do Sound.bgm("", 2.0)
 @pt Virei a cabeça, mas o bonde, claro, estava vazio.
 [background arg="res://assets/bg/bg_lodging.webp#evening" fade="1.2" wait="true"]
 do Sound.bgm("room")
-불 꺼진 원룸은 아침에 나설 때와 한 치도 다르지 않았다. 혼자 사는 방이 다 그렇듯이. #id:d1o048
-@en The dark studio was exactly as I'd left it that morning, the way a room you live in alone always is.
-@ja 明かりの消えたワンルームは、朝出たときと寸分違わなかった。ひとりで暮らす部屋は、どこもそういうものだ。
-@zh 熄着灯的单间公寓，和早上出门时分毫不差。独居的房间向来如此。
-@pt A quitinete escura estava exatamente como eu a tinha deixado de manhã, como sempre fica a casa de quem mora sozinho.
+불 꺼진 원룸은 아침 그대로였다. #id:d1o048
+@en The dark studio was exactly as I’d left it that morning.
+@ja 明かりの消えたワンルームは、朝のままだった。
+@zh 熄着灯的单间还是早上的样子。
+@pt O quarto escuro estava do jeito que eu tinha deixado de manhã.
 코트를 벗기도 전에 초인종이 울렸다. 문을 열자 메이 아주머니가 냄비를 안고 서 있었다. #id:d1p7_058
 @en The doorbell went before I'd even got my coat off. Mrs May stood there with a pot in her arms.
 @ja コートを脱ぐ前に呼び鈴が鳴った。扉を開けると、メイおばさんが鍋を抱えて立っていた。
@@ -430,11 +430,11 @@ do Sound.bgm("room")
 @ja スープは温かかった。何さじか口に運んで、三さじ目で手が止まった。
 @zh 汤是热的。我舀了几勺，到第三勺时手停住了。
 @pt A sopa estava quente. Tomei umas colheradas e, na terceira, minha mão parou.
-빈 식판을 무릎에 올려놓은 채 나를 바라보던 얼굴이 떠올라서였다. #id:d1p7_092
-@en I'd thought of his face, the empty tray on his knees, watching me.
-@ja 空のトレーを膝に載せたまま、私を見ていた顔が浮かんだからだ。
-@zh 因为我想起了那张脸——膝上放着空餐盘，静静望着我的脸。
-@pt Tinha me lembrado do rosto dele, com a bandeja vazia sobre os joelhos, olhando para mim.
+빈 식판을 무릎에 올려놓고 나를 보던 얼굴이 생각나서였다. #id:d1p7_092
+@en Because I remembered his face, watching me with an empty tray on his knees.
+@ja 空のトレイを膝に載せて私を見ていた顔を、思い出したからだ。
+@zh 因为我想起了那张把空餐盘放在膝上看着我的脸。
+@pt Porque lembrei do rosto dele, me olhando com a bandeja vazia no colo.
 창밖의 비는 그칠 기미가 없었다. 이런 밤이면 늘 같은 꿈을 꾼다. 비가 오고, 강이 흐르고, 소년이 누군가의 이름을 부르는 꿈. #id:d1p7_208
 @en The rain outside showed no sign of letting up. On nights like this I always have the same dream: rain, a river, and a boy calling someone's name.
 @ja 窓の外の雨は、やむ気配がなかった。こんな夜はいつも同じ夢を見る。雨が降り、川が流れ、少年が誰かの名前を呼ぶ夢。
@@ -472,16 +472,16 @@ do Sound.bgm("room")
 	@ja 髪から銀のヘアピンを抜き、スタンドの明かりにかざした。しずく型の飾りのついた、いつから持っているのか分からないピンだった。
 	@zh 我从头发上取下银色发夹，举到台灯下细看。缀着水滴形装饰，不知从什么时候起就带在身边。
 	@pt Tirei do cabelo o grampo prateado e o ergui sob a luz do abajur. Tinha um enfeite em forma de gota; eu não sabia desde quando o tinha.
-	장식 뒷면에 아주 작게 긁힌 자국이 있었다. 일곱 개의 획이 글자 같기도 했지만, 읽을 수는 없었다. #id:d1p7_210
-	@en On the back of the ornament were tiny scratches. Seven strokes that might have been letters, though I couldn't read them.
-	@ja 飾りの裏に、ごく小さな引っかき傷があった。七つの画は文字のようにも見えたが、読めなかった。
-	@zh 装饰背面有极细小的划痕。七道笔画像是文字，却读不出来。
-	@pt No verso do enfeite havia arranhões minúsculos. Sete traços que pareciam letras, mas que eu não conseguia ler.
-	처음 보는 자국인데, 이상하게 처음 보는 것 같지가 않았다. #id:d1p7_211
-	@en I'd never noticed them before, and yet somehow they didn't feel new.
-	@ja 初めて見る傷なのに、なぜか初めての気がしなかった。
-	@zh 明明是第一次看到的痕迹，却莫名不觉得陌生。
-	@pt Nunca tinha reparado neles, e ainda assim, estranhamente, não pareciam novos.
+	장식 뒤에 아주 작게 긁힌 자국이 있었다. 일곱 획. 글자 같은데 읽을 수가 없었다. #id:d1p7_210
+	@en On the back of the charm were tiny scratches. Seven strokes. Like letters, but I couldn’t read them.
+	@ja 飾りの裏に、ごく小さな引っかき傷があった。七画。文字のようなのに、読めなかった。
+	@zh 坠饰背面有极小的划痕。七笔。像是字，却读不出来。
+	@pt No verso do pingente havia arranhões minúsculos. Sete traços. Pareciam letras, mas eu não conseguia ler.
+	처음 보는 자국인데, 낯설지가 않았다. #id:d1p7_211
+	@en I’d never noticed them before, and yet they didn’t feel new.
+	@ja 初めて見る傷なのに、見慣れない気がしなかった。
+	@zh 第一次看到的划痕，却一点也不陌生。
+	@pt Eu nunca os tinha notado, e mesmo assim não pareciam novos.
 여섯 음이 오르다가 마지막 하나가 반음 내려앉는 선율이 머릿속에서 떠나지 않았다. 그 끝에서 또 비 냄새가 났다. #id:d1p7_068
 @en The melody of six rising notes and one that sinks a half step wouldn't leave my head. At the end of it, I smelled rain again.
 @ja 六つの音が上がって、最後のひとつが半音沈む旋律が、頭から離れなかった。その終わりで、また雨の匂いがした。
@@ -492,11 +492,11 @@ do Sound.bgm("room")
 @ja セスの言った三日間。そして目の前で開いてみせた手、私と同じ場所に傷痕のあるあの手。
 @zh 塞斯所说的三天。还有在我面前摊开的那只手，与我同一个位置有着伤疤的那只手。
 @pt Os três dias de que Seth falou. E a mão que ele abriu diante de mim, com uma cicatriz no mesmo lugar que a minha.
-탁자 너머의 하얀 머리칼과 시계 소리. 오늘 만난 두 사람이 번갈아 떠오르다가 하나로 겹쳐졌다. #id:d1p7_074
-@en White hair across a steel table, and the ticking of watches. The two men I had met today kept surfacing in turn, until they overlapped into one.
-@ja 机の向こうの白い髪と、時計の音。今日出会ったふたりが代わるがわる浮かんでは、ひとつに重なった。
-@zh 桌子对面的白发，还有怀表的声音。今天遇见的两个人轮番浮现，最后重叠成了一个。
-@pt Cabelos brancos do outro lado de uma mesa de aço, e o tique-taque de relógios. Os dois homens que conheci hoje voltavam à minha cabeça, um de cada vez, até se sobreporem num só.
+하얀 머리칼과 시계 소리가 번갈아 떠올랐다. 오늘 만난 두 사람이. #id:d1p7_074
+@en White hair and ticking watches kept trading places in my head. The two people I’d met today.
+@ja 白い髪と時計の音が、かわるがわる浮かんだ。今日会ったふたりが。
+@zh 白发和怀表声交替浮现在脑海里。今天遇见的那两个人。
+@pt Cabelo branco e relógios tiquetaqueando se revezavam na minha cabeça. As duas pessoas que conheci hoje.
 기억을 찾으려고 시작한 일이었다. 그런데 첫날부터 그 기억을 쥔 사람이 둘이나 나타났다. 하나는 거짓말을 못 하고, 하나는 거짓말을 밥 먹듯 했다. #id:d1p7_213
 @en I'd taken this job to find my memory, and on the very first day two people turned up holding it. One can't lie. The other lies as easily as breathing.
 @ja 記憶を探すために始めた仕事だった。なのに初日から、その記憶を握る者がふたりも現れた。ひとりは嘘がつけず、もうひとりは息をするように嘘をつく。

@@ -162,11 +162,11 @@ label journal_night2
 @ja 机の横のスタンドをつけて引き出しを開けた。ノートは昨夜しまったときのままで、ページに挟んだ栞紐も元の場所にあった。
 @zh 我打开书桌旁的台灯，拉开抽屉。本子还是昨晚放进去时的样子，夹在书页间的丝带也在原处。
 @pt Acendi o abajur ao lado da escrivaninha e abri a gaveta. O caderno estava como eu o guardara na noite anterior, a fita ainda no lugar entre as páginas.
-제자리에 있다고 해서 아무도 손대지 않았다는 뜻은 아니라는 걸, 오늘 하루 동안 배웠다. #id:d2p8_030
-@en Today had taught me that things being in their place didn't mean no one had touched them.
-@ja 元の場所にあるからといって誰も触れていないわけではないと、今日一日で思い知った。
-@zh 东西在原处，并不代表没人碰过——这是我今天一整天学到的。
-@pt Naquele dia eu aprendera que as coisas estarem no lugar não queria dizer que ninguém as tocara.
+제자리에 있다고 아무도 안 만졌다는 뜻은 아니다. 오늘 배운 것이다. #id:d2p8_030
+@en Being where I left it didn’t mean no one had touched it. I’d learned that today.
+@ja 元の場所にあるからといって、誰も触っていないとは限らない。今日学んだことだ。
+@zh 东西在原处，不代表没人碰过。这是我今天学到的。
+@pt Estar onde deixei não queria dizer que ninguém tinha mexido. Aprendi isso hoje.
 do Journal.open(2)
 둘째 장에 날짜를 적고, 첫 줄을 고민했다. 표본 7호에 대하여— #id:d2p8_031
 @en I wrote the date on the second page and thought about the first line. On Specimen No. 7—
@@ -551,11 +551,11 @@ do GameState.unlock_cg("cg_02")
 @ja 布団の下から、マゼンタの目がふたつ、私を見上げていた。
 @zh 被子底下，两只品红色的眼睛正仰望着我。
 @pt Debaixo do cobertor, dois olhos magenta me olhavam de baixo.
-그는 내 침대에 반듯이 누워, 한 팔을 머리 뒤로 괴고 있었다. 시트 위로 흰 머리카락이 흩어져 있었다. 숨어 있다 들킨 사람치고는, 너무 느긋한 얼굴이었다. #id:d2p8_403
-@en He was lying on his back in my bed, one arm folded behind his head. His white hair was scattered across the sheet. For someone who had just been caught hiding, his face was far too relaxed.
-@ja 彼は私のベッドに仰向けに寝て、片腕を頭の後ろに回していた。シーツの上に白い髪が散らばっている。隠れていて見つかった人にしては、あまりにのんびりした顔だった。
-@zh 他仰面躺在我的床上，一只手臂枕在脑后。白发散落在床单上。作为一个躲着被抓包的人，他的表情未免太悠闲了。
-@pt Ele estava deitado de costas na minha cama, com um braço dobrado atrás da cabeça. Os cabelos brancos se espalhavam pelo lençol. Para quem tinha acabado de ser pego escondido, o rosto dele estava tranquilo demais.
+그는 내 침대에 반듯이 누워 한 팔로 머리를 괴고 있었다. 시트 위에 흰 머리가 흩어져 있었다. 들킨 사람 얼굴치고는 너무 느긋했다. #id:d2p8_403
+@en He was lying straight in my bed, head propped on one arm. White hair spread across the sheet. Far too relaxed for someone who’d just been caught.
+@ja 彼は私のベッドにまっすぐ横になり、片腕で頭を支えていた。シーツの上に白い髪が広がっていた。見つかった人にしては、のんびりしすぎた顔だった。
+@zh 他直直地躺在我床上，一只手臂枕着头。白发散在床单上。作为被抓个正着的人，这张脸也太悠闲了。
+@pt Ele estava deitado na minha cama, a cabeça apoiada num braço. Cabelo branco espalhado no lençol. Tranquilo demais para quem tinha acabado de ser pego.
 char_rete (blush): …들켰네요. 이불이 차가울까 봐, 먼저 데워 두려고 했는데. #id:d2p8_404
 @en …You found me. I only wanted to warm the bed for you first, in case it was cold.
 @ja ……見つかっちゃいましたね。布団が冷たいといけないから、先に温めておこうと思ったんですけど。

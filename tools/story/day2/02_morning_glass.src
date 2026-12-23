@@ -51,11 +51,11 @@ char_rete (blank): ……그림책이 거짓말을 했네요. 저는 그림책�
 @ja ……絵本が嘘をついたんですね。絵本は嘘をつけないものだと思っていました。僕みたいに。
 @zh ……原来图画书说谎了。我还以为图画书不会说谎呢。就像我一样。
 @pt …Então o livro mentiu. Eu achava que livros ilustrados não conseguiam mentir. Como eu.
-웃어야 할지 몰라서, 그냥 강철 테이블 앞 의자에 앉았다. 그는 맞은편 의자에 앉지 않고, 테이블 건너편에 선 채였다. 그가 정해 둔 거리였다. #id:d2p2_005
-@en Not sure whether to laugh, I just sat down on the stool at the steel table. He didn't take the other stool; he stayed standing across the table. That was the distance he had set.
-@ja 笑っていいのか分からず、私はただ鋼のテーブルの前の椅子に座った。彼は向かいの椅子には座らず、テーブルの向こうに立ったままだった。彼が決めた距離だった。
-@zh 我不知道该不该笑，只好在钢桌前的椅子上坐下。他没有坐到对面，而是隔着桌子站着。那是他定下的距离。
-@pt Sem saber se devia rir, simplesmente me sentei no banco diante da mesa de aço. Ele não ocupou o outro banco; ficou de pé, do outro lado da mesa. Era a distância que ele tinha decidido.
+웃어야 할지 몰라서 그냥 강철 테이블 앞에 앉았다. 그는 맞은편 의자에 앉지 않고 테이블 건너편에 서 있었다. #id:d2p2_005
+@en Not sure whether to laugh, I just sat down at the steel table. He didn’t take the chair opposite. He stayed standing on the far side of the table.
+@ja 笑っていいのかわからなくて、そのまま鉄のテーブルの前に座った。彼は向かいの椅子には座らず、テーブルの向こうに立っていた。
+@zh 不知道该不该笑，我就在钢桌前坐下了。他没坐对面的椅子，站在桌子另一头。
+@pt Sem saber se devia rir, simplesmente me sentei à mesa de aço. Ele não pegou a cadeira da frente. Ficou de pé do outro lado da mesa.
 char_warden: 표본 7호, 야간 기록을 보고합니다. 수면 0분. 유리 앞 기립, 7시간 12분. 섭취 없음. #id:d2p2_070
 @en Specimen No. 7, night report. Sleep: zero minutes. Standing at the glass: seven hours twelve minutes. No intake.
 @ja 標本七号、夜間記録を報告します。睡眠、0分。ガラス前での起立、7時間12分。摂取なし。
@@ -86,11 +86,11 @@ char_rete (blank): 어젯밤에 {mc_ad}께서 쓰신 문장, 아침 내내 그 �
 @ja 文、と言われても。昨夜、私は誰とも一言も話していない。
 @zh 句子？昨晚我明明没和任何人说过一句话。
 @pt Frases? Ontem à noite eu não tinha trocado uma palavra sequer com ninguém.
-그가 눈을 감더니, 외워 둔 시를 읊듯 나직하게 말하기 시작했다. #id:d2p2_009
-@en He closed his eyes and began, softly, like someone reciting a poem learnt by heart.
-@ja 彼は目を閉じると、暗記した詩を諳んじるように、低い声で話し始めた。
-@zh 他闭上眼，像背诵一首烂熟于心的诗那样，低声念了起来。
-@pt Ele fechou os olhos e começou a falar baixinho, como quem recita um poema decorado.
+그가 눈을 감더니 나직하게 읊기 시작했다. #id:d2p2_009
+@en He closed his eyes and began, quietly, to recite.
+@ja 彼は目を閉じて、静かに諳んじはじめた。
+@zh 他闭上眼睛，低声背诵起来。
+@pt Ele fechou os olhos e começou a recitar, baixinho.
 if {journal.d1_rete} == "d1p8_c50":
 	char_rete (smile): ‘거짓말을 하지 못한다고 했다. 그 말조차, 거짓이 아니었다.’ #id:d2p2_010
 	@en ‘He said he cannot lie. Even that was not a lie.’
@@ -152,11 +152,11 @@ elif {journal.d1_kept} == "d1p8_c55":
 	@ja 今日いちばん長く残ったもの。『セスの懐中時計。針がひとつ、後ろへ歩いた』
 	@zh 今天印象最深的。‘塞斯的怀表。有一根指针在倒着走。’
 	@pt O que ficou por mais tempo hoje: ‘O relógio de bolso de Seth. Um dos ponteiros andava para trás.’
-	그의 얼굴에서 미소가 물 빠지듯 천천히 사라졌다. #id:d2p2_021
-	@en The smile ebbed from his face, slowly, like a tide going out.
-	@ja 彼の顔から、潮が引くように微笑みが消えていった。
-	@zh 他脸上的微笑，像潮水退去般慢慢消失了。
-	@pt O sorriso foi sumindo do rosto dele, devagar, como a maré que se retira.
+	그의 얼굴에서 미소가 천천히 빠져나갔다. #id:d2p2_021
+	@en The smile slowly drained out of his face.
+	@ja 彼の顔から、笑みがゆっくりと抜けていった。
+	@zh 他脸上的笑容一点点褪去。
+	@pt O sorriso foi saindo devagar do rosto dele.
 	char_rete (eerie): 그 사람은 {mc_ad}의 일지에 들어갈 자격이 없습니다. 다음부터는 적지 말아 주세요. #id:d2p2_022
 	@en That man has no business being in your journal, {mc_ad}. Next time, please don’t write him down.
 	@ja あの男に、{mc_ad}の日誌に入る資格はありません。次からは、書かないでくださいね。
@@ -359,11 +359,11 @@ char_rete (smile): 오늘 아침 일지도 이걸로 썼어요. 손에 잘 맞�
 @ja 今朝の日誌も、これで書いたんです。手によく馴染んで。{mc_ad}が握っていたところが、まだ少し温かい気がして。
 @zh 今天早上的日记也是用它写的。很顺手。{mc_ad}握过的地方，好像还有一点暖。
 @pt Escrevi o diário desta manhã com ela também. Cabe tão bem na mão. O lugar onde {mc_g:a senhora/o senhor/você} segurava ainda parece um pouco morno, {mc_ad}.
-묻지도 않은 말에 대한 대답이었고, 돌려주겠다는 말은 거기 없었다. #id:d2p2_060
-@en It answered a question I hadn’t asked, and there was nothing in it about giving the pen back.
-@ja 訊いてもいないことへの答えで、返すという言葉はどこにもなかった。
-@zh 那是对我没问出口的问题的回答，里面却没有一个字提到要把笔还我。
-@pt Era a resposta a uma pergunta que eu não tinha feito, e nela não havia nada sobre devolver a caneta.
+묻지도 않은 말에 대한 대답이었다. 돌려주겠다는 말은 없었다. #id:d2p2_060
+@en An answer to a question I hadn’t asked. Nothing about giving it back.
+@ja 聞いてもいないことへの答えだった。返すという言葉はなかった。
+@zh 这是对我没问出口的问题的回答。没提要还。
+@pt Uma resposta a algo que eu não tinha perguntado. Nada sobre devolver.
 char_warden: 체류 종료 1분 전입니다. #id:d2p2_503
 @en One minute of your stay remaining.
 @ja 滞在終了、一分前です。

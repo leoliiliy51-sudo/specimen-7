@@ -1,9 +1,9 @@
 [background arg="res://assets/bg/bg_lobby.webp" fade="1.0" wait="true"]
-저녁 여섯 시. 비가 그친 뒤라 로비 유리벽 너머의 하늘은 씻은 듯 차갑게 개어 있었다. #id:d2p7_001
-@en Six in the evening. With the rain over, the sky beyond the lobby's glass walls had cleared, cold and rinsed.
-@ja 夕方六時。雨上がりのロビーのガラス壁の向こうで、空は洗い流したように冷たく晴れていた。
-@zh 傍晚六点。雨后，大厅玻璃墙外的天空像被洗过一般，清冷而晴朗。
-@pt Seis da tarde. Passada a chuva, o céu além das paredes de vidro do saguão tinha clareado, frio e lavado.
+저녁 여섯 시. 로비 유리벽 너머로 비 그친 하늘이 차갑게 개어 있었다. #id:d2p7_001
+@en Six in the evening. Beyond the lobby glass, the sky had cleared, cold, after the rain.
+@ja 夕方六時。ロビーのガラスの向こうで、雨上がりの空が冷たく晴れていた。
+@zh 傍晚六点。大厅玻璃墙外，雨后的天空冷冷地放晴了。
+@pt Seis da tarde. Além do vidro do saguão, o céu tinha aberto, frio, depois da chuva.
 do Sound.sfx("gate")
 게이트에 출입증을 대자 짧은 전자음과 함께 퇴근이 찍혔다. #id:d2p7_002
 @en I touched my pass to the gate; a short beep, and my departure was logged.
@@ -16,11 +16,11 @@ do Sound.sfx("gate")
 @zh 周日傍晚的大厅里，只有一名保安和一块熄灭的导览屏。
 @pt Num domingo à noite, o saguão tinha um vigia e um monitor de informações apagado, nada mais.
 if {seth_dinner} == 1:
-	회전문을 밀기도 전에, 유리 너머의 누군가가 모자챙이라도 들어 올리듯 뿔 끝에 손가락을 갖다 댔다. #id:d2p7_004
-	@en Before I'd even pushed the revolving door, someone on the far side of the glass touched a finger to the tip of a horn, as though tipping a hat.
-	@ja 回転ドアを押すより早く、ガラスの向こうの誰かが、帽子のつばでも上げるように角の先へ指を添えた。
-	@zh 我还没推开旋转门，玻璃另一侧便有人将手指搭上角尖，仿佛在轻抬帽檐致意。
-	@pt Antes que eu empurrasse a porta giratória, alguém do outro lado do vidro levou um dedo à ponta de um chifre, como quem toca a aba do chapéu.
+	회전문을 밀기도 전에, 유리 너머에서 누가 뿔 끝에 손가락을 댔다. 모자챙을 들어 올리는 시늉이었다. #id:d2p7_004
+	@en Before I could push the revolving door, someone beyond the glass touched a fingertip to the tip of a horn. A man tipping a hat he wasn’t wearing.
+	@ja 回転ドアを押す前に、ガラスの向こうで誰かが角の先に指を当てた。帽子のつばを上げる仕草だった。
+	@zh 我还没推旋转门，玻璃那头就有人用手指碰了碰角尖。是抬帽檐的动作。
+	@pt Antes que eu empurrasse a porta giratória, alguém do outro lado do vidro tocou a ponta de um chifre. O gesto de quem ergue a aba de um chapéu.
 	join char_seth (grin) center [animation="fade in up" length="0.7"]
 	do Sound.bgm("harbour")
 	char_seth (grin): 약속대로 모시러 왔어요, {mc_seth}. 저녁 식사, 잊지 않으셨죠? #id:d2p7_005
@@ -54,11 +54,11 @@ if {seth_dinner} == 1:
 	@ja 客は私たちふたりだけだった。店主はセスに挨拶もせず、注文も取らないまま皿を二枚置いていった。
 	@zh 客人只有我们两个。店主没跟塞斯打招呼，也没问我们点什么，就放下了两只盘子。
 	@pt Éramos os únicos clientes. O dono pousou dois pratos sem cumprimentar Seth e sem anotar pedido algum.
-	세스는 포크에 손도 대지 않고, 내가 먹는 모습을 공연이라도 보는 사람처럼 즐겁게 구경했다. #id:d2p7_010
-	@en Seth never touched his fork. He watched me eat with the delight of a man in the stalls.
-	@ja セスはフォークに手も触れず、私が食べるのを、芝居見物の客のように楽しそうに眺めていた。
-	@zh 塞斯碰都没碰叉子，只是兴致勃勃地看我吃饭，就像台下看戏的观众。
-	@pt Seth nem tocou no garfo. Ficou me vendo comer com o deleite de quem assiste a um espetáculo da plateia.
+	세스는 포크도 들지 않았다. 내가 먹는 걸 구경했다. 즐거워 보였다. #id:d2p7_010
+	@en Seth didn’t even pick up his fork. He watched me eat. He looked like he was enjoying himself.
+	@ja セスはフォークも持たなかった。私が食べるのを眺めていた。楽しそうだった。
+	@zh 塞斯连叉子都没拿。他看着我吃。看上去很开心。
+	@pt Seth nem pegou o garfo. Ficou me vendo comer. Parecia estar se divertindo.
 	“안 드세요?” #id:d2p7_011
 	@en “Aren't you having any?”
 	@ja 「食べないんですか？」
@@ -177,16 +177,16 @@ do Sound.amb("musicbox", 0.3, -4.0)
 @ja 彼がぜんまいを巻いて蓋を開けると、聞き覚えのある旋律がこぼれ出した。
 @zh 他上好发条，掀开盖子，一段耳熟的旋律流淌而出。
 @pt Ele deu corda e abriu a tampa, e uma melodia conhecida escorreu lá de dentro.
-석 달 전, 밤마다 창밖에서 들려오던 그 노래였다. 여섯 개의 음이 계단을 밟듯 하나씩 올라가더니 #id:d2p7_030
-@en The song that had drifted in through my window every night three months ago. Six notes climbed one by one, like footsteps on a stair,
-@ja 三か月前、毎晩窓の外から流れてきたあの歌だった。六つの音が階段を踏むようにひとつずつ上っていって、
-@zh 正是三个月前，每夜从窗外传来的那首歌。六个音如同踏着台阶般一个个往上爬，
-@pt Era a canção que, três meses atrás, entrava toda noite pela minha janela. Seis notas subiram uma a uma, como passos numa escada,
-여섯 번째 음에 닿자 아무 일 없었다는 듯 처음으로 돌아갔다. #id:d2p7_031
-@en and on reaching the sixth went back to the beginning as if nothing had happened.
-@ja 六つ目の音に着くと、何事もなかったように最初へ戻った。
-@zh 到了第六个音，又若无其事地回到了开头。
-@pt e, ao chegar à sexta, voltaram ao começo como se nada tivesse acontecido.
+석 달 전 밤마다 창밖에서 들리던 그 노래였다. 여섯 개의 음이 하나씩 올라가더니 #id:d2p7_030
+@en The song I’d heard outside my window every night three months ago. Six notes climbing one by one, and then
+@ja 三か月前、毎晩窓の外から聞こえていたあの歌だった。六つの音がひとつずつ上っていって、
+@zh 是三个月前每晚从窗外传来的那首歌。六个音一个接一个往上走，然后
+@pt Era a canção que eu ouvia da janela toda noite, três meses atrás. Seis notas subindo uma a uma, e então
+여섯 번째에서 아무렇지 않게 처음으로 돌아갔다. #id:d2p7_031
+@en at the sixth, it went back to the start as if nothing were missing.
+@ja 六つ目で何事もなかったように最初に戻った。
+@zh 到第六个音时，若无其事地回到了开头。
+@pt na sexta, voltou ao começo como se nada faltasse.
 char_seth (smile): 이 오르골은 꼭 여기까지만 불러요. 몇 번을 고쳐도 늘 여기까지. #id:d2p7_032
 @en This music box only ever sings this far. However often I mend it, always just this far.
 @ja このオルゴールは、決まってここまでしか歌わないんです。何度直しても、いつもここまで。
@@ -224,11 +224,11 @@ do Sound.amb("", 0.05)
 @ja 同時に、彼のチョッキから、時を刻む音がひとつ消えた。
 @zh 与此同时，他马甲上的嘀嗒声，消失了一个。
 @pt No mesmo instante, um dos tique-taques do colete dele se calou.
-금빛 회중시계였다. 초침이 숫자 7 위에 박힌 듯 서 있었다. 뒤로 가지도, 앞으로 가지도 않고. #id:d2p7_039
-@en A gold pocket watch, its second hand standing on the seven as if nailed there—neither going back nor going on.
-@ja 金の懐中時計だった。秒針が7の上に打ちつけられたように立っていた。後ろへも、前へも進まずに。
-@zh 是一只金色的怀表。秒针像被钉住一般停在数字7上。既不后退，也不前进。
-@pt Era um relógio de bolso dourado. O ponteiro dos segundos estava parado sobre o sete, como se pregado ali. Nem para trás, nem para a frente.
+금색 회중시계였다. 초침이 7에서 멈춰 있었다. 앞으로도 뒤로도 가지 않았다. #id:d2p7_039
+@en A gold pocket watch. Its second hand had stopped on the seven. It went neither forward nor back.
+@ja 金色の懐中時計だった。秒針が7で止まっていた。前にも後ろにも進まなかった。
+@zh 是一只金色怀表。秒针停在7上。既不往前，也不往后。
+@pt Um relógio de bolso dourado. O ponteiro dos segundos parado no sete. Não ia nem para a frente nem para trás.
 char_seth (blank): ……. #id:d2p7_040
 @en ……
 @ja ……
@@ -274,11 +274,11 @@ char_seth (smile): 사실 이 오르골요, 원래는 {mc_seth}의 노래를 담
 @ja 実はこのオルゴール、もとは{mc_seth}の歌を入れていたんですよ。
 @zh 其实这只八音盒啊，原本装着的是{mc_seth}的歌。
 @pt Na verdade, esta caixa de música guardava a sua canção, {mc_seth}.
-농담하듯 가볍게 던진 말이었다. 나는 그의 조끼로 눈을 돌렸다. #id:d2p7_049
-@en He tossed it off lightly, like a joke. My eyes went to his waistcoat.
-@ja 冗談めかして軽く放られた言葉だった。私は彼のチョッキに目をやった。
-@zh 他说得很轻巧，像在开玩笑。我把目光移向他的马甲。
-@pt Ele disse aquilo de leve, como uma piada. Meus olhos foram para o colete dele.
+가볍게 던진 말이었다. 나는 그의 조끼를 봤다. #id:d2p7_049
+@en He said it lightly. I looked at his waistcoat.
+@ja 軽く投げられた言葉だった。私は彼のベストを見た。
+@zh 他说得很轻巧。我看向他的马甲。
+@pt Ele disse aquilo de leve. Olhei para o colete dele.
 바늘은 하나도 뒤로 가지 않았다. #id:d2p7_050
 @en Not one hand went back.
 @ja 針は一本も、後ろへ戻らなかった。
@@ -310,11 +310,11 @@ if {seth_dinner} == 1:
 	do Sound.bgm("harbour", 2.0)
 else:
 	do Sound.bgm("seth", 2.0)
-그가 오르골을 내 쪽으로 내밀었다. 뚜껑 틈새에서 방금 멎은 선율이 아직도 떨고 있는 것 같았다. #id:d2p7_055
-@en He held the music box out to me. In the gap beneath the lid, the melody that had just stopped still seemed to be trembling.
-@ja 彼がオルゴールをこちらへ差し出した。蓋の隙間で、いま止んだばかりの旋律がまだ震えているような気がした。
-@zh 他把八音盒递向我。盖子的缝隙间，刚刚停下的旋律似乎仍在颤动。
-@pt Ele estendeu a caixa de música para mim. Na fresta da tampa, a melodia que acabara de parar ainda parecia tremer.
+그가 오르골을 내 쪽으로 내밀었다. #id:d2p7_055
+@en He held the music box out to me.
+@ja 彼がオルゴールをこちらへ差し出した。
+@zh 他把八音盒递到我面前。
+@pt Ele estendeu a caixa de música para mim.
 어젯밤 어둠 속에서 들은 목소리가 떠올랐다. 누구든 내게서 무언가를 가져가려 하면 되찾아 오겠다던, 그 상냥한 목소리. #id:d2p7_056
 @en I remembered the voice from the dark last night: the gentle voice that said if anyone tried to take something from me, he would bring it back.
 @ja 昨夜、暗がりで聞いた声を思い出した。誰かが私から何かを奪おうとしたら取り戻してくると言った、あの優しい声。
@@ -333,11 +333,11 @@ else:
 	set {d2.box} = 1
 	set {seth_trust} += 2
 	set {truth} += 1
-	놋쇠라 차가울 줄 알았는데, 손바닥에 닿은 오르골은 사람 살갗처럼 따뜻했다. #id:d2p7_058
-	@en I'd expected brass to be cold, but the music box lay warm as skin in my palm.
-	@ja 真鍮だから冷たいと思っていたのに、手のひらに触れたオルゴールは人肌のように温かかった。
-	@zh 我以为黄铜会是冰凉的，可贴在掌心的八音盒却像人的肌肤一样温暖。
-	@pt Achei que o latão estaria frio, mas a caixa de música pousou na minha palma quente como pele.
+	놋쇠인데 차갑지 않았다. 사람 손처럼 따뜻했다. #id:d2p7_058
+	@en It was brass, but it wasn’t cold. It was warm, like a hand.
+	@ja 真鍮なのに冷たくなかった。人の手みたいに温かかった。
+	@zh 明明是黄铜，却不凉。像人的手一样暖。
+	@pt Era de latão, mas não estava frio. Estava quente, como uma mão.
 	왼손 흉터 위에서 작은 맥박 같은 게 콩, 하고 뛰었다. 태엽 도는 소리였을지도 모르지만. #id:d2p7_059
 	@en Something like a tiny pulse knocked against the scar on my left palm. Perhaps it was only the clockwork turning.
 	@ja 左手の傷痕の上で、小さな脈のようなものがとくん、と打った。ぜんまいの回る音だったのかもしれないけれど。
