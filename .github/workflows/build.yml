@@ -120,5 +120,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web
+      # the same files, downloadable as a zip with index.html at its root (ready for itch.io)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SpecimenNo7-web-itch
+          path: build/web
+          retention-days: 30
       - id: deploy
         uses: actions/deploy-pages@v4

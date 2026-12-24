@@ -28,7 +28,7 @@ inside a work but not redistribution of the file, so they live in a private repo
 and are added at build time; without them the game plays "Darkest Child" and the
 original lullaby in their place.
 
-The game copies are re-encoded (Ogg Vorbis q5, loudness-levelled to -16 LUFS, leading and
+The game copies are re-encoded (Ogg Vorbis, music at q2 and mono ambience at q3, loudness-levelled to -16 LUFS, leading and
 trailing silence trimmed); the music itself is unchanged.
 
 Original to this game, synthesized with no third-party audio:
