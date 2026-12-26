@@ -28,7 +28,7 @@ const EMBLEM_PATH := "res://assets/ui/title_emblem.webp"
 const SHOW_EMBLEM := false
 const SAVE_SERVICE_PATH := "res://scenes/ui/menus/save_service.gd"
 const FIRST_TIMELINE := "day1"
-const VERSION := "v0.3 · vertical slice   ·   music: Kevin MacLeod (incompetech.com), CC BY 4.0"
+const VERSION := "demo v1.0   ·   music: Kevin MacLeod (incompetech.com), CC BY 4.0"
 
 const STAGE := Vector2(1920, 1080)
 const LOGO_X := 150.0
